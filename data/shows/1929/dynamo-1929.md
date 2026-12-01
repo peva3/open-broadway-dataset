@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317505"
 title: "Dynamo"
 slug: "dynamo-1929"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "Dynamo is a play in three acts, written by Eugene O'Neill in 1927 and 1928; after its premiere in 1929, O'Neill revised the text for publication."
   plot: "The characters comprise two families and one extra:\n\nReverend Hutchins Light\nAmelia, his wife, and\nReuben, their son\nWho live next door to:\n\nRamsay Fife, superintendent of a hydro-electric plant (and staunch atheist)\nMay, his wife\nAda, their daughter.\nJennings, who does not appear until the final act, is an operator at the plant.\nIn the first act, O'Neill establishes a conflict between the Lights and the Fifes that is marked by their religious differences and has soured into personal hatred. Reuben, however, loves Ada. And Ada, described as a flapper or 'modern woman,' likes Reuben enough to run around with him, but teases him for being weak. Throughout the play, however, she affectionately calls him \"Rube,\" which means 'dunce.'\nThe Lights are superstitious and shudder at lightning. On a stormy night, Fife tricks Reuben and his father into falling for a joke because they hadn't read the newspaper.\nAngry at having been fooled, Reuben runs away from home. He only corresponds with his parents by sending mocking postcards that he has electrocuted their god. When he does return, he is stronger, colder, and sharply rational. He ravages Ada unemotionally and repeatedly claims that electricity is the god of everything.\nUpon returning home, he is distraught to learn that his mother had died just before he arrived. Guilty and somewhat disillusioned, he turns to the dynamos in the hydro-electric plant for answers. He sees them as motherly, and tries to get them to forgive him. Eventually, he brings Ada to the dynamos to convert her. When he feels the dynamos have rejected her (remembering that his own mother called Ada a harlot) he shoots Ada, climbs up to the dynamo's brushes, and electrocutes himself. The play closes in Mrs. Fife's helpless expression of distress at the dynamo's treatment of them all."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

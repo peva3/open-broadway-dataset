@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331029"
 title: "It's Only a Play"
 slug: "it-s-only-a-play-2014"
@@ -567,6 +567,10 @@ wikipedia:
   summary: "It's Only a Play is a play by Terrence McNally. The play originally opened off-off-Broadway in 1982. It was revived off-Broadway in 1986, and on Broadway in 2014. The plot concerns a party where a producer, playwright, director, actors and their friends eagerly wait for the opening night reviews of their Broadway play."
   plot: "A wealthy first-time Broadway producer, Julia Budder, is throwing an opening night party for The Golden Egg at her luxurious Manhattan home. The playwright, Peter Austin, is joined by the director, a lead actor, and assorted friends and hangers-on (including a critic) as they nervously wait for the late-night reviews printed in the newspapers. As they wait, they gossip and name-drop celebrities who are in attendance and chat about their respective theater experiences. Virginia Noyes, the star of the show, is taking drugs. James Wicker, an old friend of the playwright, is now a successful TV actor who turned down the lead in the play, and is relieved and secretly thrilled about the bad reviews that arrive. And, although Ira Drew is a theater critic, he is very critical of the theater because he has no talent to actually participate, despite his secretly writing plays. Not discouraged by the bad reviews for The Golden Egg, the assembled parties eagerly make plans for their next play, which they know will be a hit.\nCast of characters\n\nJames Wicker, television actor and Peter's best friend who passed over the lead in The Golden Egg\nJulia Budder, a rich, first-time solo producer of Peter's play and hostess of the opening night party\nPeter Austin, the playwright of The Golden Egg\nVirginia Noyes, dissolute, aging star of the play\nFrank Finger, the young, egomaniacal, \"genius\" British director\nIra Drew, savage theater critic\nGus P. Head, the coat-check boy who aspires to be on Broadway\nEmma, a no-nonsense taxi driver (dropped from the 2014 revival)"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2015-actor-featured-role-play-05"
     award: "tony"

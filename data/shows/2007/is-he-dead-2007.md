@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11351"
 title: "Is He Dead?"
 slug: "is-he-dead-2007"
@@ -480,6 +480,10 @@ wikipedia:
   summary: "Is He Dead? is a play by Mark Twain based on his earlier 1893 short story. The play, written by Twain in 1898, was first published in print in 2003 after Mark Twain scholar Shelley Fisher Fishkin read the manuscript in the archives of the Mark Twain Papers at the University of California at Berkeley. The play was long known to scholars but never attracted much attention until Fishkin arranged to have it published in book form. She later played a primary role in getting the play produced on Broadway. Contemporary American playwright David Ives adapted the play for the modern stage before its inaugural performance in 2007. Is He Dead? is now published and licensed for theatrical use by Playscripts, Inc."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2008-actor-featured-role-play-04"
     award: "tony"

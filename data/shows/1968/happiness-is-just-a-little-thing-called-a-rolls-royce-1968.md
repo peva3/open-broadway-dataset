@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321622"
 title: "Happiness Is Just a Little Thing Called a Rolls Royce"
 slug: "happiness-is-just-a-little-thing-called-a-rolls-royce-1968"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "Happiness is Just a Little Thing Called a Rolls-Royce is an American play. It ran for 4 previews and one performance. It was written by Arthur Alsberg and Robert Fisher who had worked together in television.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman commented that the play:\n\nHad all the time-proven materials of the sex-comedy genre, and I think that if the time were 40 years ago, it might have had an enormous success. The dedicated: young painter, a girl on her own: that was an exciting twenties notion. And the fact that this wacky but honest girl put out; well, you’ve got something there. That would have been good for a season’s run 40 years ago. But the by-now paralyzing familiarity, I think, killed it. Plus the fact that the basic notion—a man buys a Rolls-Royce—is kind of limited."
   plot: "A young lawyer buys a Rolls Royce for his pushy wife. In the back is a young female artist."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

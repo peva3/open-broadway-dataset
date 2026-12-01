@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323920"
 title: "Spoils of War"
 slug: "spoils-of-war-1988"
@@ -273,6 +273,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actress-play-03"
     award: "tony"

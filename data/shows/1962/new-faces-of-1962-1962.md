@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6222"
 title: "New Faces of 1962"
 slug: "new-faces-of-1962-1962"
@@ -435,6 +435,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

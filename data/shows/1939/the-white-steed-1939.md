@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314015"
 title: "The White Steed"
 slug: "the-white-steed-1939"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "The White Steed is a play in three acts written in 1939 by Paul Vincent Carroll. It won the 1939 New York Drama Critics' Circle award for Best Foreign Play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-314015-1939-best-foreign-play-00"
     award: "Best Foreign Play"

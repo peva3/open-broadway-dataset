@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315177"
 title: "Abraham Lincoln"
 slug: "abraham-lincoln-1929"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "Abraham Lincoln (February 12, 1809 – April 15, 1865) was the 16th president of the United States, from 1861 until his assassination in 1865. He led the United States through the American Civil War, defeating the Confederacy and playing a major role in the abolition of slavery.\nBorn in a one-room log cabin in Kentucky, Lincoln was raised on the frontier. He was self-educated and became a lawyer, Illinois state legislator, and U.S. representative. Angered by the Kansas–Nebraska Act of 1854, which opened the territories to slavery, he became a leader of the new Republican Party. He reached a national audience in the 1858 Senate campaign debates against Stephen A. Douglas. Lincoln won the 1860 presidential election, becoming the first Republican president. His victory prompted a majority of the slave states to begin seceding and form the Confederate States. A month after Lincoln assumed the presidency, Confederate forces attacked Fort Sumter, starting the Civil War.\nAs a moderate Republican, Lincoln had to navigate conflicting political opinions from contentious factions during the war effort. He closely supervised the Union's strategy and tactics, including the selection of generals …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

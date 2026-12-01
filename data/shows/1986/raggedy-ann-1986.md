@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6821"
 title: "Raggedy Ann"
 slug: "raggedy-ann-1986"
@@ -522,6 +522,10 @@ wikipedia:
   summary: "Raggedy Ann: The Musical Adventure (also known as Rag Dolly: The Raggedy Ann Musical or Raggedy Ann: The Musical With a Heart) is a musical with book by William Gibson and songs by Joe Raposo. It is based on the children's stories by Johnny Gruelle and the 1977 feature film Raggedy Ann & Andy: A Musical Adventure. The story centers on Marcella, a dying young girl whose toys come to life and take her on a magical adventure to meet the Doll Doctor, in hopes that he can mend her broken heart. Although the show failed on Broadway, it developed a cult following through bootleg recordings."
   plot: "The story, in the Broadway production, was as follows:"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

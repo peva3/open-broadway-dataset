@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318356"
 title: "Berlin"
 slug: "berlin-1931"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "Berlin is a 2009 play by David Hare, in the form of a 55-minute monologue on Berlin and its history. It was first performed in March 2009 at the Royal National Theatre by the author himself, directed by Stephen Daldry."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

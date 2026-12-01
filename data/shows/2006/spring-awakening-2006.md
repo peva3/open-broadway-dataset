@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10980"
 title: "Spring Awakening"
 slug: "spring-awakening-2006"
@@ -1395,6 +1395,10 @@ wikipedia:
   summary: "Spring Awakening is a coming-of-age rock musical with music by Duncan Sheik and a book and lyrics by Steven Sater. It is based on the 1891 German play Spring Awakening by Frank Wedekind. Set in late 19th-century Germany, the musical tells the story of teenagers discovering the inner and outer tumult of adolescent sexuality. In the musical, alternative rock is employed as part of the folk-infused rock score.\nFollowing its conception in the late 1990s and various workshops, concerts, rewrites and its Off-Broadway debut, the original Broadway production of Spring Awakening opened at the Eugene O'Neill Theatre on December 10, 2006. Its cast included Jonathan Groff, Lea Michele, and John Gallagher Jr. while its creative team comprised director Michael Mayer and choreographer Bill T. Jones. The original Broadway production won eight Tony Awards, including Tonys for Best Musical, Direction, Book, Score and Featured Actor. The production also garnered four Drama Desk Awards, while its original cast album received a Grammy Award. In addition, the show was revived in 2015 on Broadway and garnered three Tony Award nominations, among other honors.\nThe success of the Broadway production has …"
   plot: "Wendla Bergmann, an adolescent in late 19th-century Germany, laments that her mother gave her \"no way to handle things\" and has not taught her the lessons she is meant to know as a young woman (\"Mama Who Bore Me\"). She tells her mother that it is time she learned where babies come from, considering that she is about to be an aunt for the second time. Her mother cannot bring herself to explain the facts about conception clearly to Wendla, despite knowing her daughter is reaching puberty. Instead, she simply tells Wendla that to conceive a child a woman must love her husband with all of her heart. The other young girls in town – Martha, Thea, Anna and Ilse – appear to be similarly naïve and are upset about the lack of knowledge presented to them (\"Mama Who Bore Me (Reprise)\").\nAt school, some teenage boys are studying Virgil in Latin class. When Moritz Stiefel, a very nervous and anxious young man, sleepily misquotes a line, the teacher chastises him harshly. Moritz's classmate, the rebellious and highly intelligent Melchior Gabor, tries to defend him, but the teacher will have none of it, and hits Melchior with a stick. Melchior reflects on the shallow narrow-mindedness of school and society and expresses his intent to change things (\"All That's Known\").\nMoritz describes a dream that has been keeping him up at night, and Melchior realizes that Moritz has been having erotic dreams which Moritz believes are signs of insanity. To comfort the panicked Moritz, Melchior, who has learned sexual information from books, tells Moritz that all of the boys at their age get these dreams. Moritz, Melchior and the other boys – Ernst, Hänschen, Otto and Georg – share their own sexually frustrated thoughts and desires (\"The Bitch of Living\"). Moritz, who is uncomfortable talking about the subject with Melchior, requests that he give him the information in the form of an essay, complete with illustrations.\nAll the girls, except Ilse, are gathered together after school; they tease each other as they fantasize about marrying the boys in the town. Martha admits that she has a crush on Moritz, but is made fun of by the other girls. At the top of the list is the radical, intelligent, and good-looking Melchior (\"My Junk\"). Moritz has eagerly digested the essay that Melchior prepared for him, but complains that his new knowledge has only made his dreams even more vivid and torturous. Melchior tries to calm and comfort his friend, but Moritz runs off in frustration. All of the boys and girls express their desires for physical intimacy (\"Touch Me\").\n\nWhile searching for flowers for her mother, Wendla stumbles upon Melchior. The two reminisce on the friendship they once shared as children and share a moment while sitting together in front of a tree. Each of them considers what it would be like to give in to their physical desires for one another (\"The Word of Your Body\"), but they do not do so. Meanwhile, at school, Moritz sneaks a look at his test results and is thrilled to learn that he has passed his midterm examinations, and tells the other boys. They are ecstatic, save the skeptical Hänschen. However, the teacher and schoolmaster, who claim they cannot pass everyone, decide to fail Moritz anyway, deeming his passing grade still not up to the school's lofty standards.\nMartha accidentally admits to her friends that her father abuses her physically and sexually and that her mother is either oblivious or uncaring. The other girls are horrified to hear this, but Martha makes them promise not to tell anyone, lest she end up like Ilse, a friend from childhood who now wanders homeless and aimless after her similarly abusive parents kicked her out of the house (\"The Dark I Know Well\"). Later, Wendla finds Melchior again at his spot in the woods and tells him about Martha's abuse. Melchior is appalled to hear this, but Wendla convinces him to hit her with a switch, so that she can try to understand Martha's pain. At first Melchior is determined to do nothing …"
   awards_text: null
+synopsis:
+  text: "Spring Awakening is an electrifying journey through the trials and challenges of adolescence, with music by Duncan Sheik. Winner of eight Tony Awards®, including Best Musical, the story explores the mystery of attraction, desire, sex, insecurity, and the highs and lows of navigating the pressures of young adult life. With a score of contemporary rock music that transformed the way Broadway thinks about musicals, Spring Awakening is a poignant and thrilling ride that stings with resonance for today’s youth."
+  source: "playbill"
+  url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
 awards:
   - id: "tony-2007-actor-musical-03"
     award: "tony"
@@ -1621,7 +1625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
-  - id: "playbill-10980-2007-outstanding-actor-in-a-musical-00"
+  - id: "playbill-10980-2007-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2007
     category: "Outstanding Actor in a Musical"
@@ -1771,7 +1775,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
-  - id: "playbill-10980-2007-outstanding-director-of-a-musical-00"
+  - id: "playbill-10980-2007-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2007
     category: "Outstanding Director of a Musical"
@@ -1786,7 +1790,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
-  - id: "playbill-10980-2007-outstanding-new-broadway-musical-00"
+  - id: "playbill-10980-2007-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2007
     category: "Outstanding New Broadway Musical"
@@ -2199,6 +2203,7 @@ Martha accidentally admits to her friends that her father abuses her physically 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

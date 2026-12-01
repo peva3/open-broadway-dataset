@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320737"
 title: "The Morning Star"
 slug: "the-morning-star-1942"
@@ -140,6 +140,10 @@ wikipedia:
   summary: "The Morning Star is a 1941 play by the British actor and writer Emlyn Williams. It portrayed life in wartime London during The Blitz and featured the simulation of an air raid. It take place in a drawing room of a house in Chelsea.\nIt premiered at the Royal Court Theatre in Liverpool before transferring to the Globe Theatre in London's West End where it ran for 475 performances between 10 December 1941 and 12 December 1942. The London cast included Williams, Frederick Lloyd, Roddy Hughes, Gladys Henson, Elliott Mason, Angela Baddeley, Ambrosine Phillpotts and Betty Ann Davies. In 1942 it appeared at the Morosco Theatre on Broadway. The Broadway version starred Gregory Peck alongside Gladys Cooper, Jill Esmond, Wendy Barrie and Rhys Williams."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

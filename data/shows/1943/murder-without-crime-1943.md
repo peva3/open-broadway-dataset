@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320777"
 title: "Murder Without Crime"
 slug: "murder-without-crime-1943"
@@ -109,6 +109,10 @@ wikipedia:
   summary: "Murder Without Crime is a 1950 British crime film directed by J. Lee Thompson and starring Dennis Price, Derek Farr and Patricia Plunkett. It was written by Thompson, adapted from his 1937 play of the same title. It was Thompson's first feature film."
   plot: "Following a bitter row, writer Stephen Holt walks out on his wife Jan and goes to drown his sorrows at a nightclub. A drunken Steve ends up returning home with the club's wily hostess, Grena. Just then Jan calls, and announces she is returning that night to the flat. Steve attempts to get rid of Grena, but a fight ensues and he believes he has killed her. He quickly hides her body in an ottoman. Downstairs, the suave and sinister landlord Matthew hears the disturbance and goes to investigate.\nMatthew suspects the edgy Steve is hiding something, and during the night continually taunts his tenant. Stephen eventually confesses, but rather than calling for the police the landlord blackmails his tenant for an extortionate rent, and reveals his long-held affection for his tenant's wife."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316928"
 title: "A Woman of the Soil"
 slug: "a-woman-of-the-soil-1935"
@@ -136,6 +136,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

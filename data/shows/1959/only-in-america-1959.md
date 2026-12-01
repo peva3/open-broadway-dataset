@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321361"
 title: "Only in America"
 slug: "only-in-america-1959"
@@ -286,6 +286,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

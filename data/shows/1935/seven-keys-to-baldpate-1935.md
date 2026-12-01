@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316010"
 title: "Seven Keys to Baldpate"
 slug: "seven-keys-to-baldpate-1935"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "Seven Keys to Baldpate is a 1913 play by George M. Cohan based on a novel by Earl Derr Biggers. The dramatization was one of Cohan's most innovative plays. It baffled some audiences and critics but became a hit, running for nearly a year in New York, another year in Chicago and receiving later revivals; Cohan starred in the 1935 revival. Cohan adapted it as a film in 1917, and it was adapted for film six more times, and later for TV and radio. The play \"mixes all the formulaic melodrama of the era with a satirical [farcical] send-up of just those melodramatic stereotypes.\""
   plot: "Novelist Billy Magee makes a bet with a wealthy friend that he can write a 10,000 word story within 24 hours. He retires to a summer mountain resort named Baldpate Inn, in the dead of winter, and locks himself in, believing he has the sole key. However he is visited during the night by a rapid succession of other people (melodrama stock types), including a corrupt politician, a crooked cop, a hermit, a feisty girl reporter, a gang of criminals, etc., none of whom have any trouble getting into the remote inn—there appear to be seven keys to Baldpate.\nMagee gets no work done, instead being drawn into the hijinks of the other visitors. He eventually foils a plot by the crooks to steal money from the hotel safe that is earmarked for a city street railroad deal, and he falls in love with the reporter. He observes derisively that all of these complicated incidents and characters are ones that he has written over and over again. Just before midnight, he finds out that everyone is an actor hired to perpetrate a hoax, orchestrated by Magee's friend to keep him from completing the story.\nIn the epilogue, the inn is empty, and a typewriter is clattering upstairs: Magee has finished his story before midnight and won the bet. He reveals that nothing had happened during the 24 hours; all the preceding melodrama, including the actors and hoax, constitute the story."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

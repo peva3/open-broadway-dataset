@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324063"
 title: "Taking Sides"
 slug: "taking-sides-1996"
@@ -301,6 +301,10 @@ wikipedia:
   summary: "Taking Sides is a 1995 play by British playwright Ronald Harwood, about the post-war United States denazification investigation of the German conductor and composer Wilhelm Furtwängler on charges of having served the Nazi regime. Harwood drew among other things on a detailed diary kept by Furtwängler of his interrogation sessions. Although the investigation that is the focus of the play resulted in formal charges being brought against Furtwängler, he was eventually cleared by the tribunal."
   plot: null
   awards_text: null
+synopsis:
+  text: "Taking Sides was originally presented at the Minerva Theatre, Chichester, England, on May 15, 1995."
+  source: "playbill"
+  url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
 awards:
   - id: "playbill-324063-1997-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"
@@ -355,7 +359,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -543,12 +546,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Taking Sides was originally presented at the Minerva Theatre, Chichester, England, on May 15, 1995.
+
+*Synopsis from [Playbill](https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -556,5 +560,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taking Sides (play)](https://en.wikipedia.org/wiki/Taking_Sides_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

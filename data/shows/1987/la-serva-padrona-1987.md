@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322196"
 title: "La Serva Padrona"
 slug: "la-serva-padrona-1987"
@@ -61,6 +61,10 @@ wikipedia:
   summary: "La serva padrona (The Maid Turned Mistress) is a 1733 intermezzo by Giovanni Battista Pergolesi (1710–1736) to a libretto by Gennaro Federico, after the play by Jacopo Angello Nelli. It is some 40 minutes long, in two parts without overture, and was written as light-hearted staged entertainment between the acts of Pergolesi's serious opera Il prigionier superbo. More specifically each of the two parts, set in the same dressing room, played during an intermission of the three-act opera to amuse people who remained in their seats. \nFederico's libretto was also set by Giovanni Paisiello, in 1781."
   plot: "Part 1 – dressing room\nUberto, an elderly bachelor, is angry and impatient with his maidservant, Serpina, because she has not brought him his chocolate today. Serpina has become so arrogant that she thinks she is the mistress of the household. Indeed, when Uberto calls for his hat, wig and coat, Serpina forbids him to leave the house, adding that from then on he will have to obey her orders. Uberto thereupon orders Vespone to find him a woman to marry so that he can rid himself of Serpina.\nPart 2 – same dressing room\nSerpina convinces Vespone to trick Uberto into marrying her. She informs Uberto that she is to marry a military man named Tempesta. She will be leaving his home and apologizes for her behavior. Vespone, disguised as Tempesta, arrives and, without saying a word, demands 4,000 crowns for a dowry. Uberto refuses to pay such a sum. Tempesta threatens him to either pay the dowry or marry the girl himself. Uberto agrees to marry Serpina. Serpina and Vespone reveal their trick; but Uberto realizes that he has loved the girl all along. They will marry after all; and Serpina will now be the true mistress of the household."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

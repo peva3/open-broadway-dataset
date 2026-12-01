@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331278"
 title: "King Charles III"
 slug: "king-charles-iii-2015"
@@ -407,6 +407,10 @@ wikipedia:
   summary: "King Charles III is a 2014 play in blank verse by Mike Bartlett that premiered at the Almeida Theatre in London. The play is a future history account of the accession and reign of King Charles III of the United Kingdom (who was then still Prince of Wales), and the limiting of the freedom of the press after the News International phone hacking scandal.\nA 90-minute television adaptation was broadcast on BBC Two on 10 May 2017."
   plot: "Charles and his family gather following the funeral of Queen Elizabeth II. Charles, as the new king, then holds his first weekly audience with the prime minister. They discuss a new bill for statutory regulation of the press, which has passed the House of Commons and the House of Lords and awaits only Charles' royal assent to become law. Charles is concerned that the law restricts freedom of the press too much, and would allow governments to censor the news and prevent legitimate uncovering of abuse of power by the government. He asks the prime minister for alterations to the bill, but the prime minister refuses. The two men spar, as the leader of the Opposition arrives for a weekly meeting with Charles, an innovation the new king has introduced. The leader of the Opposition expresses his own doubts on the bill, but he sees little alternative but for Charles to sign.\nIn parallel, Prince Harry has begun a relationship with Jess Edwards, a republican. Both Charles and Prince William have seen the ghost of Diana, Princess of Wales, promising each man that he will become \"the greatest king of all\". One of his first actions is to refuse to give royal assent to the press regulation bill. The prime minister holds a crisis meeting with the leader of the Opposition and then goes alone to try to convince Charles to sign, but Charles continues to refuse. The prime minister then threatens to pass a new law bypassing the royal assent and then pass the press law, but Charles then dissolves Parliament before the prime minister can bring either of these plans into effect.\nProtests begin across the country and especially in London. Charles increases the army guard at Buckingham Palace, offers his protection to Jess (whom the press have made the centre of a sex scandal), and agrees to Harry's wish to become a commoner. The duchess of Cambridge (Prince William's wife Catherine) proposes a solution: William will serve as a mediator between Parliament and his father. William announces this plan at a press conference without his father's knowledge or consent. Seeing this as a betrayal, Charles reacts angrily. Ultimately, Charles is forced to abdicate in favour of William, who plans to sign the press bill and restore the status quo between king and Parliament. The play concludes with Harry's rejection of Jess, and William and Catherine's coronation as king and queen consort."
   awards_text: null
+synopsis:
+  text: "The Queen is dead: after a lifetime of waiting, the prince ascends the throne. A future of power. But how to rule? This controversial new play explores the people beneath the crowns, the unwritten rules of our democracy, and the conscience of Britain’s most famous family."
+  source: "playbill"
+  url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
 awards:
   - id: "tony-2016-actor-play-03"
     award: "tony"
@@ -558,7 +562,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
-  - id: "playbill-331278-2016-outstanding-director-of-a-play-00"
+  - id: "playbill-331278-2016-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2016
     category: "Outstanding Director of a Play"
@@ -826,6 +830,7 @@ Protests begin across the country and especially in London. Charles increases th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Charles III (play)](https://en.wikipedia.org/wiki/King_Charles_III_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

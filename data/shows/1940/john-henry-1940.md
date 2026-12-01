@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5336"
 title: "John Henry"
 slug: "john-henry-1940"
@@ -668,6 +668,10 @@ wikipedia:
   summary: "John Henry was a 1940 original Broadway musical based on the 1931 novel John Henry by Roark Bradford. The libretto was written by Bradford with music composed by Jacques Wolfe.\nPaul Robeson starred in the title role with Ruby Elzy as Julie Anne. Other prominent members of the cast included Joseph Attles, Maude Simmons, Josh White, Musa Williams, and Bayard Rustin.\nThe show played at the 44th Street Theatre in New York City from January 10, 1940, to January 15, 1940."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

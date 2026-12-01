@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330270"
 title: "The Lyons"
 slug: "the-lyons-2012"
@@ -342,6 +342,10 @@ wikipedia:
   summary: "The Lyons is a play by Nicky Silver. The play first ran Off-Broadway in 2011 and then premiered on Broadway in 2012. This marks the Broadway debut of a Nicky Silver play. The setting is mainly in a hospital where Ben, the husband and father, is dying from cancer."
   plot: "Ben Lyons is in a hospital where he is dying from cancer. His family gathers around him. They are his wife, Rita, and grown children, Curtis Lyons and Lisa Lyons. Also present is his nurse. Ben is no longer constrained by manners and says whatever he wishes, including expletives. Rita, trapped in a 40-year loveless marriage, now thinks of the future without Ben and plans to re-decorate. Lisa is an alcoholic, who has left an abusive marriage; Curtis, homosexual, has had little to do with his father, who is homophobic. In a getaway from the hospital, Curtis looks at an apartment with the help of an actor moonlighting as a real estate agent."
   awards_text: "The play received nominations for the Drama League Award for Distinguished Production Of A Play and Distinguished Performance Award, Linda Lavin.\nThe play received nominations for the Outer Critics Circle Award for Outstanding New Broadway Play; Mark Brokaw (Outstanding Director of a Play); and Linda Lavin (Outstanding Actress in a Play).\nNominations for the Drama Desk Award include: Outstanding Play and Outstanding Actress in a Play, Linda Lavin.\nLinda Lavin received a nomination for the 2012 Tony Award, Best Performance by an Actress in a Leading Role in a Play."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2012-actress-play-03"
     award: "tony"
@@ -418,7 +422,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
-  - id: "playbill-330270-2012-outstanding-actress-in-a-play-00"
+  - id: "playbill-330270-2012-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2012
     category: "Outstanding Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322982"
 title: "A Majority of One"
 slug: "a-majority-of-one-1959"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "A Majority of One is a play by Leonard Spigelgass. The 1958-59 Broadway production was directed by Dore Schary and ran for three previews and 556 performances, with Gertrude Berg, Cedric Hardwicke, and Ina Balin."
   plot: "The play is a comedy concerning racial prejudice involving Mrs. Jacoby, a Jewish widow from Brooklyn, New York, and Koichi Asano, a millionaire widower from Tokyo. Mrs. Jacoby is sailing to Japan with her daughter and foreign service officer son-in-law who is being posted to the U.S. Embassy in Tokyo. She still considers the country the enemy responsible for the death of her son during World War II, but her feelings change when she meets Mr. Asano on board the ship. When she advises her family of Mr. Asano's desire to court her, Mrs. Jacoby's daughter, whose loyalty is to her mother rather than her husband, objects to the possibility of an interracial marriage."
   awards_text: "Tony Award for Best Actor in Play (Cedric Hardwicke, nominee)\nTony Award for Best Actress in a Play (Gertrude Berg, winner)\nTony Award for Best Scenic Design (Donald Oenslager, winner)\nTony Award for Best Direction (Dore Schary, nominee)\nTheatre World Award (Ina Balin, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-play-01"
     award: "tony"

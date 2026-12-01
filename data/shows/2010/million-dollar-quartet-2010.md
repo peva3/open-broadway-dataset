@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329641"
 title: "Million Dollar Quartet"
 slug: "million-dollar-quartet-2010"
@@ -776,6 +776,10 @@ wikipedia:
   summary: "Million Dollar Quartet is a jukebox musical with a book by Colin Escott and Floyd Mutrux. It dramatizes the Million Dollar Quartet recording session of December 4, 1956 among early rock and roll/country stars who recorded at Sun Studio in Memphis, which are Elvis Presley, Johnny Cash, Carl Perkins and newcomer Jerry Lee Lewis. The musical opened on Broadway in 2010, after several tryouts and regional productions, and spawned a 2011 West End production."
   plot: "On December 4, 1956, Johnny Cash, Jerry Lee Lewis, Carl Perkins and Elvis Presley assemble at the Sun Record recording studio in Memphis, Tennessee.\nEstablished performer Carl Perkins was there to record songs with a new performer, Jerry Lee Lewis. Elvis Presley stops by the studio along with his girlfriend, a singer named Dyanne (at the real session, Elvis’ girlfriend was a dancer, Marilyn Evans—now Riehl). Johnny Cash has stopped by to talk to recording impresario Sam Phillips. They soon have a jam session together. Phillips attempts to re-sign Johnny Cash to a new contract, unaware he has already signed with Columbia Records. Typically, as a member from the Quartet enters for the first time, he sings a verse of one of his most famous songs, followed by an onstage freeze of all actors. During this time Sam Phillips relates to the audience how he first discovered the boy, and a brief, few line scene of that moment occurs between Philips and the musician, followed by Sam Phillips asking the boy to play something for him, which is the next verse of the song, and everyone unfreezes.\nThe show is performed without an intermission.\nAt the end of the show, the traditional announcement is made that \"Elvis has left the building\"."
   awards_text: null
+synopsis:
+  text: "On Dec. 4, 1956, Elvis Presley, Johnny Cash, Jerry Lee Lewis and Carl Perkins gathered for one night to play music and ended up making history. This Tony Award-nominated musical takes us inside one of the greatest rock ‘n’ roll jam sessions ever recorded with four legendary musicians doing what they loved most: expressing life’s joy and sadness through song. Described as “dazzling” by New York Magazine and “wildly entertaining” by Hollywood Reporter, Million Dollar Quartet will have you rocking down memory lane with more than 20 chart-topping hits like “Blue Suede Shoes,” “Great Balls of Fire,” “I Walk the Line” and “Who Do You Love.”"
+  source: "playbill"
+  url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
 awards:
   - id: "tony-2010-actor-featured-role-musical-00"
     award: "tony"
@@ -1143,6 +1147,7 @@ At the end of the show, the traditional announcement is made that "Elvis has lef
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Million Dollar Quartet (musical)](https://en.wikipedia.org/wiki/Million_Dollar_Quartet_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

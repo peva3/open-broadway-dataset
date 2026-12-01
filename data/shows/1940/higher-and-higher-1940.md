@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5094"
 title: "Higher and Higher"
 slug: "higher-and-higher-1940"
@@ -745,6 +745,10 @@ wikipedia:
   summary: "Higher and Higher is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart, and book by Gladys Hurlbut and Joshua Logan and produced by Dwight Deere Wiman. It ran on Broadway for 84 performances in 1940."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

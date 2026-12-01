@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332880"
 title: "Mike Birbiglia's The New One"
 slug: "mike-birbiglia-s-the-new-one-2018"
@@ -238,6 +238,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-332880-2019-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -254,7 +258,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mike-birbiglias-the-new-onecort-theatre-2018-2019"
-  - id: "playbill-332880-2019-outstanding-solo-performance-00"
+  - id: "playbill-332880-2019-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2019
     category: "Outstanding Solo Performance"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323335"
 title: "Herzl"
 slug: "herzl-1976"
@@ -403,6 +403,10 @@ wikipedia:
   summary: "Herzl is a 1976 play written by Dore Schary and Amos Elon based on the biography written by Elon. The show opened at the Palace Theatre, Broadway on November 30, 1976, and closed on December 5, 1976, after eight performances."
   plot: "The show follows the life of the founder of political Zionism, with its characters and plot based on historical fact."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

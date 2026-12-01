@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317996"
 title: "Off-Key"
 slug: "off-key-1927"
@@ -116,6 +116,10 @@ wikipedia:
   summary: "Off Key may refer to:\n\nOff-key, musical content played out of the correct key,\nDesafinado, a jazz song sometimes called \"Off Key\" in English,\nOff Key (1994 film), a Canadian short drama film directed by Karethe Linaae,\nOff Key (2001 film), a Spanish-British-Italian comedy film directed by Manuel Gómez Pereira."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

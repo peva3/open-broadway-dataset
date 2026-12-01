@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316025"
 title: "June Moon"
 slug: "june-moon-1933"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "June Moon is a play by George S. Kaufman and Ring Lardner. Based on the Lardner short story \"Some Like Them Cold,\" about a love affair that loses steam before it ever gets started, it includes songs with words and music by Lardner but is not considered a musical."
   plot: "At the center of June Moon is Fred Stevens, a young aspiring lyricist who journeys from Schenectady to New York City, where he hopes to make a name for himself in the world of song publishing and night clubs. On the train, he meets dental assistant Edna Baker, and the two embark upon a friendship that evolves into love for her and fondness for him. While struggling to become a Tin Pan Alley notable, Fred takes a shine to his composer partner Paul's glamorous, gold-digging sister-in-law Eileen. The two men sell a song to a music publisher and it develops into a hit. Ultimately, revelations about Eileen's true character help return Fred to his senses and Edna, whom he realizes he truly loves."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

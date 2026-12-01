@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7238"
 title: "Something Wonderful"
 slug: "something-wonderful-1995"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "Something Wonderful may refer to:\n\n\"Something Wonderful\" (song), a show tune from the Rodgers and Hammerstein musical The King and I\nSomething Wonderful (Carmen McRae album), a 1963 album by Carmen McRae\nSomething Wonderful (Nancy Wilson album), a 1960 album by Nancy Wilson\nSomething Wonderful, a 1996 album by Bryn Terfel\nSomething Wonderful, a novel by Judith McNaught\n\"Something Wonderful\", a song on the Revolting Cocks album Beers, Steers, and Queers"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

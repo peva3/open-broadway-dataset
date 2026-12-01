@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330373"
 title: "Hands on a Hardbody"
 slug: "hands-on-a-hardbody-2013"
@@ -612,6 +612,10 @@ wikipedia:
   summary: "Hands on a Hardbody is a musical based on S.R. Bindler's 1997 documentary film Hands on a Hardbody. The book is by Doug Wright, music by Trey Anastasio and Amanda Green, lyrics by Amanda Green. The documentary was adapted into a musical commissioned by La Jolla Playhouse, La Jolla, California."
   plot: "Ten contestants vie for a \"hardbody\" truck in Longview, Texas. The last contestant who has his or her hands on the truck wins it. The truck is a Nissan \"hardbody\" pickup (on stage). The lives of each contestant, along with the car dealer and a radio announcer are revealed during the \"hardbody\" contest."
   awards_text: "On April 30, the musical received three Tony Award nominations for the 67th Tony Awards. The musical received nine 58th Drama Desk Award nominations including Outstanding Musical, and won in the Outstanding Sound Design category. The production received three Outer Critics Circle Award nominations, including Outstanding New Broadway Musical, but did not win any awards.\nKeala Settle received a Theatre World Award for Outstanding Broadway or Off-Broadway Debut Performance. The musical received one nomination for the 31st Annual Fred and Adele Astaire Awards but did not win."
+synopsis:
+  text: "For 10 hardluck Texans, a new lease on life is so close they can touch it. Under a scorching sun for days on end, armed with nothing but hope, humor, and ambition, they’ll fight to keep at least one hand on a brand-new truck in order to win it. Inspired by true events and infused with a “fresh roots-rock vibe,” this is the hilarious, hard-fought contest where only one winner can drive away with the American dream. Featuring a catchy combination of blues, rock and roll, and country songs, this musical is a peek into the lives of everyday, ordinary Americans struggling to survive against the backdrop of a broken and beaten working middle class. Based on the 1997 documentary film of the same name, Hands on a Hardbody garnered three Tony Award nominations and features a brilliant score from Amanda Green and Trey Anastasio (front man for the band Phish), along with a masterful story by Pulitzer Prize winner Doug Wright ( I Am My Own Wife, Grey Gardens )."
+  source: "playbill"
+  url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
 awards:
   - id: "tony-2013-actor-featured-role-musical-02"
     award: "tony"
@@ -868,7 +872,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
-  - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
@@ -1207,6 +1211,7 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hands on a Hardbody (musical)](https://en.wikipedia.org/wiki/Hands_on_a_Hardbody_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

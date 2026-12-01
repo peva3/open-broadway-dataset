@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3670"
 title: "The Boy From Oz"
 slug: "the-boy-from-oz-2003"
@@ -1137,6 +1137,10 @@ wikipedia:
   summary: "The Boy from Oz is an Australian jukebox musical based on the life of singer and songwriter Peter Allen, featuring songs written by him. The book commissioned for the musical is by Nick Enright, based on Stephen MacLean's 1996 biography of Allen.\nPremiering in Australia in 1998 starring Todd McKenney, a revised version of the musical, written by Martin Sherman, opened on Broadway in 2003, with Hugh Jackman in the title role.\nAt the ARIA Music Awards of 1998 the cast recording won the ARIA Award for Best Original Soundtrack, Cast or Show Album."
   plot: "This synopsis applies to the North American production.\n\nAct I\nThe musical begins with Australian performer Peter Allen recalling his life story, coming to terms with who he was (\"The Lives of Me\"). Afterwards, we go back to Allen's childhood in Tenterfield, Australia, where a young boy named Peter Woolnough is performing in local bars for money (\"When I Get My Name in Lights\"). Peter grows up and joins with Chris Bell to become the Allen Brothers, and they perform in Australian Bandstand (\"Love Crazy\"). After great success in Australia, the Allen Brothers perform in a Hong Kong Hilton hotel to Chinese businessmen. One evening, another person is watching them from the bar: the legendary The Wizard of Oz star Judy Garland. Peter convinces Judy to perform with them (\"All I Wanted Was the Dream\"), and Judy takes Peter to be the opening act in her concert in New York (\"Only an Older Woman\").\nWhile in New York, Peter is introduced to Judy's daughter, Liza Minnelli, and they fall in love (\"Best That You Can Do\"). There are rumors of Peter's homosexuality, and Judy warns Liza (\"Don't Wish Too Hard\"). Liza gives no attention to her warning and marries Peter (\"Come Save Me\").\nPeter makes some mistakes, and at one of his all night parties, Liza walks in on him (\"Continental American\"), further fueling her suspicions that he is gay. Liza is working hard to get her career going (\"She Loves to Hear the Music\"), in contrast to Peter's excessive lifestyle. Judy dies, and Peter honors her (\"Quiet Please, There's a Lady on Stage\"). Liza's world comes crashing down as a result of her mother's death.\nLiza confronts Peter on his alleged homosexuality, and their marriage ends (\"I'd Rather Leave While I'm in Love\"). Peter returns to Australia but realizes that he is not who people thought he was (\"Not the Boy Next Door\").\n\nAct II\nBack in the US, Peter has gone solo and comes to terms with his bisexuality (\"Bi-Coastal\"). He meets the hardworking fashion model Gregory Connell. Greg does not want to be a part of Peter's life in show business, but he falls in love with Peter (\"If You Were Wondering\"). They soon get discovered by music producer Dee Anthony, and he gets them a gig at the Copacabana in New York (\"Sure Thing Baby\"). Peter's career takes off, and he wins an Oscar for \"Best That You Can Do\", in addition to writing songs that were covered by artists Olivia Newton-John and Frank Sinatra. Peter gives his best performance in the Radio City Music Hall with The Rockettes (\"Everything Old is New Again\"), and is surprised to know his mother is also in love.\nGreg becomes stricken with advanced HIV, (then known as AIDS defining illness), and even though Peter tries to help him carry on, he succumbs to his illness (\"Love Don't Need a Reason\"). Peter also becomes sick with advanced HIV, but Greg's spirit urges him to carry on (\"I Honestly Love You\"). Liza offers her support to Peter, and they both realize they had successful lives and careers without each other (\"You and Me\").\nPeter returns to Australia and tries to tell his mother about his illness, but ultimately can't find a way to tell her. He then performs one last magnificent concert for Australia (\"I Still Call Australia Home\"), and witnesses a last flashback of his mother's love for him (\"Don't Cry Out Loud\"). Peter reflects on his life, realizing he has no regrets, before he ultimately succumbs to his disease (\"Once Before I Go\"), but not before going out in style with a farewell performance (\"I Go to Rio\"), joined by the entire cast."
   awards_text: "The original Australian production was also received six Melbourne Green Room Awards for 1999, including Outstanding Contribution by a Music Theatre Management.  It was also nominated for the Green Room Award for Best New Australian Play."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-actor-musical-00"
     award: "tony"
@@ -1288,7 +1292,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
-  - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
@@ -1303,7 +1307,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
-  - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2004
     category: "Outstanding Featured Actress in a Musical"
@@ -1318,7 +1322,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
-  - id: "playbill-3670-2004-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3670-2004-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2004
     category: "Outstanding Actor in a Musical"
@@ -1363,7 +1367,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
-  - id: "playbill-3670-2004-theatre-world-award-00"
+  - id: "playbill-3670-2004-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2004
     category: "Theatre World Award"
@@ -1378,7 +1382,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
-  - id: "playbill-3670-2004-theatre-world-award-00"
+  - id: "playbill-3670-2004-theatre-world-award-02"
     award: "Theatre World Award"
     year: 2004
     category: "Theatre World Award"

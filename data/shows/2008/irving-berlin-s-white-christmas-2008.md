@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311721"
 title: "Irving Berlin's White Christmas"
 slug: "irving-berlin-s-white-christmas-2008"
@@ -832,6 +832,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on the beloved, timeless film, Irving Berlin’s White Christmas comes just in time for the holiday season. After World War II, two veterans, Bob Wallace and Phil Davis, begin a successful song and dance act, following two singing sisters to their Christmas gig at a Vermont resort lodge. With classic standards such as “Blue Skies,” “How Deep is the Ocean,” and the titular hit, Irving Berlin’s White Christmas is a stirring and delightful musical that stands the test of time."
+  source: "playbill"
+  url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000013710"
 awards: []
 source_material:
   work: null
@@ -842,7 +846,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1104,12 +1107,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on the beloved, timeless film, Irving Berlin’s White Christmas comes just in time for the holiday season. After World War II, two veterans, Bob Wallace and Phil Davis, begin a successful song and dance act, following two singing sisters to their Christmas gig at a Vermont resort lodge. With classic standards such as “Blue Skies,” “How Deep is the Ocean,” and the titular hit, Irving Berlin’s White Christmas is a stirring and delightful musical that stands the test of time.
+
+*Synopsis from [Playbill](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000013710).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1119,4 +1123,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000013710): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

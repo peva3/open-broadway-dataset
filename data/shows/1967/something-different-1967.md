@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323176"
 title: "Something Different"
 slug: "something-different-1967"
@@ -288,6 +288,10 @@ wikipedia:
   summary: "Something Different is a 1967 comedy play by Carl Reiner. Reiner directed the original production which starred Bob Dishy.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

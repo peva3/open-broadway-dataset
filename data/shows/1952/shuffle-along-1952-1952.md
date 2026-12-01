@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7153"
 title: "Shuffle Along [1952]"
 slug: "shuffle-along-1952-1952"
@@ -578,6 +578,10 @@ wikipedia:
   summary: "Shuffle Along is a musical composed by Eubie Blake, with lyrics by Noble Sissle and a book written by the comedy duo Flournoy Miller and Aubrey Lyles. One of the most popular all-Black hit Broadway shows, it was a landmark in African-American musical theater, credited with inspiring the Harlem Renaissance of the 1920s and '30s.\nThe show premiered at the 63rd Street Music Hall in 1921, running for 504 performances, a remarkably successful span for that decade. It launched the careers of Josephine Baker, Adelaide Hall, Florence Mills, Fredi Washington and Paul Robeson, and was so popular it caused \"curtain time traffic jams\" on West 63rd Street.\nA 2016 adaptation, Shuffle Along, or, the Making of the Musical Sensation of 1921 and All That Followed, focused on the challenges of mounting the original production as well as its lasting effects on Broadway and race relations."
   plot: "Two dishonest partners in a grocery store, Sam Peck and Steve Jenkins, both run for mayor in Jimtown, USA. They agree that if either wins, he will appoint the other his chief of police. Steve wins with the help of a crooked campaign manager. He keeps his promise and appoints Sam chief of police, but they begin to disagree on petty matters. They resolve their differences in a long, comic fight. As they fight, their opponent for the mayoral position, virtuous Harry Walton, vows to end their corrupt regime (\"I'm Just Wild about Harry\"). Harry gets the people behind him and wins the next election, as well as the lovely Jessie, and runs Sam and Steve out of town"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

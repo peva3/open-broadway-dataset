@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322941"
 title: "Hotel Paradiso"
 slug: "hotel-paradiso-1957"
@@ -368,6 +368,10 @@ wikipedia:
   summary: "Hotel Paradiso is a 1966 British comedy film directed by Peter Glenville and starring Alec Guinness, Gina Lollobrigida and Robert Morley. It was written by Jean-Claude Carrière and Glenville based on the 1894 play L'Hôtel du libre échange by Maurice Desvallières and Georges Feydeau. It was released by Metro-Goldwyn-Mayer in Panavision.\nAlec Guinness reprised the role he had played in the London West End theatre production of Hotel Paradiso, which opened at the Winter Garden Theatre, Drury Lane, London on 2 May 1956. Douglas Byng also reprised his part from the stage play."
   plot: "Playwright Monsieur Feydeau is staying in the Parisian Hotel Paradiso. He needs to write a new play, but has writer's block. He takes the opportunity to observe his fellow guests: Monsieur Boniface, henpecked by his domineering wife, and Marcelle, the beautiful but neglected wife of Henri, a building inspector. Henri is sent to the hotel to investigate rumours of ghosts (which turn out to be caused by drains). However, the hotel is the trysting place of Marcelle and Boniface, who are having an affair. Family friend Martin shows up with his little daughters, but there isn't enough room at Boniface's place for the entire family. Martin overhears the name of the hotel, and checks in with them there.\nIn the somewhat rundown 'by-the-hour' hotel, there are two husbands and one wife, plus Henri's nephew and Boniface's maid, who are also having an affair. The little girls, responding to a \"spooky\" atmosphere in their room, sing a chant about witches while waving bedsheets, frightening Henri and other guests into thinking the ghost rumor is true. Marcelle and Boniface's affair is severely compromised (not least by a police raid). All these events provide Feydeau with the material for his play, which becomes the succès fou of the next season."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322941-1957-special-citation-00"
     award: "Special Citation"

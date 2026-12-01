@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-spamalot-2023-11-05"
 title: "Spamalot"
 slug: "spamalot-2023"
@@ -986,6 +986,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Lovingly ripped from the film classic, Monty Python and the Holy Grail, Spamalot has everything that makes a great knight at the theatre, from flying cows to killer rabbits, British royalty to French taunters, dancing girls, rubbery shrubbery, and of course, the lady of the lake."
+  source: "playbill"
+  url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
 awards:
   - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-featured-performer-in-a-musical-00"
     award: "Outstanding Featured Performer in a Musical"
@@ -1032,7 +1036,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-spamalot-2023-11-05-2024-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2024
     category: "Outstanding Revival of a Musical"
@@ -1072,7 +1076,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1370,12 +1373,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Lovingly ripped from the film classic, Monty Python and the Holy Grail, Spamalot has everything that makes a great knight at the theatre, from flying cows to killer rabbits, British royalty to French taunters, dancing girls, rubbery shrubbery, and of course, the lady of the lake.
+
+*Synopsis from [Playbill](https://playbill.com/production/spamalot-broadway-st-james-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1386,5 +1390,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/spamalot-broadway-st-james-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

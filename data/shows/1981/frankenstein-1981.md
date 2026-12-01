@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323723"
 title: "Frankenstein"
 slug: "frankenstein-1981"
@@ -354,6 +354,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323723-1981-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322025"
 title: "Much Ado About Nothing"
 slug: "much-ado-about-nothing-1952"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "Much Ado About Nothing is a comedy by William Shakespeare thought to have been written in 1598 and 1599. The play was included in the First Folio, published in 1623.\nThe play is set in Messina and revolves around two romantic pairings that emerge when a group of soldiers arrive in the town. The first, between Claudio and Hero, is nearly scuppered by the accusations of the villain, Don John. The second, between Claudio's friend Benedick and Hero's cousin Beatrice, takes centre stage as the play continues, with both characters' wit and banter providing much of the humour.\nThrough \"noting\" (sounding like \"nothing\" and meaning gossip, rumour, overhearing), Benedick and Beatrice are tricked into confessing their love for each other, and Claudio is tricked into believing that Hero is not a maiden (virgin). The title's play on words references the secrets and trickery that form the backbone of the play's comedy, intrigue, and action."
   plot: null
   awards_text: null
+synopsis:
+  text: "A celebration of true love, friendship, and wit, Much Ado About Nothing features some of Shakespeare’s most satisfying language as it tells the story of two romantic pairings and accompanying comedy, trickery, and intrigue. The story follows Beatrice and Benedick, two quick-witted and sarcastic individuals who are happily single, but whose friends believe they would make a great romantic match. Set in the Early Modern world, an era of ever-changing attitudes towards marriage and power, the play presents a society at once filled with progressive feminist impulses and countervailing forces rooted in traditional patriarchal values. With his astonishing wit and insight, Shakespeare explores the complexities that underlie these growing social tensions."
+  source: "playbill"
+  url: "https://playbill.com/production/much-ado-about-nothing-music-box-theatre-vault-0000002646"
 awards:
   - id: "playbill-322025-1952-theatre-world-award-00"
     award: "Theatre World Award"
@@ -326,7 +330,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -491,7 +494,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A celebration of true love, friendship, and wit, Much Ado About Nothing features some of Shakespeare’s most satisfying language as it tells the story of two romantic pairings and accompanying comedy, trickery, and intrigue. The story follows Beatrice and Benedick, two quick-witted and sarcastic individuals who are happily single, but whose friends believe they would make a great romantic match. Set in the Early Modern world, an era of ever-changing attitudes towards marriage and power, the play presents a society at once filled with progressive feminist impulses and countervailing forces rooted in traditional patriarchal values. With his astonishing wit and insight, Shakespeare explores the complexities that underlie these growing social tensions.
+
+*Synopsis from [Playbill](https://playbill.com/production/much-ado-about-nothing-music-box-theatre-vault-0000002646).*
 
 ## Data Gaps
 
@@ -499,7 +504,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -509,4 +513,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-music-box-theatre-vault-0000002646): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

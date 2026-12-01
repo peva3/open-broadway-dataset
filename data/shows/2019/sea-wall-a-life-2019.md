@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333096"
 title: "Sea Wall / A Life"
 slug: "sea-wall-a-life-2019"
@@ -287,6 +287,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Meet Alex, a photographer on a holiday with his family in the south of France. Meet Abe, a music producer with a baby on the way. Two men – both fathers, husbands, and sons – take us on a journey you will never forget."
+  source: "playbill"
+  url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
 awards:
   - id: "tony-2020-best-play-02"
     award: "tony"
@@ -393,7 +397,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
-  - id: "playbill-333096-2020-distinguished-performance-00"
+  - id: "playbill-333096-2020-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2020
     category: "Distinguished Performance"
@@ -419,7 +423,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -593,13 +596,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Meet Alex, a photographer on a holiday with his family in the south of France. Meet Abe, a music producer with a baby on the way. Two men – both fathers, husbands, and sons – take us on a journey you will never forget.
+
+*Synopsis from [Playbill](https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -608,6 +612,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

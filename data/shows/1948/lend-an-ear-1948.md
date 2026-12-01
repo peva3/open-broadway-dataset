@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5559"
 title: "Lend an Ear"
 slug: "lend-an-ear-1948"
@@ -503,6 +503,10 @@ wikipedia:
   summary: "Lend an Ear is a musical revue with a book, music, and lyrics by Charles Gaynor and additional sketches by Joseph Stein and Will Glickman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1949-choreographer-00"
     award: "tony"
@@ -534,7 +538,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
-  - id: "playbill-5559-1949-theatre-world-award-00"
+  - id: "playbill-5559-1949-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1949
     category: "Theatre World Award"
@@ -549,7 +553,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
-  - id: "playbill-5559-1949-theatre-world-award-00"
+  - id: "playbill-5559-1949-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1949
     category: "Theatre World Award"

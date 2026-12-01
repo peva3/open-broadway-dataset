@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316053"
 title: "As You Desire Me"
 slug: "as-you-desire-me-1931"
@@ -230,6 +230,10 @@ wikipedia:
   summary: "\"As You Desire Me\" may refer to:\n\nAs You Desire Me (play) (Come tu mi vuoi), a 1930 play by Luigi Pirandello\nAs You Desire Me (film), a 1932 movie starring Greta Garbo based on the play\n\"As You Desire Me\" (song), a popular song recorded by Frank Sinatra, Jo Stafford, and others\nAs You Desire Me (Jo Stafford album), a 1952 Jo Stafford album featuring the song\nAs You Desire Me (Bill Doggett album), a 1956 album by Bill Doggett featuring the song"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

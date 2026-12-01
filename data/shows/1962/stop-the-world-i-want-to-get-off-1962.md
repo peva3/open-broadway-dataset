@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7319"
 title: "Stop the World - I Want to Get Off"
 slug: "stop-the-world-i-want-to-get-off-1962"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "Stop the World – I Want to Get Off is a 1961 musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. In 1966 Warner Bros. released a film adaptation of the play. In 1996, a film version was produced for TV, made for the A&E Network.\nAccording to Oscar Levant, the play's title was derived from a graffito."
   plot: "The show, set against a circus backdrop, focuses on Littlechap from the moment of his birth until his death. Each time something unsatisfactory happens, he calls out \"Stop the world!\" and addresses the audience. His progress through school, like his birth, having been briefly portrayed, he first finds work as an office helper performing menial tasks, or tea boy. A little later, his first major step toward improving his lot is to marry his boss' daughter Evie after getting her pregnant out of wedlock; now saddled with the responsibilities of a family, he is given a job in his father-in-law's factory. He has two daughters, Susan and Jane, but truly longs for a son. He allows his growing dissatisfaction with his existence to lead him into the arms of various women in his business travels—Russian official Anya, German domestic Ilse, and American cabaret singer Ginnie—as he searches for something better than he has.  He becomes rich and successful and is elected to public office. Only in his old age does he realize that what he has had all along, the love of his wife, was more than enough to sustain him. But Evie dies. Littlechap comes to terms with his own selfishness while writing his memoirs. As death approaches, he watches his second daughter give birth to a son. When the boy nearly dies, Littlechap intervenes and allows Death to take him instead. In that final moment, Littlechap mimes his own birth, beginning the cycle once again."
   awards_text: null
+synopsis:
+  text: "The much-put-upon Littlechap attempts to improve himself by marrying his boss's daughter, ultimately having affairs with three other women, all played by the same actress who plays his wife. The Leslie Bricusse-Anthony Newley musical uses a circus setting."
+  source: "playbill"
+  url: "https://playbill.com/production/stop-the-world-i-want-to-get-off-shubert-theatre-vault-0000010489"
 awards:
   - id: "tony-1963-actor-musical-02"
     award: "tony"
@@ -641,4 +645,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stop the World – I Want to Get Off](https://en.wikipedia.org/wiki/Stop_the_World_%E2%80%93_I_Want_to_Get_Off) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/stop-the-world-i-want-to-get-off-shubert-theatre-vault-0000010489): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

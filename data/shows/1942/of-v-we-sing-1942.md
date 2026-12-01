@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320709"
 title: "Of V We Sing"
 slug: "of-v-we-sing-1942"
@@ -254,6 +254,10 @@ wikipedia:
   summary: "Of V We Sing is a Broadway musical revue with lyrics by Alfred Hayes and a book by Mel Tolkin, Sam Locke, and Al Geto. It premiered at the Elysee Theatre on February 11, 1942, and ran for 76 performances before closing on April 25 that year. The show marked the Broadway debuts of both Betty Garrett and Phil Leeds."
   plot: "The show consisted of two acts of songs and sketches. Some of the show's content addressed World War II, while other parts touched on topics closer to home, like unions, Mother's Day, and the Brooklyn Dodgers."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

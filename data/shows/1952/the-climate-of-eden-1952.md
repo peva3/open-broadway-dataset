@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321172"
 title: "The Climate of Eden"
 slug: "the-climate-of-eden-1952"
@@ -264,6 +264,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321172-1953-theatre-world-award-00"
     award: "Theatre World Award"
@@ -280,7 +284,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-climate-of-eden-martin-beck-theatre-vault-0000008277"
-  - id: "playbill-321172-1953-theatre-world-award-00"
+  - id: "playbill-321172-1953-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1953
     category: "Theatre World Award"
@@ -295,7 +299,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-climate-of-eden-martin-beck-theatre-vault-0000008277"
-  - id: "playbill-321172-1953-theatre-world-award-00"
+  - id: "playbill-321172-1953-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1953
     category: "Theatre World Award"

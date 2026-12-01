@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320341"
 title: "The Will"
 slug: "the-will-1930"
@@ -127,6 +127,10 @@ wikipedia:
   summary: "The Will is a 1797 comedy play by the British writer Frederick Reynolds. It premiered at the Theatre Royal, Drury Lane in London on 19 April 1797. The original cast included Thomas King as  Sir Solomon Cynic, Richard Wroughton as Mandeville, John Bannister as Howard, Robert Palmer as Veritas, Richard Suett as Realize, Samuel Thomas Russell as Robert, John Hayman Packer as Old Copsley, Dorothea Jordan as Albina Mandeville, Charlotte Tidswell as Deborah, Ursula Booth as Mrs Rigid and Harriet Mellon as Cicely Copsley. The Irish premiere took place at Dublin's Crow Street Theatre on 16 December 1799."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

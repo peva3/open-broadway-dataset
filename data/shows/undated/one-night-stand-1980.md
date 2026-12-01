@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6417"
 title: "One Night Stand"
 slug: "one-night-stand-1980"
@@ -336,6 +336,10 @@ wikipedia:
   summary: "One Night Stand is a musical with a book and lyrics by Herb Gardner and music by Jule Styne. Its plot centers on a songwriter who feels he's past his prime.\nStyne had approached Gardner about adapting his play A Thousand Clowns for the musical stage, but Gardner was more interested in working on an original project. According to producer Joe Kipness, the collaboration was ill-conceived, since the two men could not agree about anything. \nThe Broadway production, directed by John Dexter and choreographed by Peter Gennaro, began previews at the Nederlander Theatre on October 20, 1980. After eight performances, it closed without ever officially opening. The cast included Charles Kimbrough, Catherine Cox, Jack Weston, and Brandon Maggart.\nA cast album was released by Original Cast Records."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322663"
 title: "Jacobowsky and the Colonel"
 slug: "jacobowsky-and-the-colonel-1944"
@@ -350,6 +350,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322663-1944-best-foreign-play-00"
     award: "Best Foreign Play"

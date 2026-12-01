@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321317"
 title: "The Day the Money Stopped"
 slug: "the-day-the-money-stopped-1958"
@@ -152,6 +152,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-scenic-designer-03"
     award: "tony"

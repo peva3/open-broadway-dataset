@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316898"
 title: "The Mother"
 slug: "the-mother-1939"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "The Mother may refer to:\n\nMother (Gorky novel), 1906\nThe Mother (Brecht play), 1935, based on Gorky's novel\nThe Mother (Pearl S. Buck novel), 1934\nThe Mother (Čapek play), 1938\nThe Mother (TV play), 1954, by Paddy Chayefsky\nThe Mother (Zeller play), a 2010 play by Florian Zeller\nThe Mother (2003 film), directed by Roger Michell\nThe Mother (2023 film), an American action film\nMirra Alfassa (1878–1973), spiritual guru and collaborator with Sri Aurobindo, commonly referred to as The Mother\nThe Mother (Sri Aurobindo), a book about Alfassa by Aurobindo\nThe Mother (How I Met Your Mother), a fictional television character"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

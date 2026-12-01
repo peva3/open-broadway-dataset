@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323875"
 title: "Log In ‹ Vinstechs — WordPress"
 slug: "log-in-vinstechs-wordpress-1985"
@@ -135,6 +135,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

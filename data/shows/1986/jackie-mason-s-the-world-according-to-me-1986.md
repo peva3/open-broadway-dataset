@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323899"
 title: "Jackie Mason's The World According to Me!"
 slug: "jackie-mason-s-the-world-according-to-me-1986"
@@ -381,6 +381,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323899-1987-special-award-00"
     award: "Special Award"

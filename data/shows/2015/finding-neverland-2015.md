@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331116"
 title: "Finding Neverland"
 slug: "finding-neverland-2015"
@@ -1350,6 +1350,10 @@ wikipedia:
   summary: "Finding Neverland is a musical with music and lyrics by Gary Barlow and Eliot Kennedy and a book by James Graham adapted from the 1998 play The Man Who Was Peter Pan by Allan Knee and its 2004 film version Finding Neverland. An early version of the musical made its world premiere at the Curve Theatre in Leicester in 2012 with a book by Allan Knee, music by Scott Frankel and lyrics by Michael Korie. A reworked version with the current writing team made its world premiere in 2014 at the American Repertory Theater in Cambridge, Massachusetts. Following completion of its Cambridge run, the production transferred to Broadway in March 2015.\nAfter a 17-month Broadway run, Finding Neverland closed on 21 August 2016, and began a U.S. national tour the following month."
   plot: "The following synopsis is based on the Broadway version of the show."
   awards_text: null
+synopsis:
+  text: "Based on the Miramax motion picture by David Magee and the play The Man Who Was Peter Pan by Allan Knee, Finding Neverland follows the relationship between playwright J. M. Barrie and the family that inspired Peter Pan, or The Boy Who Wouldn't Grow Up – one of the most beloved stories of all time."
+  source: "playbill"
+  url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
 awards:
   - id: "playbill-331116-2015-best-choreographer-00"
     award: "Best Choreographer"
@@ -1441,7 +1445,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
-  - id: "playbill-331116-2015-distinguished-performance-00"
+  - id: "playbill-331116-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -1813,5 +1817,6 @@ The following synopsis is based on the Broadway version of the show.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finding Neverland (musical)](https://en.wikipedia.org/wiki/Finding_Neverland_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

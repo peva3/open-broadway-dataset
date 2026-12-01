@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11349"
 title: "A Bronx Tale"
 slug: "a-bronx-tale-2007"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "A Bronx Tale is an autobiographical one-man show written and performed by Chazz Palminteri. It tells the coming-of-age story of Calogero Anello, a young New Yorker torn between the temptations of organized crime and the values of his hardworking father. Developed and directed by Mark W. Travis, it originally premiered in Los Angeles in 1989 before moving off-Broadway.\nA film version, involving Palminteri and Robert De Niro, was released in 1993. In 2007, Palminteri performed his one-man show on Broadway and on tour. A musical version of the show co-directed by De Niro opened in 2016 at the Longacre Theatre on Broadway and played until August 2018."
   plot: null
   awards_text: null
+synopsis:
+  text: "In his one-man show, Chazz Palminteri recounts his youth growing up in the Bronx torn between the influence of his hardworking father and the temptations of a neighborhood mob boss."
+  source: "playbill"
+  url: "https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035"
 awards:
   - id: "playbill-11349-2008-distinguished-revival-of-a-play-00"
     award: "Distinguished Revival of a Play"
@@ -338,7 +342,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -524,13 +527,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In his one-man show, Chazz Palminteri recounts his youth growing up in the Bronx torn between the influence of his hardworking father and the temptations of a neighborhood mob boss.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -540,5 +544,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (play)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

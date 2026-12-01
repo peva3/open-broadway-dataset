@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323337"
 title: "Sly Fox"
 slug: "sly-fox-1976"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "Sly Fox is a comedic play by Larry Gelbart, based on Ben Jonson's Volpone (The Fox), updating the setting from Renaissance Venice to 19th century San Francisco, and changing the tone from satire to farce.\nThe play revolves around the character of the very wealthy Foxwell J. Sly, and his indentured servant Simon Able. Sly has the town duped into believing that he is dying, and four citizens vie for his inheritance. Jethro Crouch is willing to will away his son’s inheritance to Sly on the promise that he receives Sly’s money after Sly has died; Abner Truckle solicits his wife to Sly under the impression that it will sway Sly to name him as his heir; Lawyer Craven defends the dignity of Sly in court after the Captain discovers him molesting Mrs. Truckle, for the same promise of riches; Merrilee Fancy, the most popular harlot in the bay town, finds herself in the family way and hopes to marry Sly for his wealth. None of them realize the trick, and even Able, Sly’s closest confidant and student, is unable to outfox the master of deception.\nIt premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed by Arthur Penn, the play featured George C. Scott, Bob Dishy, Hector …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actor-featured-role-play-01"
     award: "tony"
@@ -399,7 +403,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sly-fox-broadhurst-theatre-vault-0000002020"
-  - id: "playbill-323337-1977-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-323337-1977-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1977
     category: "Outstanding Featured Actor in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314187"
 title: "Tin Pan Alley"
 slug: "tin-pan-alley-1928"
@@ -407,6 +407,10 @@ wikipedia:
   summary: "Tin Pan Alley was a collection of music publishers and songwriters in New York City that dominated the popular music of the United States in the late 19th and early 20th centuries. Originally, it referred to a specific location on West 28th Street, between Fifth and Sixth Avenues in the Flower District of Manhattan, as commemorated by a plaque on 28th Street between Broadway and Sixth. Several buildings on Tin Pan Alley are protected as New York City designated landmarks, and the section of 28th Street from Fifth to Sixth Avenue is also officially co-named Tin Pan Alley.\nThe start of Tin Pan Alley is usually dated to about 1885, when a number of music publishers set up shop in the same district of Manhattan. The end of Tin Pan Alley is less clear cut. Some date it to the start of the Great Depression in the 1930s when the phonograph, radio, and motion pictures supplanted sheet music as the driving force of American popular music, while others consider Tin Pan Alley to have continued into the 1950s when earlier styles of music were upstaged by the rise of rock and roll, which was centered on the Brill Building. Brill Building songwriter Neil Sedaka described his employer as being a …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

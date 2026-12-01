@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332891"
 title: "Hillary and Clinton"
 slug: "hillary-and-clinton-2019"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "Hillary and Clinton is a stage play written by Lucas Hnath that premiered in 2016 at the Victory Gardens Theater in Chicago. The play is set in an alternate universe and tells a story centering on Hillary Clinton's 2008 presidential campaign.\nAfter one month of previews, the play opened on Broadway on April 18, 2019, at the John Golden Theatre. The Broadway production starred Laurie Metcalf as Hillary Clinton and John Lithgow as Bill Clinton."
   plot: "The play takes place in an alternate universe and centers on a woman named Hillary Clinton who is running for President of the United States in 2008. A few days before the New Hampshire primary, Clinton is in her hotel room trying to turn her struggling campaign around. Her campaign manager Mark advises her to concede the primary race and accept her opponent's offer to be his running mate. Against Mark's advice, Clinton turns to her husband Bill for assistance, but the two disagree on how much vulnerability Clinton must show to win over voters."
   awards_text: null
+synopsis:
+  text: "Behind closed doors in the state of New Hampshire during the early days of 2008, a former First Lady named Hillary is in a desperate bid to save her troubled campaign for President of the United States. Her husband, Bill, sees things one way; her campaign manager, Mark, sees things another. If any of this sounds familiar, don’t be fooled; in a universe of infinite possibilities, anything can happen."
+  source: "playbill"
+  url: "https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-04"
     award: "tony"
@@ -546,6 +550,7 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

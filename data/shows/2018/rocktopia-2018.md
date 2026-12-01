@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332413"
 title: "Rocktopia"
 slug: "rocktopia-2018"
@@ -331,6 +331,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Rocktopia is a musical revolution that celebrates the fusion of the best rock songs of the past century with some of the greatest classical music ever written. Showcasing the works of musical innovators including Mozart, Queen, Beethoven, Journey, Handel, U2, Tchaikovsky, Pink Floyd, Heart, Rachmaninoff, Foreigner, Copland, The Who, and more, Rocktopia features a five-piece rock band, a choir of 40, and an orchestra of 20."
+  source: "playbill"
+  url: "https://playbill.com/production/rocktopia-broadway-theatre-2017-2018"
 awards: []
 source_material:
   work: null
@@ -341,7 +345,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -520,12 +523,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Rocktopia is a musical revolution that celebrates the fusion of the best rock songs of the past century with some of the greatest classical music ever written. Showcasing the works of musical innovators including Mozart, Queen, Beethoven, Journey, Handel, U2, Tchaikovsky, Pink Floyd, Heart, Rachmaninoff, Foreigner, Copland, The Who, and more, Rocktopia features a five-piece rock band, a choir of 40, and an orchestra of 20.
+
+*Synopsis from [Playbill](https://playbill.com/production/rocktopia-broadway-theatre-2017-2018).*
 
 ## Data Gaps
 
 - No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -535,4 +539,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/rocktopia-broadway-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

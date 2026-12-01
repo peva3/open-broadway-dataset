@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321373"
 title: "One More River"
 slug: "one-more-river-1960"
@@ -198,6 +198,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actor-featured-role-play-02"
     award: "tony"

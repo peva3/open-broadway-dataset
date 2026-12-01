@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4582"
 title: "Flying Colors"
 slug: "flying-colors-1932"
@@ -840,6 +840,10 @@ wikipedia:
   summary: "Flying Colors is a musical revue with a book, lyrics, and music by Arthur Schwartz and Howard Dietz and sketch contributions by George S. Kaufman, Corey Ford, and Charles Sherman.\nThe Broadway production opened on September 15, 1932, at the Imperial Theatre, closing on January 25, 1933, after 188 performances.\nDirected by Dietz and choreographed by Albertina Rasch, \nthe cast included Clifton Webb, Patsy Kelly, Imogene Coca, Larry Adler, Charles Butterworth, Tamara Geva, Buddy and Vilma Ebsen, and Billie Yarbo."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

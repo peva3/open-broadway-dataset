@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320669"
 title: "The Beautiful People"
 slug: "the-beautiful-people-1941"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "The Beautiful People is a play by William Saroyan. It is set in San Francisco, California."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320669-1941-best-american-play-00"
     award: "Best American Play"

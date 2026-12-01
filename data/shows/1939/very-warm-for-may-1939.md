@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2380"
 title: "Very Warm for May"
 slug: "very-warm-for-may-1939"
@@ -537,6 +537,10 @@ wikipedia:
   summary: "Very Warm for May is a musical composed by Jerome Kern, with a libretto by Oscar Hammerstein II. It was the team's final score for Broadway, after their hits Show Boat, Sweet Adeline, and Music in the Air. It marked a return to Broadway for Kern, who had spent several years in Hollywood writing music for movies, including Swing Time for Fred Astaire and Ginger Rogers.\nVincente Minnelli directed Very Warm for May, which opened at the Alvin Theatre on November 17, 1939. It contained such favorite songs as \"All the Things You Are\", \"All in Fun\", and \"In the Heart of the Dark\". Gerald Bordman, author of the definitive Kern biography Jerome Kern: His Life and Music, hailed the score as one of Kern's finest.\nBillboard magazine saw the show pre-Broadway, and was enthusiastic: \"Prophesied this venture will be a season's hit. The ballet corps keeps the audience awake and eager. Choreography is unique and excellent. Its lyrics, in numbers such as 'All the Things You Are' and 'Up in Harlem' will be taken up soon. Scenery and costumes are colorful, bizarre, and original. 'Very Warm for May' is not one show. It's a three-in-one with enough material for a couple more extravaganzas and maybe a …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

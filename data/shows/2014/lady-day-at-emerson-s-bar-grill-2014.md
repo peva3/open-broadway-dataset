@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330866"
 title: "Lady Day at Emerson's Bar & Grill"
 slug: "lady-day-at-emerson-s-bar-grill-2014"
@@ -241,6 +241,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actress-play-00"
     award: "tony"

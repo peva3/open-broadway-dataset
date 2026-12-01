@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330425"
 title: "Dead Accounts"
 slug: "dead-accounts-2012"
@@ -310,6 +310,10 @@ wikipedia:
   summary: "Dead Accounts is a Broadway play written by Theresa Rebeck. The comedy premiered at the Music Box Theatre on November 29, 2012, and closed on January 6, 2013. The production starred Norbert Leo Butz and Katie Holmes, and was directed by Jack O'Brien."
   plot: "Dead Accounts centers on Jack's unexpected return to Cincinnati, after spending several years in New York City.  His family, included his sister Lorna, and mother Barbara, immediately suspect he is in some sort of trouble. This is confirmed when Jack's soon-to-be ex-wife, Jenny arrives, and reveals Jack has stolen 27 million dollars."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

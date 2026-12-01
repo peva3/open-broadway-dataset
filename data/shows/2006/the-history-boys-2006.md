@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11428"
 title: "The History Boys"
 slug: "the-history-boys-2006"
@@ -580,6 +580,10 @@ wikipedia:
   summary: "The History Boys is a play by the British playwright Alan Bennett. The play premiered at the Royal National Theatre in London's West End on 18 May 2004. Its Broadway debut was on 23 April 2006 at the Broadhurst Theatre where 185 performances were staged before it closed on 1 October 2006.\nThe play won multiple awards, including the 2005 Laurence Olivier Award for Best New Play and the 2006 Tony Award for Best Play."
   plot: "The play opens in Cutlers' Grammar School, Sheffield, a fictional boys' grammar school in the north of England. Set in the mid-late 1980s, the play follows a group of history pupils preparing for the Oxford and Cambridge entrance examinations under the guidance of three teachers (Hector, Irwin, and Lintott) with contrasting styles.\nHector, an eccentric teacher, delights in knowledge for its own sake but his ambitious headmaster wants the school to move up the academic league table and hires Irwin, a supply teacher, to introduce a rather more cynical and ruthless style of teaching. Hector is discovered sexually fondling a boy and later Irwin's latent homosexual inclinations emerge."
   awards_text: null
+synopsis:
+  text: "At a grammar school in northern England in the 1980s, eight boys prep for the Oxbridge entrance exam under the tutelage of three radically different teachers."
+  source: "playbill"
+  url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
 awards:
   - id: "tony-2006-actor-play-00"
     award: "tony"
@@ -761,7 +765,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2006
     category: "Outstanding Featured Actor in a Play"
@@ -776,7 +780,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-02"
     award: "Outstanding Featured Actor in a Play"
     year: 2006
     category: "Outstanding Featured Actor in a Play"
@@ -836,7 +840,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-new-broadway-play-00"
+  - id: "playbill-11428-2006-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2006
     category: "Outstanding New Broadway Play"
@@ -851,7 +855,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-03"
     award: "Outstanding Featured Actor in a Play"
     year: 2006
     category: "Outstanding Featured Actor in a Play"
@@ -866,7 +870,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11428-2006-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2006
     category: "Outstanding Featured Actress in a Play"
@@ -881,7 +885,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
-  - id: "playbill-11428-2006-outstanding-director-of-a-play-00"
+  - id: "playbill-11428-2006-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2006
     category: "Outstanding Director of a Play"
@@ -1187,6 +1191,7 @@ Hector, an eccentric teacher, delights in knowledge for its own sake but his amb
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The History Boys](https://en.wikipedia.org/wiki/The_History_Boys) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

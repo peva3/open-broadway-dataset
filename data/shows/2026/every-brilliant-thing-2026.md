@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-everybrilliantthing-2026-02-22"
 title: "Every Brilliant Thing"
 slug: "every-brilliant-thing-2026"
@@ -356,6 +356,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2026-best-revival-of-a-play-02"
     award: "tony"

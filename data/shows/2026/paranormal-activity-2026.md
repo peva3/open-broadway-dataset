@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-paranormalactivity-2026-08-16"
 title: "Paranormal Activity"
 slug: "paranormal-activity-2026"
@@ -383,6 +383,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "James and Lou move from Chicago to London for a fresh start. But as the young couple settles into their new home, Lou is certain that something is... off. And eventually they will both have to grapple with the same truth: Places aren’t haunted​ - people are. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm"
+  source: "playbill"
+  url: "https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -395,7 +399,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -563,13 +566,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+James and Lou move from Chicago to London for a fresh start. But as the young couple settles into their new home, Lou is certain that something is... off. And eventually they will both have to grapple with the same truth: Places aren’t haunted​ - people are. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm
+
+*Synopsis from [Playbill](https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -581,4 +585,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

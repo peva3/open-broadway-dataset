@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11393"
 title: "Mauritius"
 slug: "mauritius-2007"
@@ -376,6 +376,10 @@ wikipedia:
   summary: "Mauritius is a play by Theresa Rebeck. It opened on Broadway in 2007."
   plot: null
   awards_text: null
+synopsis:
+  text: "Following their mother's death, two half-sisters inherit a stamp collection that could prove valuable. They fight over ownership as they explore the surprisingly seedy underbelly of philately: stamp collecting."
+  source: "playbill"
+  url: "https://playbill.com/production/mauritius-biltmore-theatre-vault-0000001513"
 awards:
   - id: "tony-2008-actor-featured-role-play-01"
     award: "tony"
@@ -400,7 +404,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -615,12 +618,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Following their mother's death, two half-sisters inherit a stamp collection that could prove valuable. They fight over ownership as they explore the surprisingly seedy underbelly of philately: stamp collecting.
+
+*Synopsis from [Playbill](https://playbill.com/production/mauritius-biltmore-theatre-vault-0000001513).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -628,5 +632,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mauritius (play)](https://en.wikipedia.org/wiki/Mauritius_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/mauritius-biltmore-theatre-vault-0000001513): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

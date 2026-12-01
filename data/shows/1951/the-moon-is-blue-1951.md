@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322797"
 title: "The Moon Is Blue"
 slug: "the-moon-is-blue-1951"
@@ -134,6 +134,10 @@ wikipedia:
   summary: "The Moon Is Blue is a play by F. Hugh Herbert. A comedy in three acts, the play consists of one female and three male characters."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

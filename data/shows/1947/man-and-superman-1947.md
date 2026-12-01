@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323453"
 title: "Man and Superman"
 slug: "man-and-superman-1947"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Man and Superman is a four-act drama written by Bernard Shaw in 1903 and premiered at the Court Theatre in London on 21 May 1905. The first production – like most subsequent ones – omitted a dream sequence, Don Juan in Hell, from the third act. That episode was first given at the Court in 1907. The play humorously illustrates the theories of the philosopher Friedrich Nietzsche that humanity will evolve to superman status and that it is women, rather than men, who drive the process.\nThe play was staged with success on Broadway within months of the West End premiere and has been revived many times in Britain, North America and elsewhere. It has also been adapted for radio and television."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

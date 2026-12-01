@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317012"
 title: "Under the Gaslight"
 slug: "under-the-gaslight-1929"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "Under the Gaslight is an 1867 play by Augustin Daly.  It was his first successful play, and is a primary example of a melodrama, best known for its suspense scene where a person is tied to railroad tracks as a train approaches, only to be saved from death at the last possible moment."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

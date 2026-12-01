@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5010"
 title: "Happy Hunting"
 slug: "happy-hunting-1956"
@@ -954,6 +954,10 @@ wikipedia:
   summary: "Happy Hunting is a 1956 musical with a book by Howard Lindsay and Russel Crouse, lyrics by Matt Dubey, music by Harold Karr, original choreography by Alex Romero, assistant choreographer Eugene Louis Faccuito (Luigi) . The plot focuses on wealthy Philadelphia Main Line widow Liz Livingstone and her efforts to find a royal husband for her daughter Beth."
   plot: "Liz Livingstone and her daughter Beth arrive in Monaco to attend the wedding of Prince Rainier and fellow Philadelphian Grace Kelly, only to be denied admission when her name cannot be found on the guest list. To save face, Liz pretends her hotel suite was robbed and she had nothing suitable to wear to the ceremony.\nAngered by the snub and determined to find her daughter an even better husband than Grace, Liz arranges a date for Beth and the Duke of Grenada, unaware that the hotel's financial problems, which are being investigated by her attorney Sandy Stewart, are due in no small part to the Duke's failure to pay his bills. When she is made aware of the situation, Liz offers to settle his account and move him, his assistant Arturo, and his prized horses to Philadelphia if he will marry Beth, and he agrees to accept her offer.\nBack in the States, complications arise when Liz finds herself falling in love with the Duke while Beth finds she is attracted to Sandy. Everything is resolved when Beth and Sandy elope and the Duke agrees to marry Liz, who realizes he loves her for her money but is willing to accept him on those terms."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-actor-musical-01"
     award: "tony"

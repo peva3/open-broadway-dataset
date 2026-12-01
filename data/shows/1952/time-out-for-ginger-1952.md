@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322835"
 title: "Time Out for Ginger"
 slug: "time-out-for-ginger-1952"
@@ -171,6 +171,10 @@ wikipedia:
   summary: "Time Out for Ginger is a Broadway comedy written by Ronald Alexander, and directed by Shepard Traube (1907–1983), that ran 248 performances at the Lyceum Theatre from November 26, 1952, to June 27, 1953, before becoming hugely popular in regional theatres throughout the 1950s and early 1960s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

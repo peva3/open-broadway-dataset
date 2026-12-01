@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-peterpangoeswrong-2023-03-19"
 title: "Peter Pan Goes Wrong"
 slug: "peter-pan-goes-wrong-2023"
@@ -444,6 +444,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Co-written by Mischief company members Henry Lewis, Jonathan Sayer and Henry Shields, Peter Pan Goes Wrong is a highly physical comedy packed with finely-tuned and inspired slapstick, delivered with split-second timing and ambitious daring. The play sees the ‘Cornley Drama Society’ back on stage battling technical hitches, flying mishaps and cast disputes as they attempt to present J.M Barrie’s much-loved tale. But will they ever make it to Neverland?"
+  source: "playbill"
+  url: "https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023"
 awards:
   - id: "playbill-pb-peterpangoeswrong-2023-03-19-2023-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"
@@ -590,7 +594,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -787,12 +790,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Co-written by Mischief company members Henry Lewis, Jonathan Sayer and Henry Shields, Peter Pan Goes Wrong is a highly physical comedy packed with finely-tuned and inspired slapstick, delivered with split-second timing and ambitious daring. The play sees the ‘Cornley Drama Society’ back on stage battling technical hitches, flying mishaps and cast disputes as they attempt to present J.M Barrie’s much-loved tale. But will they ever make it to Neverland?
+
+*Synopsis from [Playbill](https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -803,5 +807,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-goes-wrong-broadway-ethel-barrymore-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

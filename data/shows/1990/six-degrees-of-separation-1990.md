@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311564"
 title: "Six Degrees Of Separation"
 slug: "six-degrees-of-separation-1990"
@@ -812,6 +812,10 @@ wikipedia:
   summary: "Six degrees of separation is the idea that all people are six or fewer social connections away from each other. As a result, a chain of \"friend of a friend\" statements can be made to connect any two people in a maximum of six steps. It is also known as the six handshakes rule. Mathematically it means that a person shaking hands with 30 people, and then those 30 shaking hands with 30 other people, would after repeating this six times allow every person in a population as large as the United States to have shaken hands (seven times for the whole world).\nThe concept was originally set out in a 1929 short story by Frigyes Karinthy, in which a group of people play a game of trying to connect any person in the world to themselves by a chain of five others. It was popularized in John Guare's 1990 play Six Degrees of Separation. The idea is sometimes generalized to the average social distance being logarithmic in the size of the population."
   plot: null
   awards_text: null
+synopsis:
+  text: "Inspired by a true story, a group of wealthy New Yorkers are taken in by a conman who claims to be the son of actor-director Sidney Poitier. His victims turn detective and try to piece together the connections that gave him access to their lives. Meanwhile, the conman's lies are beginning to catch up with him, leading unexpectedly into darker territory."
+  source: "playbill"
+  url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
 awards:
   - id: "tony-1991-actor-play-03"
     award: "tony"
@@ -963,7 +967,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
-  - id: "playbill-311564-1991-outstanding-actress-in-a-play-00"
+  - id: "playbill-311564-1991-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1991
     category: "Outstanding Actress in a Play"
@@ -986,7 +990,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1234,12 +1237,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Inspired by a true story, a group of wealthy New Yorkers are taken in by a conman who claims to be the son of actor-director Sidney Poitier. His victims turn detective and try to piece together the connections that gave him access to their lives. Meanwhile, the conman's lies are beginning to catch up with him, leading unexpectedly into darker territory.
+
+*Synopsis from [Playbill](https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1247,6 +1251,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

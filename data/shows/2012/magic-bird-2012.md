@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329951"
 title: "Magic/Bird"
 slug: "magic-bird-2012"
@@ -345,6 +345,10 @@ wikipedia:
   summary: "Magic/Bird (stylized sometimes as Magic-Bird and Magic Bird) is a play by Eric Simonson about basketball stars Magic Johnson of the Los Angeles Lakers and Larry Bird of the Boston Celtics throughout their careers. The play premiered on Broadway in 2012, where it ran for 61 total performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

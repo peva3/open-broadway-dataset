@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324025"
 title: "Broken Glass"
 slug: "broken-glass-1994"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Broken Glass is a 1994 play by Arthur Miller, focusing on a couple in New York City in 1938, the same time of Kristallnacht, in Nazi Germany. The play's title is derived from Kristallnacht, which is also known as the Night of Broken Glass."
   plot: "Phillip and Sylvia Gellburg are a Jewish married couple living in Brooklyn, New York City, in the last days of November 1938. Phillip works on foreclosures, at a Brooklyn mortgage bank.\nWhen Sylvia suddenly becomes partially paralyzed from the waist down, after reading about the events of Kristallnacht in the newspaper, Phillip contacts Dr. Harry Hyman. Dr. Hyman believes Sylvia's paralysis is psychosomatic, and though he is not a psychiatrist, he begins to treat her according to his diagnosis. Throughout the play, Dr. Hyman learns more about the problems Sylvia is having in her personal life, particularly in her marriage.\nAfter an argument with his boss, Philip suffers a heart attack and begins dying at his home. He and Sylvia confront each other about their feelings. Before Phillip dies (although his death is never confirmed), his final words are \"Sylvia, forgive me!\". Upon his \"death\", Sylvia is cured of her paralysis."
   awards_text: "1994 Tony Award for Best Play - nominee\n1994 Drama Desk Award for Outstanding Actress in a Play (Amy Irving) - nominee\n1995 Olivier Award\nBest Actress, Margot Leicester - nominee\nBest Actor in a Supporting Role, Ken Stott - winner\nBBC Award for the Play of the Year - winner"
+synopsis:
+  text: "Brooklyn, New York, 1938. Sylvia Gellburg reads about the violent attacks against Jewish communities carried out an ocean away in Germany. Most people look away, believing it will pass. Not Sylvia. Her obsession grows and soon she loses her ability to walk — a paralysis her husband, Phillip, believes is all in her head. Sylvia forms an undeniable bond with Dr Hyman and soon the cracks in her marriage become impossible to ignore. In the face of silence, Sylvia rises in defiance."
+  source: "playbill"
+  url: "https://playbill.com/production/broken-glass-booth-theatre-vault-0000001677"
 awards:
   - id: "tony-1994-play-01"
     award: "tony"
@@ -502,6 +506,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broken Glass (play)](https://en.wikipedia.org/wiki/Broken_Glass_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/broken-glass-booth-theatre-vault-0000001677): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323014"
 title: "There Was a Little Girl"
 slug: "there-was-a-little-girl-1960"
@@ -279,6 +279,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actress-featured-role-play-02"
     award: "tony"

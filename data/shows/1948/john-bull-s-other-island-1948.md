@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321971"
 title: "John Bull's Other Island"
 slug: "john-bull-s-other-island-1948"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "John Bull's Other Island is a comedy about Ireland, written by George Bernard Shaw in 1904. Shaw himself was born in Dublin, yet this is one of only two plays of his where he thematically returned to his homeland, the other being O'Flaherty V.C. The play was highly successful in its day, but is rarely revived, probably because so much of the dialogue is specific to the politics of the day."
   plot: "The play deals with Larry Doyle, originally from Ireland, who has adopted English cultural customs and manners to find his place in England and Tom Broadbent, his English business partner. They are civil engineers who run a firm in London. They go to Roscullen, where Doyle was born, to develop some land.\nDoyle has no illusions about Ireland while Broadbent is taken with the romance of the place. Broadbent, a lively man who is seemingly not always aware of the impression he makes, becomes a favourite of the people. Before the play is over, it is clear he will marry Nora Reilly, the woman waiting for Doyle (who is more than happy to let her go) and become the area's candidate for Parliament after Doyle refuses to stand. The syndicate for which Broadbent and Doyle work will foreclose on strategically unwise loans to the locals against their homes and make the village into a hotel and golf resort.\nAnother major character is the defrocked priest Peter (Father) Keegan, the political and temperamental opposite of Broadbent, who becomes suspicious of him upon his arrival and warns the locals against him."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

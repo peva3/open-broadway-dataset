@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321402"
 title: "Blood, Sweat and Stanley Poole"
 slug: "blood-sweat-and-stanley-poole-1961"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "Blood, Sweat and Stanley Poole is a 1961 play by American brothers and playwrights James Goldman and William Goldman near the beginning of their careers. Both had served in the army in the 1950s. The comedy is about a supply sergeant at an army post in the South.\nWilliam Goldman later recalled \"we had both been in the army at the same time and it seemed like a decent enough idea and magically we got it on.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321402-1962-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330249"
 title: "Chaplin"
 slug: "chaplin-2012"
@@ -721,6 +721,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "From the slums of London to the heights of Hollywood, Chaplin depicts the life of the silent film legend the world couldn't stop talking about - Charlie Chaplin."
+  source: "playbill"
+  url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
 awards:
   - id: "tony-2013-actor-musical-03"
     award: "tony"
@@ -887,7 +891,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
-  - id: "playbill-330249-2013-outstanding-lighting-design-00"
+  - id: "playbill-330249-2013-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2013
     category: "Outstanding Lighting Design"
@@ -954,7 +958,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -969,7 +973,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -1007,7 +1011,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
-  - id: "playbill-330249-2013-outstanding-costume-design-00"
+  - id: "playbill-330249-2013-outstanding-costume-design-02"
     award: "Outstanding Costume Design"
     year: 2013
     category: "Outstanding Costume Design"
@@ -1022,7 +1026,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
-  - id: "playbill-330249-2013-outstanding-costume-design-01"
+  - id: "playbill-330249-2013-outstanding-costume-design-03"
     award: "Outstanding Costume Design"
     year: 2013
     category: "Outstanding Costume Design"
@@ -1060,7 +1064,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1351,11 +1354,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+From the slums of London to the heights of Hollywood, Chaplin depicts the life of the silent film legend the world couldn't stop talking about - Charlie Chaplin.
+
+*Synopsis from [Playbill](https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1364,6 +1368,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

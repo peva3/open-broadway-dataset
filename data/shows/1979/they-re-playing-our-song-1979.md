@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7508"
 title: "They're Playing Our Song"
 slug: "they-re-playing-our-song-1979"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "They're Playing Our Song is a musical with a book by Neil Simon, lyrics by Carole Bayer Sager, and music by Marvin Hamlisch.\nIn a story based on the real-life relationship of Hamlisch and Sager, a wisecracking composer finds a new, offbeat lyricist, but initially the match is not one made in heaven. The two undergo a series of trials and overcome a number of hurdles before finding true love by the final curtain.\nThey're Playing Our Song is essentially a two-character show. Vernon and Sonia are the sole characters on stage; each character has a three-person Greek chorus acting as their inner voices, and there are no big production numbers."
   plot: "Top pop music composer Vernon Gersch, hoping to find a new collaborator, meets offbeat Sonia Walsk, who has already had some success writing lyrics and is in awe of his accomplishments, at his luxury Manhattan apartment. She is surprised that his Oscar is so light, and Vernon quips, \"They're chocolate inside.\" He is aloof and focused, while she is disorganized and distracted, but Vernon has already written music to one of Sonia's lyrics, and they decide to forge ahead.  Sonia, frazzled by her break up with lover Leon, arrives a day late for their first work session. When they begin, she tells Vernon they should get to know each other on a personal level in order for their work to gel, and they decide to have dinner at \"Le Club.\"\nSonia, who has been trying to ease Leon's anguish, is late yet again, and the evening begins badly. She and Vernon argue, then dance in an effort to calm down. The two settle down to enjoy the evening, and they hear their own songs being played over the sound system. Another work session, in which the two really don't listen to each other, follows, but Vernon convinces Sonia to join him for a romantic weekend at a Long Island beach house. The trip to the island in Vernon's small sports car is fraught with engine trouble, calls to Leon, and arguments. They finally arrive at the house, but a phone call from Leon threatens the romantic mood. Determined to concentrate on Vernon, Sonia tells Leon that she can't help him and hangs up.\n\nIt's a week later and Vernon is suffering from insomnia. Sonia manipulates her way into his apartment by telling him she has no place to stay since Leon is back living at her place. Sonia and Vernon's romance and collaboration seems successful for a while, but the relationship begins to crumble because of her inability to send her ex-boyfriend away. Also, away from his piano, Vernon is a bundle of neuroses and unable to express his deepest feelings. After some psychologizing about the difficulties of living and working together, the pair split up at a recording session.\nA few months later, while Vernon is in a Los Angeles hospital, Sonia arrives unexpectedly with a tiny red child's piano as a get-well gift. Months later, both have separately come to the realization that, despite their differences, they are better together. Vernon arrives at Sonia's apartment in New York to tell her that he wants to try again. She agrees, and they reconcile with a kiss."
   awards_text: null
+synopsis:
+  text: "A neurotic composer and a wacky lyricist form a partnership and a tempestuous romance, expressing their thoughts in song both in their own solos and in songs where each is backed by three \"alter egos.\""
+  source: "playbill"
+  url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
 awards:
   - id: "tony-1979-actor-musical-03"
     award: "tony"
@@ -937,5 +941,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They're Playing Our Song](https://en.wikipedia.org/wiki/They%27re_Playing_Our_Song) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

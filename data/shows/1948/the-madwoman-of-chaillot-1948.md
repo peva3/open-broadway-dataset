@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322752"
 title: "The Madwoman of Chaillot"
 slug: "the-madwoman-of-chaillot-1948"
@@ -419,6 +419,10 @@ wikipedia:
   summary: "The Madwoman of Chaillot (French: La Folle de Chaillot, pronounced [la fɔl də ʃajo]) is a two-act play, a poetic satire, by French dramatist Jean Giraudoux, written in 1943 and first performed in 1945, after his death. The story concerns an eccentric Parisian woman and her struggles against the straitlaced authority figures in her life.\nThe original production was done with Giraudoux's frequent collaborator, actor and theater director Louis Jouvet, who played the Ragpicker. French actress Marguerite Moreno was the inspiration for the piece. The play has frequently been revived in France, with the title role played by Edwige Feuillère, Madeleine Robinson, or Judith Magre."
   plot: "The play is set in the café \"chez Francis\" in the Place de l'Alma in the Chaillot district of Paris. A group of corrupt corporate executives is meeting. They include the Prospector, the President, the Broker and the Baron, and they are planning to dig up Paris to get at the oil which they believe lies beneath its streets. Their nefarious plans come to the attention of Countess Aurelia, the benignly eccentric madwoman of the title. She is an aging idealist who sees the world as happy and beautiful. But, advised by her associate the Ragpicker, who is a bit more worldly than the Countess, she soon comes to realize that the world might well be ruined by these evil men who seek only wealth and power. These people have taken over Paris. \"They run everything, they corrupt everything,\" says the Ragpicker. Already things have gotten so bad that the pigeons do not bother to fly any more. One of the businessmen says in all seriousness, \"What would you rather have in your backyard: an almond tree or an oil well?\"\nAurelia resolves to fight back and rescue humanity from the scheming and corrupt developers. She enlists the help of her fellow outcasts: the Street Singer, the Ragpicker, the Sewer Man, the Flower Girl, the Sergeant, and various other oddballs and dreamers. These include her fellow madwomen: the acidic Constance, the girlish Gabrielle, and the ethereal Josephine. In a tea party every bit as mad as a scene from Alice in Wonderland, they put the \"wreckers of the world's joy\" on trial, and in the end condemn them to banishment—or perhaps, death. One by one, the greedy businessmen are lured by the smell of oil to a bottomless pit from which they will (presumably) never return. Peace, love, and joy return to the world. Even the earthbound pigeons are flying again."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1949-actress-play-00"
     award: "tony"

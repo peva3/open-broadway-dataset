@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321145"
 title: "Glad Tidings"
 slug: "glad-tidings-1951"
@@ -160,6 +160,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321145-1952-theatre-world-award-00"
     award: "Theatre World Award"

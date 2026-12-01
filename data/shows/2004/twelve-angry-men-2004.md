@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11465"
 title: "Twelve Angry Men"
 slug: "twelve-angry-men-2004"
@@ -618,6 +618,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In this timely, timeless, and taut classic, 12 jurors deliberate the fate of a teenager accused of killing his father. Only Juror #8 is uncertain of the young man’s guilt. As he compels the others to carefully examine the evidence, the prejudices and social attitudes of each man are revealed – as are the strengths and flaws of the American justice system."
+  source: "playbill"
+  url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
 awards:
   - id: "tony-2005-actor-play-01"
     award: "tony"
@@ -724,7 +728,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
-  - id: "playbill-11465-2005-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11465-2005-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
@@ -739,7 +743,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380"
-  - id: "playbill-11465-2005-outstanding-revival-of-a-play-00"
+  - id: "playbill-11465-2005-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2005
     category: "Outstanding Revival of a Play"
@@ -763,7 +767,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -996,12 +999,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In this timely, timeless, and taut classic, 12 jurors deliberate the fate of a teenager accused of killing his father. Only Juror #8 is uncertain of the young man’s guilt. As he compels the others to carefully examine the evidence, the prejudices and social attitudes of each man are revealed – as are the strengths and flaws of the American justice system.
+
+*Synopsis from [Playbill](https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1010,6 +1014,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

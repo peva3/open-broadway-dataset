@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-mammamia-2025-08-03"
 title: "Mamma Mia!"
 slug: "mamma-mia-2025"
@@ -1916,6 +1916,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The story-telling magic of ABBA’s timeless songs propels this enchanting tale of love, laughter and friendship, creating an unforgettable show. A large cast, non-stop laughs and explosive dance numbers combine to make Mamma Mia! a smash hit! A mother. A daughter. Three possible dads. And a trip down the aisle you’ll never forget!"
+  source: "playbill"
+  url: "https://playbill.com/production/mamma-mia-broadway-winter-garden-theatre-2025"
 awards: []
 source_material:
   work: null
@@ -1927,7 +1931,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -2375,12 +2378,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The story-telling magic of ABBA’s timeless songs propels this enchanting tale of love, laughter and friendship, creating an unforgettable show. A large cast, non-stop laughs and explosive dance numbers combine to make Mamma Mia! a smash hit! A mother. A daughter. Three possible dads. And a trip down the aisle you’ll never forget!
+
+*Synopsis from [Playbill](https://playbill.com/production/mamma-mia-broadway-winter-garden-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -2392,4 +2396,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/mamma-mia-broadway-winter-garden-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

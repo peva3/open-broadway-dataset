@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2460"
 title: "The Yeomen of the Guard"
 slug: "the-yeomen-of-the-guard-1944"
@@ -189,6 +189,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

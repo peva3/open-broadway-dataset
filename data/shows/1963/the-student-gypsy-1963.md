@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7350"
 title: "The Student Gypsy"
 slug: "the-student-gypsy-1963"
@@ -383,6 +383,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-scenic-designer-01"
     award: "tony"

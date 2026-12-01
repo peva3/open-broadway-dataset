@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322915"
 title: "The Chalk Garden"
 slug: "the-chalk-garden-1955"
@@ -180,6 +180,10 @@ wikipedia:
   summary: "The Chalk Garden is a play by Enid Bagnold that premiered in the USA in 1955 and was produced in Britain the following year. It tells the story of the imperious Mrs St Maugham and her granddaughter Laurel, a disturbed child under the care of Miss Madrigal, a governess, whose past life is a mystery that is solved during the action of the play. The work has been revived numerous times internationally, and was adapted for the cinema in 1964."
   plot: "Mrs St Maugham lives in her country house in a village in Sussex, where the garden is on lime and chalk, making it difficult for her to succeed in her determined but incompetent efforts as a gardener. She is taking care of her disturbed teenage grandchild, Laurel, who has been setting fires. Miss Madrigal, an expert gardener, is hired as a governess, despite her lack of references. Also in the household is a valet, Maitland, who has just been released from a five-year sentence in prison. Olivia, Laurel's mother, who has remarried, arrives for a visit. When the Judge comes to the house for lunch, he reveals that he had sentenced Miss Madrigal to jail for murder."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actress-play-02"
     award: "tony"

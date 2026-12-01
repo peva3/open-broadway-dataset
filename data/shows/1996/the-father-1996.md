@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324434"
 title: "The Father"
 slug: "the-father-1996"
@@ -325,6 +325,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A captain and his wife disagree over how to raise their daughter, with the wife going so far as to insinuate the daughter is not her husband's in order to drive him insane and get her way, in August Strindberg's 1887 indictment of marriage and religion."
+  source: "playbill"
+  url: "https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813"
 awards:
   - id: "playbill-324434-1996-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"
@@ -351,7 +355,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -543,13 +546,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A captain and his wife disagree over how to raise their daughter, with the wife going so far as to insinuate the daughter is not her husband's in order to drive him insane and get her way, in August Strindberg's 1887 indictment of marriage and religion.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -558,5 +562,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

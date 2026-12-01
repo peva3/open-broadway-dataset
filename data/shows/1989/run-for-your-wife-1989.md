@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323929"
 title: "Run for Your Wife"
 slug: "run-for-your-wife-1989"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "Run for Your Wife may refer to:\n\nRun for Your Wife (play), a 1983 play by Ray Cooney\nRun for Your Wife (Modern Family), a 2009 episode of the TV series Modern Family\nRun for Your Wife (1965 film), a 1965 Italian comedy\nRun for Your Wife (2012 film), a UK-made 2012 film, based on the theatre farce Run For Your Wife"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

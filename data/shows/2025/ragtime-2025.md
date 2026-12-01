@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-ragtime-2025-09-28"
 title: "Ragtime"
 slug: "ragtime-2025"
@@ -1391,6 +1391,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2026-best-revival-of-a-musical-00"
     award: "tony"
@@ -1677,7 +1681,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-01"
     award: "Outstanding Lead Performance in a Musical"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
@@ -1692,7 +1696,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-02"
     award: "Outstanding Lead Performance in a Musical"
     year: 2026
     category: "Outstanding Lead Performance in a Musical"
@@ -1722,7 +1726,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2026
     category: "Outstanding Revival of a Musical"
@@ -1752,7 +1756,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"
@@ -1767,7 +1771,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-02"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"
@@ -1782,7 +1786,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2026
     category: "Outstanding Direction of a Musical"
@@ -1857,7 +1861,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-01"
     award: "Outstanding Lead Performer in a Broadway Musical"
     year: 2026
     category: "Outstanding Lead Performer in a Broadway Musical"
@@ -1872,7 +1876,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-02"
     award: "Outstanding Direction of a Musical"
     year: 2026
     category: "Outstanding Direction of a Musical"
@@ -1887,7 +1891,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-02"
     award: "Outstanding Revival of a Musical"
     year: 2026
     category: "Outstanding Revival of a Musical"

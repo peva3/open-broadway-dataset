@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322732"
 title: "Mister Roberts"
 slug: "mister-roberts-1948"
@@ -403,6 +403,10 @@ wikipedia:
   summary: "Mister Roberts is a 1948 play based on the 1946 Thomas Heggen novel of the same name."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1948-actor-play-00"
     award: "tony"

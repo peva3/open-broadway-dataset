@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323189"
 title: "Lovers and Other Strangers"
 slug: "lovers-and-other-strangers-1968"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "Lovers and Other Strangers is a 1970 American romantic comedy film directed by Cy Howard, adapted from the 1968 Broadway play by Renée Taylor and Joseph Bologna. The cast includes Richard S. Castellano, Gig Young, Cloris Leachman, Anne Jackson, Bea Arthur, Bonnie Bedelia, Michael Brandon, Harry Guardino, Anne Meara, Bob Dishy, Marian Hailey, Joseph Hindy, and, in her film debut, Diane Keaton. Sylvester Stallone was an extra in this movie.\nThe film was nominated for three Academy Awards (it won the Academy Award for Best Original Song), and was one of the top box-office performers of 1970. It established Richard S. Castellano as a star (receiving an Oscar nomination for his performance) and he and Diane Keaton were cast in The Godfather (1972). The Oscar-winning song, \"For All We Know\", was composed by Fred Karlin, with lyrics by Bread's Jimmy Griffin and Robb Royer. It was famously covered by The Carpenters. The film was originally distributed by Cinerama Releasing Corporation.\nTaylor and Bologna followed up with their second screenplay the following year, Made for Each Other, in which they also starred."
   plot: "Mike Vecchio and Susan Henderson are a couple that have been secretly living together for one year and a half, pretending to each have roommates to not draw the ire of their tradition-minded families; they ultimately announce a proper engagement to be married. Amidst their liberated yet simple romance, the couple's extended family are dealing with their own sexual hang-ups. Susan's father has been sleeping with his wife's best friend. Mike's brother Richie and his wife Joan have grown \"incompatible\" and are considering divorce. Mike's Italian-American parents, Frank and Bea, despite their fractious relationship with each other, are relentlessly trying to dissuade Richie from divorcing.\nAs their wedding draws closer, the tangents of Mike and Susan's relatives and their intimate foibles will all come to a head."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actor-play-01"
     award: "tony"

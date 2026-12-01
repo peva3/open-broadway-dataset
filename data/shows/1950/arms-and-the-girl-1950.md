@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3270"
 title: "Arms and the Girl"
 slug: "arms-and-the-girl-1950"
@@ -538,6 +538,10 @@ wikipedia:
   summary: "Arms and the Girl is a 1950 Broadway musical with a book by Herbert Fields, Dorothy Fields, and Rouben Mamoulian, music by Morton Gould, and lyrics by Dorothy Fields. The show is based on the play The Pursuit of Happiness by Lawrence Langner and Armina Marshall. It opened at the 46th Street Theatre on February 2, 1950, and closed on May 27 after 134 performances."
   plot: "During the American Revolution, an American revolutionary named Jo, who lives in Connecticut, falls in love with a Hessian soldier. Connecticut, a runaway slave who uses the name of whatever colony she is living in, is also involved."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

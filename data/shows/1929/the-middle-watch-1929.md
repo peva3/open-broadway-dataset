@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314670"
 title: "The Middle Watch"
 slug: "the-middle-watch-1929"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "Middle watch or The Middle Watch may refer to:\n\nThe middle watch (or midwatch), one of the regular periods of work duty under a watch system; see Watch system#Traditional system\nThe Middle Watch (play), a play by Ian Hay\nThe Middle Watch (1930 film)\nThe Middle Watch (1940 film)"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

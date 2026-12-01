@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322661"
 title: "Ramshackle Inn"
 slug: "ramshackle-inn-1944"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Ramshackle Inn is a three-act play, written by George Batson, revised by Owen Davis, and staged by Arthur Sircom. It is a comedy, a melodramatic farce, with a medium-sized cast, moderate pacing, and only one setting. The action takes place during two hours of a stormy evening in the lobby of a dilapidated inn along the seacoast near Gloucester, Massachusetts.\nThe play was produced by Robert Reud; settings were by Frederick Fox and costumes by Peggy Clark. Despite much critical skepticism, it was a moderate box office success on Broadway, running for 216 performances during early 1944. It then went on tour, and was played in community and regional theater during the 1950s, but has not had a Broadway revival."
   plot: "The Philadelphia Inquirer critic Linton Martin noted \"'Ramshackle Inn' is the cluttered and confusing kind of play that would be difficult and dangerous to describe in detail\". Reviewer Bill Hill stated \"To reduce to sentence form any of the action of this play would be pointless\".\nBelinda Pryde, having read Grand Hotel, longs to own a similar rendezvous for interesting people. She settles for buying, sight unseen, Ye Olde Colonial Inn on the New England seacoast from its perpetually inebriated owner. It turns out to be a rundown, vermin-infested shambles, tenanted by a murderous liquor-cutting gang, kidnappers, undercover FBI agents and soon after her arrival, a growing number of corpses. Sinister folks, some toting bodies, sidle in and out of the lobby's ten doorways, while Miss Pryde stalks and is stalked. By play's end she has captured all the crooks still living and proved the innocence of the unjustly accused son of the previous owner so he can marry his sweetheart."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

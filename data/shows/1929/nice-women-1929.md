@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315783"
 title: "Nice Women"
 slug: "nice-women-1929"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Nice Women is a 1931 American pre-Code romance film written and directed by Edwin H. Knopf. The film stars Sidney Fox, Frances Dee, Alan Mowbray, Lucile Gleason, Russell Gleason and James Durkin. It was released by Universal Pictures on November 28, 1931.\nThe film is based on the Broadway play Nice Women by William A. Grew, which premiered at the Longacre Theatre on June 10, 1929, and closed in August 1929 after 64 performances."
   plot: "A young woman, Jerry Girard is pushed by her mother and family into accepting the marriage proposal of a millionaire, Mark Chandler, who is the employer of her father.  To do so, she has to drop the boy she really loves and promised to marry, Billy Wells, but her family is seeking to recover from their financial woes and find security.  When the millionaire finds out the real situation, he releases her from her vow and gives the young couple a $5000 wedding gift. He then leaves for Europe with an old flame, Dorothy Drew."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

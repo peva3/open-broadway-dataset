@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331360"
 title: "The Father"
 slug: "the-father-2016"
@@ -305,6 +305,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The Father offers a fascinating look inside the mind of Andre, a retired dancer living with his adult daughter Anne and her husband. Or is he a retired engineer receiving a visit from Anne who has moved away with her boyfriend? Why do strangers keep turning up in his room? And where has he left his watch?"
+  source: "playbill"
+  url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
 awards:
   - id: "tony-2016-actor-play-00"
     award: "tony"
@@ -366,7 +370,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
-  - id: "playbill-331360-2016-outstanding-actor-in-a-play-00"
+  - id: "playbill-331360-2016-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2016
     category: "Outstanding Actor in a Play"
@@ -405,7 +409,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -596,12 +599,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Father offers a fascinating look inside the mind of Andre, a retired dancer living with his adult daughter Anne and her husband. Or is he a retired engineer receiving a visit from Anne who has moved away with her boyfriend? Why do strangers keep turning up in his room? And where has he left his watch?
+
+*Synopsis from [Playbill](https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -610,6 +614,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

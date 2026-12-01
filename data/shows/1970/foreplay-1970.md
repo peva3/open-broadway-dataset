@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321680"
 title: "Foreplay"
 slug: "foreplay-1970"
@@ -122,6 +122,10 @@ wikipedia:
   summary: "Foreplay is a set of \nemotionally and physically intimate acts between one or more people meant to create sexual arousal and desire for sexual activity. Although foreplay is typically understood as physical sexual activity, nonphysical activities, such as mental or verbal acts, may in some contexts be foreplay. This is typically the reason why foreplay tends to be an ambiguous term and means different things to different people. It can consist of various sexual practices such as kissing, sexual touching, removing clothes, oral sex, manual sex, sexual games, and sexual roleplay.\nIt serves as a critical phase in sexual encounters that heightens emotional intimacy and physical pleasure, making the sexual experience more fulfilling and satisfying. Foreplay has been found to be positively associated with female orgasm."
   plot: null
   awards_text: null
+synopsis:
+  text: "A formerly closeted and married man takes his first steps into gay life."
+  source: "playbill"
+  url: "https://playbill.com/production/foreplay-bijou-theatre-vault-0000001392"
 awards: []
 source_material:
   work: null
@@ -136,7 +140,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -265,7 +268,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A formerly closeted and married man takes his first steps into gay life.
+
+*Synopsis from [Playbill](https://playbill.com/production/foreplay-bijou-theatre-vault-0000001392).*
 
 ## Data Gaps
 
@@ -273,7 +278,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -284,3 +288,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Foreplay](https://en.wikipedia.org/wiki/Foreplay) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/foreplay-bijou-theatre-vault-0000001392): production synopsis.

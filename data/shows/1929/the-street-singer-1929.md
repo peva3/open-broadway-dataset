@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320110"
 title: "The Street Singer"
 slug: "the-street-singer-1929"
@@ -559,6 +559,10 @@ wikipedia:
   summary: "The Street Singer is a 1924 musical play written by Frederick Lonsdale with music by Harold Fraser-Simson and lyrics by Percy Greenbank and additional songs by Ivy St. Helier.\nAfter premiering at the Prince of Wales's Theatre, Birmingham it ran for 360 performances at the Lyric Theatre in the West End between 27 June 1924 and 2 May 1925. The cast included Phyllis Dare, Sylvia Leslie, Dorothy Fane, A.W. Baskcomb and Harry Welchman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

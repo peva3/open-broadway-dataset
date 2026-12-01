@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11374"
 title: "Talk Radio"
 slug: "talk-radio-2007"
@@ -505,6 +505,10 @@ wikipedia:
   summary: "Talk Radio is a 1987 Pulitzer Prize-nominated play written by Eric Bogosian, based on a concept by Bogosian and Tad Savinar. The play centering around a shock jock originated off-Broadway at The Public Theater in 1987 where it became a finalist for the Pulitzer Prize for Drama. It made its Broadway debut in 2007 which earned two Tony Award nominations for Best Revival of a Play and Best Actor in a Play for Liev Schreiber. The play was adapted into a 1988 film of the same name directed by Oliver Stone."
   plot: "The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of his radio show's national syndication."
   awards_text: null
+synopsis:
+  text: "Barry Champlain, Cleveland's controversial radio host, is on the air doing what he does best: insulting the pathetic souls who call in the middle of the night to sound off. Tomorrow, Barry's show is going into national syndication and his producer is afraid that Barry will say something that will offend the sponsors. This, of course, makes Barry even more outrageous."
+  source: "playbill"
+  url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
 awards:
   - id: "tony-2007-actor-play-04"
     award: "tony"
@@ -596,7 +600,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
-  - id: "playbill-11374-2007-outstanding-revival-of-a-play-00"
+  - id: "playbill-11374-2007-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2007
     category: "Outstanding Revival of a Play"
@@ -611,7 +615,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
-  - id: "playbill-11374-2007-outstanding-actor-in-a-play-00"
+  - id: "playbill-11374-2007-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2007
     category: "Outstanding Actor in a Play"
@@ -876,6 +880,7 @@ The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of hi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talk Radio (play)](https://en.wikipedia.org/wiki/Talk_Radio_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

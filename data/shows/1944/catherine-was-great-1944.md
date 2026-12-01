@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320846"
 title: "Catherine Was Great"
 slug: "catherine-was-great-1944"
@@ -593,6 +593,10 @@ wikipedia:
   summary: "Catherine Was Great is a 1944 play written by and starring Mae West. The play was a dramatisation of the life of the Russian monarch Catherine the Great. The play ran for 191 performances and then went on tour. It was produced by theater and film impresario Mike Todd and used costumes by Tony Award winning designer Mary Percy Schenck.\nWest had originally attempted to develop her script as a film in 1938 and 1939 before its appearance on Broadway. The development of West film may have been hampered by the success of Marlene Dietrich's 1934 film of Catherine the Great's life, The Scarlet Empress. The play opened at the Shubert Theatre on 2 August 1944. Previews had been held in Philadelphia. The premier Todd only sold tickets to purchasers of American war bonds, with the opening night of the play raising $4 million (equivalent to $73,156,900 in 2025).\nWest's biographer, Simon Louvish, described the play as West's opportunity to finally \"prove herself a great dramatic actress\". West surrounded herself with an \"imperial guard\" of tall, muscular young actors.\nWest claimed to have received a psychic message from Catherine the Great \"urging her to take the role seriously\". West described …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

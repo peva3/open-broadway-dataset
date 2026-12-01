@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312134"
 title: "Triple-A Plowed Under"
 slug: "triple-a-plowed-under-1936"
@@ -123,6 +123,10 @@ wikipedia:
   summary: "Triple-A Plowed Under is a Living Newspaper play produced by the Federal Theatre Project in 1936. Written by Arthur Arent from research by the editorial staff of the Federal Theatre Project and directed by Joseph Losey, it focused on the Agricultural Adjustment Act of 1933 and the plight of Dust Bowl farmers. The production premiered on Broadway at the Biltmore Theatre on March 14, 1936, and ran until May 2, 1936."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

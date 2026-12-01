@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321925"
 title: "La Bohème"
 slug: "la-boheme-1946"
@@ -147,6 +147,10 @@ wikipedia:
   summary: "La bohème ( LAH boh-EM, Italian: [la boˈɛm]) is an opera in four acts, composed by Giacomo Puccini between 1893 and 1895 to an Italian libretto by Luigi Illica and Giuseppe Giacosa, based on Scènes de la vie de bohème (1851) by Henri Murger. The story is set in Paris around 1830 and shows the Bohemian lifestyle (known in French as \"la bohème\") of a poor seamstress and her artist friends.\nThe world premiere of La bohème was on 1 February 1896 at the Teatro Regio in Turin, conducted by the 28-year-old Arturo Toscanini. Since then, La bohème has become part of the standard Italian opera repertory and is one of the most frequently performed operas worldwide.\nIn 1946, 50 years after the opera's premiere, Toscanini conducted a commemorative performance of it on radio with the NBC Symphony Orchestra. A recording of the performance was later released by RCA Victor on vinyl record, tape and compact disc. It is the only recording ever made of a Puccini opera by its original conductor."
   plot: "Place: Paris\nTime: Around 1830."
   awards_text: null
+synopsis:
+  text: "A group of bohemian artists struggle to survive the cold Paris winter, as romance between poet Rodolfo and seamstress Mimi heads for tragedy and painter Marcello's affair with unfaithful singer Musetta provides comedy in the landmark Giacomo Puccini opera."
+  source: "playbill"
+  url: "https://playbill.com/production/la-boheme-center-theatre-vault-0000013215"
 awards: []
 source_material:
   work: null
@@ -312,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La bohème](https://en.wikipedia.org/wiki/La_boh%C3%A8me) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/la-boheme-center-theatre-vault-0000013215): production synopsis.

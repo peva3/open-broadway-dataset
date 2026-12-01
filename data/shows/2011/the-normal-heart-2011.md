@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329956"
 title: "The Normal Heart"
 slug: "the-normal-heart-2011"
@@ -379,6 +379,10 @@ wikipedia:
   summary: "The Normal Heart is a largely autobiographical play by Larry Kramer. It focuses on the rise of the HIV/AIDS epidemic in New York City between 1981 and 1984, as seen through the eyes of writer/activist Ned Weeks, the gay founder of a prominent HIV advocacy group. The play's title comes from W. H. Auden's poem, \"September 1, 1939\".\nAfter a successful 1985 off-Broadway production at The Public Theater, the play was staged in Los Angeles and London. It was revived off-Broadway in 2004, and finally made its Broadway debut in 2011. The play was first published by Plume in the US, and by Drama Editor Nick Hern for Methuen in the UK to coincide with the 1986 British première at London's Royal Court Theatre. He then reissued it in his own imprint Nick Hern Books in 2011 when first staged on Broadway, and again in a tie-in edition alongside the National Theatre revival in 2021."
   plot: "During the early 1980s, Jewish-American writer and gay activist Ned Weeks struggles to pull together an organization focused on raising awareness about the fact that an unidentified disease is killing off a specific group of people: gay men, largely in New York City. Dr. Emma Brookner, a physician and survivor of polio (as a consequence of which she is using a wheelchair), has the most experience with this strange new disease. She bemoans the lack of medical knowledge about the illness, and encourages gay men to practice abstinence for their own safety, since it is still unknown how the disease is spread. Ned, a patient and friend of Brookner's, calls upon his lawyer brother, Ben, to help fund his crisis organization; however, Ben's attitude toward his brother is one of merely passive support, which ultimately exposes his homophobia. For the first time in his life, meanwhile, Ned falls in love, beginning a relationship with New York Times writer Felix Turner.\nThe increasing death toll raises the unknown illness, by this time correctly believed to be caused by a virus, to the status of an epidemic, though the press remains largely silent on the issue. A sense of urgency guides Ned, who realizes that Ben is more interested in buying a two-million-dollar house than in backing Ned's activism. Ned explosively breaks off ties with his brother, not wanting further interaction until Ben can fully accept Ned's homosexuality. Ned next looks to Mayor Ed Koch's administration for help in financing research about the epidemic, which has now killed hundreds of gay men, including some of Ned's personal friends.\nNed's organization elects as its president Bruce Niles, who is described as the \"good cop\" of gay activism in implicit comparison to Ned: while Bruce is cautious, polite, deferential, and closeted, Ned is vociferous, confrontational, incendiary, openly gay, and supportive only of direct action. Tensions between the two are clear, though they must work together to effectively promote their organization. Felix, meanwhile, reveals to Ned his belief that he is now infected with the mysterious virus.\nAlthough he continues to try to strengthen interactions with the mayor, Ned ruins his chances when his relentless and fiery personality appalls a representative sent by the mayor. Dr. Brookner gradually takes on the role of activist herself, and notes the epidemic's appearance in other countries and among heterosexuals. Although she desperately seeks government funding for further research, her request is denied; the rejection prompts her to unleash a passionate tirade against those who allow the persistence of an epidemic that is taking the lives of homosexuals, who are already marginalized by the government. In the meantime, Ned's conflict with Bruce comes to a head, and their organization's board of directors ultimately expels Ned from the group, believing his unstable vehemence to be a threat to the group's attempts to engage in calmer diplomacy.\nAs Felix's condition worsens, he visits Ben in order to make his will, and in the hope of effecting a reconciliation between Ben and his brother. All of them, along with Emma, meet at Felix's deathbed. Emma unofficially weds Felix and Ned, and Felix dies immediately after. Ned blames himself for his lover's death, lamenting that he did not fight hard enough to make his voice heard. The play ends with Ned and Ben embracing. As the stage fades to black, the rate of mortality from HIV/AIDS is shown to be continuing to increase."
   awards_text: null
+synopsis:
+  text: "The Normal Heart premiered Off-Broadway at The Public Theater in 1985. The 2011 Broadway production was considered a revival for the purposes of Tony nominations."
+  source: "playbill"
+  url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
 awards:
   - id: "tony-2011-actor-play-03"
     award: "tony"
@@ -560,7 +564,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
-  - id: "playbill-329956-2011-outstanding-revival-of-a-play-00"
+  - id: "playbill-329956-2011-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2011
     category: "Outstanding Revival of a Play"
@@ -605,7 +609,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
-  - id: "playbill-329956-2011-theatre-world-award-00"
+  - id: "playbill-329956-2011-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2011
     category: "Theatre World Award"
@@ -868,6 +872,7 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

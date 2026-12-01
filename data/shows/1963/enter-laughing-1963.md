@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323086"
 title: "Enter Laughing"
 slug: "enter-laughing-1963"
@@ -281,6 +281,10 @@ wikipedia:
   summary: "Enter Laughing is a 1963 play by Joseph Stein.\n\nA farce in two acts, it is based on the semi-autobiographical novel by Carl Reiner. The action centers on the journey of young aspiring actor David Kolowitz as he tries to extricate himself from overly protective parents (who want him to be a married pharmacist) and two too many girlfriends, while struggling to meet the challenge of his lack of talent in 1930s New York City.\nThe Broadway production opened on March 13, 1963, and ran for over a year. It marked the Broadway directorial debut of Gene Saks. The cast included Alan Arkin, Vivian Blaine, Sylvia Sidney, Michael J. Pollard, and Alan Mowbray. Arkin won a Tony for his performance."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actor-featured-role-play-00"
     award: "tony"

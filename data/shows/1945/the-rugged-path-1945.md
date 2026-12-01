@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322691"
 title: "The Rugged Path"
 slug: "the-rugged-path-1945"
@@ -394,6 +394,10 @@ wikipedia:
   summary: "The Rugged Path is a 1945 play by Robert E. Sherwood.\nThe initial production marked a return to the stage by Spencer Tracy under the direction of Garson Kanin."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

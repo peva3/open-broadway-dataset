@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321199"
 title: "Escapade"
 slug: "escapade-1953"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "Escapade is a 1952 play by the British writer Roger MacDougall.\nAfter premiering at the Theatre Royal, Brighton in December 1952 it transferred to the West End where it ran for 447 performances between 20 January 1953 and 20 February 1954, initially at St James's Theatre and then at the Strand Theatre. The original cast featured Phyllis Calvert, Nigel Patrick, Hugh Griffith, Michael Aldridge, Ernest Clark, Edith Sharpe and Patricia Marmont."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

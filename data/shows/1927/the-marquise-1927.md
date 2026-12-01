@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318426"
 title: "The Marquise"
 slug: "the-marquise-1927"
@@ -148,6 +148,10 @@ wikipedia:
   summary: "The Marquise is a romantic comedy play by Noël Coward, written as a vehicle for Marie Tempest, who starred in the original 1927 production in London. Later players of the central role have included Lillian Gish, Celia Johnson, Moira Lister, Diana Rigg and Kate O'Mara.\nThe play is set in 18th-century France and depicts the complications arising from the romantic affairs of two generations of an aristocratic family."
   plot: "The action takes place in the main living-room of the Château de Vriaac, near Paris, in the year 1735."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321061"
 title: "The Shop at Sly Corner"
 slug: "the-shop-at-sly-corner-1949"
@@ -157,6 +157,10 @@ wikipedia:
   summary: "The Shop at Sly Corner is a 1945 thriller play by the British writer Edward Percy.\nAn earlier version of the work had premiered at the Theatre Royal, Brighton, in 1941 under the title of Play with Fire. The revised version was staged at St Martin's Theatre in London's West End where it enjoyed a lengthy run of 863 performances between 11 April 1945 and 3 May 1947. Actors appearing at various stages in the original West End production included Victoria Hopper, Jean Colin, Joyce Heron, Cathleen Nesbitt, Viola Lyel, Kenneth Kent, Henry Oscar, Jack Vyvyan, Kenneth Griffith, Cyril Chamberlain and Deryck Guyler. Despite its London success, the play was a flop when it opened at the Booth Theatre in New York's Broadway, lasting for only seven performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

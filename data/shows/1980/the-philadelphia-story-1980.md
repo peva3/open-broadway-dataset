@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324299"
 title: "The Philadelphia Story"
 slug: "the-philadelphia-story-1980"
@@ -306,6 +306,10 @@ wikipedia:
   summary: "The Philadelphia Story is a 1939 American comic play by Philip Barry. It tells the story of a socialite whose wedding plans are complicated by the simultaneous arrival of her ex-husband and an attractive journalist."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-324299-1981-theatre-world-award-00"
     award: "Theatre World Award"

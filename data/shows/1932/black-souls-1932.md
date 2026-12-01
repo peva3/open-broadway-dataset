@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316962"
 title: "Black Souls"
 slug: "black-souls-1932"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Black Souls is a play in six scenes by Annie Nathan Meyer. The play depicts the lynching of an innocent black man on a college campus and concerns themes of miscegenation and bigotry in the Southern United States in the post World War I era. The work is one of the first \"lynching dramas\" written by a white woman, and for this reason the play has remained of interest to theatre scholars. Written in 1924 and first performed in 1932 on Broadway, Meyer was assisted in crafting her play through input from black writers Zora Neale Hurston and James Weldon Johnson."
   plot: "Setting: Magnolia College, a Black college in the Deep South, not long after World War I (c. 1919/1920)\nAndrew Morgan, the president of Magnolia College, is bitter over the racial oppression in the United States, but is hopeful that by educating highly skilled black workers he can improve the lives and future opportunities available to his African-American students through peaceful means. In contrast, Andrew's brother-in-law, David Lewis, is an angry young black poet and teacher of literature at Magnolia College who is convinced that only a violent uprising could persuade American society to change. David has recently returned from France where he served during World War I and where the progressive freedoms of French society allowed him to openly have a relationship with a white woman, Luella Verne, who was a fellow American serving in France as a nurse.\nLuella is the daughter of Senator Verne, and she visits Magnolia College with her father when he comes at the invitation of President Morgan who hopes to win Senator Verne's support. Senator Verne is unaware of Luella's past relationship with David, and is upset when she initiates contact with David. Simultaneously, Senator Verne makes advances of his own on Andrew Morgan's wife and David's sister Phyllis who is also African-American, demonstrating the senator's hypocrisy when it comes to interracial relationships.\nLuella convinces David to go with her to a cabin in some woods nearby and they are spotted by some white students. Rumor spreads among the white community that David has made unwanted sexual advances on Luella, even though it is Luella and not David who is the initiator of their rekindled relationship. As the rumors spread, they become more exaggerated and David is falsely accused of raping Luella. A white mob forms with the intent of murdering David on the day of Magnolia College's graduation ceremony. While the ceremony is taking place and President Morgan is giving a speech about racial equality, David is isolated and cornered by a white mob who lynches him."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

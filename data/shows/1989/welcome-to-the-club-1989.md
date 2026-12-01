@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7784"
 title: "Welcome to the Club"
 slug: "welcome-to-the-club-1989"
@@ -382,6 +382,10 @@ wikipedia:
   summary: "Welcome to the Club is a 1989 Broadway musical with music and lyrics by Cy Coleman. Set in a New York City jail for alimony violators, the musical was directed by Peter Mark Schifter and opened at the Music Box Theatre on April 13, 1989. Poor reviews led the production to close on April 22, after only twelve performances. \nThe New York Times deemed the musical \"embarrassingly out of touch with the present-day realities of men, women, sex, marriage and divorce\", with limited praise given to Coleman's \"inconsistent\" score. \nDespite flopping at the box office, the musical garnered two Tony nominations: Best Featured Actor in a Musical (Scott Wentworth) and Best Direction of a Musical (Schifter). In her Broadway debut, actress Sally Mayes won a 1989 Theatre World award."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-featured-role-musical-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6031"
 title: "Les Miserables"
 slug: "les-miserables-1987"
@@ -7349,6 +7349,10 @@ wikipedia:
   summary: "Les Misérables (, French: [le mizeʁabl]), colloquially known as Les Mis or Les Miz (), is a sung-through musical based on the 1862 novel by Victor Hugo. It is one of the most popular and highest-grossing stage musicals of all time. Set in early 19th-century France, Les Misérables tells the story of Jean Valjean, a French convict, and his journey of redemption. After stealing a loaf of bread for his sister's starving child, Valjean is imprisoned for 19 years and released in 1815. When a bishop inspires him with a tremendous act of mercy, Valjean breaks his parole, changes his name and starts his life anew. He becomes wealthy and adopts an orphan, Cosette. A police inspector named Javert pursues Valjean over the decades in a single-minded quest for \"justice.\" The plot leads the characters to Paris, where they are swept up in the events of a revolutionary period in France, as a group of young idealists attempts to overthrow the government from a street barricade.\nThe musical was conceived in the late 1970s by French librettist Alain Boublil, and the original French work features music by Claude-Michel Schönberg, lyrics by Boublil and Jean-Marc Natel, and a book by Boublil and …"
   plot: "In 1815 France, Jean Valjean, \"Prisoner 24601\", is released on parole by guard Javert after 19 years of hard labor in prison for stealing bread (\"Work Song (Look Down)\"). Marked by his yellow ticket of leave (\"On Parole\"), Valjean is shunned and cannot find decent work until the Bishop of Digne offers him shelter. Valjean steals the Bishop's silver, but the Bishop pretends to have given it to him and also gives him a pair of silver candlesticks (\"Valjean Arrested, Valjean Forgiven\"). Valjean vows to start an honest life (\"Valjean's Soliloquy (What Have I Done?)\"). He tears up his ticket, breaking parole.\n\nBy 1823, Valjean is living disguised as Monsieur Madeleine, a factory owner and the mayor of Montreuil-sur-Mer. Fantine, a single mother working at Valjean's factory, is fired after a disagreement with the lustful foreman and sinks into poverty (\"At the End of the Day\"; \"I Dreamed a Dream\"), selling her locket and hair, and becoming a prostitute (\"Lovely Ladies\"). When she fights back against an abusive customer, Javert, now a police inspector, arrests her. Valjean intervenes and takes her to a hospital (\"Fantine's Arrest\").\nWhen Valjean rescues a man pinned by a runaway cart, Javert, who has pursued him over the years, suspects his true identity. Learning an innocent man is about to be jailed in his place, Valjean confesses (\"Who Am I?\"). At the hospital, Fantine dies after Valjean promises to rescue her daughter Cosette from the thieving Thénardiers, innkeepers who are paid to raise her (\"Fantine's Death (Come to Me)\"). Valjean escapes Javert (\"The Confrontation\"). In Montfermeil, the Thénardiers use Cosette as a servant, treating her cruelly, while extorting money from Fantine (\"Castle on a Cloud\"; \"Master of the House\"). Valjean pays them 1,500 francs to release Cosette (\"The Bargain\") and takes her to Paris (\"The Waltz of Treachery\").\nIn 1832 Paris, unrest grows with the impending death of the merciful General Lamarque. Student revolutionaries Marius Pontmercy and Enjolras prepare for an uprising. The Thénardiers, who have lost their inn and now lead a gang of street criminals, plot scams. Their daughter Éponine befriends the streetwise urchin Gavroche (\"Look Down\"). She secretly loves Marius, but he falls instantly for Cosette when he meets her with Valjean, whom the Thénardiers attempt to rob (\"The Robbery\"). Valjean is recognised, but he and Cosette escape; Javert vows to recapture him (\"Stars\"). Marius persuades Éponine to help him find Cosette (\"Éponine's Errand\").\nAs Enjolras rallies the students (\"The ABC Café/Red and Black\"), Marius pines for Cosette. News of Lamarque's death sparks plans for revolution (\"Do You Hear the People Sing?\"). Cosette confronts Valjean about his secrets (\"In My Life\"). Éponine finds Cosette, and Marius and Cosette confess their love (\"A Heart Full of Love\"). Thénardier and his gang arrive to rob Valjean's house but are foiled by Éponine's warning (\"The Attack on Rue Plumet\"). Believing Javert has found him, Valjean plans to flee with Cosette. On the eve of the 1832 Paris Uprising, Enjolras exhorts all of Paris to join the revolution. Éponine acknowledges in anguish that Marius will never love her. Javert plans to spy on the students and rebels, who steel themselves for battle (\"One Day More\").\n\nThe students build a barricade; Marius discovers that Éponine has disguised herself as a boy to join the rebels (\"Building the Barricade\"). To keep her safe, he sends her to deliver a farewell letter to Cosette (\"On My Own\"). Valjean intercepts the letter and learns about Marius and Cosette's romance. The French army arrives, demanding surrender (\"At the Barricade\"). Javert, disguised as a rebel, is exposed as a spy by young Gavroche (\"Little People\"). Wounded during the fighting, Éponine, confessing her love for Marius, dies in his arms (\"A Little Fall of Rain (Eponine's Death)\").\nValjean arrives disguised as a soldier, hoping to protect Marius (\"Night of Anguish\"). He saves Enjolras from a …"
   awards_text: null
+synopsis:
+  text: "Set against the backdrop of 19th century France, Les Misérables tells an enthralling story of broken dreams and unrequited love, passion, sacrifice, and redemption–a timeless testament to the survival of the human spirit. This epic and uplifting story has become one of the most celebrated musicals in theatrical history. The magnificent score of Les Misérables includes the songs “I Dreamed a Dream,” “On My Own,” “Bring Him Home,” “One Day More,” “Master of the House” and many more. Seen by over 130 million people worldwide in 53 countries and 22 languages, Les Misérables is undisputedly one of the world’s most popular musicals."
+  source: "playbill"
+  url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
 awards:
   - id: "tony-1987-actor-musical-02"
     award: "tony"
@@ -7635,7 +7639,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-theatre-world-award-00"
+  - id: "playbill-6031-1987-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -7785,7 +7789,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-outstanding-debut-performance-00"
+  - id: "playbill-6031-1987-outstanding-debut-performance-01"
     award: "Outstanding Debut Performance"
     year: 1987
     category: "Outstanding Debut Performance"
@@ -7800,7 +7804,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-outstanding-set-design-00"
+  - id: "playbill-6031-1987-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1987
     category: "Outstanding Set Design"
@@ -7815,7 +7819,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-theatre-world-award-00"
+  - id: "playbill-6031-1987-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -7830,7 +7834,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-theatre-world-award-00"
+  - id: "playbill-6031-1987-theatre-world-award-03"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -7845,7 +7849,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
-  - id: "playbill-6031-1987-theatre-world-award-00"
+  - id: "playbill-6031-1987-theatre-world-award-04"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -8695,6 +8699,7 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

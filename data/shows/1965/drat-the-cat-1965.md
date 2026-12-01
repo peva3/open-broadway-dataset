@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4318"
 title: "Drat! The Cat!"
 slug: "drat-the-cat-1965"
@@ -435,6 +435,10 @@ wikipedia:
   summary: "Drat! The Cat! is a 1965 musical comedy that follows a gilded age police officer's attempts to arrest The Cat, a notorious jewel thief whose civilian alter ego he is deeply in love with. Its Broadway run lasted just eight days. The show features a book and lyrics by Ira Levin with music by Milton Schafer."
   plot: "The spoof of late-Victorian melodrama has at its core Alice Van Guilder, who wants to be a career girl at a time when nice young ladies marry well instead of having careers. Frustrated by the obstacles standing in her way, she becomes a cat burglar and plunders the homes of Manhattan's high society in the 1890s."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-scenic-designer-02"
     award: "tony"

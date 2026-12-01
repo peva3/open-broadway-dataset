@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4978"
 title: "Hairspray"
 slug: "hairspray-2002"
@@ -3432,6 +3432,10 @@ wikipedia:
   summary: "Hairspray is an American musical with music by Marc Shaiman and lyrics by Shaiman and Scott Wittman, with a book by Mark O'Donnell and Thomas Meehan, based on John Waters's 1988 film of the same name. The songs include 1960s-style dance music and \"downtown\" rhythm and blues. Set in 1962 Baltimore, Maryland, the production follows teenage Tracy Turnblad's dream to dance on The Corny Collins Show, a local TV dance program based on the real-life Buddy Deane Show. When Tracy wins a role on the show, she becomes a celebrity overnight, leading to social change as Tracy campaigns for the show's integration.\nThe musical opened in Seattle in 2002 and moved to Broadway later that year. In 2003, Hairspray won eight Tony Awards, including one for Best Musical, out of 13 nominations. It ran for 2,642 performances, and closed on January 4, 2009. Hairspray has also had national tours, a West End production, and numerous foreign productions and was adapted as a 2007 musical film. The London production was nominated for a record-setting eleven Laurence Olivier Awards, winning four, including Best New Musical."
   plot: "It is June 1962 in Baltimore. Tracy Turnblad, an overweight high school student, wakes up (\"Good Morning Baltimore\") and goes to school, where she receives a warning for \"inappropriate hair height\". After school, Tracy rushes home with her best friend, Penny, to catch the local teenage dance show, The Corny Collins Show (\"The Nicest Kids in Town\"). Edna, Tracy's shy and overweight mother, is ironing and complains about the noise of the music coming from the television, while Penny's mother, Prudy, complains about it being \"race music\". After an announcement that auditions for a place on the show will be held because Brenda (one of the Corny Collins Council Members) has taken a leave of absence from the show for \"nine months\", Tracy begs her mother for permission to audition. Fearing that Tracy will be laughed at due to her weight, Edna refuses, though Tracy's father Wilbur encourages her. Penny and Amber (the main dancer on The Corny Collins Show) have similar arguments with their mothers (\"Mama, I'm a Big Girl Now\").\nAfter gaining permission and support from her father, Wilbur, Tracy auditions for the show and bumps into a teenage heartthrob, Link Larkin, which leads into a dream sequence (\"I Can Hear the Bells\"). Velma Von Tussle, the racist producer of The Corny Collins Show, rejects Tracy at the audition because of her size (\"(The Legend of) Miss Baltimore Crabs\"), and rejects a black girl, Little Inez.\nBack at school, Tracy is sent to detention for her \"monumental hair-don't\". There she meets black dancer Seaweed J. Stubbs (the son of the hostess of \"Negro Day\" on The Corny Collins Show, Motormouth Maybelle), who teaches her several dance moves. She uses the new dance steps at the Sophomore Hop the next day to introduce herself to Corny Collins (\"The Madison\"). After Corny sees Tracy dance, he gives her a place on the show (\"The Nicest Kids in Town\" (Reprise)). During the broadcast, Link, at Corny's suggestion, sings \"It Takes Two\" to Tracy, much to Amber's dismay. After the show, Mr. Spritzer, the show's worrisome sponsor, appeals to Velma over Tracy's appointment to the Council. Threatening to fire Corny from the show, Velma is eventually left distraught and determines to ruin Tracy (\"Velma's Revenge\").\nAt the Turnblad house, Edna is receiving calls from fans who saw Tracy on the show. A call comes in from Mr. Pinky, the owner of a plus-size dress shop, for an endorsement. Tracy pleads with her mother to come with her and to act as her agent although Edna has not left their apartment in years. Finally making it outside, Edna is given a huge makeover (\"Welcome to the 60's\") and Tracy becomes the shop's spokes-girl. At school, signs of Tracy's fame are evident in the schoolyard, with graffiti on the walls and Shelly, another Council Member, sporting Tracy's signature hairdo. During a game of dodgeball, a jealous Amber knocks Tracy out, and Link rushes to her side. Penny and Seaweed, who have developed a liking for each other, rush to fetch the school nurse, only to find her out sick. Seaweed, suggesting that some fun would make Tracy feel better, invites all of them to his mother's record shop for a platter party (\"Run and Tell That\").\nAt the shop, Tracy rallies everyone to march against the station on the following day's Mother-Daughter Day, as blacks are not allowed on the show except on the monthly Negro Day. Before they start, Motormouth Maybelle convinces the initially reluctant Edna and Wilbur to march as well. Link declined to participate for the sake of his contract with the show. During the protest, led by Motormouth, Velma calls the police and fights break out. When the police arrive on the scene, almost everyone is arrested (\"Big, Blonde and Beautiful\").\n\nAfter the march, most of the women are locked up in a women's penitentiary (\"The Big Dollhouse\"). Because of Velma's dirty tactics, the governor pardons and releases her and Amber. Wilbur bails out the rest, except Tracy, who is forced to remain in jail …"
   awards_text: null
+synopsis:
+  text: "A girl achieves her dream of performing on a TV dance show in 1960s Baltimore — and works to integrate the show in the process — in this musical version of the John Waters film."
+  source: "playbill"
+  url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
 awards:
   - id: "tony-2003-actor-musical-00"
     award: "tony"
@@ -3733,7 +3737,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
@@ -3973,7 +3977,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2003
     category: "Outstanding Featured Actress in a Musical"
@@ -3988,7 +3992,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
@@ -4003,7 +4007,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-new-broadway-musical-00"
+  - id: "playbill-4978-2003-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2003
     category: "Outstanding New Broadway Musical"
@@ -4018,7 +4022,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-03"
     award: "Outstanding Featured Actor in a Musical"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
@@ -4033,7 +4037,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-04"
     award: "Outstanding Featured Actor in a Musical"
     year: 2003
     category: "Outstanding Featured Actor in a Musical"
@@ -4048,7 +4052,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-actress-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2003
     category: "Outstanding Actress in a Musical"
@@ -4063,7 +4067,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2003
     category: "Outstanding Actor in a Musical"
@@ -4093,7 +4097,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-costume-design-00"
+  - id: "playbill-4978-2003-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2003
     category: "Outstanding Costume Design"
@@ -4108,7 +4112,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-director-of-a-musical-00"
+  - id: "playbill-4978-2003-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2003
     category: "Outstanding Director of a Musical"
@@ -4138,7 +4142,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-outstanding-choreography-00"
+  - id: "playbill-4978-2003-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2003
     category: "Outstanding Choreography"
@@ -4168,7 +4172,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
-  - id: "playbill-4978-2003-theatre-world-award-00"
+  - id: "playbill-4978-2003-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2003
     category: "Theatre World Award"
@@ -4751,6 +4755,7 @@ After the march, most of the women are locked up in a women's penitentiary ("The
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hairspray (musical)](https://en.wikipedia.org/wiki/Hairspray_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

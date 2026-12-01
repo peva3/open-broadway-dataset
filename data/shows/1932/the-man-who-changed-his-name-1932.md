@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316030"
 title: "The Man Who Changed His Name"
 slug: "the-man-who-changed-his-name-1932"
@@ -124,6 +124,10 @@ wikipedia:
   summary: "The Man Who Changed His Name is a mystery play by the British writer Edgar Wallace, which was first staged in 1928. A young woman begins to suspect that her wealthy, respectable husband may be an escaped Canadian murderer.\nIts initial run lasted for 77 performances at the Apollo Theatre in the West End. The original cast included James Raglan, Hartley Power and Dorothy Dickson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

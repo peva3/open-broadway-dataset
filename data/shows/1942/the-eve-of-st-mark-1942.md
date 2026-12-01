@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320742"
 title: "The Eve of St. Mark"
 slug: "the-eve-of-st-mark-1942"
@@ -314,6 +314,10 @@ wikipedia:
   summary: "The Eve of St Mark is a 1942 play by Maxwell Anderson set during World War II. It later became a 1944 film by 20th Century Fox that featured some of the same actors who repeated their roles in the film. The title is derived from the legend of St. Mark's Eve and the title of an uncompleted 1819 poem by John Keats."
   plot: "Quizz West is conscripted into the United States Army in late 1940. Quizz and his hometown girlfriend Janet discuss their future plans before he ships off for San Francisco and then the Philippines.\nWhen the U.S. enters the war, Quizz and his friends are manning a coastal artillery gun against overwhelming odds. Quizz communicates with his mother and Janet through dreams in which he asks them whether he and his friends should stay with their guns to sacrifice themselves by covering the withdrawing American troops or leave by boat for a chance of survival."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

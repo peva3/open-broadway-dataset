@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321517"
 title: "All in Good Time"
 slug: "all-in-good-time-1965"
@@ -239,6 +239,10 @@ wikipedia:
   summary: "All in Good Time is a comic play by Bill Naughton based on his 1961 Armchair Theatre television play \"Honeymoon Postponed\". Originally produced at the Mermaid Theatre in 1963 in London, it subsequently transferred to the Phoenix Theatre, and then to Broadway, where it ran for 44 performances in February and March 1965. The Broadway cast included Donald Wolfit, Marjorie Rhodes and Richard Dysart. It received Tony Award Best Actress and Best Featured Actress nominations for Marjorie Rhodes and Alexandra Berlin."
   plot: "Teenage newlyweds living with the groom's parents, have difficulties consummating their marriage."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actress-play-01"
     award: "tony"

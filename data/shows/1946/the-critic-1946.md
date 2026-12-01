@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321937"
 title: "The Critic"
 slug: "the-critic-1946"
@@ -295,6 +295,10 @@ wikipedia:
   summary: "The Critic: or, a Tragedy Rehearsed is a satire by Richard Brinsley Sheridan. It was first staged at Drury Lane Theatre in 1779. It is a burlesque on stage acting and play production conventions, and Sheridan considered the first act to be his finest piece of writing. One of its major roles, Sir Fretful Plagiary, is a comment on the vanity of authors, and in particular a caricature of the dramatist Richard Cumberland who was a contemporary of Sheridan.\nBased on George Villiers' The Rehearsal, it concerns misadventures that arise when an author, Mr Puff, invites Sir Fretful Plagiary and the theatre critics Dangle and Sneer to a rehearsal of his play The Spanish Armada, Sheridan's parody of the then-fashionable tragic drama.\nIn 1824, English schoolmaster Richard Valpy adapted the play, abridging it and placing the action in the present day. Performed by male school children, it functioned as an afterpiece to Euripides's Alcestis.\nIn 1911, Herbert Beerbohm Tree mounted a star-studded production of The Critic at Her Majesty's Theatre starring George Alexander, Cecil Armstrong, Beatrice Ferrar, Arthur Bourchier, C. Hayden Coffin, Kenneth Douglas, Lily Elsie, Winifred Emery, George …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

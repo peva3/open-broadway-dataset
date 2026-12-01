@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322141"
 title: "The Waltz of the Toreadors"
 slug: "the-waltz-of-the-toreadors-1973"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anouilh."
   plot: "This bitter farce is set in 1910 France and focuses on General Léon Saint-Pé and his infatuation with Ghislaine, a woman with whom he danced at a garrison ball some 17 years earlier. Because of the General's commitment to his marriage, the couple's love remained unconsummated. Now faced by the reality of retirement with his hypochondriac wife, the General finds himself lost in fond memories of his old flirtation. When Ghislaine suddenly reappears, he is delighted — until he finds himself competing for her hand with a considerably younger suitor."
   awards_text: null
+synopsis:
+  text: "A retired general is flagrantly unfaithful to his bedridden wife, and reunites with a woman with whom he danced the Waltz of the Toreadors 17 years earlier — and who is now out to prove the wife's infidelity to land her man at last."
+  source: "playbill"
+  url: "https://playbill.com/production/the-waltz-of-the-toreadors-circle-in-the-square-theatre-vault-0000003303"
 awards: []
 source_material:
   work: null
@@ -381,3 +385,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-waltz-of-the-toreadors-circle-in-the-square-theatre-vault-0000003303): production synopsis.

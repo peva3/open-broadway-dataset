@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321233"
 title: "Once Upon A Tailor"
 slug: "once-upon-a-tailor-1955"
@@ -171,6 +171,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-scenic-designer-01"
     award: "tony"

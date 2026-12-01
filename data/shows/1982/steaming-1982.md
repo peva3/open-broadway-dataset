@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323792"
 title: "Steaming"
 slug: "steaming-1982"
@@ -191,6 +191,10 @@ wikipedia:
   summary: "Steaming is a 1981 play written by English playwright Nell Dunn first staged at Theatre Royal, Stratford East, in London. It won the 1981 Laurence Olivier Award for Best New Comedy (at the time known as the Society of West End Theatre Award for Best New Comedy).\nThe play opened on Broadway at the Brooks Atkinson Theatre on 12 December 1983, running for 65 performances and ten previews. The cast included Judith Ivey, Pauline Flanagan, Lisa Jane Persky, Linda Thorson, and Margaret Whitton. Reviewing the production in The New York Times, Frank Rich praised Ivey's performance, and wrote \"Though in no way an accomplished play, Steaming is still lightly enjoyable when it isn't preaching. The talk is often amusing and seemingly authentic ... The American Steaming contains far more nudity than the London version, but it's handled un-self-consciously and adds verisimilitude where once there was prurient coyness.\"\nDuring 2010, Jally Entertainment toured Australia with the play, starring Val Lehman (best known for her role in TV serial Prisoner) and Alli Pope."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actress-featured-role-play-00"
     award: "tony"

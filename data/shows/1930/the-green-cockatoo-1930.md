@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313889"
 title: "The Green Cockatoo"
 slug: "the-green-cockatoo-1930"
@@ -214,6 +214,10 @@ wikipedia:
   summary: "The Green Cockatoo (German: Der grüne Kakadu) is a one act grotesque by Arthur Schnitzler. It was written in 1898 and premiered on 1 March 1899, together with his plays Paracelsus and Die Gefährtin, at the Vienna Burgtheater. The play thematises the indistinguishability of truth and lies, of appearance and reality."
   plot: "Paris 1789: Prospère, a former theatre director, runs a dive called \"The Green Cockatoo\". Many unsuccessful actors, Prospère's former employees, are regulars. But the tavern is also frequented by aristocrats. They hope to get the pleasant thrill of being among real street hustlers and other riffraff. So the actors play criminals. They brag to each other about their violent deeds. On 14 July, the day the French Revolution broke out, the real turmoil of the street now enters the scene. Reality and play intermingle, and for the noble spectators as well as for the actors it becomes increasingly difficult to distinguish roles from real people and play from truth."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

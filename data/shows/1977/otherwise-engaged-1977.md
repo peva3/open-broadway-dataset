@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323344"
 title: "Otherwise Engaged"
 slug: "otherwise-engaged-1977"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "Otherwise Engaged is a bleakly comic play by English playwright Simon Gray. The play previewed at the Oxford Playhouse and the Richmond Theatre, and then opened at the Queen's Theatre in London on 10 July 1975, with Alan Bates as the star and Harold Pinter as director, produced by Michael Codron. Ian Charleson co-starred as Dave, a Glasgow lout. Michael Gambon took over from Bates in 1976, \"playing it for a year, eight times a week.\" The play also had a successful run on Broadway, opening in February 1977 with Tom Courtenay as Simon and Carolyn Lagerfelt as Beth. It won the New York Drama Critics' Circle Award for Best Play."
   plot: "The play revolves around a British publisher named Simon Hench. When we first see Hench, he has settled down in his lavish living room, and plans to spend a pleasant afternoon listening to Parsifal. However, Hench is repeatedly interrupted by his tenant, his friends, family and aspiring writers, all of whom want something from him.\nFirst, he is visited by his tenant Dave, a penniless student. Later, Hench must deal with his brother, a money-strapped public school teacher with a large family to support. Later, Hench meets with a drunken journalist mate, and with that mate's girlfriend (an aspiring writer who is more than willing to flaunt her body to get a publishing contract from Hench). Later, Hench receives a call from a meek gentleman that Hench used to torment when they were schoolboys, and whose young girl friend Hench has been sleeping with.\nFinally, Hench's tranquil afternoon is interrupted by his wife, who announces that she is leaving him.\nInitially, Hench seems witty, warm and charming. For much of the play, he appears to be the one and only sane, grounded character. Gradually, this façade is stripped away, and Hench is revealed as a cold, selfish, cruel, lonely bully, unable to connect emotionally with others, and unable to care deeply about anyone but himself."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actor-play-01"
     award: "tony"

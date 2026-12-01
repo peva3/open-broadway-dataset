@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6416"
 title: "One Mo' Time"
 slug: "one-mo-time-2002"
@@ -327,6 +327,10 @@ wikipedia:
   summary: "One Mo' Time is a musical revue conceived by Vernel Bagneris. It is an evening of 1920s African-American vaudeville, set in the Lyric Theatre of New Orleans in 1926. The show first opened off-Broadway in 1979. It opened on the West End in 1981, and was revived on Broadway in 2002."
   plot: "One Mo' Time follows an evening of African-American vaudeville at the Lyric Theatre in New Orleans on one night in 1926. The Lyric Theatre was on the black vaudeville circuit known as the Theatre Owners Booking Association (T.O.B.A.). The show follows Big Bertha's touring vaudeville show, with dialogue from offstage characters moving the plot."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322710"
 title: "Joan of Lorraine"
 slug: "joan-of-lorraine-1946"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "Joan of Lorraine is a 1946 play-within-a-play by Maxwell Anderson."
   plot: "It is about a company of actors who stage a dramatization of the story of Joan of Arc, and the effect that the story has on them. As in the musical Man of La Mancha, most of the actors in the drama play two or more roles.\nThe main character is Mary Grey, the fictional star actress who portrays Joan. As the play begins, Mary Grey and the fictional director of the play-within-a-play, Jimmy Masters, are in conflict over how Joan is to be played. The conflict is resolved during the course of the play."
   awards_text: "Ingrid Bergman won a Tony Award for Best Actress in a Play for this performance — one of the first such awards ever given."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1947-actress-play-00"
     award: "tony"

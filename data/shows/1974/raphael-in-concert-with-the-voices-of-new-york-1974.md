@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321782"
 title: "Raphael in Concert with The Voices of New York"
 slug: "raphael-in-concert-with-the-voices-of-new-york-1974"
@@ -83,6 +83,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

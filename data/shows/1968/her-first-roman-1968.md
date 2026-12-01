@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5062"
 title: "Her First Roman"
 slug: "her-first-roman-1968"
@@ -525,6 +525,10 @@ wikipedia:
   summary: "Her First Roman is a musical with music, lyrics, and book by Ervin Drake, based on the 1898 George Bernard Shaw play Caesar and Cleopatra."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

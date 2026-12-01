@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317455"
 title: "On the Spot"
 slug: "on-the-spot-1930"
@@ -196,6 +196,10 @@ wikipedia:
   summary: "On the Spot is a 1930 Chicago-set play by the British writer Edgar Wallace. Wallace was inspired by a visit to the United States and, in particular, the Saint Valentine's Day Massacre. Known as a prolific author, he reportedly dictated the manuscript for the play in just four days. It was his greatest theatrical success.\nIt lasted for 342 performances on its original West End run. Beginning at Wyndham's Theatre, it later transferred to the Cambridge Theatre. The lead role of a Capone-like gangster Tony Perelli was played by Charles Laughton with Emlyn Williams as his henchman and Gillian Lind playing Perelli's Chinese mistress. Other cast members included W ronin Wilson, Roy Emerton, Carol Reed, Dennis Wyndham and Gladys Frazin.\nIt transferred to America in October 1930, with Crane Wilbur as Perelli and Anna May Wong as Minn Lee, and ran for 167 performances at the Forrest Theatre in New York. In 1931, Wallace novelised the play using the same title."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

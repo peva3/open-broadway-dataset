@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6268"
 title: "The 1940's Radio Hour"
 slug: "the-1940-s-radio-hour-1979"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "The 1940's Radio Hour is a musical by Walton Jones. Using popular songs from the 1940s, it portrays the final holiday broadcast of the Mutual Manhattan Variety Cavalcade on the New York radio station WOV in December 1942.  The show opened at St. James Theatre on October 7, 1979 after 14 previews and closed on January 6, 1980 after 105 shows."
   plot: "A little New York City radio station called WOV records a broadcast for American soldiers serving overseas in World War II. The narrative concerns the harassed producer, the drunken lead singer, the second banana who dreams of singing a ballad, the delivery boy who wants a chance in front of the mic, and the young trumpet player who chooses a fighter plane over Glenn Miller."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6268-1980-outstanding-musical-00"
     award: "Outstanding Musical"
@@ -573,7 +577,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
-  - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1980
     category: "Outstanding Featured Actor in a Musical"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6720"
 title: "Porgy and Bess"
 slug: "porgy-and-bess-1976"
@@ -772,6 +772,10 @@ wikipedia:
   summary: "Porgy and Bess ( PORG-ee) is an English-language opera by American composer George Gershwin, with a libretto written by author DuBose Heyward and lyricist Ira Gershwin. It was adapted from Dorothy Heyward and DuBose Heyward's play Porgy, itself an adaptation of DuBose Heyward's 1925 novel Porgy.\nPorgy and Bess was first performed in Boston on September 30, 1935, before it moved to Broadway in New York City. It featured a cast of classically trained African-American singers—a daring artistic choice at the time. A 1976 Houston Grand Opera production gained it a renewed popularity, and it is now one of the best known and most frequently performed operas.\nThe libretto of Porgy and Bess tells the story of Porgy, a disabled black street beggar living in the slums of Charleston. It deals with his attempts to rescue Bess from the clutches of Crown, her violent and possessive lover, and Sportin' Life, her drug dealer. The opera plot generally follows the stage play.\nIn the years following Gershwin's death, Porgy and Bess was adapted for smaller-scale performances. It was adapted as a film in 1959. Some of the songs in the opera, such as \"Summertime\", became popular and are frequently …"
   plot: "Place: Catfish Row, a fictitious large black tenement based on Cabbage Row, on the waterfront of Charleston, South Carolina.\nTime: The early 1920s."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actress-musical-01"
     award: "tony"
@@ -968,7 +972,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
-  - id: "playbill-6720-1977-outstanding-actress-in-a-musical-00"
+  - id: "playbill-6720-1977-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1977
     category: "Outstanding Actress in a Musical"

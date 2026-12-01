@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322824"
 title: "The Brass Ring"
 slug: "the-brass-ring-1952"
@@ -218,6 +218,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322824-1952-theatre-world-award-00"
     award: "Theatre World Award"

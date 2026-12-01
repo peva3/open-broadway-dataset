@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7543"
 title: "Three Wishes for Jamie"
 slug: "three-wishes-for-jamie-1952"
@@ -569,6 +569,10 @@ wikipedia:
   summary: "Three Wishes for Jamie is a musical with a book by Charles O'Neal and Abe Burrows and music and lyrics by Ralph Blane. \nBased on O'Neal's 1949 novel The Three Wishes of Jamie McRuin, the fantasy focuses on the title character, a young Irishman who, when offered three wishes by the Queen of the Fairies, chooses travel, a bride, and a son who can speak Gaelic. The granting of the first brings him to Atlanta, Georgia, where the second is fulfilled in the form of Maeve Harrigan. But the third will prove to be more difficult to enjoy when it is discovered his new wife is unable to conceive and the couple adopts a mute boy."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

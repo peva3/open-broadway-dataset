@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323332"
 title: "No Man's Land"
 slug: "no-man-s-land-1976"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "No Man's Land is a play by Harold Pinter written in 1974 and first produced and published in 1975. Its original production was at the Old Vic theatre in London by the National Theatre on 23 April 1975, and it later transferred to Wyndham's Theatre, July 1975 – January 1976, the Lyttelton Theatre April–May 1976, and New York's Longacre Theatre from October – December 1976. It returned to the Lyttelton from January – February 1977. It is a two-act play."
   plot: null
   awards_text: null
+synopsis:
+  text: "Two aged poets have a conversation in a strange home environment filled with hostile servants in Harold Pinter's enigmatic play."
+  source: "playbill"
+  url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
 awards:
   - id: "tony-1977-actor-play-03"
     award: "tony"
@@ -341,7 +345,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
-  - id: "playbill-323332-1977-outstanding-actor-in-a-play-00"
+  - id: "playbill-323332-1977-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1977
     category: "Outstanding Actor in a Play"
@@ -366,7 +370,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -541,13 +544,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Two aged poets have a conversation in a strange home environment filled with hostile servants in Harold Pinter's enigmatic play.
+
+*Synopsis from [Playbill](https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -557,5 +561,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

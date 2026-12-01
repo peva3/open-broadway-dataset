@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7686"
 title: "Urinetown"
 slug: "urinetown-2001"
@@ -1170,6 +1170,10 @@ wikipedia:
   summary: "Urinetown: The Musical is a satirical comedy musical that premiered in 2001, with music by Mark Hollmann, lyrics by Hollmann and Greg Kotis, and book by Kotis. It satirizes the legal system, capitalism, social irresponsibility, populism, bureaucracy, corporate mismanagement, and municipal politics. The show also parodies musicals such as The Threepenny Opera, Fiddler on the Roof, The Cradle Will Rock and Les Misérables, and the Broadway musical itself as a form."
   plot: "Officer Lockstock, a policeman, grimly welcomes the audience, assisted by the street urchin Little Sally. According to the pair, a twenty-year drought has caused a terrible water shortage, making private toilets unthinkable. All restroom activities are done in public toilets (Public Amenities) controlled by a megacorporation called \"Urine Good Company\" (referred to as the UGC). To control water consumption, citizens have to pay to use the Amenities (\"Too Much Exposition\"). There are harsh laws ensuring that people pay to urinate, and if the laws are broken, the offender is sent to a place called \"Urinetown\", never to return.\nThe oppressed masses huddle in line at the poorest, filthiest urinal in town, Public Amenity #9, which is run by the rigid, harshly authoritarian Penelope Pennywise and her assistant, dashing young everyman Bobby Strong. Trouble ensues when Bobby's father Joseph \"Old Man\" Strong, unable to afford his daily urinal admission, asks Pennywise to let him go for free \"just this once.\" After Old Man Strong's plea is dismissed (\"It's a Privilege to Pee\"), he urinates on the street, and Officers Lockstock and Barrel soon arrest him and escort him off to Urinetown (\"It's a Privilege to Pee (Reprise)\").\nLater that day, in the corporate offices of Urine Good Company, CEO Caldwell B. Cladwell is discussing the new fee hikes with Senator Fipp, a politician firmly in Cladwell's pocket, when Cladwell's beautiful daughter, Hope Cladwell, arrives as the UGC's new fax/copy girl. As an introduction, the UGC staff sing a song praising their leader (\"Mr. Cladwell\").\nOfficers Lockstock and Barrel discuss the journey to Urinetown and how it reduces everyone, even the toughest, to screams (\"The Cop Song\"). Hope enters and encounters Bobby, who is distraught over his father's arrest and wonders if he could have done something to prevent it. Hope advises Bobby to follow his heart, and the two realize that they both want a happier world where people can pee for free. United by their belief, they fall in love (\"Follow Your Heart\"). Little Sally asks Officer Lockstock what Urinetown is like, but Lockstock replies that its power lies in its mystery and he cannot flippantly reveal that \"there is no Urinetown, we just kill people\", and that the reveal will not come until Act II, \"with everybody singing and things like that.\"\nThe next day, Cladwell's assistant, Mr. McQueen, announces the new fee hikes set upon the urinals. Bobby concludes that the laws are wrong. Opening the doors of the urinal, despite Ms. Pennywise's protests, he begins a pee-for-free rebellion (\"Look at the Sky\").\nPennywise rushes to the offices of UGC, where she informs Cladwell of the revolution. The two share a moment, but are interrupted by the situation at hand. Cladwell vows to crush the rebellion, frightening Hope, then uses a series of increasingly convoluted metaphors involving killing a bunny to tell Hope that their privilege and responsibility is to oppress the poor (\"Don't Be the Bunny\").\nCladwell, McQueen, Fipp, Pennywise, Lockstock and Barrel arrive at Amenity #9 to snuff out the uprising. Learning that Hope is Cladwell's daughter, Bobby realizes that the only way out of the trap is to kidnap Hope to use as leverage against Cladwell. The rebels make a poor escape with Hope as their hostage. The police give chase, but the slow-motion choreography makes it impossible for the police to catch them. Lockstock vows to catch the poor as he tells the audience to enjoy intermission (\"Act I Finale\").\n\nLockstock welcomes everyone back and tells the audience that the rebels, with their hostage Hope, are in hiding. The rebels wonder what Urinetown is, and two of them, Little Becky Two-Shoes and Hot Blades Harry, explain their theories. Cladwell orders Lockstock to search harder for the rebels, threatening to send everyone to Urinetown if Hope is not found. Bobby and his mother Josephine hand out memos to the other Assistant Custodians, hoping that they will join them. …"
   awards_text: null
+synopsis:
+  text: "In this side-splitting satire, the young hero Bobby Strong leads his community in a fight against oppression. Set in a dystopian world where water is scarce and “Hope” is even scarcer, all citizens must now pay a fee for “The Privilege to Pee” at one of the public facilities controlled by a selfish tycoon and monitored by authorities like Officer Lockstock. But the citizens can only hold it in so much longer, and soon the poorest, filthiest of these facilities, run by the formidable Penelope Pennywise, becomes a “number one” site for major change."
+  source: "playbill"
+  url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
 awards:
   - id: "tony-2002-actor-musical-04"
     award: "tony"
@@ -1501,7 +1505,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
-  - id: "playbill-7686-2002-outstanding-new-broadway-musical-00"
+  - id: "playbill-7686-2002-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2002
     category: "Outstanding New Broadway Musical"
@@ -1576,7 +1580,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
-  - id: "playbill-7686-2002-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7686-2002-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2002
     category: "Outstanding Actor in a Musical"
@@ -1948,6 +1952,7 @@ Lockstock welcomes everyone back and tells the audience that the rebels, with th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Urinetown](https://en.wikipedia.org/wiki/Urinetown) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

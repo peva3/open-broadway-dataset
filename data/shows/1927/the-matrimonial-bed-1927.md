@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315214"
 title: "The Matrimonial Bed"
 slug: "the-matrimonial-bed-1927"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "The Matrimonial Bed is a 1930 American pre-Code comedy film produced and released by Warner Bros. Pictures. Directed by Michael Curtiz, it was based on the French play by André Mouëzy-Éon and Yves Mirande. The English version of the play, by Sir Seymour Hicks, opened in New York on October 12, 1927, and had 13 performances.\nIn the United Kingdom, the film is known as A Matrimonial Problem."
   plot: "Leopold Trebel is a man who was in a train wreck five years earlier and was taken for dead by his wife, Juliet. Leopold and Juliet have both remarried. Leopold, who remembers nothing that occurred before the train wreck, is the father of two sets of twins by his new wife, Sylvaine. Juliet has recently had a child with her new husband, Gustave Corton. Leopold is a very popular hairdresser and some of Juliet's friends urge her to try him out.\nWhen Leopold shows up at her home, he shocks the servants and his ex-wife. A doctor manages to restore Leopold's memory through hypnosis but in the process makes him forget what has happened in the last five years. When Leopold awakes from hypnosis, he thinks he has only been unconscious for a short while. He assumes he is still Juliet's husband. The doctor warns everyone not to tell him the truth because the shock could kill him. Just at this crucial moment, Gustave Corton arrives home and is shocked to find Leopold in his bed. Later on, Sylvaine arrives only to find her husband in bed with Gustave Corton. Eventually, Leopold learns what has happened and asks the doctor to pretend to take back his memory so that Juliet, whom he deeply loves, can continue to live her new life."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

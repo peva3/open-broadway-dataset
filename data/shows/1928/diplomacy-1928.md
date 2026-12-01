@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315917"
 title: "Diplomacy"
 slug: "diplomacy-1928"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Diplomacy is an 1878 English play which is a translation and adaptation by B. C. Stephenson and Clement Scott of the 1877 French play Dora by Victorien Sardou.  It saw frequent revivals and was a popular play for over fifty years."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

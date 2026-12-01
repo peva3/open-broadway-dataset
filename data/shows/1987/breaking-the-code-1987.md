@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323906"
 title: "Breaking the Code"
 slug: "breaking-the-code-1987"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "Breaking the Code is a 1986 British play by Hugh Whitemore about British mathematician Alan Turing, who was a key player in the breaking of the German Enigma code at Bletchley Park during World War II and a pioneer of computer science. The play thematically links Turing's cryptographic activities with his attempts to grapple with his homosexuality.\nIt was adapted into a 1996 television film directed by Herbert Wise, with Derek Jacobi reprising his stage role as Turing."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1988-actor-play-01"
     award: "tony"

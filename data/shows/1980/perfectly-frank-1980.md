@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2862"
 title: "Perfectly Frank"
 slug: "perfectly-frank-1980"
@@ -307,6 +307,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2862-1981-outstanding-featured-actress-in-a-musical-00"
     award: "Outstanding Featured Actress in a Musical"

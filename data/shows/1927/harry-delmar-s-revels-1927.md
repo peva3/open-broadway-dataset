@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2050"
 title: "Harry Delmar's Revels"
 slug: "harry-delmar-s-revels-1927"
@@ -218,6 +218,10 @@ wikipedia:
   summary: "Harry Delmar's Revels was a Broadway revue that ran from Nov 28, 1927 - Mar 1928 for 112 performances. It was produced by Samuel Baerwitz and Harry Delmar. The music is by Jimmy Monaco, Jesse Greer, and Lester Lee.  The book is by William K. Wells and the lyrics are by Billy Rose and Ballard MacDonald."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

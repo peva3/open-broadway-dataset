@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321773"
 title: "Sizwe Banzi Is Dead"
 slug: "sizwe-banzi-is-dead-1974"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Sizwe Banzi Is Dead (originally produced and published as: Sizwe Bansi is Dead) is a play by Athol Fugard, written collaboratively with two South African actors, John Kani and Winston Ntshona, both of whom appeared in the original production. Its world première occurred on 8 October 1972 at the Space Theatre, Cape Town, South Africa. Its subsequent British première won a London Theatre Critics Award for the Best Play of 1974.  Its American première occurred at the Edison Theatre, in New York City, on 13 November 1974. It has been ranked among the best plays ever made by The Independent, where it was described as a \"deceptively light and humane play that outlasts the apartheid era.\""
   plot: null
   awards_text: "Tony Award for Best Play (co-nominee with The Island)\nTony Award for Best Actor in Play (Kani and Ntshona, winners)\nTony Award for Best Direction of a Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (Kani and Ntshona, co-nominees)\nDrama Desk Award for Outstanding Director of a Play (nominee)\nDrama Desk Award for Outstanding New Foreign Play (co-nominee with The Island)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-play-00"
     award: "tony"
@@ -196,7 +200,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
-  - id: "playbill-321773-1975-outstanding-actor-in-a-play-00"
+  - id: "playbill-321773-1975-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1975
     category: "Outstanding Actor in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-mrsaturdaynight-2022-04-03"
 title: "Mr. Saturday Night"
 slug: "mr-saturday-night-2022"
@@ -499,6 +499,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Mr. Saturday Night is the story of Buddy Young, Jr., an outrageous and outspoken comedian who found fame in the early days of television! Now, some 40 years after he hit the top, Buddy will take one last shot at reclaiming the spotlight – and his family - one hilarious step at a time. Mr. Saturday Night is the brand new musical comedy about being a funny man, a family man, and getting a second chance at both."
+  source: "playbill"
+  url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-musical-03"
     award: "tony"
@@ -665,7 +669,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
-  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-00"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2022
     category: "Distinguished Performance"
@@ -725,7 +729,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
-  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-00"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-03"
     award: "Outstanding Book of a Musical"
     year: 2022
     category: "Outstanding Book of a Musical"
@@ -740,7 +744,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
-  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-01"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-04"
     award: "Outstanding Book of a Musical"
     year: 2022
     category: "Outstanding Book of a Musical"
@@ -755,7 +759,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
-  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-02"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-05"
     award: "Outstanding Book of a Musical"
     year: 2022
     category: "Outstanding Book of a Musical"
@@ -794,7 +798,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1014,11 +1017,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Mr. Saturday Night is the story of Buddy Young, Jr., an outrageous and outspoken comedian who found fame in the early days of television! Now, some 40 years after he hit the top, Buddy will take one last shot at reclaiming the spotlight – and his family - one hilarious step at a time. Mr. Saturday Night is the brand new musical comedy about being a funny man, a family man, and getting a second chance at both.
+
+*Synopsis from [Playbill](https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1029,6 +1033,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

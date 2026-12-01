@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320090"
 title: "Three Cheers"
 slug: "three-cheers-1928"
@@ -708,6 +708,10 @@ wikipedia:
   summary: "Three Cheers is an American “new musical entertainment” (musical comedy) in two acts, with a book by Anne Caldwell and R. H. Burnside, lyrics by Anne Caldwell, and music by Raymond Hubbell with additional lyrics by Lew Brown and B. G. DeSylva and additional music by Ray Henderson. The show was presented by Charles Dillingham and produced by R. H. Burnside at the Globe Theatre, and opened October 15, 1928.\nThe show was staged by R. H. Burnside with dances by David Bennett. The musical director was George Hirst. The scenic designers were Sheldon K. Viele and Raymond Sovey, and costume design by Charles LeMaire. It ran for 210 performances, closing on April 13, 1929.\nThe cast headlined Dorothy Stone as Princess Sylvia and Will Rogers (substituting for Fred Stone who was injured in an airplane crash), as King Pompanola. Fred joined the cast later in the run. Other members of the cast included Edward Allan as Spike, Thea Dore as Floria Farleigh, Maude Eburne as Queen Ysobel, Alan Edwards as Harry Vance, Cynthia Foley as Ermyntrude, Kathryn Hereford as Mike, Patsy Kelly as Bobbie Bird, John Lambert as Malotte, James Murray as Captain Meurice, Janet Velie as Daphne De Lorne, Florine …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

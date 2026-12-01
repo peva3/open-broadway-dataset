@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314717"
 title: "In Abraham's Bosom"
 slug: "in-abraham-s-bosom-1927"
@@ -177,6 +177,10 @@ wikipedia:
   summary: "In Abraham's Bosom is a play by American dramatist Paul Green. He was based in North Carolina and wrote historical plays about the South."
   plot: "The play takes place in the Southeast of the United States, from 1885 to the beginning of the 20th century.\nAbe McCranie is a mixed-race African-American field worker, the son of Colonel McCranie, a white man. He tries to start a school to educate black children, as they were underserved by the state. Ultimately, he gets a school, but the white people run him out of it and drive him to murder."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

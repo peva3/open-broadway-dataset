@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11477"
 title: "Anna in the Tropics"
 slug: "anna-in-the-tropics-2003"
@@ -356,6 +356,10 @@ wikipedia:
   summary: "Anna in the Tropics is a play by Nilo Cruz. It won the 2003 Pulitzer Prize for Drama."
   plot: "The play is set in Ybor City, a section of Tampa and the center of the cigar industry. When Cuban immigrants brought the cigar-making industry to Florida in the 20th century, they carried with them another tradition. As the workers toiled away in the factory hand rolling each cigar, the lector, historically well-dressed and well-spoken, would read to them. It was the lector who informed, organized and entertained the workers until the 1930s, when the rollers and the readers were replaced by mechanization.\nIn the play, the lector reads Anna Karenina, sparking the characters' lives and relationships to spin out of control."
   awards_text: null
+synopsis:
+  text: "Shimmering with passion and poetry, this Pulitzer Prize-winning drama weaves the tale of a Cuban-American cigar factory in 1929 Florida where cigars are still rolled by hand and “lectors” are employed to transport and inspire the workers as they toil on the factory floor. As a handsome and debonair new lector reads the words of Tolstoy’s Anna Karenina, the lives of the workers begin to parallel the novel. Old traditions and new ways collide while longing, love, and betrayal spark a volatile flame that signals the end of an era."
+  source: "playbill"
+  url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
 awards:
   - id: "tony-2004-actress-featured-role-play-04"
     award: "tony"
@@ -666,6 +670,7 @@ In the play, the lector reads Anna Karenina, sparking the characters' lives and 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna in the Tropics](https://en.wikipedia.org/wiki/Anna_in_the_Tropics) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

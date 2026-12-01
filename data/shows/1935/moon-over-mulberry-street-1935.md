@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316384"
 title: "Moon Over Mulberry Street"
 slug: "moon-over-mulberry-street-1935"
@@ -163,6 +163,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Moon Over Mulberry Street closed at the 44th Street Theatre on Jan. 4, 1936 after a run of 142 performances. The producers later changed their minds and re-opened the play at the same theatre on Jan. 13, where it ran for an additional 160 performances."
+  source: "playbill"
+  url: "https://playbill.com/production/moon-over-mulberry-street-lyceum-theatre-vault-0000007236"
 awards: []
 source_material:
   work: null
@@ -179,7 +183,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -299,7 +302,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Moon Over Mulberry Street closed at the 44th Street Theatre on Jan. 4, 1936 after a run of 142 performances. The producers later changed their minds and re-opened the play at the same theatre on Jan. 13, where it ran for an additional 160 performances.
+
+*Synopsis from [Playbill](https://playbill.com/production/moon-over-mulberry-street-lyceum-theatre-vault-0000007236).*
 
 ## Data Gaps
 
@@ -308,7 +313,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -318,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/moon-over-mulberry-street-lyceum-theatre-vault-0000007236): production synopsis.

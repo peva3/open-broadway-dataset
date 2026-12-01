@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321974"
 title: "You Never Can Tell"
 slug: "you-never-can-tell-1948"
@@ -160,6 +160,10 @@ wikipedia:
   summary: "You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the Royalty Theatre.   It was published as part of a volume of Shaw's plays entitled Plays Pleasant."
   plot: "The play is set in a seaside town and tells the story of Mrs Clandon and her three children, Dolly, Phillip and Gloria, who have just returned to England after an eighteen-year stay in Madeira.\nThe children have no idea who their father is and, through a comedy of errors, end up inviting him to a family lunch. At the same time, a dentist named Valentine has fallen in love with the eldest daughter, Gloria, who considers herself a modern woman and claims to have no interest in love or marriage.\nThe play continues with a comedy of errors and confused identities, with the friendly and wise waiter, Walter (most commonly referred to by the characters as \"William,\" because Dolly thinks he resembles Shakespeare), dispensing his wisdom with the titular phrase \"You Never Can Tell.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

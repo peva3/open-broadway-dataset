@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2652"
 title: "Fade Out - Fade In"
 slug: "fade-out-fade-in-1964"
@@ -811,6 +811,10 @@ wikipedia:
   summary: "Fade Out – Fade In is a musical with a book and lyrics by Betty Comden and Adolph Green and music by Jule Styne. The story involves the movie industry in the 1930s. It starred Carol Burnett, returning to the Broadway stage for the first time in four years.\nComden and Green, who tackled the problems Hollywood players faced when the film industry transitioned from silent movies to sound films in Singin' in the Rain, now turn to Hollywood in the 1930s. The show spoofs some of the great film stars of the era, such as Shirley Temple and Bill \"Bojangles\" Robinson, and the character L.Z. Governor is based on MGM honcho Louis B. Mayer, known for his roving eye for pretty starlets and deep-seated nepotism."
   plot: null
   awards_text: null
+synopsis:
+  text: "A movie-theatre usherette becomes a film star in Depression-era Hollywood, despite being cast in roles that don't suit her, in the Jule Styne-Betty Comden-Adolph Green musical comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/fade-out-fade-in-mark-hellinger-theatre-vault-0000005806"
 awards:
   - id: "tony-1965-actor-featured-role-musical-01"
     award: "tony"
@@ -838,7 +842,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1087,14 +1090,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A movie-theatre usherette becomes a film star in Depression-era Hollywood, despite being cast in roles that don't suit her, in the Jule Styne-Betty Comden-Adolph Green musical comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/fade-out-fade-in-mark-hellinger-theatre-vault-0000005806).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1104,4 +1108,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fade Out – Fade In](https://en.wikipedia.org/wiki/Fade_Out_%E2%80%93_Fade_In) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fade-out-fade-in-mark-hellinger-theatre-vault-0000005806): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5143"
 title: "House of Flowers"
 slug: "house-of-flowers-1954"
@@ -587,6 +587,10 @@ wikipedia:
   summary: "House of Flowers is a musical by Harold Arlen (music and lyrics) and Truman Capote (lyrics and book). A short story of the same name was published in Breakfast at Tiffany's (1958)."
   plot: "The story concerns two neighboring bordellos that battle for business in an idealized Haitian setting. One of the sex workers, Ottilie, turns down a rich lord to marry a poor mountain boy named Royal. Her madam plots to keep her by having Royal sealed in a barrel and tossed into the ocean. Royal escapes the watery death by taking refuge on the back of a turtle. The lovers are eventually married and live happily ever after."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1955-scenic-designer-00"
     award: "tony"

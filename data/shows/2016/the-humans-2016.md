@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331409"
 title: "The Humans"
 slug: "the-humans-2016"
@@ -586,6 +586,10 @@ wikipedia:
   summary: "The Humans may refer to:\n\nThe Humans (comic), a comic published as a spiritual successor to the Planet of the Apes series\nThe Humans (video game), a 1992 puzzle platforming video game\nThe Humans (2015 play), a Tony Award-winning Broadway play\nThe Humans (film), an American film adaptation of the play\nThe Humans (2027 play), a West End play\nThe Humans (British band), a British rock band founded in 2007\nThe Humans (New York band), an American 1960s garage rock band\nThe Humans (Romanian band), a Romanian pop rock band founded in 2017\nThe Humans (novel), a 2013 novel by Matt Haig\nHumans (American band), a US new wave band founded in 1979"
   plot: null
   awards_text: null
+synopsis:
+  text: "After a sleepless night, Erik Blake has brought his family from Pennsylvania to celebrate Thanksgiving at his daughter’s new apartment. As darkness falls outside the crumbling pre-war duplex, mysterious things start to go bump in the night and family tensions reach a boiling point."
+  source: "playbill"
+  url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
 awards:
   - id: "tony-2016-actor-featured-role-play-00"
     award: "tony"
@@ -872,7 +876,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
-  - id: "playbill-331409-2016-outstanding-director-of-a-play-00"
+  - id: "playbill-331409-2016-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2016
     category: "Outstanding Director of a Play"
@@ -924,7 +928,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1154,11 +1157,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After a sleepless night, Erik Blake has brought his family from Pennsylvania to celebrate Thanksgiving at his daughter’s new apartment. As darkness falls outside the crumbling pre-war duplex, mysterious things start to go bump in the night and family tensions reach a boiling point.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1166,6 +1170,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Humans](https://en.wikipedia.org/wiki/The_Humans) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

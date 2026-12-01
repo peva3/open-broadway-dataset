@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316399"
 title: "Sailor, Beware!"
 slug: "sailor-beware-1935"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "Sailor Beware may refer to:\n\nSailors, Beware!, a 1927 silent film starring Laurel and Hardy\nSailor, Beware!, a 1933 Broadway play by Kenyon Nicholson and Charles Robinson\nSailor Beware (1952 film), featuring Jerry Lewis and Dean Martin\nSailor Beware! (play), a 1954 play by Philip King and Falkland Cary\nSailor Beware! (1956 film), a British comedy starring Peggy Mount and Shirley Eaton, an adaptation of the 1954 play"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

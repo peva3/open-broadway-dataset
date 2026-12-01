@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323900"
 title: "Coastal Disturbances"
 slug: "coastal-disturbances-1987"
@@ -505,6 +505,10 @@ wikipedia:
   summary: "Coastal Disturbances is a play by Tina Howe, which premiered Off-Broadway in 1986 and transferred to Broadway. It received a Tony Award nomination as Best Play. The play takes place on a beach in Massachusetts."
   plot: "Artist M.J. Adams, a senior, paints at a private beach on the north shore of Massachusetts. At the end of August, her niece, Holly Dancer, a photographer, has come for a visit to escape her troubled life—both private and work. The young attractive lifeguard Leo Hart is attracted to Holly, but he is just getting over a failed romance. Another visitor to the beach, Ariel Took, now divorced and bitter, brings her young son Winston to play on the beach, but she cannot get away from her own sadness.  Also visiting is Faith, Ariel's Wellesley College roommate, who is pregnant, and who has brought along her adopted daughter Miranda. After Holly and Leo start a romance, Andre Sor, Holly's real romantic interest, arrives. Holly leaves to return to her New York home, and, although she has told Leo that she cannot continue their romance, she gives him her phone number. Finally, M.J. Adams and her husband Dr. Hamilton “Hammy” Adams come to the beach together, comfortable in their long relationship."
   awards_text: "Tony Awards 1987\nBest Play (nominee)\nDirector (Play) - Carole Rothman (nominee)\nFeatured Actress (Play) - Annette Bening (nominee)\nTheatre World Award 1987\nAnnette Bening (winner)\nTimothy Daly (winner)\nDrama Desk Award 1987\nOutstanding Director of a Play (nominee)\nOutstanding Lighting Design, Dennis Parichy (nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1987-actress-featured-role-play-01"
     award: "tony"
@@ -581,7 +585,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
-  - id: "playbill-323900-1987-theatre-world-award-00"
+  - id: "playbill-323900-1987-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -611,7 +615,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
-  - id: "playbill-323900-1987-theatre-world-award-00"
+  - id: "playbill-323900-1987-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -626,7 +630,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
-  - id: "playbill-323900-1987-theatre-world-award-00"
+  - id: "playbill-323900-1987-theatre-world-award-03"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"

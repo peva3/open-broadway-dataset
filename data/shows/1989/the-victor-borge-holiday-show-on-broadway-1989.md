@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2957"
 title: "The Victor Borge Holiday Show on Broadway"
 slug: "the-victor-borge-holiday-show-on-broadway-1989"
@@ -102,6 +102,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Classical pianist and comedian Victor Borge performs a concert of holiday music and entertainment."
+  source: "playbill"
+  url: "https://playbill.com/production/the-victor-borge-holiday-show-on-broadway-brooks-atkinson-theatre-vault-0000008013"
 awards: []
 source_material:
   work: null
@@ -117,7 +121,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -241,7 +244,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Classical pianist and comedian Victor Borge performs a concert of holiday music and entertainment.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-victor-borge-holiday-show-on-broadway-brooks-atkinson-theatre-vault-0000008013).*
 
 ## Data Gaps
 
@@ -249,7 +254,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -259,3 +263,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-victor-borge-holiday-show-on-broadway-brooks-atkinson-theatre-vault-0000008013): production synopsis.

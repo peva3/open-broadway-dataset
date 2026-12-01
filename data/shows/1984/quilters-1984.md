@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8349"
 title: "Quilters"
 slug: "quilters-1984"
@@ -289,6 +289,10 @@ wikipedia:
   summary: "Quilters is a musical with a book by Molly Newman and Barbara Damashek, and lyrics and music by Barbara Damashek. It is about the lives of American pioneer women based on the book The Quilters: Women and Domestic Art by Patricia Cooper and Norma Bradley Allen. The show was originally developed and produced by the Denver Center Theater Company, Brockman Seawell, executive producer. It had a brief run on Broadway in 1984."
   plot: "In the American West, Sarah, a pioneer woman, and six women, who are called her daughters, face frontier life. Rather than a straightforward story, the musical is presented as a series of short tales and tableau matched with musical numbers, each presenting an aspect of frontier life or womanhood. The patches or blocks show \"girlhood, marriage, childbirth, spinsterhood, twisters, fire, illness and death.\" The patches ultimately are put together to form one dramatic tableau."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-actress-featured-role-musical-01"
     award: "tony"

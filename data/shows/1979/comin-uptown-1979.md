@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4088"
 title: "Comin' Uptown"
 slug: "comin-uptown-1979"
@@ -653,6 +653,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-actor-musical-01"
     award: "tony"

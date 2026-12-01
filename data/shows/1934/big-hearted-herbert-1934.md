@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316401"
 title: "Big Hearted Herbert"
 slug: "big-hearted-herbert-1934"
@@ -163,6 +163,10 @@ wikipedia:
   summary: "Big Hearted Herbert is a 1934 domestic comedy film starring Aline MacMahon and Guy Kibbee as a middle-aged couple. It is based on the Broadway play of the same name by Sophie Kerr and Anna Steese Richardson, which was in turn based on the short story \"Chin-Chin\" by Kerr. It was remade in 1940 as Father Is a Prince."
   plot: "Herbert Kalness has worked hard to build up a successful plumbing supplies manufacturing company from nothing.\nHis wife Elizabeth loves him dearly and is willing to put up with much. However, his grownup children, Alice and Junior, are put out by his constant complaining. Junior wants to go to college, but Herbert insists his son go to work for him in his business. Meanwhile, Alice has fallen in love with and wants to marry Andrew Goodrich, a Harvard graduate and lawyer (both qualities Herbert despises).\nWhen Elizabeth arranges a dinner to get acquainted with the future in-laws, Herbert proceeds to antagonize everyone. So she decides to give him a taste of his own medicine. When he brings customers home for dinner, she and the rest of the family act just as obnoxiously to them as Herbert had to the Goodriches. He eventually capitulates, and domestic peace is restored."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

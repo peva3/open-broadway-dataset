@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320857"
 title: "Pearl Primus"
 slug: "pearl-primus-1944"
@@ -75,6 +75,10 @@ wikipedia:
   summary: "Pearl Eileen Primus (November 29, 1919 – October 29, 1994) was an American dancer, choreographer and anthropologist. Primus played an important role in the presentation of African dance to American audiences. Early in her career she saw the need to promote African dance as an art form worthy of study and performance. Primus' work was a reaction to myths of savagery and the lack of knowledge about African people. It was an effort to guide the Western world to view African dance as an important and dignified statement about another way of life."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

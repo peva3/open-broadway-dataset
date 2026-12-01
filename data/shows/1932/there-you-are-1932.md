@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2246"
 title: "There You Are"
 slug: "there-you-are-1932"
@@ -484,6 +484,10 @@ wikipedia:
   summary: "There You Are may refer to:\n\n\"There You Are\" (Goo Goo Dolls song), 1990\n\"There You Are\" (Johnny Mathis song), 1961\n\"There You Are\" (Martina McBride song), 2000\n\"There You Are\" (Willie Nelson song), 1989\n\"There You Are\", a song by Iyaz from his 2010 album Replay\n”There You Are”, a song by Zayn from his 2018 album Icarus Falls"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

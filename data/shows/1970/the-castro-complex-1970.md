@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321678"
 title: "The Castro Complex"
 slug: "the-castro-complex-1970"
@@ -120,6 +120,10 @@ wikipedia:
   summary: "The Castro Complex is a 1970 play written by Mel Arrighi. It opened on Broadway on November 18, 1970, and closed on November 22, 1970."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

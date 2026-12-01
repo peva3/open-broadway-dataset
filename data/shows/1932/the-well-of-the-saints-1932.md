@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318367"
 title: "The Well of the Saints"
 slug: "the-well-of-the-saints-1932"
@@ -144,6 +144,10 @@ wikipedia:
   summary: "The Well of the Saints is a three-act play written by Irish playwright J. M. Synge, first performed at the Abbey Theatre by the Irish National Theatre Society in February 1905.  The setting is specified as \"some lonely mountainous district in the east of Ireland one or more centuries ago.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

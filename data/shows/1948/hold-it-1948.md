@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2504"
 title: "Hold It!"
 slug: "hold-it-1948"
@@ -544,6 +544,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2504-1948-theatre-world-award-00"
     award: "Theatre World Award"

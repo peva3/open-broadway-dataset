@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2100"
 title: "Here's Howe"
 slug: "here-s-howe-1928"
@@ -473,6 +473,10 @@ wikipedia:
   summary: "Here's Howe! is a musical in two acts with music by Roger Wolfe Kahn and Joseph Meyer and lyrics by Irving Caesar. The swing music standard \"Crazy Rhythm\" was written for this show. The work's musical book was written by Fred Thompson and Paul Gerard Smith. The musical is set mainly in Boston, Massachusetts at the Tredwell Motor Company where the play's central characters work; but with additional scenes in Havana, Cuba when the characters take a trip abroad."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313087"
 title: "Horse Play"
 slug: "horse-play-1937"
@@ -67,6 +67,10 @@ wikipedia:
   summary: "Horse Play is a 1933 American pre-Code comedy film directed by Edward Sedgwick and written by H. M. Walker and Dale Van Every. The film stars Slim Summerville, Andy Devine, Leila Hyams, May Beatty, Una O'Connor and David Torrence. The film was released on June 1, 1933, by Universal Pictures."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

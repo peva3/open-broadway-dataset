@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315057"
 title: "Katie Roche"
 slug: "katie-roche-1937"
@@ -126,6 +126,10 @@ wikipedia:
   summary: "Katie Roche is a 1936 expressionist play by Irish playwright Teresa Deevy. It has been staged by the Abbey Theatre eleven times with the most recent revival being in 2017.\nDescribed as a \"reputed favourite with amateur dramatic societies and theatre groups\" the play has been staged by a broad range of companies, notable amongst these are productions by Radio Éireann, Lennox Robinson in the Torch Theatre and New York's Mint Theater Company."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

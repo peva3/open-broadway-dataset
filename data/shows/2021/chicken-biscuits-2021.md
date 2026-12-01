@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-chickenbiscuits-2021-09-26"
 title: "Chicken & Biscuits"
 slug: "chicken-biscuits-2021"
@@ -283,6 +283,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The Jenkins family is coming together to celebrate the life of their father — hopefully without killing each other. But any hopes for a peaceful reunion unravel when a family secret shows up at the funeral."
+  source: "playbill"
+  url: "https://playbill.com/production/chicken-biscuitscircle-in-the-square-theatre-2021-2022"
 awards: []
 source_material:
   work: null
@@ -294,7 +298,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -451,12 +454,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Jenkins family is coming together to celebrate the life of their father — hopefully without killing each other. But any hopes for a peaceful reunion unravel when a family secret shows up at the funeral.
+
+*Synopsis from [Playbill](https://playbill.com/production/chicken-biscuitscircle-in-the-square-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -468,4 +472,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/chicken-biscuitscircle-in-the-square-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

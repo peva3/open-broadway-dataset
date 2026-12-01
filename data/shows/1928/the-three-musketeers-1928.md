@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7537"
 title: "The Three Musketeers"
 slug: "the-three-musketeers-1928"
@@ -841,6 +841,10 @@ wikipedia:
   summary: "The Three Musketeers is a musical with a book by William Anthony McGuire, lyrics by Clifford Grey and P. G. Wodehouse, and music by Rudolf Friml. It is based on the classic 1844 novel by Alexandre Dumas, père.  Set in France and England in 1626, it recounts the adventures of a young man named d'Artagnan after he leaves home to become a Musketeer of the Guard. The three men of the title are his friends Athos, Porthos, and Aramis.\nThe original 1928 production on Broadway, and a 1930 West End run, both starring Dennis King as d'Artagnan, were successful, but a 1984 attempt at a much-revised Broadway revival flopped."
   plot: null
   awards_text: null
+synopsis:
+  text: "The young d'Artagnan becomes a Musketeer of the Guard of Louis XIII, joining Athos, Porthos and Aramis. They fight to recover Queen Anne's brooch, which has been stolen by Cardinal Richelieu as a form of blackmail, in the Rudolf Friml operetta based on the Alexandre Dumas novel."
+  source: "playbill"
+  url: "https://playbill.com/production/the-three-musketeers-lyric-theatre-vault-0000007385"
 awards: []
 source_material:
   work: null
@@ -856,7 +860,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1093,7 +1096,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The young d'Artagnan becomes a Musketeer of the Guard of Louis XIII, joining Athos, Porthos and Aramis. They fight to recover Queen Anne's brooch, which has been stolen by Cardinal Richelieu as a form of blackmail, in the Rudolf Friml operetta based on the Alexandre Dumas novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-three-musketeers-lyric-theatre-vault-0000007385).*
 
 ## Data Gaps
 
@@ -1102,7 +1107,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1113,3 +1117,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-three-musketeers-lyric-theatre-vault-0000007385): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315905"
 title: "Little Accident"
 slug: "little-accident-1928"
@@ -226,6 +226,10 @@ wikipedia:
   summary: "Little Accident was a 1928 Broadway three-act comedy written by Floyd Dell and Thomas Mitchell (who also played Norman Overbeck in the play). It was based on Dell's 1927 novel An Unmarried Father. It was produced by Crosby Gaige and directed by Joseph Graham and Arthur Hurley running for 303 performances from October 9, 1928, to July 1929 at the Morosco Theatre and the Ambassador Theatre. It was included in Burns Mantle's The Best Plays of 1928-1929.\nThe play and the novel were made into the 1930 film The Little Accident starring Douglas Fairbanks Jr. and Anita Page and the 1939 film Little Accident starring Hugh Herbert and Florence Rice. Both films were released by Universal Pictures."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

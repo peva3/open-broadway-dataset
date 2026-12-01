@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311663"
 title: "Speed-The-Plow"
 slug: "speed-the-plow-2008"
@@ -416,6 +416,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "David Mamet satirizes Hollywood's chasm between business and art as two powerful producers debate whether to produce a spiritual novel or a surefire blockbuster."
+  source: "playbill"
+  url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
 awards:
   - id: "tony-2009-actor-play-02"
     award: "tony"
@@ -462,7 +466,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
-  - id: "playbill-311663-2009-outstanding-actor-in-a-play-00"
+  - id: "playbill-311663-2009-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2009
     category: "Outstanding Actor in a Play"
@@ -486,7 +490,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -679,12 +682,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+David Mamet satirizes Hollywood's chasm between business and art as two powerful producers debate whether to produce a spiritual novel or a surefire blockbuster.
+
+*Synopsis from [Playbill](https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -693,6 +697,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

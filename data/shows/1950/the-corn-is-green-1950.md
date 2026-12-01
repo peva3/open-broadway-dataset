@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321997"
 title: "The Corn Is Green"
 slug: "the-corn-is-green-1950"
@@ -299,6 +299,10 @@ wikipedia:
   summary: "The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances."
   plot: "L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

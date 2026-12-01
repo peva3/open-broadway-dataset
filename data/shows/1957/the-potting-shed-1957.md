@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321282"
 title: "The Potting Shed"
 slug: "the-potting-shed-1957"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "The Potting Shed is a 1957 play by Graham Greene in three acts. The psychological drama centres on a secret held by the Callifer family for nearly thirty years."
   plot: "The patriarch of the family is dying and James, his estranged son, appears unexpectedly. He can remember nothing about a mysterious moment that occurred in the family's potting shed when he was age 14. Family members who recall the event are unwilling to describe it to him. With the help of a psychoanalyst, James tries to recall just what happened that day that left him rejected by his father, alienated from his family, and alone in the world."
   awards_text: "1957 Tony Award for Best Play (nominee)\n1957 Tony Award for Best Actress in a Play (Sybil Thorndike, nominee)\n1957 Tony Award for Best Actor in a Play (Frank Conroy, winner)\n1956–57 Theatre World Award (Carol Lynley, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-actress-play-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323169"
 title: "After the Rain"
 slug: "after-the-rain-1967"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "After the Rain is a play by John Griffith Bowen, based on his 1958 novel about a 200-year flood. The action takes place in a university lecture hall two centuries after a massive rainfall.\nThe play's first English staging was at the Hampstead Theatre in 1966, and was notable for involving the audience in the action of the play by situating them as students in a lecture hall.\nIts U.S. premiere on October 9, 1967, at the John Golden Theatre in New York City starred Alec McCowen and was directed by Vivian Matalon. It received a good review in The New York Times but only ran a short time.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

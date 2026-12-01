@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322881"
 title: "Reclining Figure"
 slug: "reclining-figure-1954"
@@ -193,6 +193,10 @@ wikipedia:
   summary: "Reclining Figure may refer to:\n\nReclining Figure (Dennis), a sculpture by Michael Dennis, in Vancouver's Guelph Park\nReclining Figure (Lincoln Center), a statue by Henry Moore\nReclining Figure 1938, a sculpture by Henry Moore\nReclining Figure 1939, a sculpture by Henry Moore\nReclining Figure 1956, a sculpture by Henry Moore\nReclining Figure 1969–70, a sculpture by Henry Moore\nReclining Figure: Arch Leg, a sculpture by Henry Moore\nReclining Figure: External Form 1953–1954, a sculpture by Henry Moore\nReclining Figure: Festival, a sculpture by Henry Moore"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

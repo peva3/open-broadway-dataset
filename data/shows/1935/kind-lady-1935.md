@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320478"
 title: "Kind Lady"
 slug: "kind-lady-1935"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "Kind Lady is a play written by Edward Chodorov and first performed on stage in 1935 (on April 23). It was based in part on a short story called The Silver Mask by Hugh Walpole. It was produced frequently on the summer theater circuit. The play has been adapted for film twice by MGM: as the December 1935 film Kind Lady and the 1951 film Kind Lady."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

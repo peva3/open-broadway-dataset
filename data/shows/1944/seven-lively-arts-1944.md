@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2454"
 title: "Seven Lively Arts"
 slug: "seven-lively-arts-1944"
@@ -938,6 +938,10 @@ wikipedia:
   summary: "Seven Lively Arts or The Seven Lively Arts may refer to:\n\nThe Seven Lively Arts, a 1923 book by Gilbert Seldes\nSeven Lively Arts, a 1944 Broadway revue produced by Billy Rose\nThe Seven Lively Arts, a 1957 TV anthology series\nThe Seven Lively Arts (Dalí), 1944 and 1957 series of paintings by Salvador Dalí"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

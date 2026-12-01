@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316918"
 title: "The Masque of Kings"
 slug: "the-masque-of-kings-1936"
@@ -270,6 +270,10 @@ wikipedia:
   summary: "The Masque of Kings is a 1937 three-act drama written by Maxwell Anderson. It was \nproduced on Broadway  by the Theatre Guild and directed by Philip Moeller. Lee Simonson created the scenic and costume design. It ran for 89 performances from February 8, 1937 - April 24, 1937 at the Shubert Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

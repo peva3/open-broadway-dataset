@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315138"
 title: "The Last Mile"
 slug: "the-last-mile-1930"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "The Last Mile is a Broadway play by John Wexley that ran for 289 performances from February 13, 1930, to October 1930 at the Sam H. Harris Theatre. It was produced by Herman Shumlin and staged by Chester Erskine. It is set in the death row wing of a prison. The lead role of John \"Killer\" Mears was first played by Spencer Tracy, and it was the role that brought him to the attention of Hollywood. It was later played for a time by Clark Gable on tour. The play was adapted into a 1932 film starring Preston Foster and into a 1959 film starring Mickey Rooney."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

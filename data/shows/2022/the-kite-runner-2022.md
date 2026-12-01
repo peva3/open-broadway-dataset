@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thekiterunner-2022-07-10"
 title: "The Kite Runner"
 slug: "the-kite-runner-2022"
@@ -492,6 +492,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "One of the best-loved and most highly acclaimed novels of our time, The Kite Runner is a powerful play of friendship that follows one man’s journey to confront his past and find redemption. Afghanistan is a divided country and two childhood friends are about to be torn apart. It’s a beautiful afternoon in Kabul and the skies are full of the excitement and joy of a kite flying tournament. But neither of the boys can foresee the incident which will change their lives forever. Told across two decades and two continents, The Kite Runner is an unforgettable journey of redemption and forgiveness, and shows us all that we can be good again."
+  source: "playbill"
+  url: "https://playbill.com/production/the-kite-runner-broadway-helen-hayes-theatre-2022"
 awards:
   - id: "playbill-pb-thekiterunner-2022-07-10-2023-outstanding-debut-performance-00"
     award: "Outstanding Debut Performance"
@@ -518,7 +522,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -717,12 +720,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+One of the best-loved and most highly acclaimed novels of our time, The Kite Runner is a powerful play of friendship that follows one man’s journey to confront his past and find redemption. Afghanistan is a divided country and two childhood friends are about to be torn apart. It’s a beautiful afternoon in Kabul and the skies are full of the excitement and joy of a kite flying tournament. But neither of the boys can foresee the incident which will change their lives forever. Told across two decades and two continents, The Kite Runner is an unforgettable journey of redemption and forgiveness, and shows us all that we can be good again.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-kite-runner-broadway-helen-hayes-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -733,5 +737,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-kite-runner-broadway-helen-hayes-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

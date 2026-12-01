@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-otherdesertcities-2026-10-04"
 title: "Other Desert Cities"
 slug: "other-desert-cities-2026"
@@ -282,6 +282,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "On Christmas Eve, the sunlit Palm Springs home of a politically connected family becomes a battleground of memory, loyalty, and legacy when a daughter returns with a memoir and the power to expose the explosive truth they’ve kept hidden. With cutting insight and razor-sharp wit, they excavate old wounds and long-buried secrets. As the past comes into focus, the question isn’t just what happened, but who owns a family’s story and what is the cost to tell it. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @1pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 21–January 3: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm"
+  source: "playbill"
+  url: "https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -294,7 +298,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -464,13 +467,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On Christmas Eve, the sunlit Palm Springs home of a politically connected family becomes a battleground of memory, loyalty, and legacy when a daughter returns with a memoir and the power to expose the explosive truth they’ve kept hidden. With cutting insight and razor-sharp wit, they excavate old wounds and long-buried secrets. As the past comes into focus, the question isn’t just what happened, but who owns a family’s story and what is the cost to tell it. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @1pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 21–January 3: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm
+
+*Synopsis from [Playbill](https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -482,4 +486,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/other-desert-cities-broadway-hudson-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

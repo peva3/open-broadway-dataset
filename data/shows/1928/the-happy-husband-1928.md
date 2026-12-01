@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315911"
 title: "The Happy Husband"
 slug: "the-happy-husband-1928"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "The Happy Husband is a comedy play by the British-based Australian author Harrison Owen. It premiered at the Theatre Royal, Portsmouth before transferring to the Criterion Theatre in London's West End where it ran for 109 performances between 15 June and 17 September 1927. The London cast included Madge Titheradge, Stella Arbenina, A.E. Matthews, Charles Laughton, Lawrence Grossmith, David Hawthorne, Carl Harbord in his West End debut, Marda Vanne and Ann Trevor. It was produced by Basil Dean. It was staged at the Empire Theatre on Broadway the following year, running for 72 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

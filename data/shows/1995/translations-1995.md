@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311740"
 title: "Translations"
 slug: "translations-1995"
@@ -306,6 +306,10 @@ wikipedia:
   summary: "Translations is a three-act play by Irish playwright Brian Friel, written in 1980. It is set in Baile Beag (Ballybeg), a County Donegal village in 19th-century Ireland. Friel has said that Translations is \"a play about language and only about language\", but it deals with a wide range of issues, stretching from language and communication to Irish history and cultural imperialism. Friel said that his play \"should have been written in Irish\" but, despite this fact, he carefully crafted  the verbal action in English, bringing the political questions of the play into focus. Baile Beag (\"Small Town\") is a fictional village, created by Friel as a setting for several of his plays, although there are many real places called Ballybeg throughout Ireland."
   plot: "The play is set in the quiet community of Baile Beag (later anglicised to Ballybeg), in County Donegal, in 1833. Many of the inhabitants have little experience of the world outside the village. In spite of this, tales about Greek goddesses are as commonplace as those about the potato crops, and, in addition to Irish, Latin and Greek are spoken in the local hedge school. Friel uses language as a tool to highlight the problems of communication — lingual, cultural, and generational. Both Irish and English characters in the play \"speak\" their respective languages, but in actuality it is English that is mostly spoken by the actors. This allows the audience to understand all the languages, as if a translator was provided. However, onstage, the characters cannot comprehend each other. This is due to lack of compromise from both parties, the English and Irish, to learn the others' language, a metaphor for the wider barrier that is between the two parties."
   awards_text: null
+synopsis:
+  text: "Late August 1833 at a hedge-school in the townland of Baile Beag – an Irish speaking community in County Donegal. Strangers have arrived in town in the form of a detachment of Royal Engineers engaged on behalf of the British Army and Government to “standardize” the Gaelic name places by translating them into English. There is friction in the community and there is also love and romance between the native and the strangers."
+  source: "playbill"
+  url: "https://playbill.com/production/translations-plymouth-theatre-vault-0000009554"
 awards:
   - id: "playbill-311740-1995-theatre-world-award-00"
     award: "Theatre World Award"
@@ -540,5 +544,6 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/translations-plymouth-theatre-vault-0000009554): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

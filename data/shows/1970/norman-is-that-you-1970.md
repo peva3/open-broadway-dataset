@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321664"
 title: "Norman, Is That You?"
 slug: "norman-is-that-you-1970"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Norman, Is That You? is a 1970 play in two acts by American playwrights Ron Clark and Sam Bobrick about a Jewish couple coming to terms with their son's homosexuality. The work is notably the first play written by both writers. After 19 preview performances, the play officially opened on Broadway on February 19, 1970, at the Lyceum Theatre. It closed after only 12 more performances on February 28, 1970. The production was directed by George Abbott and starred Martin Huston as Norman Chambers, Walter Willison as Garson Hobart, Lou Jacobi as Ben Chambers, Dorothy Emmerson as Mary, and Maureen Stapleton as Beatrice Chambers.\n\nIn his review of the play, Clive Barnes of The New York Times wrote, It is strange how tastes and standards change. It seems only yesterday that we had plays such as The Green Bay Tree or even Tea and Sympathy which handled the then vexed subject of homosexuality with silk gloves ... Here for the first time was a homosexual play aimed at the theater-party set. It is called  Norman, Is That You? and it seems that it is him."
   plot: "Ben Chambers, a drycleaner, and his wife Beatrice are having marital problems. Beatrice leaves her husband for his brother and Ben decides to take off for New York City to visit his son, Norman. Ben finds his son in a romantic relationship with another man, Garson Hobart. Determined to set his son on the straight and narrow path of heterosexuality, Ben hires Mary, a prostitute, to try to entice his son into pursuing women. The attempt backfires and Ben ultimately comes to the conclusion that his son is gay and that there is nothing he can do to change that. At this point, Beatrice shows up and, unaware of the prior events that have transpired, is shocked to learn her son is gay. She too ultimately comes to accept her son. When Norman joins the Navy, the couple invites Garson to come and live with them, an offer which he accepts."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10062"
 title: "Mostly Sondheim"
 slug: "mostly-sondheim-2002"
@@ -227,6 +227,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Mostly Sondheim was on hiatus Feb. 12, 2002 to Jun. 22, 2002. The concert was only performed on Sunday and Monday nights."
+  source: "playbill"
+  url: "https://playbill.com/production/mostly-sondheim-vivian-beaumont-theatre-vault-0000011226"
 awards:
   - id: "playbill-10062-2003-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -253,7 +257,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -416,12 +419,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Mostly Sondheim was on hiatus Feb. 12, 2002 to Jun. 22, 2002. The concert was only performed on Sunday and Monday nights.
+
+*Synopsis from [Playbill](https://playbill.com/production/mostly-sondheim-vivian-beaumont-theatre-vault-0000011226).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -430,5 +434,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/mostly-sondheim-vivian-beaumont-theatre-vault-0000011226): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

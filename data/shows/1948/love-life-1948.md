@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5738"
 title: "Love Life"
 slug: "love-life-1948"
@@ -829,6 +829,10 @@ wikipedia:
   summary: "Love Life is a musical written by Kurt Weill (music) and Alan Jay Lerner (book and lyrics). \nThe musical opened at the 46th Street Theatre on Broadway (now the Richard Rodgers) on October 7, 1948, and closed on May 14, 1949, after having played 252 performances. The original production starred Ray Middleton and Nanette Fabray, was directed by Elia Kazan, and choreographed by Michael Kidd. Fabray won the Tony Award for Best Leading Actress in a Musical for her performance."
   plot: "The show told the story of a married couple, Sam and Susan Cooper, who never age as they progress from 1791 to 1948, encountering difficulties in their marriage (and thus the very fabric of marriage) as they struggle to cope with changing social mores. One of the earliest examples of the concept musical, the action of Love Life was interspersed with vaudeville-style numbers that commented on the story, in a way very similar to Cabaret (which opened in 1966)."
   awards_text: null
+synopsis:
+  text: "Love Life, the only collaboration between Kurt Weill and Alan Jay Lerner, depicts a love story that takes place over 200 years of American history, through the eyes of a couple who never ages. This musical explores the epic and intimate aspects of a marriage through a juxtaposition of heartfelt scenes and satirical vaudeville acts. Considered by some to be the first concept musical, Love Life is an inspiration for musical theater favorites such as Cabaret, Chicago, and Company. The show features some of Weill’s most delightful, biting, and melodic numbers, such as “Mr. Right” and “Here I’ll Stay,” which evoke his iconic work with Bertolt Brecht on The Threepenny Opera."
+  source: "playbill"
+  url: "https://playbill.com/production/love-life-46th-street-theatre-vault-0000003125"
 awards:
   - id: "tony-1949-actress-musical-00"
     award: "tony"
@@ -1125,4 +1129,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Life (musical)](https://en.wikipedia.org/wiki/Love_Life_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/love-life-46th-street-theatre-vault-0000003125): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

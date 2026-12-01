@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322631"
 title: "Sons o' Fun"
 slug: "sons-o-fun-1941"
@@ -993,6 +993,10 @@ wikipedia:
   summary: "Sons o' Fun is a musical revue written by the comedy team of Olsen and Johnson, consisting of John \"Ole\" Olsen and Harold \"Chic\" Johnson, also starring Ella Logan and Carmen Miranda, with music and lyrics by Sammy Fain and Jack Yellen. The revue ran on Broadway from December 1, 1941, through August 29, 1943."
   plot: null
   awards_text: null
+synopsis:
+  text: "Also: 46th St. Theatre"
+  source: "playbill"
+  url: "https://playbill.com/production/sons-o-fun-winter-garden-theatre-vault-0000011608"
 awards: []
 source_material:
   work: null
@@ -1007,7 +1011,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1286,7 +1289,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Also: 46th St. Theatre
+
+*Synopsis from [Playbill](https://playbill.com/production/sons-o-fun-winter-garden-theatre-vault-0000011608).*
 
 ## Data Gaps
 
@@ -1294,7 +1299,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1305,3 +1309,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sons o' Fun](https://en.wikipedia.org/wiki/Sons_o%27_Fun) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/sons-o-fun-winter-garden-theatre-vault-0000011608): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324350"
 title: "Hay Fever"
 slug: "hay-fever-1985"
@@ -344,6 +344,10 @@ wikipedia:
   summary: "Hay Fever is a comic play written by Noël Coward in 1924. Its first production was in the West End in 1925 with Marie Tempest as Judith Bliss. A cross between high farce and a comedy of manners, the play is set in an English country house in the 1920s, and deals with the four eccentric members of the Bliss family and their outlandish behaviour when they each invite a guest to spend the weekend. The self-centred behaviour of the hosts finally drives their guests to flee while the Blisses are so engaged in a family row that they do not notice their guests' furtive departure.\nThe play's original production opened in London in 1925 and ran for 337 performances. Coward wrote the piece with Tempest in mind for the central role of Judith. In later productions the part has been played by such actresses as Constance Collier, Edith Evans, Constance Cummings, Rosemary Harris, Judi Dench, Geraldine McEwan and Felicity Kendal. Hay Fever has been continually revived in Britain, the US and elsewhere, and has been adapted frequently for radio and television."
   plot: "The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by the River Thames."
   awards_text: null
+synopsis:
+  text: "Last year, Judith retired from her life-on-stage. Already, she misses the applause. Idling away at their country home, the rest of the family – hermetic novelist husband David and failure-to-launch children Sorel and Simon – are too self-involved to be a good audience. So, Judith invites a young fan as her guest for the weekend. But unbeknownst to her, each of the Blisses have a guest of their own arriving at the very same time. Completely unsuited to hosting and allergic to compromise, the house quickly erupts into a chaos of parlor games, put-downs and unrequested encores."
+  source: "playbill"
+  url: "https://playbill.com/production/hay-fever-music-box-theatre-vault-0000002591"
 awards:
   - id: "tony-1986-actress-play-01"
     award: "tony"
@@ -591,5 +595,6 @@ The action is set in the Hall of David Bliss's house at Cookham, Berkshire, by t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hay Fever (play)](https://en.wikipedia.org/wiki/Hay_Fever_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hay-fever-music-box-theatre-vault-0000002591): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

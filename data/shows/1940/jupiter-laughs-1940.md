@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320619"
 title: "Jupiter Laughs"
 slug: "jupiter-laughs-1940"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Jupiter Laughs is A. J. Cronin's 1940 play in three acts about a doctor who falls in love with a colleague—a woman doctor who plans to become a medical missionary. The play was first staged in Glasgow at the King's Theatre and starred Henry Longhurst, Catherine Lacey and James Mason.  In September 1940, it opened on Broadway at the Biltmore Theatre and starred Alexander Knox and Jessica Tandy.  Film adaptations include Shining Victory, with James Stephenson and Geraldine Fitzgerald, and Ich suche Dich (\"I Seek You\") with O.W. Fischer and Anouk Aimée."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

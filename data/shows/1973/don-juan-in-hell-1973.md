@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322135"
 title: "Don Juan in Hell"
 slug: "don-juan-in-hell-1973"
@@ -131,6 +131,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actor-featured-role-play-02"
     award: "tony"

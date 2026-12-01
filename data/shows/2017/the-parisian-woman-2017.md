@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332251"
 title: "The Parisian Woman"
 slug: "the-parisian-woman-2017"
@@ -375,6 +375,10 @@ wikipedia:
   summary: "The Parisian Woman is a 2013 play by Beau Willimon. It premiered at the South Coast Repertory in April 2013 and centers on Chloe, a socialite armed with charm and wit, coming to terms with politics, her past, her marriage and an uncertain future. The play opened on Broadway on November 30, 2017. The play is inspired by Henri Becque’s La Parisienne (fr)."
   plot: null
   awards_text: null
+synopsis:
+  text: "Chloe, a socialite armed with charm and wit, comes to terms with politics, her past, her marriage, and an uncertain future in Washington, D.C., where powerful friends are the only kind worth having, especially after the 2016 election."
+  source: "playbill"
+  url: "https://playbill.com/production/parisianwomanopening"
 awards: []
 source_material:
   work: null
@@ -384,7 +388,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -570,12 +573,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Chloe, a socialite armed with charm and wit, comes to terms with politics, her past, her marriage, and an uncertain future in Washington, D.C., where powerful friends are the only kind worth having, especially after the 2016 election.
+
+*Synopsis from [Playbill](https://playbill.com/production/parisianwomanopening).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -584,4 +588,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Parisian Woman](https://en.wikipedia.org/wiki/The_Parisian_Woman) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/parisianwomanopening): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

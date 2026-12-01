@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3358"
 title: "Bajour"
 slug: "bajour-1964"
@@ -644,6 +644,10 @@ wikipedia:
   summary: "Bajour is a 1964 musical with a book by Ernest Kinoy and music and lyrics by Walter Marks.  The musical is based on the Joseph Mitchell short stories \"The Gypsy Women\" and \"The King of the Gypsies\", published in The New Yorker. The title is allegedly a Romani word for a con game in which lonely and unhappy women are swindled out of their life savings."
   plot: "New York University anthropology student Emily Kirsten  studies the customs of the Dembeschti tribe of nomadic gypsies for her Ph.D. thesis. This brings her in contact with tribal leader Cockeye Johnny Dembo. He works out of a dilapidated storefront in a Manhattan slum and needs to raise $9,000 to purchase Anyanka from the Moyva King of Newark as a bride for his handsome son Steve. Anyanka is so anxious to seal the deal she offers to stage a bajour to help finance it, and complications ensue when she targets Emily's widowed mother as her victim."
   awards_text: "Original Broadway production"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actress-musical-02"
     award: "tony"

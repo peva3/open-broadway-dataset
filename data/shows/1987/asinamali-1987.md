@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311772"
 title: "Asinamali!"
 slug: "asinamali-1987"
@@ -191,6 +191,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1987-director-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313907"
 title: "Billy the Kid"
 slug: "billy-the-kid-1942"
@@ -89,6 +89,10 @@ wikipedia:
   summary: "Henry McCarty (September 17 or November 23, 1859 – July 14, 1881), alias William H. Bonney, better known as Billy the Kid, was an American outlaw and gunfighter of the Old West who was linked to nine murders. He was solely responsible for four of them, and he may have played a role in five, alongside other men. He is also noted for his involvement in New Mexico's Lincoln County War.\nMcCarty was orphaned at the age of 15. His first arrest was for stealing food at the age of 16 in 1875. Ten days later, he robbed a Chinese laundry and was arrested again, but escaped shortly afterwards. He fled from New Mexico Territory into neighboring Arizona Territory, making himself both an outlaw and a federal fugitive. In 1877, he began to call himself \"William H. Bonney\".\nAfter killing a blacksmith during an altercation in August 1877, Bonney became a wanted man in Arizona and returned to New Mexico, where he joined a group of cattle rustlers. He became well known in the region when he joined the Regulators and took part in the Lincoln County War of 1878. He and two other Regulators were later charged with killing three men, including Lincoln County Sheriff William J. Brady and one of his …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

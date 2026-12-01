@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321749"
 title: "Measure for Measure"
 slug: "measure-for-measure-1973"
@@ -264,6 +264,10 @@ wikipedia:
   summary: "Measure for Measure is a play by William Shakespeare, believed to have been written in 1603 or 1604 and first performed in 1604. It was published in the First Folio of 1623.\nThe play centres on the despotic and puritanical Angelo, a deputy entrusted to rule the city of Vienna in the absence of Duke Vincentio. Vincentio has not actually left the city, but disguised himself as a humble friar to observe Angelo's regency and his citizens' lives. Angelo persecutes a young man, Claudio, for the crime of fornication, sentencing him to death on a technicality. Angelo then attempts to exploit Claudio's sister Isabella, a chaste and innocent nun, when she comes to plead for her brother's life.\nMeasure for Measure was printed as a comedy in the First Folio and continues to be classified as one. Though it shares features with other Shakespearean comedies, such as word play, irony, disguise and substitution as plot devices, it also features tragic elements such as executions and soliloquies, with Claudio's speech \"Ay, but to die, and go we know not where...\" in particular having been favourably compared to those of tragic heroes like Prince Hamlet. Because of this ambiguous tone, it is often …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

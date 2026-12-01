@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323971"
 title: "Taking Steps"
 slug: "taking-steps-1991"
@@ -235,6 +235,10 @@ wikipedia:
   summary: "Taking Steps is a 1979 farce by British playwright Alan Ayckbourn. It is set on three floors of an old and reputedly haunted house, with the stage arranged so that the stairs are flat and all three floors are on a single level (hence the play on words in the title)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

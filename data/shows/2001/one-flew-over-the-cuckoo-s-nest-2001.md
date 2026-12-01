@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311853"
 title: "One Flew Over the Cuckoo's Nest"
 slug: "one-flew-over-the-cuckoo-s-nest-2001"
@@ -528,6 +528,10 @@ wikipedia:
   summary: "One Flew Over the Cuckoo's Nest may refer to:\n\nOne Flew Over the Cuckoo's Nest (novel), a 1962 novel by Ken Kesey\nOne Flew Over the Cuckoo's Nest (play), a 1963 stage adaptation of the novel starring Kirk Douglas\nOne Flew Over the Cuckoo's Nest (film), a 1975 film adaptation of the novel starring Jack Nicholson"
   plot: null
   awards_text: null
+synopsis:
+  text: "Mental hospital patient Randle McMurphy leads a revolt against cold Nurse Ratched in this stage adaptation of the Ken Kesey novel."
+  source: "playbill"
+  url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
 awards:
   - id: "tony-2001-actor-play-04"
     award: "tony"
@@ -589,7 +593,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
-  - id: "playbill-311853-2001-outstanding-revival-of-a-play-00"
+  - id: "playbill-311853-2001-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2001
     category: "Outstanding Revival of a Play"
@@ -612,7 +616,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -849,12 +852,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Mental hospital patient Randle McMurphy leads a revolt against cold Nurse Ratched in this stage adaptation of the Ken Kesey novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -862,6 +866,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324688"
 title: "A Steady Rain"
 slug: "a-steady-rain-2009"
@@ -327,6 +327,10 @@ wikipedia:
   summary: "A Steady Rain is a play by Keith Huff. With a plot similar to a real-life event involving Jeffrey Dahmer, it focuses on two Chicago policemen who inadvertently return Konerak Sinthasomphone, the 14 year old Laotian immigrant, to Dahmer - the cannibalistic serial killer who claims to be the child's uncle. When he later becomes the man's latest victim, the lifelong friendship of the two men is threatened when it becomes clear someone must bear responsibility for their egregious failure to assess the situation accurately. The play alternates between two separate monologues and present-moment dialogue scenes.\nFollowing readings in New York City and Los Angeles, A Steady Rain was staged by Chicago Dramatists in 2007. It opened on Broadway in September 2009."
   plot: "Chicago police officers Joey and Denny are longtime partners and best friends.  Joey is single and lonely, and Denny is married with children, but both men have flaws and serious problems. Denny cares deeply for his family, and that provides the justification for his criminal actions. Introverted Joey struggles with a drinking problem and secretly loves Denny's wife, Connie; angry tough-guy Denny can barely disguise his racism and cheats on Connie with a prostitute on his beat.\nThe two men offer contrasting descriptions to Internal Affairs interrogators of their harrowing experiences. They relate how Walter Lorenz, a pimp that Denny has harassed over the years, shoots a bullet through Denny's front window, causing the flying glass to sever an artery in Denny's son's neck. Denny pursues Lorenz relentlessly, drawing Joey into a series of dangerous and incriminating activities. During a domestic disturbance call, the two return a frightened Vietnamese boy to a man who says he is the boy's uncle. The uncle turns out to be a cannibalistic serial killer, who eats the boy."
   awards_text: null
+synopsis:
+  text: "A Steady Rain explores love and rage on the streets of Chicago, as a routine domestic disturbance call sends two Chicago cops on a harrowing journey that will test their loyalties and change their lives."
+  source: "playbill"
+  url: "https://playbill.com/production/a-steady-rain-gerald-schoenfeld-theatre-vault-0000009537"
 awards: []
 source_material:
   work: null
@@ -540,4 +544,5 @@ The two men offer contrasting descriptions to Internal Affairs interrogators of 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Steady Rain](https://en.wikipedia.org/wiki/A_Steady_Rain) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-steady-rain-gerald-schoenfeld-theatre-vault-0000009537): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

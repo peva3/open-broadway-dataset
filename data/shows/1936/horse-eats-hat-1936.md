@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314548"
 title: "Horse Eats Hat"
 slug: "horse-eats-hat-1936"
@@ -652,6 +652,10 @@ wikipedia:
   summary: "Horse Eats Hat is a 1936 farce play co-written and directed by Orson Welles (at the time 21 years of age) and presented under the auspices of the Federal Theatre Project. It was Welles's second WPA production, after his highly successful Voodoo Macbeth. The script, by Edwin Denby and Welles, was an adaptation of the classic French farce The Italian Straw Hat (French: Un chapeau de paille d'Italie) by Eugène Marin Labiche and Marc-Michel.\nStarring Joseph Cotten, a mainstay of what would become known as the Mercury Theatre, the play premiered at Maxine Elliott's Theatre, New York City, on September 26, 1936, running until December 5, 1936."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

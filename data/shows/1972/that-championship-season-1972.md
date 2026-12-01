@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323254"
 title: "That Championship Season"
 slug: "that-championship-season-1972"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "That Championship Season is a 1972 play by Jason Miller. It was the recipient of the 1973 Pulitzer Prize for Drama and the 1973 Tony Award for Best Play."
   plot: null
   awards_text: null
+synopsis:
+  text: "Four former basketball stars and their coach gather for a reunion and begin to realize the price of their win-at-all-costs mentality."
+  source: "playbill"
+  url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
 awards:
   - id: "tony-1973-actor-play-03"
     award: "tony"
@@ -348,7 +352,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
-  - id: "playbill-323254-1972-outstanding-performance-00"
+  - id: "playbill-323254-1972-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1972
     category: "Outstanding Performance"
@@ -363,7 +367,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
-  - id: "playbill-323254-1972-outstanding-performance-00"
+  - id: "playbill-323254-1972-outstanding-performance-02"
     award: "Outstanding Performance"
     year: 1972
     category: "Outstanding Performance"
@@ -378,7 +382,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
-  - id: "playbill-323254-1972-outstanding-performance-00"
+  - id: "playbill-323254-1972-outstanding-performance-03"
     award: "Outstanding Performance"
     year: 1972
     category: "Outstanding Performance"
@@ -393,7 +397,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
-  - id: "playbill-323254-1972-outstanding-performance-00"
+  - id: "playbill-323254-1972-outstanding-performance-04"
     award: "Outstanding Performance"
     year: 1972
     category: "Outstanding Performance"
@@ -508,7 +512,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -712,13 +715,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Four former basketball stars and their coach gather for a reunion and begin to realize the price of their win-at-all-costs mentality.
+
+*Synopsis from [Playbill](https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -728,5 +732,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That Championship Season](https://en.wikipedia.org/wiki/That_Championship_Season) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

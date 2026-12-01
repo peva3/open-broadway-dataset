@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7858"
 title: "The Wild Party"
 slug: "the-wild-party-2000"
@@ -690,6 +690,10 @@ wikipedia:
   summary: "The Wild Party may refer to:\n\nThe Wild Party (poem), a 1928 epic poem by Joseph Moncure March\nThe Wild Party (1923 film), a film with cinematography by Clyde De Vinna\nThe Wild Party (1929 film), a film based on the novel Unforbidden Fruit by Samuel Hopkins Adams\nThe Wild Party (1956 film), a film starring Anthony Quinn\nThe Wild Party (1975 film), a Merchant-Ivory film starring James Coco and Raquel Welch, based on March's poem\nThe Wild Party (LaChiusa musical), a 2000 Broadway musical based on March's poem\nThe Wild Party (Lippa musical), a 2000 off-Broadway musical based on March's poem"
   plot: null
   awards_text: null
+synopsis:
+  text: "Manhattan decadence in the 1920's provides the backdrop for this tough musical fable. Queenie, a vaudeville chorine, hosts the blow-out of the title with her vicious lover, a black-face minstrel. The guests are a vivid collection of the unruly and the undone: Queenie's conniving rival; a cocaine-sniffing bisexual playboy; a washed-up boxer; a Black brother act; a diva of indeterminate age and infinite life experience; the fresh-off-the-farm ingénue whose naïveté quickly evaporates; a lesbian actress and her comatose girlfriend; and the bargain basement Valentino who catches Queenie's roving eye. The jazz- and gin-soaked party rages to a mounting sense of threat as artifice and illusion are stripped away. When midnight debauchery leads to tragedy at dawn, the high-flying characters land with a sobering thud, reminding us that no party lasts forever."
+  source: "playbill"
+  url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
 awards:
   - id: "tony-2000-actor-musical-03"
     award: "tony"
@@ -879,7 +883,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1183,12 +1186,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Manhattan decadence in the 1920's provides the backdrop for this tough musical fable. Queenie, a vaudeville chorine, hosts the blow-out of the title with her vicious lover, a black-face minstrel. The guests are a vivid collection of the unruly and the undone: Queenie's conniving rival; a cocaine-sniffing bisexual playboy; a washed-up boxer; a Black brother act; a diva of indeterminate age and infinite life experience; the fresh-off-the-farm ingénue whose naïveté quickly evaporates; a lesbian actress and her comatose girlfriend; and the bargain basement Valentino who catches Queenie's roving eye. The jazz- and gin-soaked party rages to a mounting sense of threat as artifice and illusion are stripped away. When midnight debauchery leads to tragedy at dawn, the high-flying characters land with a sobering thud, reminding us that no party lasts forever.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1196,6 +1200,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Party](https://en.wikipedia.org/wiki/The_Wild_Party) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

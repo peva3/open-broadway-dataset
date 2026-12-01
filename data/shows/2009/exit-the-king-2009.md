@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324609"
 title: "Exit The King"
 slug: "exit-the-king-2009"
@@ -388,6 +388,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2009-actor-play-00"
     award: "tony"
@@ -539,7 +543,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
-  - id: "playbill-324609-2009-outstanding-actor-in-a-play-00"
+  - id: "playbill-324609-2009-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2009
     category: "Outstanding Actor in a Play"
@@ -554,7 +558,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
-  - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2009
     category: "Outstanding Featured Actress in a Play"

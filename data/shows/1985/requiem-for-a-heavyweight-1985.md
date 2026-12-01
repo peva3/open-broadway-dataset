@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323843"
 title: "Requiem for a Heavyweight"
 slug: "requiem-for-a-heavyweight-1985"
@@ -373,6 +373,10 @@ wikipedia:
   summary: "\"Requiem for a Heavyweight\" is a teleplay written by Rod Serling and produced for the live television show Playhouse 90 on 11 October 1956. Six years later, it was adapted into the 1962 feature film of the same name starring Anthony Quinn, Jackie Gleason, Mickey Rooney, and Julie Harris.\nThe teleplay won a Peabody Award, the first given to an individual script in television, and helped establish Serling's reputation. The broadcast was directed by Ralph Nelson and is generally considered one of the finest examples of live television drama in the United States, as well as being Serling's personal favorite of his own work. Nelson and Serling won Emmy Awards for their work."
   plot: "Harlan \"Mountain\" McClintock is a once-promising but now washed-up boxer who faces the end of his career after he is savagely defeated by a younger boxer. McClintock is managed by Maish, while Army serves as his cut man.\nMcClintock is suffering from punch drunk syndrome, a form of brain damage caused by his career. A fight doctor refuses to certify McClintock for further boxing, saying that another rough match could blind or even kill him. Boxing is all McClintock has ever known, and he is both terrified of trying something new and intensely loyal to Maish, who has nurtured him from his youth. Maish has troubles of his own, however: he owes money to the Mafia and tried to raise funds by betting that McClintock would be knocked out early by the young boxer, but lost a fortune when McClintock gamely and bravely took a beating, refusing to go down.\nGrace Carney is an employment agency worker who tries to help McClintock make a transition to a new career. Maish persuades the unflinchingly loyal McClintock to turn to professional wrestling, though McClintock is proud that he never had a fixed fight and is uncomfortable with the staged, predetermined wrestling match.\nArmy disapproves of Maish's plans and refuses to be a part of them. Just before he is scheduled to go into the wrestling ring in a humiliating mountain man costume, McClintock learns Maish bet against him in his last match and parts ways with his manager and mentor. Though he feels that boxing can ruin men's lives, Maish finds another promising young boxer to train. McClintock takes a chance on working with children at summer camp."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-actor-play-03"
     award: "tony"

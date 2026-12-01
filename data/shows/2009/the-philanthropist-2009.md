@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311746"
 title: "The Philanthropist"
 slug: "the-philanthropist-2009"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "The Philanthropist is a play by Christopher Hampton, written as a response to Molière's The Misanthrope. After opening at the Royal Court Theatre, London in August 1970, the piece, directed by Robert Kidd, transferred to the May Fair Theatre in the West End and ran there for over three years, subsequently going on a regional tour in 1974. In the meantime, the play, directed once again by Kidd, premiered on Broadway in March 1971, running till May of the same year. Kidd had previously collaborated with Hampton on When Did You Last See Your Mother? (1964), which had also been staged at the Royal Court Theatre.\nDescribed by Hampton as a \"bourgeois comedy\", the piece is set in an \"English University Town\". The Philanthropist demonstrated Hampton's ability \"to write witty, subtle and revealing dialogue.\""
   plot: "A CurtainUp! review gave the following summary:\n\nThe prelude to the play is so very clever and it must have marked out the young Christopher Hampton for notice. It reminded me of [Tom] Stoppard's The Real Thing when everything isn't as it seems and the audience are strung along. Philip and Donald are in a tutorial with a student, John, discussing John's play which has a dramatic but unbelievable ending. The first act continues in Philip's rooms in college where his fiancée Celia is cooking dinner for six. First on the guest list is fellow don, and English lecturer, Donald, colleague and confidant of Philip. They are to be joined by a writer, Braham, Araminta and Liz. After a pairing off with lifts offered home, the six mix and meld. The next morning they reap the aftermath of the previous night's sexual activity or even inactivity."
   awards_text: "1970 Theatre Critics Awards\nBest New Play (winner)\n1971 Tony Awards\nBest Play (nominee)\nBest Actor in Play (McCowen, nominee)\nBest Featured Actor in a Play (Zimmermann, nominee)\n1971 Drama Desk Awards\nOutstanding Performance (McCowen, winner)\n2005 Evening Standard Awards\nBest Actor (Beale, winner)\n2006 Critics' Circle Awards\nBest Actor (Beale, winner)"
+synopsis:
+  text: "A disengaged university professor cheerfully ponders anagrams, academia and the meaning of life. Meanwhile, in the outside world, the Prime Minister and his cabinet have been assassinated, and England's finest writers are being killed."
+  source: "playbill"
+  url: "https://playbill.com/production/the-philanthropist-american-airlines-theatre-vault-0000010368"
 awards: []
 source_material:
   work: null
@@ -576,4 +580,5 @@ The prelude to the play is so very clever and it must have marked out the young 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philanthropist (play)](https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-philanthropist-american-airlines-theatre-vault-0000010368): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314571"
 title: "Days Without End"
 slug: "days-without-end-1934"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "Days Without End may refer to:\n\nDays Without End (play), a 1933 play by Eugene O'Neill\nDays Without End (novel), a 2016 novel by Sebastian Barry"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

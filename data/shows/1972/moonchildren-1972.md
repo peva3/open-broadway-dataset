@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321704"
 title: "Moonchildren"
 slug: "moonchildren-1972"
@@ -288,6 +288,10 @@ wikipedia:
   summary: "Moonchildren (originally titled Cancer) is a play by Brooklyn-based playwright Michael Weller.  The play chronicles a year in the life of the \"moonchildren\" referred to in the title: eight college students living communally together in an off-campus attic in the mid-1960s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actress-featured-role-play-01"
     award: "tony"
@@ -334,7 +338,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/moonchildren-royale-theatre-vault-0000010216"
-  - id: "playbill-321704-1972-theatre-world-award-00"
+  - id: "playbill-321704-1972-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1972
     category: "Theatre World Award"
@@ -349,7 +353,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/moonchildren-royale-theatre-vault-0000010216"
-  - id: "playbill-321704-1972-theatre-world-award-00"
+  - id: "playbill-321704-1972-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1972
     category: "Theatre World Award"

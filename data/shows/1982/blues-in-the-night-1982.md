@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2883"
 title: "Blues in the Night"
 slug: "blues-in-the-night-1982"
@@ -256,6 +256,10 @@ wikipedia:
   summary: "Blues in the Night is a 1980s musical revue conceived by Sheldon Epps. It was produced by Mitchell Maxwell, Alan J. Schuster, Fred H. Krones and M Squared Entertainment, Inc., and Joshua Silver (Associate Producer).\nSet in a rundown Chicago hotel in 1938, the dialogue-free show focuses on three women's relationships with the same snake of a man, their interweaving stories told through the torch songs and blues of Bessie Smith, Johnny Mercer, Harold Arlen, Vernon Duke, Gordon Jenkins, and Alberta Hunter, among others."
   plot: null
   awards_text: null
+synopsis:
+  text: "Using music from great artists such as Bessie Smith, Duke Ellington, Johnny Mercer and Harold Arlen this musical tells of the sweet, sexy and sorrowful experiences three women have with the lying, cheating, snake-of-a-man who wrongs them. The soul of the blues wails out full and strong with songs such as “I Gotta Right To Sing the Blues”, “When a Woman Loves a Man”, and “I’ve Got A Date With A Dream”, that are sure to bring down the house."
+  source: "playbill"
+  url: "https://playbill.com/production/blues-in-the-night-rialto-theatre-vault-0000010025"
 awards:
   - id: "tony-1983-musical-01"
     award: "tony"
@@ -282,7 +286,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -462,13 +465,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Using music from great artists such as Bessie Smith, Duke Ellington, Johnny Mercer and Harold Arlen this musical tells of the sweet, sexy and sorrowful experiences three women have with the lying, cheating, snake-of-a-man who wrongs them. The soul of the blues wails out full and strong with songs such as “I Gotta Right To Sing the Blues”, “When a Woman Loves a Man”, and “I’ve Got A Date With A Dream”, that are sure to bring down the house.
+
+*Synopsis from [Playbill](https://playbill.com/production/blues-in-the-night-rialto-theatre-vault-0000010025).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -478,4 +482,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blues in the Night (musical)](https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/blues-in-the-night-rialto-theatre-vault-0000010025): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

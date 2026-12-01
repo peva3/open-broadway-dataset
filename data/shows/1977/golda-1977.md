@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312412"
 title: "Golda"
 slug: "golda-1977"
@@ -529,6 +529,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actress-play-01"
     award: "tony"

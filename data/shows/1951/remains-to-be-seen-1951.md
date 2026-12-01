@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322805"
 title: "Remains to Be Seen"
 slug: "remains-to-be-seen-1951"
@@ -235,6 +235,10 @@ wikipedia:
   summary: "Remains to Be Seen is a play written by Howard Lindsay and Russel Crouse. Producer Leland Hayward opened it on Broadway at the Morosco Theatre on October 3, 1951. Bretaigne Windust directed the production, which ran for 199 performances.\nThe play is a comedy about the investigation of the murder of an anti-pornography crusader. Following his death, various characters gather at his Park Avenue apartment, including his niece Jody, his attorney, his butler, the apartment building's young janitor, and a doctor. In the process, the attorney falls in love with Jody, but she chooses to leave with the janitor instead."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

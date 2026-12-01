@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322806"
 title: "Buy Me Blue Ribbons"
 slug: "buy-me-blue-ribbons-1951"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Buy Me Blue Ribbons was a 1951 play by Australian writer Sumner Locke Elliott. It was one of the few Broadway plays to be written by an Australian."
   plot: "Jordan Sable, an ex child movie star, tries to buy himself a role in a play through producing the stage play Sounding Brass, written by Professor Oscar Nimrod, on Broadway. However Sable's behaviour is so chaotic he is fired from his own production."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

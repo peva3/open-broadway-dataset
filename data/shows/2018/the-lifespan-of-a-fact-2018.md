@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332736"
 title: "The Lifespan of a Fact"
 slug: "the-lifespan-of-a-fact-2018"
@@ -355,6 +355,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A determined young fact checker is about to stir up trouble. The demanding editor has given him a big assignment: apply his skill to a groundbreaking piece by the unorthodox author. Together, they take on the high-stakes world of publishing in this new comedy of conflict. The ultimate showdown between fact and fiction is about to begin—with undeniably delicious consequences."
+  source: "playbill"
+  url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
 awards:
   - id: "playbill-332736-2019-john-gassner-award-00"
     award: "John Gassner Award"
@@ -410,7 +414,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -586,12 +589,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A determined young fact checker is about to stir up trouble. The demanding editor has given him a big assignment: apply his skill to a groundbreaking piece by the unorthodox author. Together, they take on the high-stakes world of publishing in this new comedy of conflict. The ultimate showdown between fact and fiction is about to begin—with undeniably delicious consequences.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -600,5 +604,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

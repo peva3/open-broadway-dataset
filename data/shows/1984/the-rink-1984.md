@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6884"
 title: "The Rink"
 slug: "the-rink-1984"
@@ -429,6 +429,10 @@ wikipedia:
   summary: "The Rink is a musical with a book by Terrence McNally, lyrics by Fred Ebb, and music by John Kander, the tenth Kander and Ebb collaboration.\nThe musical focuses on Anna, the owner of a dilapidated roller skating rink on the boardwalk of a decaying seaside resort, who has decided to sell it to developers. Complicating her plans are her prodigal daughter Angel, who returns to town seeking to reconnect with the people and places she long ago left behind. Through a series of flashbacks, revelations, and minimal forward-moving plot development, the two deal with their pasts in their attempt to reconcile and move on with their lives."
   plot: null
   awards_text: null
+synopsis:
+  text: "An Italian housewife who runs a roller-skating rink on the Eastern seaboard prepares to abandon it until her estranged daughter returns after a long absence, hoping to save the rink and patch things up with her mother."
+  source: "playbill"
+  url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
 awards:
   - id: "tony-1984-actress-musical-00"
     award: "tony"
@@ -535,7 +539,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
-  - id: "playbill-6884-1984-outstanding-actress-in-a-musical-00"
+  - id: "playbill-6884-1984-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1984
     category: "Outstanding Actress in a Musical"
@@ -606,7 +610,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -855,14 +858,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An Italian housewife who runs a roller-skating rink on the Eastern seaboard prepares to abandon it until her estranged daughter returns after a long absence, hoping to save the rink and patch things up with her mother.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -872,5 +876,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rink (musical)](https://en.wikipedia.org/wiki/The_Rink_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315048"
 title: "I Have Been Here Before"
 slug: "i-have-been-here-before-1938"
@@ -125,6 +125,10 @@ wikipedia:
   summary: "I Have Been Here Before is a play by J. B. Priestley, first produced by Lewis Casson at the Royalty Theatre, London, on 22 September 1937.\nThe play is one of Priestley's Time Plays, and in 1947, the script was republished in a Pan Books paperback titled Three Time-Plays, collected with the author's Dangerous Corner and Time and the Conways."
   plot: "It is set at an inn on the Yorkshire moors. Hotelier Walter Ormond and daughter Janet are looking forward to a busy few days. One guest has already arrived, Oliver Farrant, a headmaster on leave. Oliver falls for Janet. Three women are expected. Dr Gortler, a professor driven into exile by the Nazis, arrives. Dr Gortler knows about their past and has a way of controlling their future."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

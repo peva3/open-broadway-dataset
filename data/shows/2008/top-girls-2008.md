@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11390"
 title: "Top Girls"
 slug: "top-girls-2008"
@@ -387,6 +387,10 @@ wikipedia:
   summary: "Top Girls is a 1982 play by Caryl Churchill. It centres on Marlene, a career-driven woman who is heavily invested in women's success in business. The play examines the roles available to women in old society, and what it means or takes for a woman to succeed. It also dwells heavily on the cost of ambition and the influence of Thatcherite politics on feminism.\nTop Girls has been included on a variety of \"greatest plays\" lists by critics and publications."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2008-actress-featured-role-play-04"
     award: "tony"

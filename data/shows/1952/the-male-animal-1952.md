@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313911"
 title: "The Male Animal"
 slug: "the-male-animal-1952"
@@ -224,6 +224,10 @@ wikipedia:
   summary: "The Male Animal is a 1942 American comedy-drama film produced by Warner Bros. Pictures, starring Henry Fonda, Olivia de Havilland and Joan Leslie.\nThe film was based on a hit 1940 Broadway play of the same name written by James Thurber and Elliott Nugent. The screenplay was written by Stephen Morehouse Avery, Julius J. Epstein, and Philip G. Epstein, based on Nugent and Thurber's play. The film was also directed by Elliott Nugent."
   plot: "Tommy Turner is an English teacher at football-crazed Midwestern University. Although he is uninvolved with the politics of the day, Tommy suddenly finds himself the center of a free-speech debate on campus. An editorial in a student magazine praises him for planning to read Bartolomeo Vanzetti's sentencing statement to his class as an example of eloquent composition, even in broken English composed by a non-professional.\nThe school's conservative trustees, led by Ed Keller, threaten to fire Tommy if he doesn't withdraw the reading from his lecture. The subject of free speech and Tommy's dilemma of conscience anchor the dramatic subplot's social significance. The lighter comic triangle plot concerns a return visit to attend the big football game by Joe Ferguson, a former football hero and one-time love interest of Turner's wife Ellen. Joe is recently divorced and he rekindles Ellen's romantic notions at the very moment when her marriage to Tommy is being tested by the events on campus."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311846"
 title: "The Women"
 slug: "the-women-2001"
@@ -615,6 +615,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311846-2002-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"
@@ -661,7 +665,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
-  - id: "playbill-311846-2002-outstanding-costume-design-00"
+  - id: "playbill-311846-2002-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2002
     category: "Outstanding Costume Design"

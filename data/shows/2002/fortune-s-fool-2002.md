@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311840"
 title: "Fortune's Fool"
 slug: "fortune-s-fool-2002"
@@ -447,6 +447,10 @@ wikipedia:
   summary: "Fortune's Fool may refer to:\n\nFortune's Fool (novel)\nFortune's Fool (1796 play), a comedy play by Frederick Reynolds\nFortune's Fool (1848 play), a play by Ivan Turgenev\nFortune's Fool (1897 play), a play by Alfred Dampier"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-actor-play-00"
     award: "tony"
@@ -538,7 +542,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
-  - id: "playbill-311840-2002-outstanding-actor-in-a-play-00"
+  - id: "playbill-311840-2002-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2002
     category: "Outstanding Actor in a Play"
@@ -568,7 +572,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
-  - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2002
     category: "Outstanding Featured Actor in a Play"

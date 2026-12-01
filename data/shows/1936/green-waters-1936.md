@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314555"
 title: "Green Waters"
 slug: "green-waters-1936"
@@ -146,6 +146,10 @@ wikipedia:
   summary: "Green Waters is a 1936 play by the British author Max Catto. It ran for 80 performances at the Vaudeville Theatre in London's West End between 25 May and 1 August 1936. The West End cast included Sebastian Shaw, Wilfred Walter, Morland Graham, Torin Thatcher, Marie Ault and Gillian Lind. It also appeared at the Masque Theatre on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

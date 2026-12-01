@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311790"
 title: "Arcadia"
 slug: "arcadia-1995"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "Arcadia is a 1993 stage play written by English playwright Tom Stoppard, which explores the relationship between past and present, order and disorder, certainty and uncertainty. It has been praised by many critics as the finest play from \"one of the most significant contemporary playwrights\" in the English language.  In 2006, the Royal Institution of Great Britain named it one of the best science-related works ever written."
   plot: "In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager with ideas about mathematics, nature, and physics well ahead of her time. She studies with her tutor Septimus Hodge, a friend of Lord Byron (an unseen guest in the house). In the present, writer Hannah Jarvis and literature professor Bernard Nightingale converge on the house: she is investigating a hermit who once lived on the grounds; he is researching a mysterious chapter in the life of Byron. As their studies unfold – with the help of Valentine Coverly, a post-graduate student in mathematical biology – the truth about what happened in Thomasina's time is gradually revealed."
   awards_text: "Awards\n1993 Laurence Olivier Award for Best New Play\nNominations\n1995 Drama Desk Award for Outstanding Play\n1995 Tony Award for Best Play\n2006 Arcadia was voted onto the shortlist for the Royal Institution award for \"the best science book ever written\". The winner, announced on 19 October 2006, was The Periodic Table by Primo Levi.\n2011 Tony Award for Best Revival of a Play\n2026 Laurence Olivier Award for Best Revival\n2026 Laurence Olivier Award for Best Actress in a Supporting Role"
+synopsis:
+  text: "Tom Stoppard examines events at an English country home in 1809 and in the present day. Mathematics, romance, Lord Byron and other ideas and feelings contribute to the goings-on in the past, as two academics attempt to unravel them in the present."
+  source: "playbill"
+  url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
 awards:
   - id: "tony-1995-lighting-designer-03"
     award: "tony"
@@ -878,6 +882,7 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

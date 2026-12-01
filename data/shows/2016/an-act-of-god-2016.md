@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331523"
 title: "An Act of God"
 slug: "an-act-of-god-2016"
@@ -319,6 +319,10 @@ wikipedia:
   summary: "An Act of God is a play by David Javerbaum. The stage play is adapted from Javerbaum's  The Last Testament: A Memoir By God."
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on a satirical book and twitter account, An Act of God is a 90- minute conversation in which God will reveal the mysteries of the Bible and answer some of the greatest existential questions that plague mankind."
+  source: "playbill"
+  url: "https://playbill.com/production/15003"
 awards: []
 source_material:
   work: null
@@ -327,7 +331,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -502,11 +505,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on a satirical book and twitter account, An Act of God is a 90- minute conversation in which God will reveal the mysteries of the Bible and answer some of the greatest existential questions that plague mankind.
+
+*Synopsis from [Playbill](https://playbill.com/production/15003).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -515,4 +519,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/15003): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

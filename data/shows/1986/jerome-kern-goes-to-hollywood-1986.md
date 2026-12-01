@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2920"
 title: "Jerome Kern Goes to Hollywood"
 slug: "jerome-kern-goes-to-hollywood-1986"
@@ -229,6 +229,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-actress-featured-role-musical-03"
     award: "tony"

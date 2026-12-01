@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316415"
 title: "Autumn Crocus"
 slug: "autumn-crocus-1932"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "Autumn Crocus is a 1931 play by the British writer Dodie Smith. It was Smith's first play written under the pseudonym of C.L. Anthony. It follows a single schoolteacher who goes on holiday to the Tyrol and falls in love with the married owner of the hotel in which she is staying.\nDirected by Basil Dean, it opened at the Lyric Theatre, London, on 6 April 1931, starring Fay Compton, Francis Lederer and Martita Hunt. Stage designs were by Gladys Calthrop. Such was its success that the management decided to put an additional 35 seats into the stalls."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

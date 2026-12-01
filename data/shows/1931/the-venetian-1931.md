@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314626"
 title: "The Venetian"
 slug: "the-venetian-1931"
@@ -231,6 +231,10 @@ wikipedia:
   summary: "The Venetian is a 1931 historical play by Clifford Bax based on the story of Renaissance Italian noblewoman Bianca Cappello.\n\"The Venetian\" opened February 25, 1931 on the West End for an 86 performance run which transferred from the Little Theatre to the Apollo. Headlined by Margaret Rawlings as Bianca Cappello, Alastair Sim as Cardinal Ferdinando de Medici, and Wilfred Walter as Francisco de Medici, the production's cast also included Ivan Brandt, John Clements, Esme Hubbard, and Catherine Lacey. The play would transfer to Broadway in the autumn of 1931 subsequent to a tryout engagement at the Chicago Little Theatre: however its run at the Theatre Masque (Manhattan) would end after nine performances. The play was the first starring role for Alastair Sim and would remain his sole American theatrical credit.\n\"The Venetian\" had a limited-run West End revival in 1940, playing February 14–24 at St Martin's Theatre with headliners Sylvia Coleridge as Bianca Cappello and Wilfred Walter who reprised his 1931 role of Francesco de Medici. The production's cast also included Gerald Cross, Helen Goss and - in his evident West End debut - Hugh Griffith."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

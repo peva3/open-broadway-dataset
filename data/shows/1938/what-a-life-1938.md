@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320534"
 title: "What a Life"
 slug: "what-a-life-1938"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "What a Life is a 1938 Broadway play by Clifford Goldsmith.\nWhat a Life is set in Central High School, with action primarily occurring in the principal's office. The main character, Henry Aldrich, \"thinks he is dumb because his father won a Phi Beta Kappa key at college.\" During the play, Aldrich faces charges that he caused a disturbance in class and that he stole brass instruments from the band. He also has to deal with a student who bullies him.\nThe play was copyrighted on July 7, 1936, under the title Enter to Learn. After some revisions, \"without, however, materially changing the plot or principal characters\", the title was changed to What a Life. It languished for more than one year, but things changed when producer George Abbott took charge."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

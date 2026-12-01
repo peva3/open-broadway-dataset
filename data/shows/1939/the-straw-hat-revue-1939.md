@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2374"
 title: "The Straw Hat Revue"
 slug: "the-straw-hat-revue-1939"
@@ -294,6 +294,10 @@ wikipedia:
   summary: "The Straw Hat Revue is a musical comedy revue with sketches mostly by Max Liebman and Samuel Locke, and music and lyrics by Sylvia Fine and James Shelton. It was produced on Broadway in 1939."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

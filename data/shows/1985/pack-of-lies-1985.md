@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323850"
 title: "Pack of Lies"
 slug: "pack-of-lies-1985"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Pack of Lies is a 1983 play by English writer Hugh Whitemore, itself adapted from his Act of Betrayal, an episode of the BBC anthology series Play of the Month transmitted in 1971.\nBased on a true story, the plot centres on Bob and Barbara Jackson (in real life Bill and Ruth Search) and their teenage daughter Julie (in real life Gay Search, later a television reporter and newspaper journalist in the UK). The Jacksons are friendly with their neighbours, Peter and Helen Kroger, until the couple are arrested and charged with espionage in 1961. It is revealed the Krogers actually are Morris and Lona Cohen, who during the 1950s and 1960s worked with fellow spy Gordon Lonsdale (real name Konon Molody) photographing and encoding as microdots various pieces of material which they then sent to their colleagues in Russia, as part of a Soviet espionage network known as the Portland spy ring, which had penetrated Britain's Royal Navy."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-actress-play-02"
     award: "tony"
@@ -269,7 +273,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
-  - id: "playbill-323850-1985-outstanding-actress-in-a-play-00"
+  - id: "playbill-323850-1985-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1985
     category: "Outstanding Actress in a Play"

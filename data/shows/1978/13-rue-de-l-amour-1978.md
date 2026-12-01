@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312304"
 title: "13 Rue de l'Amour"
 slug: "13-rue-de-l-amour-1978"
@@ -218,6 +218,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

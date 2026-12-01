@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11389"
 title: "Thurgood"
 slug: "thurgood-2008"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "Thurgood is a one-man play depicting the life and career of Thurgood Marshall. Written by George Stevens, Jr., the play premiered on Broadway in 2008. It was later adapted for television and broadcast on HBO, with Laurence Fishburne receiving nominations for both a Tony Award and a Primetime Emmy Award for his performance."
   plot: "The one-man play follows Marshall from his childhood in Baltimore to his work as a U.S. Supreme Court Justice, which included arguing Brown v. Board of Education in 1954, and serving as the first African-American Supreme Court justice."
   awards_text: null
+synopsis:
+  text: "The Story of “Mr. Civil Rights.” Armed with the US Constitution, Supreme Court Justice Thurgood Marshall devoted his life to championing justice and equality for all people. This biographical play spans his remarkable 58-year career while highlighting his warmth and sharp wit. A powerful tour-de-force about Marshall’s transformative journey from his early days as a young lawyer upending the landmark “separate but equal” decision to his time serving on the highest court in the nation, Thurgood is an inspiring tribute to a real American hero who embodied courage, integrity, and determination."
+  source: "playbill"
+  url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
 awards:
   - id: "tony-2008-actor-play-02"
     award: "tony"
@@ -377,7 +381,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
-  - id: "playbill-11389-2008-outstanding-solo-performance-00"
+  - id: "playbill-11389-2008-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2008
     category: "Outstanding Solo Performance"
@@ -609,6 +613,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thurgood (play)](https://en.wikipedia.org/wiki/Thurgood_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/thurgood-booth-theatre-vault-0000001655): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

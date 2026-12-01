@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321593"
 title: "By George"
 slug: "by-george-1967"
@@ -86,6 +86,10 @@ wikipedia:
   summary: "By George is a 1967 play about George Bernard Shaw based on his writings.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

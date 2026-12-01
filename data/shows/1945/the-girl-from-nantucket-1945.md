@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2467"
 title: "The Girl From Nantucket"
 slug: "the-girl-from-nantucket-1945"
@@ -291,6 +291,10 @@ wikipedia:
   summary: "The Girl From Nantucket is a two-act comedy musical with lyrics by Kay Twomey and music by Jacques Belasco. The musical's book, by Paul Stamford, Harold Sherman and Hi Cooper, is based on a story by Fred Thompson and Bernie Giler."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

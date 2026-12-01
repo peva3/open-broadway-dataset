@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7201"
 title: "Skyscraper"
 slug: "skyscraper-1965"
@@ -575,6 +575,10 @@ wikipedia:
   summary: "Skyscraper is a musical that ran on Broadway in 1965 and 1966.  The book was written by Peter Stone, and the music by Jimmy Van Heusen with lyrics by Sammy Cahn.  Based on the 1945 Elmer Rice play Dream Girl, the Broadway production starred Julie Harris in her first musical."
   plot: "The story is of Georgina, an antiques dealer who is determined to save her midtown Manhattan brownstone from the bulldozer. The girders of a new skyscraper are stalking her, and she has been offered $165,000 for her Rutherford B. Hayes-era building. When she can manage to stay on track, Georgina is bright in her thinking and staunch in her beliefs. But far too often she strays into a Walter Mitty-like dream world full of funny fantasies with her effete shop assistant."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actress-musical-02"
     award: "tony"

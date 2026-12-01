@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321852"
 title: "Diff'rent"
 slug: "diff-rent-1938"
@@ -142,6 +142,10 @@ wikipedia:
   summary: "Diff'rent is a two-act tragedy written by American playwright Eugene O'Neill. The story concerns a woman who rejects her fiancée over a single act of infidelity and later becomes engaged to another man who turns out to have poor character. The first man commits suicide, and she regrets her choice.\nThe play premiered in 1921 at the Princess Theatre on Broadway, when theatres reopened following closures due to the Spanish flu. Captain Caleb was played by James Light in the original 1921 production.\nA second production ran on Broadway in 1938."
   plot: "Setting: The parlor of home on a side street of a seaport village in New England in 1890.\nEmma is engaged to an older man, a sea captain named Caleb. She discovers that he was briefly unfaithful while at sea and calls off the wedding. In the seaport village, the women tended to accept the promiscuity of the men who work at sea. Emma however, expected her future husband to be of different nature than the sailors in the village.\n\nSetting: The same location in 1920.\n30 years go by, but the ageing sea captain still hopes that he can marry his former fiancé from 1890, Emma. Caleb's sister Harriet and her husband, Alfred, have raised their son Benny, who has now returned to the seaside from a tour of duty in World War I, where he had been stationed in France. Benny becomes good friends with Emma, who he sometimes calls Aunt Emma.\nOn the stage, the audience sees that Benny is having various financial problems and has hatched a plan. However, the audience does not know what it is.\nEmma does not know that Benny was actually a grifter and charlatan. Caleb later arrives and notices how her home has changed. Emma explains that in the last two weeks, the \"gloomy and old-timey\" look of the house started to bother her so changed the style to \"light and airy and young-looking\".\nCaleb explains to Emma Benny's real character, his dishonesty and so on. Caleb also points out that he, however, has always been honest with her, especially after expressing regret for the unfortunate act. Emma declares that she is going to marry Benny. Caleb, clearly upset, tells Emma that he would rather pay Benny to cancel the wedding than see Emma suffer with a terrible mistake. Caleb tells Emma that he had always thought she was \"diff'rent\" than the rest of the people in the village. However, he now finds her the same as everyone else, but just more mentally ill.\nAfter Caleb leaves, Benny returns. Benny tells Emma that he will take the bribe from Caleb to not marry her. Benny was using Emma as if she were property that he could negotiate with. Emma is overwhelmed with shock of Benny explaining this to her.\nEmma later learns of Caleb's suicide, and she begins to exit, intending to join Caleb."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

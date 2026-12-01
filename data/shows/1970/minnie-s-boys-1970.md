@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6026"
 title: "Minnie's Boys"
 slug: "minnie-s-boys-1970"
@@ -619,6 +619,10 @@ wikipedia:
   summary: "Minnie's Boys is a musical with a book by Arthur Marx (Groucho Marx's son) and Robert Fisher, music by Larry Grossman, and lyrics by Hal Hackady.\nIt provides a behind-the-scenes look at the early days of the Marx Brothers and their relationship with their mother Minnie Marx, the driving force behind their ultimate success."
   plot: null
   awards_text: null
+synopsis:
+  text: "Minnie Marx pushes her sons to succeed in vaudeville, with the sons eventually growing up to be the Marx Brothers."
+  source: "playbill"
+  url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
 awards:
   - id: "playbill-6026-1970-outstanding-performance-00"
     award: "Outstanding Performance"
@@ -635,7 +639,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
-  - id: "playbill-6026-1970-outstanding-performance-00"
+  - id: "playbill-6026-1970-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1970
     category: "Outstanding Performance"
@@ -676,7 +680,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -924,14 +927,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Minnie Marx pushes her sons to succeed in vaudeville, with the sons eventually growing up to be the Marx Brothers.
+
+*Synopsis from [Playbill](https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -941,4 +945,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Minnie's Boys](https://en.wikipedia.org/wiki/Minnie%27s_Boys) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

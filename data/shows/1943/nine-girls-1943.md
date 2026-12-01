@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322647"
 title: "Nine Girls"
 slug: "nine-girls-1943"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Nine Girls is a 1944 American mystery film directed by Leigh Jason from a screenplay by Karen DeWolf and Connie Lee, based on the 1943 play of the same name by Wilfred H. Petitt. The film stars Ann Harding, Evelyn Keyes, Jinx Falkenburg, Anita Louise, Leslie Brooks, Lynn Merrick, Jeff Donnell, Nina Foch, Shirley Mills, and Marcia Mae Jones."
   plot: "Police arrive at a cabin in the woods to investigate the murder of a snooty sorority sister on initiation night. It is raining too hard for anyone to leave, and panic sets in as the sorority sisters and their house mother begin to point fingers at one another."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

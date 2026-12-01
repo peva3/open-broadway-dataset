@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8300"
 title: "Oh! Calcutta!"
 slug: "oh-calcutta-1969"
@@ -402,6 +402,10 @@ wikipedia:
   summary: "Oh! Calcutta! is an avant-garde, risqué theatrical revue created by British drama critic Kenneth Tynan and produced by Hillard Elkins. The show, consisting of sketches on sex-related topics, debuted Off-Broadway in 1969 and then in the West End in 1970. It ran in London for over 3,900 performances, and in New York initially for 1,314. Revivals enjoyed even longer runs, including a 1976 Broadway revival that ran for 5,959 performances, making the show the longest-running revue in Broadway history, the second longest-running revival (after Chicago), and the eighth longest-running Broadway show ever.\nThe show sparked considerable controversy at the time due to its extended scenes of total nudity, both male and female. \nThe title is taken from a painting by French artist Clovis Trouille, a portrait of a reclining nude. Trouille's 1946 work Oh! Calcutta! Calcutta! mixes photographic collage and oil techniques; the inscription is a French pun (quel cul t'as!), an admiring exclamation on the woman's buttocks."
   plot: "The revue takes place in the form of sketches. Lyrics and music are by Robert Dennis, Peter Schickele, and Stanley Walden unless otherwise noted. \nA number of sketches were cut before the show opened, by writers including Julian Barry, Maria Irene Fornes, Bruce Jay Friedman, Pat McCormick, David Mercer, Edna O'Brien, Levy, and Tynan."
   awards_text: null
+synopsis:
+  text: "Kenneth Tynan devised this musical revue, to which Samuel Beckett, John Lennon, Sam Shepard and others contributed sketches and songs of a cheekily erotic nature. The cast performs in the nude."
+  source: "playbill"
+  url: "https://playbill.com/production/oh-calcutta-eden-theatre-vault-0000010791"
 awards: []
 source_material:
   work: null
@@ -628,3 +632,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! Calcutta!](https://en.wikipedia.org/wiki/Oh%21_Calcutta%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/oh-calcutta-eden-theatre-vault-0000010791): production synopsis.

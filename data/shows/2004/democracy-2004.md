@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11461"
 title: "Democracy"
 slug: "democracy-2004"
@@ -448,6 +448,10 @@ wikipedia:
   summary: "Democracy is a play by Michael Frayn which premiered in London at the Royal National Theatre on September 9, 2003. Directed by Michael Blakemore, and starring Roger Allam as Willy Brandt and Conleth Hill as Günter Guillaume, it won the Evening Standard and Critics' Circle awards for Best Play.\nDemocracy premiered on Broadway at the Brooks Atkinson Theatre on November 18, 2004, and ran for 173 performances. It was nominated for the Tony Award and Drama Desk Award as Best Play.\nIt has also been staged in Copenhagen, Oslo, Stockholm, Helsinki (2005), Wellington, Vancouver, Toronto and Moscow (2016).\nA revival of the play, directed by Paul Miller at Sheffield's Crucible Theatre, transferred to London's Old Vic Theatre in 2012.\nThe play, based on actual events, deals with the decision West German chancellor Willy Brandt had to make about exposing the Communist spy Günter Guillaume who worked as his secretary and had heard some of the state's most important secrets."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2005-play-01"
     award: "tony"

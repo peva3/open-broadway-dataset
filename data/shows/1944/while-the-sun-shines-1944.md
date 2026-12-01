@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320854"
 title: "While the Sun Shines"
 slug: "while-the-sun-shines-1944"
@@ -132,6 +132,10 @@ wikipedia:
   summary: "While the Sun Shines is a comedy play by the British writer Terence Rattigan which was first staged in 1943. It was a popular success, running for 1,154 performances, even more than Rattigan's previous hit French Without Tears, and proved his longest running West End play. A Broadway production followed in 1944, though it ran for only 39 performances."
   plot: "The action takes place over three acts in an apartment at Albany where the wealthy Earl of Harpenden, serving in wartime as an ordinary seaman, is about to marry his long-standing fiancée. Complications are caused by the arrival of two rival suitors an American airman and a Free French officer, Harpenden's prospective father-in-law and an old girlfriend."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

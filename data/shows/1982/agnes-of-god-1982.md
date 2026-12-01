@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311814"
 title: "Agnes of God"
 slug: "agnes-of-god-1982"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "Agnes of God is a 1979 play by American playwright John Pielmeier which tells the story of a novice nun who gives birth but does not believe she has. After the child is found dead, a psychiatrist and the mother superior of the convent clash during the resulting investigation. The title is a pun on the Latin phrase Agnus Dei (\"lamb of God\")."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actress-play-02"
     award: "tony"

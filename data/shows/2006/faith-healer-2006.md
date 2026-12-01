@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11433"
 title: "Faith Healer"
 slug: "faith-healer-2006"
@@ -314,6 +314,10 @@ wikipedia:
   summary: "Faith Healer is a  play by Brian Friel about the life of the faith healer Francis Hardy as monologued through the shifting memories of Hardy, his wife, Grace, and stage manager, Teddy. It was first produced in 1979.\nThe play was voted as one of the 100 most significant plays of the 20th century in a poll conducted by Royal National Theatre and has been named by The Independent as one of the \"40 best plays of all time\"."
   plot: "The play consists of four parts, with a monologue making up each part. The monologues are given, in order, by Hardy himself; his wife, Grace; his manager, Teddy, and finally Hardy again.\nThe monologues tell the story of Hardy, including an incident in a Welsh village in which he cures ten people. Teddy's monologue reveals that Grace dies by suicide, while Hardy ponders whether his gift is real or not. In Hardy's second monologue, it is suggested that he is beaten to death for his failure to heal a cripple. He says that he knows he will not be able to heal him and, going to face death, he feels a sense of homecoming. From Teddy's preceding monologue it is made explicit however, that Hardy is actually killed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2006-actor-play-01"
     award: "tony"

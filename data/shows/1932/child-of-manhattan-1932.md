@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316442"
 title: "Child of Manhattan"
 slug: "child-of-manhattan-1932"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "Child of Manhattan is a 1932 play by Preston Sturges, his fifth to be produced on Broadway and his last for almost twenty years as his career took him to Hollywood. It was adapted into a film of the same name, released in 1933 by Columbia Pictures, the second play of Sturges' to make it to the silver screen, after 1929's Strictly Dishonorable."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

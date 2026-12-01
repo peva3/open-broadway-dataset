@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324436"
 title: "The Night of the Iguana"
 slug: "the-night-of-the-iguana-1996"
@@ -450,6 +450,10 @@ wikipedia:
   summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
   plot: null
   awards_text: null
+synopsis:
+  text: "A defrocked clergyman encounters inside disturbances amid outside disturbances at the Costa Verde Hotel in Acapulco as the world prepares for World War II. After four women of different ages and backgrounds, along with a 97-year-old poet, engage in the clergyman's spiritual struggles, their lives leap dramatically forward."
+  source: "playbill"
+  url: "https://playbill.com/production/the-night-of-the-iguana-criterion-center-stage-right-vault-0000003812"
 awards: []
 source_material:
   work: null
@@ -459,7 +463,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -674,12 +677,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A defrocked clergyman encounters inside disturbances amid outside disturbances at the Costa Verde Hotel in Acapulco as the world prepares for World War II. After four women of different ages and backgrounds, along with a 97-year-old poet, engage in the clergyman's spiritual struggles, their lives leap dramatically forward.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-night-of-the-iguana-criterion-center-stage-right-vault-0000003812).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -688,4 +692,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-night-of-the-iguana-criterion-center-stage-right-vault-0000003812): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7262"
 title: "Sophisticated Ladies"
 slug: "sophisticated-ladies-1981"
@@ -573,6 +573,10 @@ wikipedia:
   summary: "Sophisticated Ladies is a musical revue based on the music of Duke Ellington. The revue ran on Broadway in 1981–83, earning two awards and eight nominations at the 35th Tony Awards."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-actor-musical-01"
     award: "tony"

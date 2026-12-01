@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312455"
 title: "The Great Sebastians"
 slug: "the-great-sebastians-1956"
@@ -279,6 +279,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-costume-designer-01"
     award: "tony"

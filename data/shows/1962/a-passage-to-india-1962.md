@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321417"
 title: "A Passage to India"
 slug: "a-passage-to-india-1962"
@@ -323,6 +323,10 @@ wikipedia:
   summary: "A Passage to India is a stage play written by Indian-American playwright Santha Rama Rau (1923–2009), based on E. M. Forster's 1924 novel of the same name."
   plot: "The play begins with two English women, Mrs. Moore and Adela Quested. They travel to 1920s India, where Mrs. Moore's son, Ronny, is working. Ronny is supposed to be engaged to Adela. The women hope to experience India while they are there. Adela and Ronny are unsure if they are meant to be together. While on a hike led by Dr. Aziz, Adela is attacked in the Marabar Caves. She assumes it was Dr. Aziz, but later while testifying in court, which becomes a media sensation, she realizes Dr. Aziz is not the person who attacked her. Dr. Aziz brings up the racial tensions he feels between the English and the Indians."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-play-01"
     award: "tony"

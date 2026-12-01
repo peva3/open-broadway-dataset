@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320744"
 title: "Oy Is Dus a Leben!"
 slug: "oy-is-dus-a-leben-1942"
@@ -306,6 +306,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

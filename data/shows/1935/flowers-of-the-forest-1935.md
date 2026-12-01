@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316394"
 title: "Flowers of the Forest"
 slug: "flowers-of-the-forest-1935"
@@ -171,6 +171,10 @@ wikipedia:
   summary: "Flowers of the Forest is a 1934 play by the British writer John Van Druten. It lasted for a brief West End run of fourteen performances at the Whitehall Theatre with a cast including Henry Oscar, Haddon Mason, Stephen Haggard, Barry K. Barnes and Lewis Casson. In New York it played for forty performances at the Broadway Martin Beck Theatre with a cast that included Hugh Williams and Burgess Meredith."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-afewgoodmen-2026-10-11"
 title: "A Few Good Men"
 slug: "a-few-good-men-2026"
@@ -406,6 +406,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Military lawyer Daniel Kaffee is known for his wit, charm, and uncanny talent for closing cases before they ever get to trial. When assigned to defend two young Marines accused of murder, his typical strategy is upended by Lt. Commander JoAnne Galloway, a sharp attorney determined to prove the men’s innocence. But the evidence soon leads them to a cover-up, putting them on a collision course with the entire chain of command. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm and 8pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 22–27: Tuesday @7pm, Wednesday @2pm and 8pm, Thursday @2pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 29–January 3: Tuesday @2pm and 8pm, Wednesday @2pm and 8pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm"
+  source: "playbill"
+  url: "https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026"
 awards: []
 source_material:
   work: null
@@ -418,7 +422,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -594,13 +597,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Military lawyer Daniel Kaffee is known for his wit, charm, and uncanny talent for closing cases before they ever get to trial. When assigned to defend two young Marines accused of murder, his typical strategy is upended by Lt. Commander JoAnne Galloway, a sharp attorney determined to prove the men’s innocence. But the evidence soon leads them to a cover-up, putting them on a collision course with the entire chain of command. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm and 8pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 22–27: Tuesday @7pm, Wednesday @2pm and 8pm, Thursday @2pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 29–January 3: Tuesday @2pm and 8pm, Wednesday @2pm and 8pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm
+
+*Synopsis from [Playbill](https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -612,4 +616,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

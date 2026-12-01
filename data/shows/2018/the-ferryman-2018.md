@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332566"
 title: "The Ferryman"
 slug: "the-ferryman-2018"
@@ -978,6 +978,10 @@ wikipedia:
   summary: "The Ferryman is a 2017 play by Jez Butterworth. Set during the Troubles, it tells the story of the family of a former IRA volunteer, living in their farmhouse in rural County Armagh, Northern Ireland in 1981."
   plot: "The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is harvest day in 1981 and a multi-generational Irish Catholic farming family consisting of Quinn,  Mary, and their seven children share their rural home with Uncle Pat, Aunt Mary, Aunt Pat, Quinn's sister-in-law Caitlin, and her son Oisin. Caitlin's husband 'disappeared' in 1971 and his remains have been uncovered at a politically sensitive time for the Republican Movement."
   awards_text: null
+synopsis:
+  text: "Rural Derry, 1981. The Carney farmhouse is a hive of activity with preparations for the annual harvest. A day of hard work on the land and a traditional night of feasting and celebrations lie ahead. But this year they will be interrupted by a visitor."
+  source: "playbill"
+  url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-play-00"
     award: "tony"
@@ -1264,7 +1268,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
-  - id: "playbill-332566-2019-outstanding-director-of-a-play-00"
+  - id: "playbill-332566-2019-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2019
     category: "Outstanding Director of a Play"
@@ -1309,7 +1313,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
-  - id: "playbill-332566-2019-outstanding-debut-performance-00"
+  - id: "playbill-332566-2019-outstanding-debut-performance-01"
     award: "Outstanding Debut Performance"
     year: 2019
     category: "Outstanding Debut Performance"
@@ -1638,6 +1642,7 @@ The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ferryman (play)](https://en.wikipedia.org/wiki/The_Ferryman_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

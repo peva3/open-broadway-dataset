@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313088"
 title: "Thomas and Sally"
 slug: "thomas-and-sally-1938"
@@ -91,6 +91,10 @@ wikipedia:
   summary: "Thomas and Sally (also known as The Sailor's Return) is a dramatic pastoral opera in two acts by the composer Thomas Arne with an English libretto by Isaac Bickerstaffe. The opera was meant to be performed as an \"after piece\", which is a short musical work to be performed after a spoken play."
   plot: "Act 1\nSally is distraught over the impending loss of Thomas who is about to embark on a sea voyage which will separate them for a long time. The lovers tearfully say goodbye to one another. Meanwhile, the squire is infatuated with Sally but has not pursued her because of Thomas. Now that Thomas is gone, the squire decides to try to woo Sally under the encouragement of Dorcas. Sally spurns the squire. Seeing that he has failed, Dorcas tries to help him out by advising Sally to celebrate her youth. Sally, however, remains firm in her devotion to Thomas.\nAct 2\nThe squire and Dorcas continue to plot together in the attempt to woo Sally. Just as it seems like Sally may give in, Thomas returns to rescue Sally and the two declare that they will marry."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

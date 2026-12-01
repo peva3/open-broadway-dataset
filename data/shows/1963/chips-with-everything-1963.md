@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323092"
 title: "Chips With Everything"
 slug: "chips-with-everything-1963"
@@ -344,6 +344,10 @@ wikipedia:
   summary: "Chips with Everything is a 1962 play by Arnold Wesker. The action takes place among a group of National Service airmen in post-war Britain. One of the recruits comes from an upper-middle class family and has a public school education, but refuses to conform to the stereotype with which others try to categorise him."
   plot: "The play examines the nature of class consciousness in post-war Britain. Pip Thompson has been \"conscripted for National Service\" in the Royal Air Force (RAF) but prefers to be treated as an ordinary airman and not become an officer. Pip is a socialist who has seen the \"squalor of London's East End, typified by greasy cafés offering 'chips with everything'\".\nPip is the only privately-educated recruit in a draft of other National Service recruits. He has tried to buck the system by not applying for an officer's commission. The officers, hostile to this socio-political protest, do everything they can to make him abandon his decision and to join them in the ranks of commissioned officers. Pip is essentially on an ego trip, but his experiences allow the class system to be examined and, in particular, how powerful forces make sure Pip conform to his role as a middle-class member of society and accept a role as a commissioned officer."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

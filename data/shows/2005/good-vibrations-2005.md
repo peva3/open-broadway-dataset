@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4871"
 title: "Good Vibrations"
 slug: "good-vibrations-2005"
@@ -873,6 +873,10 @@ wikipedia:
   summary: "Good Vibrations is a Broadway musical conceived and produced by Nina L. Keneally with Cathleen Murphy and Jamie Lightstone.  It was directed by  John Carrafa featuring the music of Brian Wilson and The Beach Boys.  It opened February 2, 2005, at the Eugene O'Neill Theatre and ran for 94 performances before closing on April 24, 2005. The musical follows the tale of three high school friends who want to escape their small New England town and drive to California.  However, none of them own a car, so they invite the unpopular valedictorian girl who has a crush on one of the guys to use her for her car, and drama and romance ensue. The cast on opening night starred Kate Reinders as Caroline, David Larsen as Bobby, Tituss Burgess as Eddie, Brandon Wardell as Dave, Jessica-Snow Wilson as Marcella, David Reiser as Dean and Sebastian Arcelus as Jan.  Janet Dacal, Sarah Glendening and  Krysta Rodriguez made their Broadway debuts in the show."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

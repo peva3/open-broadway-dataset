@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330441"
 title: "The Performers"
 slug: "the-performers-2012"
@@ -351,6 +351,10 @@ wikipedia:
   summary: "The Performers is a comedy play written by David West Read and directed by Evan Cabnet. It premiered on Broadway on November 14, 2012."
   plot: "The Performers is a romantic comedy set during the Adult Film Awards in Las Vegas. Lee, a tabloid journalist, attends to interview his old friend-turned adult film star Mandrew. Lee's fiancee Sara, who is having doubts over her relationship, seeks advice from Mandrew's wife Peeps. When the night takes an unexpected turn and relationships are threatened, adult film stars Chuck Wood and Sundown step in to lend a hand."
   awards_text: null
+synopsis:
+  text: "Set at the Adult Film Awards in Las Vegas, The Performers concerns Chuck Wood, the hardest-working man in the porn business, who manages to get entangled in the romantic problems of two young couples."
+  source: "playbill"
+  url: "https://playbill.com/production/the-performers-longacre-theatre-vault-0000013972"
 awards: []
 source_material:
   work: null
@@ -561,4 +565,5 @@ The Performers is a romantic comedy set during the Adult Film Awards in Las Vega
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Performers (play)](https://en.wikipedia.org/wiki/The_Performers_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-performers-longacre-theatre-vault-0000013972): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

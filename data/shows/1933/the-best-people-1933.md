@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316431"
 title: "The Best People"
 slug: "the-best-people-1933"
@@ -183,6 +183,10 @@ wikipedia:
   summary: "The Best People is a 1925 American silent comedy film produced by Famous Players–Lasky and distributed by Paramount. It was directed by Sidney Olcott with Warner Baxter in the leading role.\nThe film was remade in 1930 as Fast and Loose starring Miriam Hopkins."
   plot: "As described in a review in a film magazine, Mrs. Lenox is marrying her daughter Miriam to the scion of another \"best family,\" but the girl prefers their chauffeur, who has red blood instead of blue. Bertie Lenox has fallen in love with an impossible chorus girl who will not marry him until he gives up his money and goes to work. Arthur Rockmere, the fiancé, has arranged a supper with Alice O'Neill, the chorus girl, and her chum, Millie Montgomery, also of the chorus, with the idea of buying Alice off. Bertie resents this private-room affair.\nThere is a sidewalk fight outside the supper club that lands most of them in the police station, where Millie bails them out with the money Bertie's father has given her to enlist her aid in breaking off the distasteful match, and they all roll home in a taxi the next morning. The children get their hearts' delights, and Millie lands Bertie's Uncle Throckmorton, a self-constituted social arbiter, who richly deserves his fate — and seems to enjoy it."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-deathbecomesher-2024-10-27"
 title: "Death Becomes Her"
 slug: "death-becomes-her-2024"
@@ -1054,6 +1054,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Madeline Ashton is the most beautiful actress (just ask her) ever to grace the stage and screen. Helen Sharp is the long-suffering author (just ask her) who lives in her shadow. They have always been the best of frenemies…until Madeline steals Helen’s fiancé away. As Helen plots revenge and Madeline clings to her rapidly fading star, their world is suddenly turned upside down by Viola Van Horn, a mysterious woman with a secret that’s to die for. After one sip of Viola’s magical potion, Madeline and Helen begin a new era of life (and death) with their youth and beauty restored…and a grudge to last eternity."
+  source: "playbill"
+  url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
 awards:
   - id: "tony-2025-best-musical-03"
     award: "tony"
@@ -1370,7 +1374,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
-  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-00"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2025
     category: "Distinguished Performance"
@@ -1475,7 +1479,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
-  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2025
     category: "Outstanding Direction of a Musical"
@@ -1535,7 +1539,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
-  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-00"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1605,7 +1609,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1897,12 +1900,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Madeline Ashton is the most beautiful actress (just ask her) ever to grace the stage and screen. Helen Sharp is the long-suffering author (just ask her) who lives in her shadow. They have always been the best of frenemies…until Madeline steals Helen’s fiancé away. As Helen plots revenge and Madeline clings to her rapidly fading star, their world is suddenly turned upside down by Viola Van Horn, a mysterious woman with a secret that’s to die for. After one sip of Viola’s magical potion, Madeline and Helen begin a new era of life (and death) with their youth and beauty restored…and a grudge to last eternity.
+
+*Synopsis from [Playbill](https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1913,6 +1917,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2846"
 title: "Spokesong"
 slug: "spokesong-1979"
@@ -192,6 +192,10 @@ wikipedia:
   summary: "Spokesong, or The Common Wheel, usually shortened to Spokesong, is a play with music. It uses a script and lyrics by Stewart Parker and music by Jimmy Kennedy. The song \"Daisy Bell\" by Harry Dacre is also sung numerous times during the show. While labeled as a play, theatre scholar Thomas Hischak asserts that this work is difficult to categorize; writing \"it was almost a musical, yet it used the songs in a very Brechtian manner\". It premiered at the Dublin Theatre Festival in 1975, and was subsequently staged in the West End in London in 1977 and on Broadway in 1979. Parker won the 1976 Standard Theatre Award for Most Promising Playwright for his work on Spokesong. Actor Joseph Maher was nominated for a Tony Award for his performance as The Trick Cyclist in the New York production."
   plot: "Spokesong is set in two time periods. The first time period is 1970s Belfast,  which focuses on the character of Frank who runs a bicycle shop founded long ago by his dead grandparents. This time period has a central love triangle between Frank, his girlfriend (the schoolteacher Daisy), and his half-brother (the leftist journalist Julian). Frank believes that the problems of the world he lives in are all connected to the automobile and that if man would return to exclusively using the bicycle to travel the world would be a better place. The second time period takes place 80 years in the past and is focused on Frank's grandparents, Francis and Kitty, while they are young. The Trick Cyclist floats between both time periods and acts as a master of ceremonies."
   awards_text: null
+synopsis:
+  text: "An Irish bike shop owner sees \"the common wheel\" as a cure for the strife his country is suffering."
+  source: "playbill"
+  url: "https://playbill.com/production/spokesong-circle-in-the-square-theatre-vault-0000003281"
 awards:
   - id: "tony-1979-actor-featured-role-play-02"
     award: "tony"
@@ -402,4 +406,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spokesong](https://en.wikipedia.org/wiki/Spokesong) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/spokesong-circle-in-the-square-theatre-vault-0000003281): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

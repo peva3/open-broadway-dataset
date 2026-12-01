@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4922"
 title: "Greenwillow"
 slug: "greenwillow-1960"
@@ -669,6 +669,10 @@ wikipedia:
   summary: "Greenwillow is a musical with a book by Lesser Samuels and Frank Loesser and music and lyrics by Loesser, based on the novel by B. J. Chute. The musical is set in the magical town of Greenwillow. It ran on Broadway in 1960."
   plot: "In Greenwillow, the eldest in each generation of Briggs men must obey the \"call to wander\", while the women they leave behind care for the home and rear their children in the hope that someday their husbands will return. Gideon loves his girlfriend, Dorrie, and would like nothing better than to settle down with her. He finds in the town's newest inhabitant, the Reverend Birdsong, an ally who will try to help him make his dream come true."
   awards_text: "The musical received 1960 Tony Award nominations:\n\nBest Actor in a Musical (Perkins)\nBest Featured Actress in a Musical (Pert Kelton)\nBest Scenic Design (Musical) (Peter Larkin)\nBest Costume Design (Alvin Colt)\nBest Choreography (Joe Layton)\nBest Conductor and Musical Director (Abba Bogin)\nBest Stage Technician (James Orr)\nCecil Kellaway won the Outer Critics Circle Award for Outstanding Actor in a Musical."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actress-featured-role-musical-02"
     award: "tony"

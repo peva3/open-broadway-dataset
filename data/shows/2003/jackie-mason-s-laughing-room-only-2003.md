@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5541"
 title: "Jackie Mason's Laughing Room Only"
 slug: "jackie-mason-s-laughing-room-only-2003"
@@ -353,6 +353,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

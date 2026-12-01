@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322114"
 title: "Beggar on Horseback"
 slug: "beggar-on-horseback-1970"
@@ -496,6 +496,10 @@ wikipedia:
   summary: "Beggar on Horseback is a 1924 play by George S. Kaufman and Marc Connelly.\nThe play is a parody of the expressionistic parables that were popular at the time; its title derives from the proverb \"Set a beggar on horseback, and he'll ride at a gallop,\" \"Set a beggar on horseback, and he'll ride to hell,\" or \"Set a beggar on horseback, and he will ride to the devil,\" meaning that if you give wealth to the undeserving, they will be the worse for it.  The play rails against the perils of trading one's artistic talents for commercial gain. At its core is Neil McRae, a poor, young classical composer. Concerned about how hard he is working at odd jobs to meet his financial obligations, his friends - a doctor visiting from back home and his neighbor, Cynthia Mason, in whom he has more than a passing interest - urge him to marry Gladys Cady, whose father is a wealthy industrialist. However, the man also favors the Tin Pan Alley school of musical composition, to which McRae is staunchly opposed. Conflict arises when he is offered a job making widgets at a substantial salary if he agrees to give up his \"foolish\" interest in the classics.\nThe original Broadway production opened on February 12, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

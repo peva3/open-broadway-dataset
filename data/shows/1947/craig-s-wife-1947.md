@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321945"
 title: "Craig's Wife"
 slug: "craig-s-wife-1947"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "Craig's Wife is a 1925 play written by American playwright George Kelly. It won the 1926 Pulitzer Prize for Drama, and has been adapted for three feature films."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

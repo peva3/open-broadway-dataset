@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321615"
 title: "The Seven Descents of Myrtle"
 slug: "the-seven-descents-of-myrtle-1968"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "The Seven Descents of Myrtle is a play in seven scenes by Tennessee Williams. It started as a short story, The Kingdom of Earth, which Williams began in 1942 while in Macon, Georgia, but did not publish until 1954, in the limited edition of his story collection Hard Candy. Williams subsequently adapted the story into a one-act play, \"Kingdom of Earth,\" published in the February 1, 1967, edition of Esquire magazine. He then expanded that play into a full-length seven-scene version, premiered the following year in New York with the title The Seven Descents of Myrtle and published on October 31, 1968, by New Directions as Kingdom of Earth (The Seven Descents of Myrtle). Its title character is reminiscent of another Williams' heroine, Blanche Dubois in A Streetcar Named Desire."
   plot: "The serio-comic play focuses on Lot, a tubercular neurotic youth who is an impotent, closeted transvestite overly attached to the memory of his late mother. He has returned to his ancestral home, a decaying house on the edge of a river on the verge of overflowing, with his new bride Myrtle, a sometime prostitute and former showgirl, the sole surviving member of the Five Memphis Hot Shots. She dwells in a fantasy world of romantic illusions, one of which is to nurse Lot back to health so they can consummate their marriage, but soon discovers Lot only wants to use her to steal the deed to the property from his multiracial half-brother Chicken, who has lived on and farmed the property for years.\nOnce he meets Myrtle, he gets some romantic designs of his own. In the end of the play, Lot reveals himself dressed in a beautiful dress exposing his deepest darkest secret to Myrtle and Chicken before succumbing to tuberculosis and dying. Chicken and Myrtle end up examining Chicken's new property just before the flood waters come."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actress-play-01"
     award: "tony"

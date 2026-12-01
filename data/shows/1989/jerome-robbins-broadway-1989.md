@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5313"
 title: "Jerome Robbins' Broadway"
 slug: "jerome-robbins-broadway-1989"
@@ -2159,6 +2159,10 @@ wikipedia:
   summary: "Jerome Robbins' Broadway is an anthology comprising musical numbers from shows that were either directed or choreographed by Jerome Robbins. The shows represented include, for example, The King and I, On the Town and West Side Story. Robbins won his fifth Tony Award for direction."
   plot: null
   awards_text: "Sources: Playbill.com; InfoPlease"
+synopsis:
+  text: "Jerome Robbins recreates the direction and choreography of many of his classic set pieces from Broadway musicals, including scenes and numbers from Fiddler on the Roof, West Side Story, On the Town and more."
+  source: "playbill"
+  url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
 awards:
   - id: "tony-1989-actor-musical-00"
     award: "tony"
@@ -2355,7 +2359,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
-  - id: "playbill-5313-1989-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5313-1989-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1989
     category: "Outstanding Actress in a Musical"
@@ -2370,7 +2374,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
-  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
+  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1989
     category: "Outstanding Actor in a Musical"
@@ -2400,7 +2404,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
-  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
+  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 1989
     category: "Outstanding Actor in a Musical"
@@ -2438,7 +2442,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2980,12 +2983,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jerome Robbins recreates the direction and choreography of many of his classic set pieces from Broadway musicals, including scenes and numbers from Fiddler on the Roof, West Side Story, On the Town and more.
+
+*Synopsis from [Playbill](https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -2993,6 +2997,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerome Robbins' Broadway](https://en.wikipedia.org/wiki/Jerome_Robbins%27_Broadway) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317844"
 title: "Off to Buffalo"
 slug: "off-to-buffalo-1939"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Off to Buffalo is a farce written by Allen Boretz and Max Liebman. It was originally produced by Albert Lewis and debuted at the Ethel Barrymore Theatre in New York City on 21 February 1939.  Its initial production ran for 9 performances, closing on 25 February 1939. The 1939 original Broadway production starred Hume Cronyn as Harry Quill, Luba Wesoly as Tuni, and Joe Cook as Gus Delaney."
   plot: "An entertainment committee chairman rounds up past vaudeville headliners for an annual show. The play takes place in Harry Quill's living room in Flatbush, Brooklyn and in Gus Delaney's hotel room in Manhattan's West Forties."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

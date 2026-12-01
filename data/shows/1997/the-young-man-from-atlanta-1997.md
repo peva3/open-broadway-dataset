@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324071"
 title: "The Young Man from Atlanta"
 slug: "the-young-man-from-atlanta-1997"
@@ -328,6 +328,10 @@ wikipedia:
   summary: "The Young Man from Atlanta is a drama written by American dramatist Horton Foote first produced Off-Broadway by the Signature Theatre in January 1995. Foote received the 1995 Pulitzer Prize for Drama. This was one of four Foote plays the group produced during its 1994/1995 season."
   plot: "In 1950, Will Kidder, age 64, is at his office at the Sunshine Southern Wholesale Grocery, where he has worked since his early 20s. He and his wife Lily Dale have just moved into their new house in Houston and, in Will's words, \"There's no finer house in Houston.\" He was poor as a child and had a successful career. However, Will is fired.\nWill talks about his only son, Bill, who had moved to Atlanta. Bill drowned six months ago, and Will suspects Bill actually committed suicide. Lily Dale refuses to consider that he committed suicide, instead believing that his death was an accident. Bill's roommate, Randy Carter, the \"Young Man from Atlanta\", had been trying to see Will, who believes that all he wants is money. Will learns that Bill had given Randy money, but eventually accepts that he knew Bill and \"that's the only Bill I care to know about.\" A review in The New York Times titled \"Nameless Menace in Latest by Foote\" points out: \"This being 1950, nobody in the play mentions the word 'gay,' or refers even euphemistically to the truth of the relationship between Bill and Randy.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actress-play-02"
     award: "tony"

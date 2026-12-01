@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317906"
 title: "Whistling in the Dark"
 slug: "whistling-in-the-dark-1932"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "Whistling in the Dark is a play in three acts by Laurence Gross and Edward Childs Carpenter. It premiered on Broadway at the Ethel Barrymore Theatre on January 19, 1932. The show was produced by Alexander McKaig and directed by Frank Craven. The cast included Ernest Truex as Wallace Porter, Claire Trevor as Toby Van Buren, and Edward Arnold as Jacob Dillon. It ran for 143 performances at that theatre and then closed. It re-opened soon after on Broadway at the Waldorf Theatre on November 3, 1932, with an entirely new cast in what was deemed a \"revival\"; although its creative team was the same. It ran for 122 additional performances at the Waldorf, and collectively in ran on Broadway for 265 performances between the two theaters. The Waldorf production closed in February 1933."
   plot: null
   awards_text: null
+synopsis:
+  text: "Whistling in the Dark played 143 performances at the Ethel Barrymore Theatre. It played an additional 122 performances in its return engagement at the Waldorf Theatre."
+  source: "playbill"
+  url: "https://playbill.com/production/whistling-in-the-dark-ethel-barrymore-theatre-vault-0000004452"
 awards: []
 source_material:
   work: null
@@ -307,7 +311,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -454,7 +457,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Whistling in the Dark played 143 performances at the Ethel Barrymore Theatre. It played an additional 122 performances in its return engagement at the Waldorf Theatre.
+
+*Synopsis from [Playbill](https://playbill.com/production/whistling-in-the-dark-ethel-barrymore-theatre-vault-0000004452).*
 
 ## Data Gaps
 
@@ -463,7 +468,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -474,3 +478,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whistling in the Dark (play)](https://en.wikipedia.org/wiki/Whistling_in_the_Dark_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/whistling-in-the-dark-ethel-barrymore-theatre-vault-0000004452): production synopsis.

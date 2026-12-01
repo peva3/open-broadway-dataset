@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316989"
 title: "Those We Love"
 slug: "those-we-love-1930"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Those We Love is a 1932 American pre-Code film directed by Robert Florey. It was adapted by F. Hugh Herbert from the play by George Abbott and S.K. Lauren. The film was independently produced and distributed."
   plot: "A young author marries the woman who bought the first copy of his book. Their happy married life is later threatened by another woman."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

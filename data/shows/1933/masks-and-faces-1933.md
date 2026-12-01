@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320440"
 title: "Masks and Faces"
 slug: "masks-and-faces-1933"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Masks and Faces is a British historical comedy play written by Charles Reade and Tom Taylor which was first performed in 1852. It features the Irish actress Peg Woffington (1720–1760) as a major character. It proved popular, earning the writers £150. The following year, to capitalize on the play's success Reade wrote a novel Peg Woffington which was also a major hit."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

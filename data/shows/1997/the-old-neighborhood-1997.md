@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324084"
 title: "The Old Neighborhood"
 slug: "the-old-neighborhood-1997"
@@ -352,6 +352,10 @@ wikipedia:
   summary: "The Old Neighborhood is a play in three parts by David Mamet. It was performed at the Booth Theatre in November 1997."
   plot: null
   awards_text: null
+synopsis:
+  text: "David Mamet's collection of three autobiographical one-acts follows a middle-aged man's return to the neighborhood where he grew up."
+  source: "playbill"
+  url: "https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672"
 awards:
   - id: "playbill-324084-1998-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"
@@ -376,7 +380,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -566,12 +569,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+David Mamet's collection of three autobiographical one-acts follows a middle-aged man's return to the neighborhood where he grew up.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -579,5 +583,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Old Neighborhood (play)](https://en.wikipedia.org/wiki/The_Old_Neighborhood_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

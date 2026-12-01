@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5001"
 title: "The Happiest Girl in the World"
 slug: "the-happiest-girl-in-the-world-1961"
@@ -708,6 +708,10 @@ wikipedia:
   summary: "The Happiest Girl in the World is a musical with a book by Fred Saidy and Henry Mayers, lyrics by E.Y. Harburg, and music taken from the works of Jacques Offenbach.\nBased on the comedy Lysistrata by Aristophanes and tales of Greek mythology by Thomas Bulfinch, it focuses on the women of ancient Greece and Sparta who, inspired by virginal goddess Diana, vow to withhold sex from their husbands and lovers until they promise to put an end to their fighting. Complications ensue when Diana's uncle and underworld ruler Pluto balks at the notion of peace and attempts to derail her plan.\nThe Broadway production, directed by Cyril Ritchard and choreographed by Dania Krupska, opened on April 3, 1961, at the Martin Beck Theatre, where it ran for 98 performances. The cast included Ritchard in multiple roles (most notably that of Pluto), Janice Rule as Diana, and Lainie Kazan, David Canary, Ted Thurston, and Bruce Yarnell in supporting roles.\nKrupska was nominated for the Tony Award for Best Choreography and Yarnell won the Theatre World Award for his performance.\nAn original cast recording was released by Columbia Records."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-choreographer-03"
     award: "tony"

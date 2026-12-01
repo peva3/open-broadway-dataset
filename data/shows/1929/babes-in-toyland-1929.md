@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3341"
 title: "Babes in Toyland"
 slug: "babes-in-toyland-1929"
@@ -367,6 +367,10 @@ wikipedia:
   summary: "Babes in Toyland may refer to:\n\nBabes in Toyland (operetta), a 1903 operetta by Victor Herbert\nBabes in Toyland (1934 film), a musical comedy starring Laurel and Hardy, based on the Victor Herbert operetta\nBabes in Toyland (TV special), a 1954–1955 TV special directed by Max Liebman, starring Dennis Day with Jo Sullivan (1954) and Barbara Cook (1954)\nBabes in Toyland (1961 film), a Disney musical starring Ray Bolger, Annette Funicello and Tommy Sands, again based on the Victor Herbert operetta\nBabes in Toyland (soundtrack), the soundtrack album from the 1961 film\nBabes in Toyland (1986 film), a television movie starring Drew Barrymore and Keanu Reeves, using only two songs from the Victor Herbert operetta\nBabes in Toyland (1997 film), an animated film featuring the voices of Christopher Plummer, Joey Ashton and Lacey Chabert, using only one musical number from the Victor Herbert operetta\nBabes in Toyland (band), an American punk rock band"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

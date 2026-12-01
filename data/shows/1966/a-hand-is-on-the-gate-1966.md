@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2696"
 title: "A Hand is on the Gate"
 slug: "a-hand-is-on-the-gate-1966"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "A Hand Is on the Gate is a collection of Black poetry and song that had a limited run on Broadway in 1966. The production marked the directorial debut of actor Roscoe Lee Browne, who also arranged the material and served as the show's emcee. It was produced by Ivor David Balding and Stephen Aaron; its music was arranged by Bill Lee and Stuart Scharf, and its lighting design was by Jules Fisher.\nThe cast of eight also included Josephine Premice—who received a Tony Award nomination as Best Featured or Supporting Actress in a Musical for her performance—as well as Leon Bibb, Gloria Foster, Moses Gunn, Ellen Holly, James Earl Jones and Cicely Tyson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1967-actor-featured-role-musical-01"
     award: "tony"

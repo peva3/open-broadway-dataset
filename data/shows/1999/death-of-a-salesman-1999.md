@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11497"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1999"
@@ -631,6 +631,10 @@ wikipedia:
   summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
   plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
   awards_text: null
+synopsis:
+  text: "One man and his family are caught up in the pressures and delusions of living the American Dream. Miller's play is the story of a traveling salesman whose illusions of picture-perfect business and family life cave in on him."
+  source: "playbill"
+  url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
 awards:
   - id: "tony-1999-actor-play-00"
     award: "tony"
@@ -767,7 +771,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
@@ -842,7 +846,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-02"
     award: "Outstanding Featured Actor in a Play"
     year: 1999
     category: "Outstanding Featured Actor in a Play"
@@ -857,7 +861,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-actor-in-a-play-00"
+  - id: "playbill-11497-1999-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1999
     category: "Outstanding Actor in a Play"
@@ -872,7 +876,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-revival-of-a-play-00"
+  - id: "playbill-11497-1999-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 1999
     category: "Outstanding Revival of a Play"
@@ -887,7 +891,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-actress-in-a-play-00"
+  - id: "playbill-11497-1999-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1999
     category: "Outstanding Actress in a Play"
@@ -902,7 +906,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
-  - id: "playbill-11497-1999-outstanding-director-of-a-play-00"
+  - id: "playbill-11497-1999-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1999
     category: "Outstanding Director of a Play"
@@ -1188,6 +1192,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

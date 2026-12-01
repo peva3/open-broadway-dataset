@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322688"
 title: "Deep Are the Roots"
 slug: "deep-are-the-roots-1945"
@@ -195,6 +195,10 @@ wikipedia:
   summary: "Deep Are the Roots is a 1945 play by Arnaud d'Usseau and James Gow about a decorated African-American soldier who has returned from World War II."
   plot: "Lieutenant Brett Charles returns to the Deep South, where he grew up as the son of the housekeeper in the mansion of a former senator. While serving in Europe, he was treated as a social equal by the English, French, and Italians, and he believes that through the education of the Black community, he can create progress and overcome segregation in the United States.\nSenator Langdon becomes increasingly irate as he sees Brett shake hands with white people, enter the public library through the front door, and give a speech about equality at a church picnic. Langdon's older daughter Alice is a generous liberal, helping to secure educational opportunities and employment for Brett, but she turns against him when she learns of the budding romance between him and her younger sister, Genevra. With Alice's help, Langdon frames Brett for a theft he did not commit, and he is taken to jail.\nLocal outrage over seeing a war hero arrested on trumped up charges leads to his release. Although Brett loves Genevra, he rejects her offer of marriage, believing they could find no place in society. After expressing his anger and disappointment in Alice, they have a tentative rapprochement, and he vows to remain in the South and work for progress."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322688-1946-theatre-world-award-00"
     award: "Theatre World Award"

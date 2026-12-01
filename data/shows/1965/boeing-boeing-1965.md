@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321514"
 title: "Boeing-Boeing"
 slug: "boeing-boeing-1965"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "Boeing-Boeing is a farce written by the French playwright Marc Camoletti. The English-language adaptation, translated by Beverley Cross, was first staged in London at the Apollo Theatre in 1962 and transferred to the Duchess Theatre in 1965, running for seven years. In 1991, the play was listed in the Guinness Book of Records as the most performed French play throughout the world."
   plot: "The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in Paris, and three airline stewardesses all engaged to him without knowing about each other.  Bernard's life gets bumpy when his friend Robert comes to stay, and complications such as weather and a new, speedier Boeing jet disrupt his careful planning. Soon, all three stewardesses are in the city simultaneously and catastrophe looms."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

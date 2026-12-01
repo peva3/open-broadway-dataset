@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3118"
 title: "Alice in Wonderland"
 slug: "alice-in-wonderland-1982"
@@ -648,6 +648,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-costume-designer-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324026"
 title: "Gray's Anatomy"
 slug: "gray-s-anatomy-1994"
@@ -111,6 +111,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-324026-1994-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321617"
 title: "Mike Downstairs"
 slug: "mike-downstairs-1968"
@@ -350,6 +350,10 @@ wikipedia:
   summary: "Mike Downstairs is a 1968 American play. It was poorly reviewed and had a short run on its Broadway debut despite starring Dane Clark.\nThe play was also profiled in the William Goldman book The Season: A Candid Look at Broadway. Goldman called it the best of the plays that came out in April of its year. He summaried it as \" a Spinoza-spouting Italian gets upset when the Authorities insist on holding an air-raid drill in preparation for when the Bomb drops, and he is beaten or killed and dragged off stage while all his friends roll around on the floor as the curtain comes down. (The play was a comedy.)\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

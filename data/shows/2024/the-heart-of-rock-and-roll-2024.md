@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-theheartofrockandroll-2024-03-31"
 title: "The Heart of Rock and Roll"
 slug: "the-heart-of-rock-and-roll-2024"
@@ -623,6 +623,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A raucous rom-com wrapped in pure musical joy, The Heart of Rock and Roll centers on a couple of thirty-somethings who know exactly what they want from life—until they find each other. It’s going to take “The Power of Love” — and a little help from their friends — to show them the way. Jam-packed with Huey Lewis megahits like \"Workin’ For A Livin’,\" \"Stuck With You,\" and “If This Is It,” this is Broadway's newest feel-great musical."
+  source: "playbill"
+  url: "https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024"
 awards:
   - id: "playbill-pb-theheartofrockandroll-2024-03-31-2024-outstanding-choreography-in-a-broadway-show-00"
     award: "Outstanding Choreography in a Broadway Show"
@@ -694,7 +698,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -927,12 +930,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A raucous rom-com wrapped in pure musical joy, The Heart of Rock and Roll centers on a couple of thirty-somethings who know exactly what they want from life—until they find each other. It’s going to take “The Power of Love” — and a little help from their friends — to show them the way. Jam-packed with Huey Lewis megahits like "Workin’ For A Livin’," "Stuck With You," and “If This Is It,” this is Broadway's newest feel-great musical.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -943,5 +947,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-heart-of-rock-and-roll-broadway-james-earl-jones-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

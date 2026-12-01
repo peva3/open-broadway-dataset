@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330752"
 title: "Outside Mullingar"
 slug: "outside-mullingar-2014"
@@ -316,6 +316,10 @@ wikipedia:
   summary: "Outside Mullingar is a play by John Patrick Shanley, which ran on Broadway in 2014."
   plot: null
   awards_text: "Outside Mullingar was nominated for two 2014 Outer Critics Circle Award nominations, for Outstanding New Broadway Play and Outstanding Actor in a Play (Brían F. O’Byrne). The play received two 2014 Drama Desk Award nominations: Outstanding Play and Outstanding Featured Actor in a Play (Peter Maloney).\nThe play received one 2014 Tony Award nomination, for Best Play."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-play-04"
     award: "tony"

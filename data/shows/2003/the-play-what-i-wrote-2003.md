@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311609"
 title: "The Play What I Wrote"
 slug: "the-play-what-i-wrote-2003"
@@ -414,6 +414,10 @@ wikipedia:
   summary: "The Play What I Wrote is a comedy play written by Hamish McColl, Sean Foley and Eddie Braben, starring Foley and McColl (the double act The Right Size, playing characters named \"Sean\" and \"Hamish\"), with Toby Jones, directed by Kenneth Branagh and produced in its original production by David Pugh and Dafydd Rogers. The show is a celebration of the British comedy double act Morecambe and Wise, and an irreverent and farcical exploration of the nature of double acts in general."
   plot: "Its title is drawn from one of Morecambe and Wise's catchphrases, as is \"A Tight Squeeze for the Scarlet Pimple\", the \"play within a play\" (with a cameo by a mystery guest star) which formed the play's second half.  It is named after the \"play wot I wrote\", a series of inept plays, supposedly written by a proud Ernie Wise, and featuring a celebrity guest which formed the finale to each Morecambe and Wise show.  In The Play What I Wrote, \"Sean\" writes a similarly inept play and is humoured by \"Hamish\" in the first half by having it performed.  As in the Morecambe and Wise antecedent, the celebrity would play him or herself set up to appear, rather foolishly, as the title character of this play within a play. Celebrities who appeared as the mystery guest during the show's London run included Ralph Fiennes (who appeared on opening night), Ewan McGregor, Bob Geldof, Cilla Black and Sue Johnston. Kevin Kline, Roger Moore (who suffered a heart attack onstage during a performance), Alan Alda, Al Roker, Jeff Goldblum and Daniel Radcliffe were among those who appeared in the Broadway run."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311609-2003-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313114"
 title: "Lament for Ignacio Sanches Mejias"
 slug: "lament-for-ignacio-sanches-mejias-1948"
@@ -67,6 +67,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

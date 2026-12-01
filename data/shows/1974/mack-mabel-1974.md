@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5781"
 title: "Mack & Mabel"
 slug: "mack-mabel-1974"
@@ -630,6 +630,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Silent film director Mack Sennett pioneers the art of film comedy, and falls in love with his major discovery and star, Mabel Normand. Their ill-fated love affair is musicalized by Jerry Herman and Michael Stewart."
+  source: "playbill"
+  url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
 awards:
   - id: "playbill-5781-1975-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"
@@ -688,7 +692,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -924,14 +927,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Silent film director Mack Sennett pioneers the art of film comedy, and falls in love with his major discovery and star, Mabel Normand. Their ill-fated love affair is musicalized by Jerry Herman and Michael Stewart.
+
+*Synopsis from [Playbill](https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -940,4 +944,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10606"
 title: "Hot Feet"
 slug: "hot-feet-2006"
@@ -540,6 +540,10 @@ wikipedia:
   summary: "Hot Feet is a jukebox musical featuring the music of Earth, Wind & Fire, a book by Heru Ptah and was conceived, directed, and choreographed by Maurice Hines. The musical opened on Broadway at the Lyric Theatre (then the Hilton Theatre) on April 30, 2006, and closed on July 23, 2006."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

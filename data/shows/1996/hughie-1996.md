@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324442"
 title: "Hughie"
 slug: "hughie-1996"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "Hughie is a short two-character play by Eugene O'Neill set in the lobby of a small hotel on a West Side street in Midtown Manhattan, New York, during the summer of 1928. The play is essentially a long monologue delivered by a small-time hustler named Erie Smith to the hotel's new night clerk Charlie Hughes, lamenting how Smith's luck has gone bad since the death of Hughie, Hughes' predecessor. O'Neill wrote Hughie in 1942, although it did not receive its world premiere until 1958, when it was staged in Sweden at the Royal Dramatic Theatre with Bengt Eklund as Erie Smith. It was first staged in English at the Theatre Royal, Bath, in 1963 with Burgess Meredith as Erie.\nThe play was first presented on Broadway in 1964 starring Jason Robards as Erie and directed by José Quintero. Robards received a Tony Award nomination for his performance, and revived the production in 1975 in Berkeley, California, with Jack Dodson as Charlie Hughes. Robards and Dodson returned to perform it at the Hyde Park Festival Theatre in 1981 and with the Trinity Repertory Company in Providence, Rhode Island, in 1991, also televising their performances in 1984 for PBS.\nHughie has been produced on Broadway …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A small-time gambler reminisces about a hotel clerk to the clerk's successor, in Eugene O'Neill's two-actor drama."
+  source: "playbill"
+  url: "https://playbill.com/production/hughie-circle-in-the-square-theatre-vault-0000003227"
 awards: []
 source_material:
   work: null
@@ -230,7 +234,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -395,13 +398,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A small-time gambler reminisces about a hotel clerk to the clerk's successor, in Eugene O'Neill's two-actor drama.
+
+*Synopsis from [Playbill](https://playbill.com/production/hughie-circle-in-the-square-theatre-vault-0000003227).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -412,4 +416,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hughie-circle-in-the-square-theatre-vault-0000003227): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

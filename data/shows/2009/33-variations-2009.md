@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311892"
 title: "33 Variations"
 slug: "33-variations-2009"
@@ -492,6 +492,10 @@ wikipedia:
   summary: "33 Variations is a play by Moisés Kaufman, inspired by Ludwig van Beethoven's Diabelli Variations. It débuted on Broadway on March 9, 2009, starring Jane Fonda. Originally written in 2007, its world première was held at Arena Stage in Washington, D.C. before continuing on to La Jolla Playhouse in 2008."
   plot: "The play simultaneously examines the creative process behind Beethoven's Diabelli Variations and the journey of a musicologist, Katherine Brandt, to discover the meaning behind why Beethoven was compelled to write thirty-three distinct variations on a simple theme by a minor music publisher. The progression of her Amyotrophic lateral sclerosis (ALS) and her relationship with her daughter are also themes of the story, as is Beethoven's growing deafness.\nThe action takes place both in Beethoven's time and the present, switching back and forth between the two. However, at certain key points, characters from both time periods appear on stage to deliver lines simultaneously, emphasizing the parallels between the exploits of both sets of characters."
   awards_text: "2009 Tony Awards:\n\nBest Play (nominated)\nBest Performance by a Leading Actress in a Play, Jane Fonda (nominated)\nBest Performance by a Featured Actor in a Play, Zach Grenier (nominated)\nBest Scenic Design of a Play, Derek McLane (WINNER)\nBest Lighting Design of a Play, David Lander (nominated)\nIt won the 2007 Edgerton New American Play Award  and the 2008 Harold and Mimi Steinberg American Theatre Critics Association New Play Award."
+synopsis:
+  text: "In parallel tales of obsession, musicologist Katherine Brandt attempts to uncover the motivation behind Beethoven's Diabelli Variations, a series of 33 variations on an ordinary waltz by a composer he felt was beneath him."
+  source: "playbill"
+  url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
 awards:
   - id: "tony-2009-actress-play-02"
     award: "tony"
@@ -989,6 +993,7 @@ The action takes place both in Beethoven's time and the present, switching back 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

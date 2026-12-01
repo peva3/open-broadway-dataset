@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324046"
 title: "Love! Valour! Compassion!"
 slug: "love-valour-compassion-1995"
@@ -459,6 +459,10 @@ wikipedia:
   summary: "Love! Valour! Compassion! is a play by Terrence McNally. The play opened Off-Broadway in 1994 and transferred to Broadway in 1995. It won the Tony Award for Best Play and the Drama Desk Award for Outstanding Play."
   plot: "The setting is at a lakeside summer vacation house in Dutchess County, two hours north of New York City where eight gay friends spend the three major holiday weekends of one summer together for Memorial Day, Independence Day, and Labor Day. The house belongs to Gregory, a successful Broadway choreographer now approaching middle age, who fears he is losing his creativity; and his twenty-something lover, Bobby, a legal assistant who is blind. Each of the guests at their house is connected to Gregory's work in one way or another – Arthur and longtime partner Perry are business consultants; John Jeckyll, a sour Englishman, is a dance accompanist; die-hard musical theater fanatic Buzz Hauser is a costume designer and the most stereotypically gay man in the group. Only John's summer lover, Ramon, and John's twin brother James are outside the circle of friends. But Ramon is outgoing and eventually makes a place for himself in the group, and James is such a gentle soul that he is quickly welcomed."
   awards_text: null
+synopsis:
+  text: "Eight gay men confront their lives, loves and friendships over three successive weekends at a farmhouse in Duchess County, New York."
+  source: "playbill"
+  url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
 awards:
   - id: "tony-1995-actor-featured-role-play-00"
     award: "tony"
@@ -595,7 +599,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
-  - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1995
     category: "Outstanding Featured Actor in a Play"
@@ -640,7 +644,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
-  - id: "playbill-324046-1995-outstanding-director-of-a-play-00"
+  - id: "playbill-324046-1995-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1995
     category: "Outstanding Director of a Play"
@@ -908,6 +912,7 @@ The setting is at a lakeside summer vacation house in Dutchess County, two hours
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love! Valour! Compassion!](https://en.wikipedia.org/wiki/Love%21_Valour%21_Compassion%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

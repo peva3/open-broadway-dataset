@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332492"
 title: "Burn This"
 slug: "burn-this-2019"
@@ -356,6 +356,10 @@ wikipedia:
   summary: "Burn This (stylized as Burn/This for the 2019 revival) is a play by Lanford Wilson. Like much of Wilson's work, the play includes themes of gay identity and relationships."
   plot: "The play begins shortly after the funeral of Robbie, a young, gay dancer who drowned in a boating accident with his lover Dom. In attendance were Robbie's roommates: his sensitive dance partner and choreographer, Anna, and confident, gay advertising executive Larry. Soon joining them in Robbie's lower Manhattan loft are screenwriter Burton (Anna's longtime lover) and Pale (Robbie's cocaine-snorting, hyperactive restaurant manager brother). In the face of their shared tragedy, the quartet attempts to make sense of their lives and reconsider their own identities and relationships. Anna learns to be independent and self-confident. She begins to pursue her interest in choreography and begins a relationship with Pale, ending her dispassionate relationship with her longtime boyfriend."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2019-best-revival-of-a-play-02"
     award: "tony"

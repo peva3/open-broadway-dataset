@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333101"
 title: "The Rose Tattoo"
 slug: "the-rose-tattoo-2019"
@@ -482,6 +482,10 @@ wikipedia:
   summary: "The Rose Tattoo  is a three-act play written by Tennessee Williams in 1949 and 1950; after its Chicago premiere on December 29, 1950, he made further revisions to the play for its Broadway premiere on February 2, 1951, and its publication by New Directions the following month. A film adaptation was released in 1955. The Rose Tattoo tells the story of an Italian-American widow in Mississippi who has withdrawn from the world after her husband's death and expects her daughter to do the same.\nThe setting is a place in proximity to Biloxi. Jacob Adler stated that the story is disconnected from the culture of the Southern United States as the plot \"has almost no Southern connections\"."
   plot: null
   awards_text: null
+synopsis:
+  text: "A Sicilian seamstress mourning her husband's death finds love again with a passionate truck driver."
+  source: "playbill"
+  url: "https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020"
 awards:
   - id: "tony-2020-best-original-score-music-and-or-lyrics-written-for-the-theatre-02"
     award: "tony"
@@ -550,7 +554,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -784,11 +787,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A Sicilian seamstress mourning her husband's death finds love again with a passionate truck driver.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -796,6 +800,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

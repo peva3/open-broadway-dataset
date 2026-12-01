@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318300"
 title: "Small Miracle"
 slug: "small-miracle-1934"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Small Miracle is a 1934 play by Norman Krasna, presented on Broadway with Joseph Calleia in the featured role. Directed by George Abbott with a single setting designed by Boris Aronson, the three-act melodrama opened September 26, 1934, at the John Golden Theatre, New York. It continued at the 48th Street Theatre November 11, 1934 – January 5, 1935. On February 7, 1935, the play began a run at the El Capitan Theatre in Hollywood, with Calleia, Joseph King and Robert Middlemass reprising their Broadway roles.\nIt was Krasna's second play, written in the evenings while he was working as a Columbia Pictures contract writer during the day. He adapted the play for the Paramount Pictures film Four Hours to Kill! (1935)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

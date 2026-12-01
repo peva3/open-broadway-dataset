@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324058"
 title: "Seven Guitars"
 slug: "seven-guitars-1996"
@@ -405,6 +405,10 @@ wikipedia:
   summary: "Seven Guitars is a 1995 play by American playwright August Wilson. It focuses on seven African-American characters in the year 1948. The play begins and ends after the funeral of one of the main characters, showing events leading to the funeral in flashbacks. Seven Guitars represents the 1940s entry in Wilson's Pittsburgh Cycle, a decade-by-decade anthology of African-American life in Pittsburgh, Pennsylvania during the twentieth century; Wilson would revisit the stories of some of these characters in King Hedley II, set in the 1980s.\nThe play was Wilson's sixth and final collaboration with director Lloyd Richards. Their relationship suffered a breakdown during the play's development over the casting of Zakes Mokae and a new producing arrangement that gave Wilson additional veto power."
   plot: "The play begins with the characters mourning the death of their friend, blues singer Floyd \"Schoolboy\" Barton in the backyard of Vera's split-level apartment, where she, Louise, and Hedley live. After the first scene, the play proceeds with the events of the previous week.\nJust released from 90 days in a workhouse (on a trumped-up charge of vagrancy), Floyd returns to his former lover Vera's apartment. Vera distrusts Floyd after his relationship with another woman during a recording session in Chicago. That recording session—with guitarist Canewell and drummer Red Carter—resulted in Floyd's first hit song, \"That's All Right\", which plays throughout the play. Vera rejects Floyd's invitation to come to Chicago with him as he records a follow-up song. Louise receives a letter from her niece Ruby, who writes that she's moving north from Alabama after relationship issues.\nHedley, who raises and slaughters fowl in the backyard, has an advanced tuberculosis infection. He reproaches Louise for recommending he go to the local, newly integrated, sanitarium, believing that he'll be a \"big man\" when an angelic Buddy Bolden grants him a promised family fortune. Canewell—resenting Floyd for his budding stardom and fearing Chicago's over-zealous police—rebuffs Floyd's invitation to record more music in Chicago.\nThe next day, Louise talks with Vera, and supports her suspicions of Floyd, recounting her own relationship with a flighty man. Red Carter arrives with cigars to celebrate the birth of his son with Canewell and Floyd. They sing and discuss women, going to Chicago, and guns, with Hedley intermittently joining the conversation, including to argue—against Red Carter and Floyd's notion of self-advancement in the absence of an active God—that the Bible foretells a black vengeance against oppressive whites a la the Lion of Judah. Later, the characters gather to listen to a Joe Louis fight on the radio.\nAs the characters are chatting and playing whist following the fight, Ruby unexpectedly arrives, drawing both Canewell and Red Carter's flirtation. They discuss the neighbor's rooster, noting how out of place and annoying its crowing is in the city environment. Despite saying that the rooster is the king of the barnyard, like the black man, Hedley suddenly retrieves the rooster and slits its throat with his tools. The first act ends with his monologue about how the group's complaining about the rooster and its antiquated role meant that they no longer deserved it, drawing comparisons to black men in toto.\n\nRuby and Hedley talk, with Hedley recounting how he killed a man for not calling him \"King\", a name—based on Buddy Bolden—that his father called him. He propositions Ruby to give him a child, but she declines due to the age gap. Floyd faces down bureaucratic intransigence from the workhouse—which owes him $0.30 pay for each day there, but which requires a specific form—and the pawnshop—where he sold his good guitar. Though his song became a hit, Floyd didn't negotiate a contract that would reward him for its success, so he lacks enough money for the guitar, the bus fare to Chicago, and a gravestone for his mother.\nRuby reveals that she came north after her ex-partner Elmore—who she left for his possessive behavior—killed her new partner Leroy in cold blood. She is also pregnant, but doesn't know by which man. Floyd negotiates an advance with his white manager, T.L. Hall, who promises to meet with him the next morning to help him buy back his guitar. When he fails to appear, Floyd learns from Red Carter that Hall has abandoned the city after being found out for a long-term insurance fraud scheme. In despair, Floyd leaves the yard, declaring that he will make it to Chicago. The next day, no one knows where he went, despite Vera, Canewell, and Red Carter's attempts to find him.\nHedley delivers a long monologue about his father, recounting how he once beat Hedley when he asked why his father wasn't a \"big man\" who fought the system like …"
   awards_text: null
+synopsis:
+  text: "Set in 1940s Pittsburgh, Wilson’s haunting drama follows blues musician Floyd “Schoolboy” Barton, a man determined to win back the woman he loves and build a future beyond the limitations of Black life in America. As his friends gather and stories about Barton flow, what emerges is a richly layered portrait of masculinity and ambition, artistry, community and the collective weight of dreams deferred."
+  source: "playbill"
+  url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
 awards:
   - id: "tony-1996-actor-featured-role-play-00"
     award: "tony"
@@ -661,7 +665,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
-  - id: "playbill-324058-1996-outstanding-new-broadway-play-00"
+  - id: "playbill-324058-1996-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 1996
     category: "Outstanding New Broadway Play"
@@ -676,7 +680,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
-  - id: "playbill-324058-1996-outstanding-director-of-a-play-00"
+  - id: "playbill-324058-1996-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1996
     category: "Outstanding Director of a Play"
@@ -958,6 +962,7 @@ Hedley delivers a long monologue about his father, recounting how he once beat H
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Guitars](https://en.wikipedia.org/wiki/Seven_Guitars) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

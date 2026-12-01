@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2849"
 title: "The Utter Glory of Morrissey Hall"
 slug: "the-utter-glory-of-morrissey-hall-1979"
@@ -473,6 +473,10 @@ wikipedia:
   summary: "The Utter Glory of Morrissey Hall is a musical with music and lyrics by Clark Gesner and a book by Gesner and Nagle Jackson. The production opened and closed on May 13, 1979, at the Mark Hellinger Theatre on Broadway after only seven previews and one regular performance."
   plot: "Act I\nMorrissey Hall is a girls' school in England. The day has hardly begun when Headmistress Julia Faysle reads in an unflattering remark about the quality of girls produced by her school. The Sixth Form mistake her subsequent concern for their health and grooming as being a sign that they are all about to be sold into slavery. The Fifth Form, in turn, find the Sixth's newest behaviour very strange and prepare their own defenses. The headmistress' secretary, Elizabeth Wilkins, attempts to convey to the audience that she is indeed not any part of this madhouse, then returns to her duties. Meanwhile, the headmistress and her faculty chum, Foresta Studley, get carried away with jolly memories of their own girlhood at Morrissey Hall.\nA letter arrives. It is for Helen Wells-Morton, from her boyfriend, Charles. The letter contains a key, and when a trunk arrives for Helen, Headmistress Faysle uses all her wiles to try to get the key so she can open and inspect the trunk. When it is finally opened, Charles leaps out and escapes to the upper reaches of the school. Early on in all this, a salesman, Richard Tidewell, has arrived to see the Headmistress. He has waited patiently in the outer office with Elizabeth for most of the Act, but now he must go. It is revealed that he and Elizabeth have fallen in love.\n\nAct II\nThe Fifth Form, in a history competition, has won a Bumper Car ride, and the huge amusement park contraption is now set on the campus. The school loves the ride, but retaliation is obviously demanded. While Mrs. Delmonde rehearses a St. George and the Dragon pageant, the Bumper Car is attacked. It is obviously the beginning of the end. Miss Winkle, faculty leader of the Fifth Form and now drunk with power as commander of the Bumper Car, whips them around in the ride.\nIt has obviously been too much for the headmistress. She has, since the beginning of the Act, been sequestered in her office, seeing nobody, and having a lovely, quiet time pressing flowers and arranging them in an album. She is at peace. Helen, too, has found her dear if slightly reluctant Charles, and even manages to get him to sing with her on matters of the heart. But it is all too late. The Fifth and Sixth have been arming themselves from mail order catalogues, and even the Headmistress' perennial optimism seems tentative to say the least, just prior to the outbreak of full scale, all-school, hell-bent-for-leather war.\nSoon, however, life at Morrisey Hall has gone back to normal. The Sixth Form graduates and life goes on. And that does seem to be the glory of such a place: that in spite of everything—the heartrending, overwhelming odds—they do, always and ever, go on."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

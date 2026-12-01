@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313062"
 title: "Serenade"
 slug: "serenade-1935"
@@ -90,6 +90,10 @@ wikipedia:
   summary: "In music, a serenade (; also sometimes called a serenata, from the Italian) is a musical composition or performance delivered in honour of someone or something. Serenades are typically calm, light pieces of music. The term comes from the Italian word serenata, which itself derives from the Latin serenus. The sense was influenced by Italian sera \"evening\", from Latin sera, fem. of serus \"late\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

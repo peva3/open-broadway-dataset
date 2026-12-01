@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321285"
 title: "A Hole in the Head"
 slug: "a-hole-in-the-head-1957"
@@ -216,6 +216,10 @@ wikipedia:
   summary: "A Hole in the Head is a 1959 DeLuxe Color CinemaScope American comedy film directed by Frank Capra and starring Frank Sinatra, Edward G. Robinson, Eleanor Parker, Keenan Wynn, Carolyn Jones and Thelma Ritter and released by United Artists. It was based upon the play of the same name by Arnold Schulman.\nThe film introduced the Academy Award-winning song \"High Hopes\" by Sammy Cahn and Jimmy Van Heusen, a Sinatra standard used as a campaign song by John F. Kennedy during the presidential election the following year. Sinatra sings \"All My Tomorrows,\" another Cahn/Van Heusen song, under the opening titles."
   plot: "Tony Manetta moved from New York to Miami with two friends 20 years ago, searching for wealth and success. One friend, Jerry Marks, became a prosperous promoter while his younger friend drives a taxi. Tony manages a small hotel called the Garden of Eden. He was raised poor but spoiled, spending money on expensive suits and a Cadillac despite always being in debt and refusing to become more responsible. He is also the widowed father of 11-year-old son Ally.\nIn debt with the rent five months in arrears, Tony is given 48 hours by his landlord to raise $5,300 or else lose the hotel. In desperation, Tony calls his older brother Mario, who owns a clothing store and has loaned Tony money multiple times. Tony lies and says that he needs a loan because Ally is ill. Mario and his wife Sophie fly to Miami and discover the truth.\nIn Mario's eyes, Tony is a bum who wastes money on fanciful dreams rather than performing honest, hard work. He agrees to stake Tony the funds but only for a sensible small business, not dreams of fancy hotels or casinos. Mario arranges for Tony to meet Eloise Rogers, a widow and an acquaintance of Sophie, who is considered a more appropriate companion for Tony than his current girlfriend Shirl.\nTony is impressed with Eloise and Ally likes her as well. Mario offends her with prying questions about her late husband's will and finances, causing Tony to confess why they were introduced. Eloise reveals to Tony that, having lost both her husband and son, she wants to be with someone who needs her.\nJerry invites Tony to a party. Pretending to be prosperous, Tony explains his scheme to buy land in Florida and open a second Disneyland there. Jerry seems interested in being his partner again. He takes Tony to a greyhound racing track, where Tony uses the $500 that he earned from selling his Cadillac to match Jerry's large bet. His dog wins, but he lets it ride in the next race. The obvious desperation in Tony's voice as he roots for the dog to win indicates to Jerry that Tony is not a man of means. Jerry chastises him and tries to insultingly hand him some cash. When Tony throws the cash handout in Jerry's face, Tony is punched by one of Jerry's bodyguards.\nTony decides that it would be best if Ally lived in New York with Mario and Sophie and tells Ally that he is unwanted. Tony goes to the beach by himself, but Ally finds him, and soon Eloise joins them. Mario and Sophie take a long overdue vacation."
   awards_text: "The film's song \"High Hopes\" was nominated by the American Film Institute for inclusion in its 2004 AFI's 100 Years...100 Songs list."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-scenic-designer-01"
     award: "tony"

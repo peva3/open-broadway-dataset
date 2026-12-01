@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323123"
 title: "Ready When You Are, C.B.!"
 slug: "ready-when-you-are-c-b-1964"
@@ -191,6 +191,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

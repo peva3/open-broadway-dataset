@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4032"
 title: "City of Angels"
 slug: "city-of-angels-1989"
@@ -1409,6 +1409,10 @@ wikipedia:
   summary: "City of Angels is a satirical musical comedy with music by Cy Coleman, lyrics by David Zippel, and a book by Larry Gelbart. The show takes a critical look at Hollywood through the eyes of Stine, a successful writer who is adapting his latest novel into a film. The musical explores two parallel storylines: one following Stine's struggles to adapt his novel, and the other taking place within the world of the film he's creating. The musical also serves an ode to the classic film noir genre of the 1940s."
   plot: "The setting is Hollywood, California in the late 1940s, with two stories occurring simultaneously: a Hollywood comedy and a detective drama. The real-life scenes feature full-color sets and costumes, while the movie scenes are in black-and-white. With the exception of the actors playing Stine and Stone, most of the cast doubles as characters in the \"real\" world and their fictional counterparts."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1990-actor-musical-00"
     award: "tony"
@@ -1800,7 +1804,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-costume-design-00"
+  - id: "playbill-4032-1990-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1990
     category: "Outstanding Costume Design"
@@ -1815,7 +1819,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-lighting-design-00"
+  - id: "playbill-4032-1990-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1990
     category: "Outstanding Lighting Design"
@@ -1830,7 +1834,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-set-design-00"
+  - id: "playbill-4032-1990-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1990
     category: "Outstanding Set Design"
@@ -1875,7 +1879,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-actress-in-a-musical-00"
+  - id: "playbill-4032-1990-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1990
     category: "Outstanding Actress in a Musical"
@@ -1890,7 +1894,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1990
     category: "Outstanding Actor in a Musical"
@@ -1905,7 +1909,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
-  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 1990
     category: "Outstanding Actor in a Musical"

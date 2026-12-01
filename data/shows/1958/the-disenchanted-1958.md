@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322974"
 title: "The Disenchanted"
 slug: "the-disenchanted-1958"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "The Disenchanted is a 1950 American novel by Budd Schulberg.\nThe novel is about a young screenwriter, Shep, who collaborates on a screenplay about a college winter festival with a famous novelist, Manley Halliday, who was successful in the 1920s but is now considered over the hill. It was reportedly based on Schulberg's experiences writing the film Winter Carnival with F. Scott Fitzgerald.\nSheilah Graham wrote the novel contained \"a one-dimensional portrait of Scott. It showed him at his very worst, whining, antagonistic, boastful, exhausted. It simply was not true. When he was drunk, perhaps, but Budd had also seen Scott sober... He was not the miserable man in Schulberg’s book. How could Budd, who professed to love Scott, who seemed to regard himself as his heir, present such a dreadful image of him to the world?\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-play-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311601"
 title: "Say Goodnight, Gracie"
 slug: "say-goodnight-gracie-2002"
@@ -459,6 +459,10 @@ wikipedia:
   summary: "Say Goodnight, Gracie is a one-man play by Rupert Holmes.\nAdapted from the reminiscences of George Burns, the multimedia presentation traces the comedian-raconteur's life from his childhood on the Lower East Side of Manhattan to his early career in vaudeville to his momentous meeting and subsequent personal and professional relationships with wife Gracie Allen.\nAfter 27 previews, the Broadway production, directed by John Tillinger, opened on October 10, 2002, at the Helen Hayes Theatre, where it ran for 364 performances. It is the third-longest-running solo show in Broadway history. Frank Gorshin starred as Burns, and Didi Conn provided the pre-recorded voice of Allen.\nHolmes was nominated for the Tony Award for Best Play and Gorshin was nominated for the Drama Desk Award for Outstanding Solo Performance.\nThe production has toured extensively throughout the United States following its New York closing, with Joel Rooks, Don McArt, and Alan Safier taking over for Gorshin as George Burns. Jamie Farr filled in for Gorshin on tour for two months when he became ill in 2004, but Gorshin returned to the role before his death in 2005."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2003-play-02"
     award: "tony"
@@ -490,7 +494,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/say-goodnight-gracie-helen-hayes-theatre-vault-0000006703"
-  - id: "playbill-311601-2003-outstanding-solo-performance-00"
+  - id: "playbill-311601-2003-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2003
     category: "Outstanding Solo Performance"

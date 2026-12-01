@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323985"
 title: "Search and Destroy"
 slug: "search-and-destroy-1992"
@@ -328,6 +328,10 @@ wikipedia:
   summary: "Search and Destroy is a 1995 drama film based on a stage play by Howard Korder and directed by David Salle.  The film stars Griffin Dunne, repeating his role from the stage production, Rosanna Arquette, Illeana Douglas, Ethan Hawke, Dennis Hopper, John Turturro and Christopher Walken, and features Martin Scorsese as \"The Accountant.\" Salle was nominated for the Grand Special Prize at the Deauville American Film Festival."
   plot: "Middle-aged Martin Mirkhein (Griffin Dunne) is a complete failure. He has run a successful business into debt, his marriage is falling apart, and now he owes the IRS $147,956 in back taxes. Martin may not have much going for him but he has read \"Daniel Strong,\" a best-selling, self-help novel by the popular TV guru Dr. Waxling (Dennis Hopper). Now he wants to turn the novel into a major motion picture. To do that, Martin needs the rights and the revenue. Given his grating personality and terrible track record, it won't be easy to get hold of either. He sets out to meet with Dr. Waxling but ends up sleeping with Waxling's screenwriter-assistant Marie (Illeana Douglas) instead. Determined to make a movie, Martin and Marie move to New York. There, they get involved with wealthy Kim Ulander (Christopher Walken), an enigmatic businessman with quirky tendencies and a repressed desire to live dangerously. If they aren't careful, this daring duo may not come out of this deal alive."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323985-1992-outstanding-director-of-a-play-00"
     award: "Outstanding Director of a Play"

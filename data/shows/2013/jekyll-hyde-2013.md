@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330251"
 title: "Jekyll & Hyde"
 slug: "jekyll-hyde-2013"
@@ -654,6 +654,10 @@ wikipedia:
   summary: "Jekyll & Hyde is a 1990 musical based on the 1886  novella The Strange Case of Dr Jekyll and Mr Hyde by Robert Louis Stevenson. Originally conceived for the stage by Frank Wildhorn and Steve Cuden, it features music by Frank Wildhorn, a book by Leslie Bricusse and lyrics by all of them. After a world premiere run in Houston, Texas, the musical embarked on a national tour of the United States prior to its Broadway debut in 1997. \nMany awarded international productions in various languages (more than 20 countries) have since been staged including two subsequent North American tours, two tours in the United Kingdom, a concert version, a revamped US tour in 2012, a 2013 Broadway revival featuring Constantine Maroulis, and an Australian concert version in 2019 starring Anthony Warlow."
   plot: "The majority of the show's story has not changed from production to production, but many of the songs have been altered, cut or replaced since the show debuted."
   awards_text: null
+synopsis:
+  text: "In this musical adaptation of the Robert Louis Stevenson novel, a London doctor accidentally unleashes his evil alternate personality in his quest to cure his father's mental illness."
+  source: "playbill"
+  url: "https://playbill.com/production/jekyll-hyde-marquis-theatre-vault-0000013998"
 awards: []
 source_material:
   work: null
@@ -929,4 +933,5 @@ The majority of the show's story has not changed from production to production, 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jekyll & Hyde (musical)](https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jekyll-hyde-marquis-theatre-vault-0000013998): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7679"
 title: "Up in Central Park"
 slug: "up-in-central-park-1945"
@@ -714,6 +714,10 @@ wikipedia:
   summary: "Up in Central Park is a Broadway musical with a book by Herbert Fields and Dorothy Fields, lyrics by Dorothy Fields, and music by Sigmund Romberg.  The musical, originally called \"Central Park\" before Broadway (see image of sheet music), was Romberg's last stage work produced during his lifetime.\nProduced by Michael Todd, the Broadway production, staged by John Kennedy, and choreographed by Helen Tamiris, opened on January 27, 1945 at the New Century Theatre, where it ran for 504 performances.  The cast included Noah Beery Sr., Wilbur Evans and Betty Bruce.\nThe musical is set in the Boss Tweed era of New York City in the 1870s.  Wilbur Evans plays John Matthews, a New York Times reporter investigating the Tweed’s crooked political machine, especially the fraud connected with constructing Central Park.\nHe falls in love with the daughter of one of the Boss’ ward heelers, who marries a politician, who is killed.  She later rekindles her love for Matthews. The settings, costumes and dances evoked the lithographs of Currier and Ives."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

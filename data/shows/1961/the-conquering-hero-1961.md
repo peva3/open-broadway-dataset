@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2609"
 title: "The Conquering Hero"
 slug: "the-conquering-hero-1961"
@@ -582,6 +582,10 @@ wikipedia:
   summary: "The Conquering Hero is a musical with a music by Mark Charlap, lyrics by Norman Gimbel, and book by Larry Gelbart. The musical was based on Preston Sturges's 1944 film Hail the Conquering Hero. The musical ran for only eight performances on Broadway in 1961."
   plot: null
   awards_text: null
+synopsis:
+  text: "A small-town son of a heroic soldier enlists in the marines but is immediately discharged because of hay fever. He does not come home, however, until he has made it look like he deserves a hero's welcome, in this musical adaptation of the film Hail the Conquering Hero."
+  source: "playbill"
+  url: "https://playbill.com/production/the-conquering-hero-anta-playhouse-vault-0000005314"
 awards: []
 source_material:
   work: null
@@ -596,7 +600,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -801,7 +804,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A small-town son of a heroic soldier enlists in the marines but is immediately discharged because of hay fever. He does not come home, however, until he has made it look like he deserves a hero's welcome, in this musical adaptation of the film Hail the Conquering Hero.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-conquering-hero-anta-playhouse-vault-0000005314).*
 
 ## Data Gaps
 
@@ -809,7 +814,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -820,3 +824,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Conquering Hero](https://en.wikipedia.org/wiki/The_Conquering_Hero) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-conquering-hero-anta-playhouse-vault-0000005314): production synopsis.

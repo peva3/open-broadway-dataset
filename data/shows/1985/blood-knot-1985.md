@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324348"
 title: "Blood Knot"
 slug: "blood-knot-1985"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "Blood Knot is an early play by South African playwright, actor, and director Athol Fugard. Its single-performance premier was in 1961 in Johannesburg, South Africa, with the playwright and Zakes Mokae playing the brothers Morris and Zachariah.\nLucille Lortel produced The Blood Knot, starring J. D. Cannon as Morris and James Earl Jones as Zachariah, at the Cricket Theatre, Off Broadway, in New York City, in 1964, \"launch[ing]\" Fugard's \"American career\". It was the first South African play performed with an interracial cast.\nIts Broadway premiere was at the John Golden Theatre, in 1986, with Fugard and Mokae playing the brothers, as they had in the play's premiere.\nThe play was most recently performed in Johannesburg, South Africa in 2010 as part of Mandela Day celebrations, with Michael Brando playing the lead role of Morris."
   plot: "The only two characters in the two-hander play are the brothers Morris and Zachariah. Both were raised by the same black mother, but have different fathers, and Morris is much more fair-skinned than Zachariah. Morris can pass for white, and has done so in the past, but now he has returned to live with Zachariah in a small, miserable shack in the \"colored\" section of Port Elizabeth. Morris keeps the house, while Zachariah works to support them both. They are saving money in the hope of buying a farm of their own some day. Both Morris and Zachariah have rich imaginations and have taken part in role-playing games together since they were small boys.\nAt Morris's insistence, the lonely Zachariah has struck up a pen-pal relationship with a white girl and entertains fantasies that she might fall in love with him. The more level-headed Morris tries to disabuse Zachariah of such notions and warns him that in segregated South Africa, such a relationship can only mean trouble, especially since the girl has indicated in letters that her brother is a policeman.\nMorris's fears are soon realized, when Zachariah's pen-pal writes to say that she is coming to visit Port Elizabeth and wants to meet Zachariah. Zachariah must face the tragic truth that he can never have a future with her, that she can never love him, and that she would be horrified to see who he really is. To avoid having her meet Zachariah, the brothers agree to have the white-looking Morris meet her and pretend to be Zachariah.\nTo prepare for the date, Zachariah buys some fine \"white\" clothes with the money that he and his brother had been saving. When Morris puts on the clothes, he begins to adopt the white mannerisms and speech patterns that he had learned years earlier when trying to \"pass\" in white society. As he does so, he begins to treat his brother like an inferior, as any middle-class white South African would treat a black servant.\nWhen a letter arrives, indicating that the girl will not be coming for a visit after all, Zachariah and his relieved brother begin a new role-playing game. This time, the game takes bizarre twists.\nThe play ends with no real resolution. Morris and Zachariah will, apparently, remain together for many unhappy years to come, needing each other, but unable to bridge the gap brought about by their respective skin tones."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-play-02"
     award: "tony"

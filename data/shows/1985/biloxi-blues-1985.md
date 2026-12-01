@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323874"
 title: "Biloxi Blues"
 slug: "biloxi-blues-1985"
@@ -681,6 +681,10 @@ wikipedia:
   summary: "Biloxi Blues is a semi-autobiographical play by Neil Simon. It portrays the conflict of Sergeant Merwin J. Toomey and Arnold Epstein, one of many privates enlisted in the military stationed in Biloxi, Mississippi, seen through the eyes of Eugene Jerome, one of the other soldiers. This play is the second chapter in what is known as his Eugene trilogy, following Brighton Beach Memoirs and preceding Broadway Bound. The play won the Tony Award for Best Play, and Barry Miller won a Tony Award for Best Featured Actor in a Play for his performance as Arnold Epstein."
   plot: null
   awards_text: "Source: Tony Awards at BroadwayWorld, Playbill\n\nTony Award for Best Play (winner)\nTony Award for Best Performance by a Featured Actor in a Play (Barry Miller, winner)\nTony Award for Best Direction of a Play (Gene Saks, winner)\nTheatre World Award (Barry Miller, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Featured Actor in a Play (Barry Miller, winner; William  Sadler, nominee)\nDrama Desk Award for Outstanding Director of a Play (Gene Saks, nominee)\nNew York Drama Critics' Circle for Best Play (nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-actor-featured-role-play-00"
     award: "tony"
@@ -757,7 +761,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/biloxi-blues-neil-simon-theatre-vault-0000000870"
-  - id: "playbill-323874-1985-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-323874-1985-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1985
     category: "Outstanding Featured Actor in a Play"

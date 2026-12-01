@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6802"
 title: "Putting It Together"
 slug: "putting-it-together-1999"
@@ -519,6 +519,10 @@ wikipedia:
   summary: "Putting it Together is a musical revue showcasing the songs of Stephen Sondheim.  Drawing its title from a song in Sunday in the Park with George, it was devised by Sondheim and Julia McKenzie. The revue has received several productions, beginning with its premiere in England in 1992, Off-Broadway in 1993, Broadway in 1999 and the West End in 2014."
   plot: null
   awards_text: null
+synopsis:
+  text: "Celebrate legendary composer and lyricist Stephen Sondheim by revisiting nearly 30 of the most poignant, powerful and witty songs in the American musical theatre canon. This beautiful, funny and emotionally charged musical review exposes the complicated relationships and deepest desires of two couples out for an elegant evening. Putting It Together explores the breadth of Sondheim's acclaimed career, including numbers from Follies, Sunday in the Park with George, Company, A Little Night Music, A Funny Thing Happened on the Way to the Forum and more."
+  source: "playbill"
+  url: "https://playbill.com/production/putting-it-together-ethel-barrymore-theatre-vault-0000004299"
 awards:
   - id: "tony-2000-actor-musical-02"
     award: "tony"
@@ -558,7 +562,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -814,12 +817,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Celebrate legendary composer and lyricist Stephen Sondheim by revisiting nearly 30 of the most poignant, powerful and witty songs in the American musical theatre canon. This beautiful, funny and emotionally charged musical review exposes the complicated relationships and deepest desires of two couples out for an elegant evening. Putting It Together explores the breadth of Sondheim's acclaimed career, including numbers from Follies, Sunday in the Park with George, Company, A Little Night Music, A Funny Thing Happened on the Way to the Forum and more.
+
+*Synopsis from [Playbill](https://playbill.com/production/putting-it-together-ethel-barrymore-theatre-vault-0000004299).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -827,6 +831,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Putting It Together](https://en.wikipedia.org/wiki/Putting_It_Together) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/putting-it-together-ethel-barrymore-theatre-vault-0000004299): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

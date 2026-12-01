@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322232"
 title: "Yanni"
 slug: "yanni-1993"
@@ -74,6 +74,10 @@ wikipedia:
   summary: "Yiannis Chryssomallis (Greek: Γιάννης Χρυσομάλλης; born November 14, 1954), known professionally as Yanni (  YAH-nee), is a Greek composer, keyboardist, pianist, and music producer.\nYanni uses the musical shorthand that he developed as a child, blending jazz, classical, soft rock, and world music to create predominantly instrumental works. Although this genre of music was not well suited for commercial pop radio and music television, Yanni received international recognition by producing concerts at historic monuments and by producing videos that were broadcast on public television. His breakthrough concert, Live at the Acropolis, yielded the second best-selling music concert video of all time. Additional historic sites for Yanni's concerts have included India's Taj Mahal, China's Forbidden City, the United Arab Emirates' Burj Khalifa, Russia's Kremlin, Puerto Rico's El Morro castle, Lebanon's ancient city of Byblos, Tunisia's Roman Theatre of Carthage, India's Laxmi Vilas Palace, the Egyptian pyramids and Great Sphinx of Giza, and the Amman Citadel.\nAt least sixteen of Yanni's albums have peaked at No. 1 in Billboard's \"Top New Age Album\" category, and two albums (Dare to Dream …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315146"
 title: "Roadside"
 slug: "roadside-1930"
@@ -163,6 +163,10 @@ wikipedia:
   summary: "Roadside may refer to:\n\nRoad verge, a strip of greenery between a road and a sidewalk\nShoulder (road), an emergency stopping lane by the verge of a road\nRoadside, Caithness, Scotland, a village\nRoadside (film), a 2013 American horror film\nRoadside (musical), a 2001 off-Broadway musical\nRoadside, a 1930 play by Lynn Riggs; basis for the musical\n\"Roadside\", a song by The Game from Born 2 Rap\n\"Roadside\", a song by Rise Against from The Sufferer & the Witness\nThe Roadside, an EP by Billy Idol"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3674"
 title: "The Boys from Syracuse"
 slug: "the-boys-from-syracuse-1938"
@@ -713,6 +713,10 @@ wikipedia:
   summary: "The Boys from Syracuse is a musical by Richard Rodgers and lyrics by Lorenz Hart, based on William Shakespeare's play The Comedy of Errors, as adapted by librettist George Abbott.  The score includes swing and other contemporary rhythms of the 1930s.  The show was the first musical based on a Shakespeare play. The Comedy of Errors was itself loosely based on a Roman play, The Menaechmi, or the Twin Brothers, by Plautus.\nThe show premiered on Broadway in 1938 and Off-Broadway in 1963, with later productions including a West End run in 1963 and in a Broadway revival in 2002.  A film adaptation was released in 1940.  Well-known songs from the score include \"Falling in Love with Love\", \"This Can't Be Love\" and \"Sing for Your Supper\"."
   plot: "Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated from each other  in a shipwreck as young children.  Their servants, both named Dromio, are also long-separated identical twins.  When the pair from Syracuse come to Ephesus, a comedy of errors and mistaken identities ensues when the wives of the Ephesians, Adriana and her servant Luce, mistake the two strangers for their husbands.  Adriana's sister Luciana and the Syracuse Antipholus fall in love.  But all ends happily."
   awards_text: null
+synopsis:
+  text: "Rodgers and Hart's musical comedy, adapted from Shakespeare's The Comedy of Errors, follows master-and-slave sets of twins, separated at birth and causing confusion with their various spouses and love interests in ancient Greece."
+  source: "playbill"
+  url: "https://playbill.com/production/the-boys-from-syracuse-alvin-theatre-vault-0000000949"
 awards: []
 source_material:
   work: null
@@ -973,3 +977,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boys from Syracuse](https://en.wikipedia.org/wiki/The_Boys_from_Syracuse) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-boys-from-syracuse-alvin-theatre-vault-0000000949): production synopsis.

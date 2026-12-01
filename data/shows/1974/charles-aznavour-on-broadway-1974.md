@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3928"
 title: "Charles Aznavour on Broadway"
 slug: "charles-aznavour-on-broadway-1974"
@@ -88,6 +88,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10390"
 title: "Mary Poppins"
 slug: "mary-poppins-2006"
@@ -3500,6 +3500,10 @@ wikipedia:
   summary: "Mary Poppins is a musical with music and lyrics by the Sherman Brothers and additional music and lyrics by George Stiles and Anthony Drewe, and a book by Julian Fellowes. The musical is based on the similarly titled Mary Poppins children's books by P. L. Travers and the 1964 Disney film and is a fusion of various elements from the two, including songs from the film.\nProduced by Cameron Mackintosh and Disney Theatrical Productions and directed by Richard Eyre with co-direction from Matthew Bourne who also acted as co-choreographer with Stephen Mear, the original West End production opened in December 2004 and won two Olivier Awards, one for Best Actress in a Musical and the other for Best Theatre Choreographer. A Broadway production with a near-identical creative team opened in November 2006, with only minor changes from the West End version. It received seven Tony nominations, including Best Musical, and won for Best Scenic Design in a Musical. The original Broadway production closed in March 2013, after 2,619 performances. Touring and international productions followed.\nThe musical has become a popular choice for schools and community theatres to produce."
   plot: "Bert, a man of many professions, introduces the audience to Cherry Tree Lane (\"Prologue/Chim Chim Cher-ee/Cherry Tree Lane – Part 1\") in Edwardian London. Number 17 is where the Banks family lives: George and Winifred Banks, their two naughty children Jane and Michael, their cook/maid, Mrs. Brill and their house boy, Robertson Ay. Things are not going well for Jane and Michael. They are out of control and, as the show starts, their latest nanny, Katie Nanna, storms out. After that, Mrs. Brill and Robertson Ay complain about living in a \"madhouse.\" The children decide to write the advertisement for a new nanny (\"The Perfect Nanny\"), but George, having a very different idea of what constitutes the perfect nanny, tears up the piece of paper and throws it in the fireplace. The family all reflect on if they will ever find the perfect nanny (\"Cherry Tree Lane - Part 2\"). Within moments, Mary Poppins arrives, restored advertisement in hand, and takes charge of the Banks children, having every confidence in her own qualifications and merits (\"Practically Perfect\").\nOn the children's first outing to the park, they meet Bert and, despite their reservations, Mary teaches them that they must learn to look past appearances. To illustrate the point, Mary brings the park statues, including a mythological figure named Neleus, to life (\"Jolly Holiday\"). A storm starts to brew and the children quickly hurry home, but not before Neleus mentions how much he misses his father.\nWhile Mary manages the children, other problems lie with their parents. Winifred is aware that she is somehow disappointing both her children and her husband. George, on the other hand, can't understand why she finds the role of wife and mother so difficult. In an effort to please her husband, Winifred sends out invitations for a smart tea party (\"Cherry Tree Lane (Reprise) / Being Mrs. Banks / Jolly Holiday (Reprise)\"). Mrs. Brill makes the preparations, while telling an eager Robertson Ay to keep his hands off. The children inadvertently sabotage the kitchen preparations, but Mary sorts it out with a lesson (\"A Spoonful of Sugar\"). However, it is then revealed that none of the invitees are coming and Winifred reflects on her failure at pleasing George (\"A Spoonful Of Sugar (Reprise)\").\nMary takes the children to visit their father at the bank where he works (\"Precision and Order\"). There, George is busy dealing with possible investment clients: firstly, an ambitious man named Herr Von Hussler with an elaborate money-making scheme, and then a middle-class man named John Northbrook with a simple factory project. George is furious when Mary turns up with the children, but an innocent question asked by Jane (What's more important, a good man or a good idea?) makes him realise how much his values have changed (\"A Man Has Dreams\") since he was an idealistic young man. He then decides to accept Northbrook's project and rejects Von Hussler's, even though he knows the bank disapproves.\nOutside St. Paul's Cathedral, Mary introduces the children to the Bird Woman (\"Feed the Birds\"). Jane is suspicious of her, but Michael responds to the Bird Woman and throws crumbs for the birds. On the trip home, the children meet the enigmatic Mrs. Corry who runs a magic sweet shop that also sells words (\"Supercalifragilisticexpialidocious\").\nThe children return home in high spirits, unaware that things have gone wrong for their father. Unknown to them, George's decision to reject Von Hussler has cost the bank dearly, and he is suspended without pay. George explodes with rage at the children and they are sent to the nursery. Reacting to their father's outburst, Mary briefly points out that other members of the family are rarely there to take care of the parents, before Jane and Michael get into a fight over Jane's doll Valentine, prompting a displeased Mary to order them to bed and enchant them to sleep. The frightening consequence of Jane's anger becomes apparent moments afterwards, as Valentine …"
   awards_text: null
+synopsis:
+  text: "Based on the books by P.L. Travers and the classic Walt Disney film, this is the story of the Banks family and how their lives change when nanny Mary Poppins arrives at their home at 17 Cherry Tree Lane in London."
+  source: "playbill"
+  url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
 awards:
   - id: "tony-2007-actor-musical-04"
     award: "tony"
@@ -3771,7 +3775,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
-  - id: "playbill-10390-2007-outstanding-choreography-00"
+  - id: "playbill-10390-2007-outstanding-choreography-02"
     award: "Outstanding Choreography"
     year: 2007
     category: "Outstanding Choreography"
@@ -3786,7 +3790,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
-  - id: "playbill-10390-2007-outstanding-choreography-01"
+  - id: "playbill-10390-2007-outstanding-choreography-03"
     award: "Outstanding Choreography"
     year: 2007
     category: "Outstanding Choreography"
@@ -3861,7 +3865,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
-  - id: "playbill-10390-2007-outstanding-actress-in-a-musical-00"
+  - id: "playbill-10390-2007-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2007
     category: "Outstanding Actress in a Musical"
@@ -3876,7 +3880,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
-  - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"
@@ -4503,6 +4507,7 @@ The children return home in high spirits, unaware that things have gone wrong fo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary Poppins (musical)](https://en.wikipedia.org/wiki/Mary_Poppins_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

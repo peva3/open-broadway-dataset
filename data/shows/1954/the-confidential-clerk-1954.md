@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322868"
 title: "The Confidential Clerk"
 slug: "the-confidential-clerk-1954"
@@ -162,6 +162,10 @@ wikipedia:
   summary: "The Confidential Clerk is a comic verse play by T. S. Eliot performed in 1953."
   plot: "Sir Claude Mulhammer, a wealthy entrepreneur, decides to smuggle his illegitimate son Colby into the household by employing him as his confidential clerk. He hopes that his eccentric wife, Lady Elizabeth Mulhammer, will take a liking to the boy and allow him to live as her adopted son. She in fact becomes convinced that Colby is actually her own son. Meanwhile, Lucasta Angel wants to marry B. Kaghan, but neither seems to have any parents at all. A drama of mistaken identity and confusion ensues. The \"confidential clerk\" of the title refers both to Colby, in his new job, and Eggerson, Sir Claude's old clerk who is seen retiring at the start of the play but returns in the final act to resolve the situation."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6131"
 title: "The Music Man"
 slug: "the-music-man-2000"
@@ -1409,6 +1409,10 @@ wikipedia:
   summary: "The Music Man is a musical with book, music, and lyrics by Meredith Willson, based on a story by Willson and Franklin Lacey. The plot concerns con man Harold Hill, who poses as a boys' band organizer and leader.  He sells band instruments and uniforms to naïve Midwestern townsfolk, promising to train the members of the new band. Harold is no musician, however, and plans to skip town without giving any music lessons. Prim librarian and piano teacher Marian sees through him, but when Harold helps her younger brother overcome his lisp and social awkwardness, Marian begins to fall in love with him. He risks being caught to win her heart.\nIn 1957, the show became a hit on Broadway, winning five Tony Awards, including Best Musical, and running for 1,375 performances. The cast album won the first Grammy Award for Best Musical Theater Album and spent 245 weeks on the Billboard charts. The show's success led to Broadway and West End revivals, a popular 1962 film adaptation and a 2003 television adaptation. The Music Man is frequently produced by both professional and amateur theater companies and is a popular choice for high school and college productions."
   plot: "In the early summer of 1912, aboard a train leaving Rock Island, Illinois, Charlie Cowell and other traveling salesmen debate whether modern conveniences are making their profession more difficult. \"Professor\" Harold Hill is discussed as one whose sales skills make him immune from such changes (\"Rock Island\"). Charlie says that Hill is a con man who promises to form boys' marching bands, then skips town after taking payments for instruments and uniforms. Upon the train's arrival in River City, Iowa, a passenger leaves the train with a suitcase labeled \"Professor Harold Hill\".\nAfter townspeople of River City describe their reserved, \"chip-on-the-shoulder attitude\" (\"Iowa Stubborn\"), Harold sees his old friend and shill, Marcellus Washburn, who has \"gone legit\" and now lives in the town. Marcellus tells Harold that the only person who might expose him is the only trained musician in town, Marian Paroo, the librarian who gives piano lessons. He also informs Hill that a new pool table was just delivered to the town's local billiard parlor so, to launch his scheme, Harold convinces River City parents of the \"trouble\" that can come from a pool table in the community (\"Ya Got Trouble\"). Harold follows Marian home, attempting to flirt with her, but she ignores him. Marian gives a piano lesson to a little girl named Amaryllis while arguing with her widowed mother about her high \"standards where men are concerned\"; she mentions the man who followed her home (\"Piano Lesson/If You Don't Mind My Saying So\"). Marian's self-conscious 10-year-old brother Winthrop arrives home. Amaryllis, who secretly likes Winthrop but teases him about his lisp, asks Marian to whom she should say goodnight on the evening star, since she doesn't have a sweetheart. Marian tells her to just say goodnight to her \"someone\" (\"Goodnight, My Someone\").\nThe next day, bumbling Mayor Shinn and his overbearing wife Eulalie MacKecknie Shinn lead the festivities for Independence Day at the high school gym (\"Columbia, the Gem of the Ocean\") but are interrupted by a firecracker set off by troublemaker Tommy Djilas. Harold takes the stage and announces to the townspeople that he will prevent \"sin and corruption\" from the presence of the pool table by forming a boys' band (\"Ya Got Trouble [reprise]/Seventy-Six Trombones\"). Mayor Shinn, who owns the billiard parlor, tells the bickering school board to get Harold's credentials, but Harold gets them to sing as a Barbershop Quartet to distract them (\"Ice Cream/Sincere\"). Harold also sets up Zaneeta, the mayor's eldest daughter, with Tommy, and persuades Tommy to work as his assistant. After another rejection by Marian, Harold is determined to win her (\"The Sadder But Wiser Girl\"). The town ladies are very excited about the band and the ladies' dance committee that Harold plans to form. He mentions Marian, and they imply (falsely, it turns out) that she had an affair with a now-deceased miser, who willed the library building to the town but left all the books to Marian. They warn Harold that she advocates \"dirty books\" by \"Chaucer, Rabelais and Balzac\" (\"Pick-a-Little, Talk-a-Little\"). The school board arrives to review Harold's credentials, but he leads them in song and slips away (\"Goodnight, Ladies\").\nThe next day, Harold walks into the library to woo Marian in earnest (\"Marian the Librarian\"). For a moment, she forgets her decorum and dances with Harold and the teenagers. Harold kisses her; when she tries to slap him, she accidentally hits Tommy instead. With Tommy's help, Harold signs up all the boys in town to be in his band, including Winthrop. Mrs. Paroo likes Harold and tries to find out why Marian is not interested. Marian describes her ideal man (\"My White Knight\", rewritten for the film version as \"Being in Love\"). She sets out to give Mayor Shinn evidence against Harold that she found in the Indiana State Educational Journal, but they are interrupted by the arrival of the Wells Fargo wagon, which delivers the band …"
   awards_text: null
+synopsis:
+  text: "There is trouble in River City when con artist Harold Hill arrives in town. There's only one problem with his plans—he falls in love with the straight-laced librarian, Marian. Featuring songs such as \"Seventy-Six Trombones,\" \"Trouble,\" \"'Til There Was You,\" \"Pickalittle\" and \"Gary, Indiana.\""
+  source: "playbill"
+  url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
 awards:
   - id: "tony-2000-actor-musical-01"
     award: "tony"
@@ -1665,7 +1669,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-revival-of-a-musical-00"
+  - id: "playbill-6131-2000-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2000
     category: "Outstanding Revival of a Musical"
@@ -1680,7 +1684,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-actor-in-a-musical-00"
+  - id: "playbill-6131-2000-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2000
     category: "Outstanding Actor in a Musical"
@@ -1695,7 +1699,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-actress-in-a-musical-00"
+  - id: "playbill-6131-2000-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2000
     category: "Outstanding Actress in a Musical"
@@ -1710,7 +1714,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-choreography-00"
+  - id: "playbill-6131-2000-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2000
     category: "Outstanding Choreography"
@@ -1725,7 +1729,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-costume-design-00"
+  - id: "playbill-6131-2000-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2000
     category: "Outstanding Costume Design"
@@ -1740,7 +1744,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
-  - id: "playbill-6131-2000-outstanding-director-of-a-musical-00"
+  - id: "playbill-6131-2000-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2000
     category: "Outstanding Director of a Musical"
@@ -2192,6 +2196,7 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316016"
 title: "No More Ladies"
 slug: "no-more-ladies-1934"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "No More Ladies was a 1934 Broadway three-act comedy written by A. E. Thomas, produced by Lee Shubert, and staged by Harry Wagstaff Gribble with scenic design created by Watson Barratt. It ran for 162 performances from January 23, 1934 to June 1934 at the Booth Theatre. The play was included in Burns Mantle's The Best Plays of 1933-1934. It was adapted into the 1935 film No More Ladies directed by Edward H. Griffith and starring Joan Crawford,\nRobert Montgomery and Franchot Tone."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

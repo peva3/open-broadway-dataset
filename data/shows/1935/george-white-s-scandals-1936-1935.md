@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4762"
 title: "George White's Scandals [1936]"
 slug: "george-white-s-scandals-1936-1935"
@@ -984,6 +984,10 @@ wikipedia:
   summary: "George White's Scandals were a long-running string of Broadway revues produced by George White that ran from 1919–1939, modeled after the Ziegfeld Follies. The \"Scandals\" launched the careers of many entertainers, including W. C. Fields, the Three Stooges, Ray Bolger, Helen Morgan, Ethel Merman, Ann Miller, Eleanor Powell, Bert Lahr and Rudy Vallée. Louise Brooks, Dolores Costello,  Barbara Pepper, and Alice Faye got their show business start as lavishly (or scantily) dressed chorus girls strutting to the \"Scandal Walk\". The Black Bottom, danced by Ziegfeld Follies star Ann Pennington and Tom Patricola, touched off a national dance craze. \nSeveral dozen of George Gershwin's songs first appeared in the 1920–24 editions of Scandals, mostly with lyricists Arthur Jackson for the first two years and Buddy De Sylva and E. Ray Goetz thereafter. Two of these songs became standards: \"Stairway to Paradise\" (1922, lyrics by De Sylva and Ira Gershwin under his early pseudonym, \"Arthur Francis\") and \"Somebody Loves Me\" (1924, lyrics by Ballard MacDonald and De Sylva). George Gershwin and De Sylva's twenty-minute opera Blue Monday was first performed in the 1922 edition but dropped after …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

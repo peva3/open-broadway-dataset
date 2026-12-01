@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330716"
 title: "The Last Ship"
 slug: "the-last-ship-2014"
@@ -739,6 +739,10 @@ wikipedia:
   summary: "The Last Ship is an original musical with music and lyrics by Sting.\nInspired by Sting's own childhood experiences and the shipbuilding industry in Wallsend, Tyne and Wear,  the musical with book by John Logan and Brian Yorkey played at the Bank of America Theatre in Chicago, before moving to the Neil Simon Theatre on Broadway in 2014. The musical received two Tony Award nominations in 2015, for Best Original Score and Best Orchestrations.\nThe musical was later significantly revised. Following a UK national tour and subsequent six-week run at the Princess of Wales Theatre in Toronto, it embarked on a US national tour with the official opening at the Ahmanson Theatre, Los Angeles on 22 January 2020."
   plot: "The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and Sting's own childhood experiences, particularly his relationship with his father who had been an engineer in a family of shipwrights. It tells the story about community and the demise of the shipbuilding industry in Wallsend, Tyne and Wear, with the closure of the town's Swan Hunter shipyard. \"I did everything in my power to escape Wallsend... I became successful, but I owe a debt to that community. This play is me trying to honour that community, trying to pay back what they gave me -- a sense of self but also the engine that allowed me to escape. That's the strange paradox. I love where I come from, I'm glad I escaped, at the same time I need to tell that story as a sort of 'soul debt'.\""
   awards_text: null
+synopsis:
+  text: "Set in the English seafaring town of Wallsend, a close-knit community where life has always revolved around the local shipyard, Gideon Fletcher dreams of a different future. He sets out to travel the world, leaving his life and his love behind. When Gideon returns home 14 years later, he finds the shipyard's future in grave danger and his childhood sweetheart engaged to someone else."
+  source: "playbill"
+  url: "https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056"
 awards:
   - id: "tony-2015-orchestrations-03"
     award: "tony"
@@ -1210,6 +1214,7 @@ The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and St
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Ship (musical)](https://en.wikipedia.org/wiki/The_Last_Ship_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

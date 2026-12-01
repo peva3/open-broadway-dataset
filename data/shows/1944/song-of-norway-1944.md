@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7246"
 title: "Song of Norway"
 slug: "song-of-norway-1944"
@@ -944,6 +944,10 @@ wikipedia:
   summary: "Song of Norway is an operetta written in 1944 by Robert Wright and George Forrest, adapted from the music of Edvard Grieg and the book by Milton Lazarus and Homer Curran. A very loose film adaptation with major changes to both the book and music was released in 1970."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

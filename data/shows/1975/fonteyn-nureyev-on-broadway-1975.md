@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321800"
 title: "Fonteyn & Nureyev on Broadway"
 slug: "fonteyn-nureyev-on-broadway-1975"
@@ -221,6 +221,10 @@ wikipedia:
   summary: "Fonteyn & Nureyev on Broadway was presented at the Uris Theatre from 18 November to 29 November 1975. The show was a major Broadway and dance event; it was the farewell performance of the legendary ballet duo of Margot Fonteyn and Rudolf Nureyev.  The sold-out run included the Frederick Ashton ballet Marguerite and Armand.  Other notable dancers included Lawrence Leritz, Daniel Lommel and The Murray Louis Dance Company."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

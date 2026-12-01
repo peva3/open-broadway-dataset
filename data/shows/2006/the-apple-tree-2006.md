@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11126"
 title: "The Apple Tree"
 slug: "the-apple-tree-2006"
@@ -691,6 +691,10 @@ wikipedia:
   summary: "The Apple Tree is a series of three musical playlets with music by Jerry Bock, lyrics by Sheldon Harnick, and a book by Bock and Harnick with contributions from Jerome Coopersmith. Each act has its own storyline, but all three are tied together by a common theme (be careful what you wish for) and common references, such as references to the color brown. The first act is based on Mark Twain's The Diaries of Adam and Eve; the second act is based on Frank R. Stockton's \"The Lady, or the Tiger?\"; the third act is based on Jules Feiffer's Passionella. The working title for the evening of three musicals was Come Back! Go Away! I Love You!"
   plot: null
   awards_text: null
+synopsis:
+  text: "Three one-act musicals about men, women and temptation, based on stories by Mark Twain, Frank R. Stockton and Jules Feiffer."
+  source: "playbill"
+  url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
 awards:
   - id: "tony-2007-revival-musical-01"
     award: "tony"
@@ -752,7 +756,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
-  - id: "playbill-11126-2007-outstanding-revival-of-a-musical-00"
+  - id: "playbill-11126-2007-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2007
     category: "Outstanding Revival of a Musical"
@@ -767,7 +771,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
-  - id: "playbill-11126-2007-outstanding-actress-in-a-musical-00"
+  - id: "playbill-11126-2007-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2007
     category: "Outstanding Actress in a Musical"
@@ -789,7 +793,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1087,11 +1090,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Three one-act musicals about men, women and temptation, based on stories by Mark Twain, Frank R. Stockton and Jules Feiffer.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1099,6 +1103,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Tree](https://en.wikipedia.org/wiki/The_Apple_Tree) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-onceuponaonemoretime-2023-05-14"
 title: "Once Upon A One More Time"
 slug: "once-upon-a-one-more-time-2023"
@@ -740,6 +740,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When our storybook heroines gather for book club, they always discuss the same book, Grimm’s Fairy Tales — because as far as they know, it’s the only book that’s ever been written. That’s until a rogue fairy godmother drops The Feminine Mystique into their corseted laps. From now on, “happily ever after” will never be the same. Once Upon a One More Time weaves the chart-topping hits of the undisputed princess of pop, Britney Spears, into a brand-new kind of fairy tale."
+  source: "playbill"
+  url: "https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023"
 awards:
   - id: "playbill-pb-onceuponaonemoretime-2023-05-14-2024-outstanding-costume-design-of-a-musical-00"
     award: "Outstanding Costume Design of a Musical"
@@ -780,7 +784,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1027,11 +1030,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When our storybook heroines gather for book club, they always discuss the same book, Grimm’s Fairy Tales — because as far as they know, it’s the only book that’s ever been written. That’s until a rogue fairy godmother drops The Feminine Mystique into their corseted laps. From now on, “happily ever after” will never be the same. Once Upon a One More Time weaves the chart-topping hits of the undisputed princess of pop, Britney Spears, into a brand-new kind of fairy tale.
+
+*Synopsis from [Playbill](https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1042,5 +1046,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

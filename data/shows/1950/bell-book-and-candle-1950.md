@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322788"
 title: "Bell, Book and Candle"
 slug: "bell-book-and-candle-1950"
@@ -140,6 +140,10 @@ wikipedia:
   summary: "Bell, Book and Candle is a 1950 Broadway play by John Van Druten. The original production was directed by John Van Druten with scenic and lighting design by George C. Jenkins, costumes by Anna Hill Johnstone with additional costumes exclusively designed for actress Lilli Palmer by Valentina. The play opened at the Ethel Barrymore Theater on November 14, 1950 and ran for 233 performances before closing on June 2, 1951.\nFollowing the close of the original Broadway production, a U.S. national tour of the play in 1952–53 starred Rosalind Russell and then Joan Bennett.\nA later West End production at London's Phoenix Theatre opened on October 5, 1954 and ran for 485 performances, closing on December 3, 1955. It was presented by H.M. Tennent Ltd and was directed by Rex Harrison, with settings by Alan Tagg and costumes by Pierre Balmain. This version relocated the action from Manhattan to Knightsbridge and changed the forename of the leading male character from Shep to Tony."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

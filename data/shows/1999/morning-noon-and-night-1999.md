@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311819"
 title: "Morning, Noon and Night"
 slug: "morning-noon-and-night-1999"
@@ -172,6 +172,10 @@ wikipedia:
   summary: "Morning, Noon and Night may refer to:\n\nMorning, Noon and Night (novel), a novel by Sidney Sheldon\nMorning, Noon and Night (film), a 1933 Fleischer Studios animated short film featuring the von Suppé music\nMorning, Noon and Night, a trio of plays written in 1968 by Terrence McNally, Israel Horovitz, and Leonard Melfi, see Noon\nMorning, Noon and Night (convenience store), a Scottish convenience store chain\nMorning Noon Night, a 2002 album by Canadian singer-songwriter Jim Guthrie\n\"Morning, Noon & Night\", a song recorded by Big Joe Turner"
   plot: null
   awards_text: null
+synopsis:
+  text: "Played Sunday and Monday evenings on the off-nights of Marie Christine."
+  source: "playbill"
+  url: "https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231"
 awards:
   - id: "playbill-311819-2000-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -198,7 +202,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -368,13 +371,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Played Sunday and Monday evenings on the off-nights of Marie Christine.
+
+*Synopsis from [Playbill](https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -384,5 +388,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning, Noon and Night](https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

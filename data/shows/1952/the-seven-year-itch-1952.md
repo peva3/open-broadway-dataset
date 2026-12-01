@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321174"
 title: "The Seven Year Itch"
 slug: "the-seven-year-itch-1952"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "The Seven Year Itch is a 1952 three-act play written by George Axelrod. The original Broadway production starred Tom Ewell and Vanessa Brown.\nThe titular phrase, which refers to declining interest in a monogamous relationship after seven years of marriage, has been used by psychologists.\nThe play was filmed in 1955 as The Seven Year Itch, directed and co-written by Billy Wilder and starring Marilyn Monroe and Ewell, reprising his Broadway role."
   plot: "An American husband, married for seven years, fantasises about his adventurous past, and future, particularly with \"the girl\" who moves into his building."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1953-actor-play-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11483"
 title: "Sixteen Wounded"
 slug: "sixteen-wounded-2004"
@@ -315,6 +315,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-actor-featured-role-play-04"
     award: "tony"
@@ -361,7 +365,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sixteen-wounded-walter-kerr-theatre-vault-0000010039"
-  - id: "playbill-11483-2004-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11483-2004-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2004
     category: "Outstanding Featured Actress in a Play"

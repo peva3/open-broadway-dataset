@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330606"
 title: "The Trip to Bountiful"
 slug: "the-trip-to-bountiful-2013"
@@ -644,6 +644,10 @@ wikipedia:
   summary: "The Trip to Bountiful is a play by American playwright Horton Foote. It was first performed on March 1, 1953, on NBC television before premiering on the Broadway stage in November 1953.\nThe play depicts an elderly woman, Carrie Watts, \"who has to live with a daughter-in-law who hates her and a son who does not dare take her side.\" While residing with this unhappy family in a Houston apartment, Watts dreams of returning to the tiny town of Bountiful, Texas, where she was raised. She manages to escape the apartment and embarks by bus to her destination. She meets several people along the way. Her stay in Bountiful is brief, as she is whisked back to Houston by her son and daughter-in-law.\nThe play was adapted into a film of the same name, released in 1985."
   plot: null
   awards_text: "The Broadway production was recognized with Drama League Award nominations for Outstanding Revival of a Broadway or Off-Broadway Play and with Distinguished Performance Award nominations for both Cicely Tyson and Vanessa L. Williams. The production received four Outer Critics Circle Award nominations: Outstanding Revival of a Play (Broadway or Off-Broadway), Outstanding Director of a Play (Michael Wilson), Outstanding Actress in a Play (Cicely Tyson) and Outstanding Featured Actress in a Play (Vanessa L. Williams), with Tyson winning. The play earned three 58th Drama Desk Award nominations, with Tyson winning for Outstanding Actress in a Play. The play received four Tony Award nominations for the 67th Tony Awards, winning Best Actress in a Play. The show received an Artios Award nomination from The Casting Society of America for Outstanding Achievement in Casting, New York Broadway Theatre – Drama."
+synopsis:
+  text: "Carrie Watts dreams of escape from the bustling city and of a return to simpler times in her beloved Bountiful, Texas. She sets out on a risky journey to her beloved hometown, with her family in hot pursuit. Along the way, she encounters kindness and compassion … and makes a remarkable discovery about the true meaning of home. This classic American drama is a touching portrait of family, what we hold onto and what we leave behind."
+  source: "playbill"
+  url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
 awards:
   - id: "tony-2013-actress-play-00"
     award: "tony"
@@ -780,7 +784,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
-  - id: "playbill-330606-2013-outstanding-revival-of-a-play-00"
+  - id: "playbill-330606-2013-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2013
     category: "Outstanding Revival of a Play"
@@ -795,7 +799,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
-  - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
@@ -810,7 +814,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
-  - id: "playbill-330606-2013-outstanding-actress-in-a-play-00"
+  - id: "playbill-330606-2013-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2013
     category: "Outstanding Actress in a Play"
@@ -832,7 +836,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1075,11 +1078,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Carrie Watts dreams of escape from the bustling city and of a return to simpler times in her beloved Bountiful, Texas. She sets out on a risky journey to her beloved hometown, with her family in hot pursuit. Along the way, she encounters kindness and compassion … and makes a remarkable discovery about the true meaning of home. This classic American drama is a touching portrait of family, what we hold onto and what we leave behind.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1087,6 +1091,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323198"
 title: "Jimmy Shine"
 slug: "jimmy-shine-1968"
@@ -321,6 +321,10 @@ wikipedia:
   summary: "Jimmy Shine is a play with music. It was written by Murray Schisgal with music and lyrics by John Sebastian. The plot centers on its title character who is a struggling artist in Greenwich Village during the 1960s. Much of the story follows Jimmy's relationships with various women in his life and how he copes with love, sex, death, and rejection in relation to both himself and his art."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323198-1969-outstanding-performance-00"
     award: "Outstanding Performance"

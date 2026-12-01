@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2923"
 title: "Uptown...It's Hot!"
 slug: "uptown-it-s-hot-1986"
@@ -457,6 +457,10 @@ wikipedia:
   summary: "Uptown... It's Hot! was a 1986 Broadway musical created, directed, choreographed by and starring Maurice Hines. Performed at the Lunt-Fontanne Theatre, the musical was an anthology chronicling the history of African-American music in the United States.\nAlthough the music garnered praise, the musical received generally unfavorable reviews. New York Times critic Frank Rich called it \"the theatrical equivalent of a telephone-booth-stuffing contest\" and \"an orgy of grotesque and sometimes necrophiliac mimicry.\" The musical did, however, earn Hines a Tony Award nomination for Best Performance by a Leading Actor in a Musical.\nUptown... It's Hot! ran from January 28 to February 16, 1986, ending its run after 24 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-actor-musical-03"
     award: "tony"

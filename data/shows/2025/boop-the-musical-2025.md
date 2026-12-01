@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-boopthemusical-2025-03-16"
 title: "BOOP! The Musical"
 slug: "boop-the-musical-2025"
@@ -552,6 +552,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "For almost a century, Betty Boop has won hearts and inspired fans around the world with her trademark looks, voice, and style. Now, in BOOP!, Betty’s dream of an ordinary day off from the super-celebrity in her black-and-white world leads to an extraordinary adventure of color, music, and love in New York City—one that reminds her and the world, “You are capable of amazing things.” Boop-oop-a-doop!"
+  source: "playbill"
+  url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
 awards:
   - id: "tony-2025-best-performance-by-an-actress-in-a-leading-role-in-a-musical-03"
     award: "tony"
@@ -883,7 +887,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
-  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2025
     category: "Outstanding Direction of a Musical"
@@ -928,7 +932,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
-  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-00"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2025
     category: "Outstanding Choreography"
@@ -943,7 +947,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
-  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-02"
     award: "Outstanding Direction of a Musical"
     year: 2025
     category: "Outstanding Direction of a Musical"
@@ -988,7 +992,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
-  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-00"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1060,7 +1064,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1323,13 +1326,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+For almost a century, Betty Boop has won hearts and inspired fans around the world with her trademark looks, voice, and style. Now, in BOOP!, Betty’s dream of an ordinary day off from the super-celebrity in her black-and-white world leads to an extraordinary adventure of color, music, and love in New York City—one that reminds her and the world, “You are capable of amazing things.” Boop-oop-a-doop!
+
+*Synopsis from [Playbill](https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1340,6 +1344,7 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

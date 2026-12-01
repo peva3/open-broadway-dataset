@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10733"
 title: "Grey Gardens"
 slug: "grey-gardens-2006"
@@ -773,6 +773,10 @@ wikipedia:
   summary: "Grey Gardens is a musical with book by Doug Wright, music by Scott Frankel, and lyrics by Michael Korie, produced in 2006 and based on the 1975 documentary of the same title about the lives of Edith Ewing Bouvier Beale (\"Big Edie\") and her daughter Edith Bouvier Beale (\"Little Edie\") by Albert and David Maysles. The Beales were Jacqueline Kennedy's aunt and cousin, respectively.  Set at Grey Gardens, the Bouviers' mansion in East Hampton, New York, the musical tracks the progression of the two women's lives from their original status as rich and socially polished aristocrats to their eventual largely isolated existence in a home overrun by cats and cited for repeated health code violations. However, its more central purpose is to untangle the complicated dynamics of their dysfunctional mother/daughter relationship."
   plot: null
   awards_text: null
+synopsis:
+  text: "Edith Bouvier Beale and \"Little\" Edie, the eccentric aunt and cousin of Jacqueline Kennedy Onassis, revisit and come to terms with their past. Loosely based on the 1975 documentary of the same name."
+  source: "playbill"
+  url: "https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036"
 awards:
   - id: "tony-2007-actress-musical-00"
     award: "tony"
@@ -947,7 +951,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1228,12 +1231,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Edith Bouvier Beale and "Little" Edie, the eccentric aunt and cousin of Jacqueline Kennedy Onassis, revisit and come to terms with their past. Loosely based on the 1975 documentary of the same name.
+
+*Synopsis from [Playbill](https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1241,6 +1245,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

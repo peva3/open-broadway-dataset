@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5382"
 title: "A Joyful Noise"
 slug: "a-joyful-noise-1966"
@@ -566,6 +566,10 @@ wikipedia:
   summary: "A Joyful Noise is a musical with a script by Edward Padula and music and lyrics by Oscar Brand and Paul Nassau.  The 1966 Broadway production was a flop but introduced choreographer Michael Bennett in his Broadway debut.\nBased on Mississippi author Borden Deal's 1959 novel The Insolent Breed, the story centers on Shade Motley, a fiddler who arrives in a small Southern town and shocks the stern community with his exuberant love of hillbilly music and life in general."
   plot: "A wandering minstrel, Shade Motley, arrives in a small Tennessee town with his fiddle under his arm. The young women of the town find the stranger attractive. One young woman in particular, Jenny Lee, falls immediately in love with him, although she is engaged to Brother Locke, the local minister. Shade gives Jenny a locket, but her father Walter Wishenant, tells him to leave town. Just then Bliss Stanley arrives, with an offer to make Shade rich through his singing.\nJenny Lee ends up marrying Brother Locke, and Shade goes off to make his fortune. He returns for a visit with Mary Texas, an extroverted blonde."
   awards_text: "Tony Award nominations went to Watson and Palmer as Best Featured Actress in a Musical and to Bennett for his choreography."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1967-actress-featured-role-musical-01"
     award: "tony"

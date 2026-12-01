@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311992"
 title: "Mr. Sycamore"
 slug: "mr-sycamore-1942"
@@ -333,6 +333,10 @@ wikipedia:
   summary: "Mr. Sycamore is a play written by Ketti Frings that was published in 1942. It is about a meek mailman who becomes so obsessed with a particular sycamore tree on his delivery route that he leads himself to believe that the only way to end his troubles is to plant himself and become a tree. On Broadway, Mr. Sycamore starred Lillian Gish and Stuart Erwin.\nIn 1975, the play was adapted into a movie by the same name with Jason Robards, Sandy Dennis and Jean Simmons in the lead roles."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

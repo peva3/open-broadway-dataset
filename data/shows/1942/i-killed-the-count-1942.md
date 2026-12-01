@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320736"
 title: "I Killed the Count"
 slug: "i-killed-the-count-1942"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "I Killed the Count is a 1937 play by Alec Coppel. Its success launched Coppel's career."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

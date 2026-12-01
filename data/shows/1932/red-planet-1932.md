@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314131"
 title: "Red Planet"
 slug: "red-planet-1932"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "Red Planet Mars is a 1952 American science fiction film released by United Artists starring Peter Graves and Andrea King. It is based on a 1932 play Red Planet written by John L. Balderston and John Hoare and was directed by art director Harry Horner in his directorial debut."
   plot: "An American astronomer obtains images of Mars suggesting large-scale environmental changes are occurring at a pace that can only be accomplished by intelligent beings with advanced technology. Scientist Chris Cronyn (Peter Graves) and his wife, Linda (Andrea King) have been contacting Mars by a hydrogen-powered radio transmitter, using technology based on the work of Nazi scientist Franz Calder. They  communicate first through an exchange of mathematical concepts, like the value of pi, and then through answers to specific questions about Martian life. The transmissions claim that Mars is a utopia, which has led to great technological advancement and the elimination of scarcity, and there is no fear of a nuclear war.\nThis revelation leads to political and economic chaos, especially in the Western hemisphere, and is said to have \"done more to smash the democratic world in the last four weeks than the Russians have been able to do in eleven years\". The U.S. government imposes a news blackout and orders the transmissions to stop due to fears that the Soviet Union could pick up and decode their messages. This ends when the next message reveals that the Earth is condemned to the constant fear of nuclear war as a punishment for straying from the teachings of the Bible. Revolution sweeps the globe, including the Soviet Union, which is overthrown and replaced by a theocracy, which is met with celebration in America.\nThe messages cease. Calder, armed with a handgun, confronts the Cronyns in their lab. He wants to announce that he has been duping the world with false messages from a secret Soviet-funded radio transmitter high in the Andes mountains of South America. The transmitter was destroyed by an avalanche. There have been no transmissions since then. He shows them his log. When Linda raises the question of the religious messages, Calder is contemptuous. He says that he transmitted the original messages supposedly from Mars, but that the United States government made up the religious messages, which he allowed because he wanted to see the destruction of the Soviet Union. The Cronyns know that the religious messages were not hoaxes, but Calder's claim will be believed and it will mean disaster for a now peaceful Earth. Unseen by Calder, Chris opens the valve to the hydrogen supply and tells Linda to leave. Calder refuses to allow it. She asks her husband for a cigarette. He says quietly that in all their years together he has never seen her smoke. They both know the spark will ignite the hydrogen and destroy the lab. But before Chris can use his lighter, a message begins to come through and an enraged Calder fires into the screen, blowing up the transmitter, himself and the Cronyns before the message is complete. However, the first part is decoded, and later the President reads it aloud to the world: \"You have done well my good...\" the rest evoking the Parable of the Talents in the Gospel of Matthew: \"You have done well, my good and faithful servant.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

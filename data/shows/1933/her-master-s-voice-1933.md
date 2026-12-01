@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316411"
 title: "Her Master's Voice"
 slug: "her-master-s-voice-1933"
@@ -142,6 +142,10 @@ wikipedia:
   summary: "Her Master's Voice was a 1933 Broadway two act comedy written by Clare Kummer, \nproduced by Max Gordon and staged by C. Worthington Miner with scenic design created by Raymond Sovey. Roland Young, who played Ned Farrar, was Clare Kummer's son-in-law at the time. The play ran for 224 performances from October 23, 1933 to May 1934 at the Plymouth Theatre.\nThe play was included in Burns Mantle's The Best Plays of 1933-1934."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

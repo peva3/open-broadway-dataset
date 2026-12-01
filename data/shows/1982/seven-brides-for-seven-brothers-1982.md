@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7073"
 title: "Seven Brides for Seven Brothers"
 slug: "seven-brides-for-seven-brothers-1982"
@@ -618,6 +618,10 @@ wikipedia:
   summary: "Seven Brides for Seven Brothers is a musical with a book by Lawrence Kasha and David Landay, music by Gene de Paul, Al Kasha and Joel Hirschhorn, and lyrics by Johnny Mercer, Al Kasha and Joel Hirschhorn. It is based on the 1954 Stanley Donen film of the same name which is, itself, an adaption of the short story \"The Sobbin' Women,\" by Stephen Vincent Benét, based on the Ancient Roman legend of The Rape of the Sabine Women.\nThe show's 1978–79 premiere tour was canceled without reaching Broadway: after touring for eighteen months from 1981 a subsequent production opened on Broadway in July 1982, to close three days and five performances after its official opening. In 1985, a West End production had a six-week limited engagement run, with a further five and a half week West End run at The Prince of Wales Theatre. Revised versions of the musical have met with success in U.S. regional theatres and in amateur productions on both sides of the Atlantic."
   plot: "Act 1\nIn 1850s Oregon, Adam goes into town seeking a wife to run the household that consists of just himself and his six brothers. There he meets Milly, a waitress at a local restaurant. Milly and Adam rush into marriage and immediately return to Adam's remote ranch in the mountains. As soon as they return home, Adam reverts to his true self: an ill-mannered and inconsiderate slob. Milly meets his six brothers, Benjamin, Caleb, Daniel, Ephraim, Frank and Gideon, all of whom also share Adam's love for all things disorderly. Milly decides to reform the brothers and help them change their ways. She teaches them to dance and then takes them to a barn-raising. There, the six brothers meet six girls they like and start courting them. Conflicts arise when each of the six girls turns out to have her own jealous suitor. Upon returning home Adam reads his brothers the story of The Rape of the Sabine Women, inciting them to kidnap the girls and bring them back home with them.\n\nAct 2\nThe brothers kidnap the girls and then cause an avalanche to fall and block the suitors' way, making the brothers' house unreachable until spring.  The girls are crying and furious by the time they reach the house.  An angry Milly scolds the boys and sends them all to live in the barn, and Adam flees up to their hunting cabin in the mountains to live by himself.  They live there all through the winter, but by the time spring arrives, the girls miss the brothers' attention and find themselves to be in love. Gideon goes to the cabin and attempts to get Adam to return home by telling him that Milly had a baby girl. A changed Adam returns home to find his wife and newborn daughter waiting for him. The snow clears up and the angry suitors make their way up to the house in the mountains to find that the girls are happy and want to marry the brothers. The story ends with a shotgun wedding of the six remaining couples."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-original-musical-score-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320558"
 title: "Ladies and Gentlemen"
 slug: "ladies-and-gentlemen-1939"
@@ -234,6 +234,10 @@ wikipedia:
   summary: "Ladies and Gentlemen is a play by Charles MacArthur and Ben Hecht. The courtroom drama, inspired by a Hungarian play Twelve in a Box by Ladislaus Bus-Fekete, centers on the relationship that develops between two sequestered jurors, Miss Scott and Mr. Campbell, during a lengthy murder trial.\nThe play premiered in Santa Barbara, then ran for two weeks each in San Francisco and Los Angeles, with Helen Hayes and Herbert Marshall in the lead roles. It marked Hayes' return to the stage three years after her lengthy run in Victoria Regina.\nThe Broadway production was produced by Gilbert Miller and co-directed by MacArthur and Lewis Allen. The scenic design was by Boris Aronson. It opened at the Martin Beck Theatre on October 17, 1939 and closed on January 13, 1940 after running for 105 performances.\nThe play was filmed as Perfect Strangers in 1950."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

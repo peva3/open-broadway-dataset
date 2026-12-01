@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7663"
 title: "Two on the Aisle"
 slug: "two-on-the-aisle-1951"
@@ -970,6 +970,10 @@ wikipedia:
   summary: "Two on the Aisle is a musical revue with a book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.\nThe project marked Comden and Green's return to Broadway following their successful reign at MGM (where they penned the classic Singin' in the Rain and The Band Wagon, among others) and their first teaming with composer Styne. An evening of comedy routines and splashy musical numbers with Las Vegas-type showgirls, it was developed specifically to showcase the talents of Bert Lahr.\nAfter one preview, the show, directed by Abe Burrows, and choreographed by Ron Fletcher, opened on July 19, 1951 at the Mark Hellinger Theatre, where it ran for 276 performances. The marquee is shown briefly at 37 min 46 seconds into the movie, Pat and Mike.  In addition to Lahr, the cast included Dolores Gray and Stanley Prager. Lahr and Gray disliked each other, with the trouble starting in New Haven. The lead spot (number 3 in the show) for the first star was given to Lahr, but Gray argued that she should have it; the director Burrows settled the matter by threatening to quit. The show became notorious for their efforts to upstage each other.\nAn original cast album was released by Decca …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

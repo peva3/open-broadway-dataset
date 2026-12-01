@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11384"
 title: "The 39 Steps"
 slug: "the-39-steps-2008"
@@ -923,6 +923,10 @@ wikipedia:
   summary: "The 39 Steps is a parody play adapted from the 1935 film by Alfred Hitchcock, which is itself adapted from the 1915 novel by John Buchan. The original concept and production of a four-actor version of the story was written by Simon Corble and Nobby Dimon, and premiered in 1996. Patrick Barlow rewrote this adaptation in 2005.\nThe play's concept calls for the entirety of the 1935 adventure film The 39 Steps to be performed with a cast of only four. One actor plays the hero, Richard Hannay; an actress (or sometimes actor) plays the three women with whom he has romantic entanglements; and two other actors play every other character in the show, each occasionally playing multiple characters at once. Thus the film's serious spy story is given a comedic twist."
   plot: null
   awards_text: "Awards\n2007 Laurence Olivier Award for Best New Comedy\n2008 Drama Desk Award for Outstanding Lighting Design (Kevin Adams)\n2008 Drama Desk Award for Unique Theatrical Experience\n2008 Tony Award for Best Lighting Design in a Play (Kevin Adams)\n2008 Tony Award for Best Sound Design of a Play (Mic Pool)\n2009 Helpmann Award for Best Regional Touring Production\n2009 Molière France Best Comedy\nNominations\n2008 Tony Award for Best Play\n2008 Tony Award for Best Direction of a Play (Maria Aitken)\n2008 Tony Award for Best Scenic Design of a Play (Peter McKintosh)\n2008 Tony Award for Best Costume Design of a Play (Peter McKintosh)\n2008 Drama Desk Award for Outstanding Sound Design (Mic Pool)\n2009 Molière France révélation Actress Andrea Bescond\n2009 Molière France Best Director Métayer Éric\n2009 Molière France Best adaptation Gerald Sibleyras"
+synopsis:
+  text: "Combine a film masterpiece by Alfred Hitchcock with a juicy spy novel and add a large splash of Monty Python humor. The result? A fast-paced whodunit with four versatile actors portraying more than 50 roles! London, 1935. The rather dull Richard Hannay encounters a woman who claims to be a spy. When she is suddenly murdered, Richard finds himself the focus of a nationwide manhunt led by a mysterious organization called “The 39 Steps.” This film noir gem is a hilarious comedy full of dazzling, inventive stagecraft and virtuoso performances that will have you rolling in the aisles until the death-defying, climatic finale. A fresh take on the classic adventure-comedy, The 39 Steps is theatre at its best… an absurd, delightful journey that can only be brought to life on stage."
+  source: "playbill"
+  url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
 awards:
   - id: "tony-2008-costume-design-play-03"
     award: "tony"
@@ -1029,7 +1033,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
-  - id: "playbill-11384-2008-unique-theatrical-experience-00"
+  - id: "playbill-11384-2008-unique-theatrical-experience-01"
     award: "Unique Theatrical Experience"
     year: 2008
     category: "Unique Theatrical Experience"
@@ -1104,7 +1108,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
-  - id: "playbill-11384-2008-outstanding-lighting-design-00"
+  - id: "playbill-11384-2008-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2008
     category: "Outstanding Lighting Design"
@@ -1142,7 +1146,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1400,12 +1403,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Combine a film masterpiece by Alfred Hitchcock with a juicy spy novel and add a large splash of Monty Python humor. The result? A fast-paced whodunit with four versatile actors portraying more than 50 roles! London, 1935. The rather dull Richard Hannay encounters a woman who claims to be a spy. When she is suddenly murdered, Richard finds himself the focus of a nationwide manhunt led by a mysterious organization called “The 39 Steps.” This film noir gem is a hilarious comedy full of dazzling, inventive stagecraft and virtuoso performances that will have you rolling in the aisles until the death-defying, climatic finale. A fresh take on the classic adventure-comedy, The 39 Steps is theatre at its best… an absurd, delightful journey that can only be brought to life on stage.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1413,6 +1417,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 39 Steps (play)](https://en.wikipedia.org/wiki/The_39_Steps_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

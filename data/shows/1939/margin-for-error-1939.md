@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322596"
 title: "Margin for Error"
 slug: "margin-for-error-1939"
@@ -189,6 +189,10 @@ wikipedia:
   summary: "Margin for Error is a two-act play written in 1939 by Clare Boothe Luce. It is a satire of Nazism, and was staged on Broadway shortly after World War II began in Europe. The plot is a whodunit about the murder of a German consul in the United States. The play was adapted as a movie of the same name in 1943."
   plot: "Officer Finkelstein, a Jewish policeman, is assigned to protect Karl Baumer, the consul for Nazi Germany in an American city. While hosting a group of people listening to a radio broadcast of a speech by Adolf Hitler, Baumer is apparently murdered. Finkelstein's investigation discovers that each of the others present has a motive for murdering Baumer. Dr. Jennings paid to get relatives out of Germany, only to discover Baumer has cheated him. Sophie Baumer hated her husband's cruelty and amorality. Baumer threatened to expose the Jewish ancestry of Baron Max von Alvenstor, and planned to kill Otto Horst. Thomas Denny, an American journalist, hates Baumer's Nazi ideology. All the suspects are found to be innocent; Baumer accidentally drank poison that he had prepared to murder one of his guests."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

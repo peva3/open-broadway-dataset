@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316065"
 title: "The Song and Dance Man"
 slug: "the-song-and-dance-man-1930"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "The Song and Dance Man is a 1926 American silent comedy drama film produced by Famous Players–Lasky and released through Paramount Pictures. It is based on a play by George M. Cohan and was directed by Herbert Brenon. A copy of the film is housed in the Library of Congress collection. Of its original seven reels, only the final five survive."
   plot: "\"Happy\" Farrell wants to be a famous song-and-dance man. He befriends a young dancer, Leola, who accompanies him to an audition. Leola is given a contract, but Happy is not. Happy changes careers and becomes successful, yet still yearns to be a song-and-dance man. After three years, Leola plans to retire from dancing to get married, but Happy returns to pursue his original dream. Leola is inspired by this, and her fiancé agrees to let her continue her dancing career."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

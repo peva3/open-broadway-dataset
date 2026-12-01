@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311877"
 title: "Not About Nightingales"
 slug: "not-about-nightingales-1999"
@@ -584,6 +584,10 @@ wikipedia:
   summary: "Not About Nightingales is a three-act play by Tennessee Williams. He wrote the play late in 1938, after reading in a newspaper about striking inmates of a Holmesburg, Pennsylvania prison in August 1938, who had been placed in \"an isolation unit lined with radiators, where four died from temperatures approaching 150 degrees.\".\nThe play focuses on a group of inmates who go on a hunger strike. There is also a love story, with the characters Eva, the new secretary at the prison, and Jim, a handsome inmate who works for the warden and is trying to get out on parole.\nIn February 1939, Williams submitted the play to the Group Theatre in New York City, but they rejected it. Not About Nightingales remained unperformed and unpublished until the late 1990s when Vanessa Redgrave made it her personal mission to track the play down. It had its world premiere at the Alley Theatre in Houston in 1998 and was published the same year by New Directions, with a foreword by Redgrave."
   plot: "The play begins outside the warden's office with Eva Crane and Mrs. Bristol. Eva is there for a job interview as the new secretary for the Warden, while Mrs. Bristol is here to give her son Sailor Jack some baked goods she made just for him.\nMoments after the scene begins, Jim walks through towards the warden's office and informs the women that the warden is out inspecting the grounds, and may not be back for a while. Mrs. Bristol can't stay and leaves the food on the warden's desk.\nWarden Whalen enters in an unannounced, brash way. He is a short, fat, yet powerful man with a presence. Eva begins to beg him for a job; however the warden doesn't want to hear it, saying \"A business executive is not interested in your personal misfortunes.\" In the end, after careful consideration, he gives Eva the job.\nMeanwhile, Jim is being escorted back to his cell. Jim is a convict who helps out the Warden during the day. He enjoys the job because it gets him out of his cell all day. At nights when he returns, his cellmates are constantly calling him names such as Allison and Canary Bird. Some of the notable supporting characters introduced are Butch, the unofficial leader among the inmates; Queen, a gay convict who's not all that smart; and Ollie, a smart black convict who's well respected by all the inmates.\nThe next morning, Mrs. Bristol returns to see the warden and this time she had brought more food for her son. She explains how she hasn't heard from her son in a while and is getting worried. The warden explains, in a coarse manner, that her son had gone insane and had to be killed.\nThe next day, Eva talks to Jim and asks him about the eating conditions at the prison. Jim says the food is terrible; however the warden enters, and says that the food is fine. In an effort to put Jim back in line he tells the story to Eva about when Jim first got to the prison and how he had to whip him for 14 straight days to try to break through his rough exterior. This story is too much for Eva, and she ends up fainting at the end of the scene.\nDown in the prison, the prisoners begin to get pains in their stomachs and have a hard time getting to sleep. Butch says that it's the poor food they are served everyday that is causing their pain, and suggests that they all go on a hunger strike. The men, all in pain, agree to the idea. Jim re-enters the prison and tells the men to hold off on the hunger-strike as he feels with his upcoming parole he can \"tear down the walls of this prison\".\nThe men agree and say they will hold off for a little longer, and instead go to dinner and cause a small prison riot. By doing so, they have all earned time in \"the hole.\"\nBack upstairs, Eva is working with the warden alone in his office. The warden begins asking personal questions toward Eva and also starts being suggestive, even asking her to \"come into the closet with him.\" Before anything can happen, Jim walks in with a report about the prisoners in \"the hole,\" even bringing them up to see him. After talking to them all, the warden decides they all need more time and he sends them back. Ollie, however, loses himself and doesn't want to go back; instead he rams his head into a wall and kills himself.\nWord reaches the prisoners and at this moment they can't take it anymore. They are fed up with everything that is going on at the prison and begin their hunger strike.\n\nThe act begins with the Warden talking with the Prisons Chaplain, who is concerned about how the Warden is treating his prisoners. The Warden expresses his \"my way or the highway\" attitude toward the Chaplain. The Chaplain, not in agreement with the Warden's methods, decides to quit.\nOut in the waiting room, life in the prison is getting restless, due in part of the hunger strike. Eva is answering phone calls left and right, while showing signs of stress during the process.\nJim enters with a bloody arm. He tells her that he walked too close to one of the cages and one of the inmate's grabbed hold of him. Jim …"
   awards_text: "Tony Awards\n\nTony Award for Best Play\nTony Award for Best Performance by a Leading Actor in a Play (Corin Redgrave)\nTony Award for Best Performance by a Featured Actor in a Play (Finbar Lynch)\nTony Award for Best Scenic Design (Richard Hoover) Winner\nTony Award for Best Lighting Design (Chris Parry)\nTony Award for Best Direction of a Play (Trevor Nunn)\nDrama Desk Awards\n\nOutstanding Play\nOutstanding Actor in a Play (Finbar Lynch, Corin Redgrave)\nOutstanding Featured Actor in a Play (James Black)\nOutstanding Director of a Play (Trevor Nunn) Winner\nOutstanding Set Design of a Play (Richard Hoover) Winner\nOutstanding Lighting Design (Chris Parry) Winner\nOutstanding Sound Design (Christopher Shutt) Winner\nOutstanding Music in a Play (Steven Edis)"
+synopsis:
+  text: "An early Tennessee Williams play is based on a true incident in which a prison warden locked some convicts in a section of jail made unbearably hot by radiators."
+  source: "playbill"
+  url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
 awards:
   - id: "tony-1999-actor-play-02"
     award: "tony"
@@ -720,7 +724,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
-  - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
+  - id: "playbill-311877-1999-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1999
     category: "Outstanding Actor in a Play"
@@ -810,7 +814,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
-  - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
+  - id: "playbill-311877-1999-outstanding-actor-in-a-play-02"
     award: "Outstanding Actor in a Play"
     year: 1999
     category: "Outstanding Actor in a Play"
@@ -825,7 +829,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
-  - id: "playbill-311877-1999-outstanding-director-of-a-play-00"
+  - id: "playbill-311877-1999-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1999
     category: "Outstanding Director of a Play"
@@ -1157,6 +1161,7 @@ Jim enters with a bloody arm. He tells her that he walked too close to one of th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Not About Nightingales](https://en.wikipedia.org/wiki/Not_About_Nightingales) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

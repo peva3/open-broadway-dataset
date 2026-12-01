@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8374"
 title: "How Do You Do, I Love You"
 slug: "how-do-you-do-i-love-you-1967"
@@ -69,6 +69,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10647"
 title: "The Drowsy Chaperone"
 slug: "the-drowsy-chaperone-2006"
@@ -1220,6 +1220,10 @@ wikipedia:
   summary: "The Drowsy Chaperone is a Canadian musical with music and lyrics by Lisa Lambert and Greg Morrison, and a book by Bob Martin and Don McKellar.\nThe story concerns a middle-aged, asocial musical theater fan who, feeling \"blue\", decides to play for the audience an LP of his favorite musical, the fictional 1928 show The Drowsy Chaperone. As the record plays, the show – a parody of 1920s American musical comedy – comes to life onstage, as the man wryly comments on the music, story and actors. The fictional musical is about the intrigues surrounding an about-to-be-wed oil tycoon and a Broadway starlet.\nThe Drowsy Chaperone debuted in 1998 at The Rivoli in Toronto, and, after a 2005 run in Los Angeles, opened on Broadway on May 1, 2006. The show was nominated for multiple Broadway and West End theatre awards, winning five Tony Awards and seven Drama Desk Awards. The show has had major productions in Toronto, Los Angeles, New York, London, Melbourne and Japan, as well as two North American tours as well as Batemans Bay in New South Wales."
   plot: "Man in Chair, a mousy, agoraphobic Broadway fanatic, seeking to cure his \"non-specific sadness\", listens to a recording of the fictional 1928 musical comedy, The Drowsy Chaperone, as he drinks. As he listens to this rare recording, the characters appear in his dingy apartment, and it is transformed into an impressive Broadway set with seashell footlights, sparkling furniture, painted backdrops, and glitzy costumes. Man in Chair provides a running commentary throughout the show from the stage, though he is on the audience's side of the fourth wall, invisible to the other characters.\nIn the opening number, \"Fancy Dress\", the premise and characters of the show are introduced: it's the day of the wedding of oil tycoon Robert Martin and Broadway star Janet Van De Graaff, who plans to give up her career for married life. Those in attendance include aging hostess Mrs. Tottendale; her loyal employee known only as Underling; Robert's best man, George; Broadway producer Feldzieg, who is hoping to persuade Janet to forgo marriage and continue starring in Feldzieg's Follies; ditzy flapper Kitty, who hopes to take Janet's place in the Follies; two gangsters disguised as pastry chefs; self-proclaimed famed Latin lover Aldolpho; Janet's alcoholic Chaperone, who is supposed to keep her away from Robert until the wedding; and Trix, an aviatrix who Man in Chair suggests to be coded as lesbian. Throughout the show, Man in Chair reveals information about these characters’ fictional actors:\nRobert was played by Percy Hyman, the face of the fictional, cocaine-containing All Bright Toothpaste. Man in Chair expresses his admiration for Hyman, remarking he “[likes] to think of [Hyman] panting and sweating after a long dance routine”. The gangsters were played by John and Peter Tall. Kitty and Feldzieg were played by the acting couple Sadie and Jack Adler. The Chaperone was played by Dame Beatrice Stockwell, seemingly Man in Chair's icon. Janet was played by Jane Roberts, who was known as the “Oops Girl”, a girl whose “sexual energy was so strong it caused men around her to … spill their drinks, drive their cars into trees [and the works]”. Adolpho was played by Roman Bartelli. Trix is said to have been played by a black actress, which Man in Chair says was a progressive move for the time of the fictional production; no name is given for Trix’s actress.\nThe gangsters reveal to Feldzieg that their boss has invested in the Follies and wants to make sure the show is a financial success, which it presumably will not be without Janet. They tell Feldzieg that he must sabotage the wedding and make sure Janet stays in show business. Feldzieg enlists the vain, easily manipulated Aldolpho to seduce Janet and spoil her relationship with Robert.\nMeanwhile, in his room, Robert realizes that he is nervous about the wedding. To get rid of his cold feet, he tap dances, and George, who is also nervous, joins in the dance (“Cold Feets”). George notes that tap dancing could be injurious, so he suggests that Robert go roller skating in the garden instead, while wearing a blindfold to keep him from seeing Janet. As George hypes himself up, the show is briefly interrupted by Man in Chair receiving a call, which he ignores (“Wedding Bells #1”).\nOutside by the pool, Janet tells reporters that she is happy to be getting married and ostensibly doesn't want to be an actress anymore (\"Show Off\"), but her song evolves into a big production number with stage tricks and an encore.\nIn Janet's room, Janet is having doubts about whether Robert really loves her, and she asks the Chaperone for advice. The Chaperone responds with the extemporaneous \"As We Stumble Along\", a \"rousing anthem to alcoholism\", which, Man in Chair explains Beatrice Stockwell insisted on including in the show. More helpfully, the chaperone tells Janet that she is feeling \"drowsy\" and must take a nap, giving Janet the opportunity to ask Robert if he loves her. Janet leaves for the garden, and Aldolpho enters, …"
   awards_text: null
+synopsis:
+  text: "In a loving send-up of the frivolously inconsequential stage musicals of the Jazz Age, a fan known only as Man in Chair gives a spin to the original cast recording of one such musical, providing the audience with amusing minutiae about the play and the players."
+  source: "playbill"
+  url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
 awards:
   - id: "tony-2006-actor-musical-04"
     award: "tony"
@@ -1761,7 +1765,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
-  - id: "playbill-10647-2006-outstanding-costume-design-00"
+  - id: "playbill-10647-2006-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2006
     category: "Outstanding Costume Design"
@@ -1791,7 +1795,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
-  - id: "playbill-10647-2006-outstanding-choreography-00"
+  - id: "playbill-10647-2006-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2006
     category: "Outstanding Choreography"
@@ -1806,7 +1810,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
-  - id: "playbill-10647-2006-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-10647-2006-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2006
     category: "Outstanding Featured Actress in a Musical"
@@ -2227,6 +2231,7 @@ In Janet's room, Janet is having doubts about whether Robert really loves her, a
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Drowsy Chaperone](https://en.wikipedia.org/wiki/The_Drowsy_Chaperone) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

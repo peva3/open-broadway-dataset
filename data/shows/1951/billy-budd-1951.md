@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322795"
 title: "Billy Budd"
 slug: "billy-budd-1951"
@@ -322,6 +322,10 @@ wikipedia:
   summary: "Billy Budd is a play by Louis O. Coxe and Robert H. Chapman based on Herman Melville's novella of the same name. Originally titled Uniform of Flesh, the play premiered Off-Broadway in 1949. Coxe and Chapman restructured and retitled the work for its Broadway debut in 1951. The revised version was a critical success, winning the Donaldson Award for Best First Play and the Outer Critics Circle Award for Best Play in 1951. In 1952 the play was adapted for the television anthology series Schlitz Playhouse of Stars, and Peter Ustinov later adapted it into a film that premiered in 1962."
   plot: "The play is set aboard the British naval vessel HMS Indomitable in 1798. Billy Budd is a handsome, young, and pure-hearted sailor who sees only good in other people. His counter is John Claggart, the Master-at-Arms, who is sadistic, bitter, and hateful of life.\nClaggart becomes envious of Budd's popularity with the crew and falsely accuses him of mutiny. Unable to verbally defend himself due to a stutter which renders him speechless, Budd physically lashes out at Claggart in frustration and accidentally kills him. Although Captain Vere and his fellow officers comprehend that Claggart's death was not motivated by murderous intent, under the law Budd is guilty of killing a superior officer and must be hanged."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322795-1951-best-american-play-00"
     award: "Best American Play"

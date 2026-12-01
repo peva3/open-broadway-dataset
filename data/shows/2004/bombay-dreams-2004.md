@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3643"
 title: "Bombay Dreams"
 slug: "bombay-dreams-2004"
@@ -1234,6 +1234,10 @@ wikipedia:
   summary: "Bombay Dreams is a Bollywood-themed musical theatre play, with music by A. R. Rahman, lyrics by Don Black and the book by Meera Syal and Thomas Meehan, originally produced by Andrew Lloyd Webber. The London production opened in 2002 and ran for two years. The musical was later produced on Broadway in 2004."
   plot: "The story centers around Akaash, a young man from the slums of Bombay who dreams of becoming the next big star in Bollywood. Fate steps in when a rich lawyer and his fiancée, an aspiring documentary filmmaker, arrive to prevent the demolition of Akaash's slum. Akaash quickly falls in love with the lawyer's fiancée, Priya, who happens to be the daughter of a famous Bollywood director. Complications arise as Akaash faces the reality of show business, fame, his love for Priya, and his obligations to his family, friends, and his Paradise slum.\nThe story also deals with the change of name from Bombay to Mumbai and the identity issues that this raises."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-choreographer-03"
     award: "tony"
@@ -1370,7 +1374,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
-  - id: "playbill-3643-2004-outstanding-choreography-00"
+  - id: "playbill-3643-2004-outstanding-choreography-02"
     award: "Outstanding Choreography"
     year: 2004
     category: "Outstanding Choreography"
@@ -1385,7 +1389,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
-  - id: "playbill-3643-2004-outstanding-choreography-01"
+  - id: "playbill-3643-2004-outstanding-choreography-03"
     award: "Outstanding Choreography"
     year: 2004
     category: "Outstanding Choreography"

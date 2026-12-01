@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6996"
 title: "Sail Away"
 slug: "sail-away-1961"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "Sail Away is a musical with a book, music and lyrics by Noël Coward. The show was the last musical for which Coward wrote both the book and music, although he wrote the music for one last book musical in 1963. \nThe story centres on brash, bold American divorcee Mimi Paragon, working as a hostess on a British cruise ship. The musical ran on Broadway (1961) and in the West End (1962) and has been revived since. Elaine Stritch was nominated for the Tony Award for Best Actress in a Musical for her performance in the original production."
   plot: "The show is set aboard the British luxury cruise ship Coronia bound for the Mediterranean in 1961. The plot involves a romantic love affair aboard a cruise ship, with all the classic wit and charm of Broadway's golden era. Recent divorcée Mimi Paragon is stuck serving tourists as a hostess when she is drawn to the much younger and strikingly handsome Johnny Van Mier. Complicating their relationship are several eccentric characters, from the cynical and quirky Sweeneys to Johnny's dominating and diva-like mother, Mrs. Van Mier; to the wacky novelist Spencer Bollard and her wide-eyed niece, Nancy."
   awards_text: null
+synopsis:
+  text: "A hostess working on a cruise ship en route to Capri falls in love with a younger passenger, in Nöel Coward's musical comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/sail-away-broadhurst-theatre-vault-0000002065"
 awards:
   - id: "tony-1962-actress-musical-03"
     award: "tony"
@@ -760,4 +764,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sail Away (musical)](https://en.wikipedia.org/wiki/Sail_Away_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/sail-away-broadhurst-theatre-vault-0000002065): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5116"
 title: "Hold Everything"
 slug: "hold-everything-1928"
@@ -627,6 +627,10 @@ wikipedia:
   summary: "Hold Everything may refer to:\n\nHold Everything!, a 1928 Broadway musical\nHold Everything (film), a 1930 musical comedy film photographed on two-color Technicolor\nHold Everything (store), a defunct retail chain (1985–2006)\nHold Everything (TV series), a 1961 Australian television series\nHold Everything!, a short-lived hidden camera American game show, hosted by Pat Bullard, that aired in syndication in 1990."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

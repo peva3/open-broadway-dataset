@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311855"
 title: "Judgment at Nuremberg"
 slug: "judgment-at-nuremberg-2001"
@@ -473,6 +473,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2001-actor-featured-role-play-03"
     award: "tony"

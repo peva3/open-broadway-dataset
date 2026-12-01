@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323945"
 title: "Lend Me a Tenor"
 slug: "lend-me-a-tenor-1989"
@@ -583,6 +583,10 @@ wikipedia:
   summary: "Lend Me a Tenor is a comedy by Ken Ludwig.  The play was produced on both the West End (1986) and Broadway (1989).  It received nine Tony Award nominations and won for Best Actor (Philip Bosco) and Best Director (Jerry Zaks).  A Broadway revival opened in 2010.  Lend Me a Tenor has been translated into sixteen languages and produced in twenty-five countries. The title is a pun on \"Lend me a tenner\" (i.e., a ten-dollar bill)."
   plot: "The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room set has a sitting room with a sofa and chairs at right and a bedroom at left. A center \"stage wall\" divides the two rooms, with a door leading from one room to the other. (Throughout the play, the audience can see what's happening in both rooms at the same time.)"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-play-00"
     award: "tony"
@@ -779,7 +783,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
-  - id: "playbill-323945-1989-outstanding-set-design-00"
+  - id: "playbill-323945-1989-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1989
     category: "Outstanding Set Design"
@@ -809,7 +813,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
-  - id: "playbill-323945-1989-outstanding-costume-design-00"
+  - id: "playbill-323945-1989-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1989
     category: "Outstanding Costume Design"
@@ -824,7 +828,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
-  - id: "playbill-323945-1989-outstanding-lighting-design-00"
+  - id: "playbill-323945-1989-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1989
     category: "Outstanding Lighting Design"

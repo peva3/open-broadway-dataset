@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322867"
 title: "The Immoralist"
 slug: "the-immoralist-1954"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "The Immoralist is a play written by Augustus and Ruth Goetz based on the novel of the same name by André Gide. The original production starred James Dean, Louis Jourdan, and Geraldine Page."
   plot: "A gay archaeologist marries partly in hope of curbing his homosexual instincts. He is unable to consummate the marriage so the pair travel from Normandy to Algeria for a honeymoon, hoping that will kindle some romance. The husband is seduced by their Arab houseboy, but this allows him to sleep with his wife, who falls pregnant."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322867-1954-theatre-world-award-00"
     award: "Theatre World Award"

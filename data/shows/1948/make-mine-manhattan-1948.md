@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5836"
 title: "Make Mine Manhattan"
 slug: "make-mine-manhattan-1948"
@@ -665,6 +665,10 @@ wikipedia:
   summary: "Make Mine Manhattan is a 1948 Broadway revue with music by Richard Lewine, lyrics by Hassard Short, and sketches by Arnold Horwitt and produced by Joseph Hyman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

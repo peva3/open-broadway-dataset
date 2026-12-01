@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4084"
 title: "Comedy in Music"
 slug: "comedy-in-music-1953"
@@ -87,6 +87,10 @@ wikipedia:
   summary: "Comedy in Music is an original Broadway comedy by Victor Borge, with no additional cast involved, performed as a one-man show."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

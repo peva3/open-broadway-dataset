@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320812"
 title: "The Duke in Darkness"
 slug: "the-duke-in-darkness-1944"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "The Duke in Darkness is a 1942 play by Patrick Hamilton. A psychological drama set during the French Wars of Religion, it was first staged on 7 September 1942 at the Royal Lyceum Theatre in Edinburgh. It ran for 72 performances (8 October – 5 December 1942) at the St. James Theatre, London, and had a brief run on Broadway in 1944."
   plot: "In 1580, during the French Civil Wars, the Duke of Latteraine has been imprisoned in the Chateau Lamorre for 15 years, together with his servant, Gribaud. The Duke has feigned blindness in the hope that it will aid his eventual escape. As the two men play a tense game of chess, it becomes evident that confinement has caused Gribaud to lose his reason. They are visited by an erstwhile friend named Voulain, now in the service of the enemy, who tries to persuade the Duke that he is still loyal to him. Voulain sets out a daring plan of escape. The Duke must decide whether he can be trusted—and determine what to do with a loyal, mad companion who could be the plan's undoing."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

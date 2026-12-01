@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333231"
 title: "Linda Vista"
 slug: "linda-vista-2019"
@@ -308,6 +308,10 @@ wikipedia:
   summary: "Linda Vista may refer to:\n\nLinda Vista Community Hospital, Los Angeles, California, United States\nLinda Vista, Pasadena, California, United States\nLinda Vista, San Diego, California, United States\nLinda Vista, Tlacotalpan, Veracruz, Mexico\nThe original name of Palisades Park in Santa Monica, California\nLinda Vista (play), a 2017 play by Tracy Letts"
   plot: null
   awards_text: null
+synopsis:
+  text: "Pulitzer Prize and Tony Award winner Tracy Letts takes a brutally comedic look at Wheeler, a 50-year-old divorcee in the throes of a mid-life spiral. Just out of his ex-wife’s garage and into a place of his own, Wheeler starts on a path toward self-discovery — navigating blind dates, old friends, and new love. Full of opinions, yet short on self-examination, Wheeler must reconcile the man he has become with the man he wants to be."
+  source: "playbill"
+  url: "https://playbill.com/production/linda-vistahelen-hayes-theater-2019-2020"
 awards:
   - id: "tony-2020-best-performance-by-an-actor-in-a-leading-role-in-a-play-01"
     award: "tony"
@@ -347,7 +351,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -549,12 +552,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Pulitzer Prize and Tony Award winner Tracy Letts takes a brutally comedic look at Wheeler, a 50-year-old divorcee in the throes of a mid-life spiral. Just out of his ex-wife’s garage and into a place of his own, Wheeler starts on a path toward self-discovery — navigating blind dates, old friends, and new love. Full of opinions, yet short on self-examination, Wheeler must reconcile the man he has become with the man he wants to be.
+
+*Synopsis from [Playbill](https://playbill.com/production/linda-vistahelen-hayes-theater-2019-2020).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -562,5 +566,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Linda Vista](https://en.wikipedia.org/wiki/Linda_Vista) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/linda-vistahelen-hayes-theater-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

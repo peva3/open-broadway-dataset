@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6886"
 title: "Rio Rita"
 slug: "rio-rita-1927"
@@ -1142,6 +1142,10 @@ wikipedia:
   summary: "Rio Rita is a 1927 American stage musical with a book by Guy Bolton and Fred Thompson, music by Harry Tierney, lyrics by Joseph McCarthy, and produced by Florenz Ziegfeld. This musical united Bert Wheeler and Robert Woolsey as a comedy team and made them famous.\nIt premiered on Broadway on February 2, 1927, at the new Ziegfeld Theatre and, after moving to the Lyric Theatre and Majestic Theatre, closed on April 7, 1928 after 494 performances, a very long run for its time. In Sydney, Gladys Moncrieff appeared in a successful production at the St James Theatre. The musical premiered in London's West End on April 3, 1930, at the then newly opened Prince Edward Theatre.\nThe musical was made into a film in 1929, Rio Rita, starring Bebe Daniels and John Boles along with the team of Wheeler & Woolsey. Based on the success of this film, Wheeler & Woolsey were also given contracts to star in a series of comedies.  Another film based on the musical, starring Abbott & Costello was made in 1942."
   plot: "Setting: Mexico and Texas\nThe captain of the Texas Rangers, Jim Stewart, is in San Lucar Mexico on the Rio Grande, in disguise in order to catch the notorious bandit Kinkajou. While there, he falls in love with Rita Ferguson, an Irish-American-Mexican girl who sings in the local hotel after being displaced, along with her brother, from her family ranch.\nGeneral Esteban, the Governor of the San Lucar District, also loves Rita and hates all gringos. He hatches a plot to set Jim and Rita at odds by making Rita doubt both her own brother, who may be the Kinkajou, and Jim, who may be spying on her brother through her.\nAmid all of this intrigue, Chick Bean, a soap salesman, and Dolly, an American cabaret girl, arrive in San Lucar and get married. Unbeknownst to Dolly, Chick also went to Mexico to obtain a quick divorce from his unfaithful first wife, Katie. But then hours after Chick and Dolly are wed, Ed Lovett, a lawyer of dubious reputation, informs Chick that his divorce is not recognized by the U.S. Government. Complications ensue."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

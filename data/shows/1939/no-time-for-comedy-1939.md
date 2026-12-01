@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315502"
 title: "No Time for Comedy"
 slug: "no-time-for-comedy-1939"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "No Time for Comedy is a 1940 American comedy-drama film based on the play of the same name by S. N. Behrman, starring James Stewart, Rosalind Russell, Genevieve Tobin and Charlie Ruggles."
   plot: "Gaylord Esterbrook, a reporter from Redfield, Minnesota (pop. 786, including livestock), writes a play about Park Avenue high society, even though he has never been to New York City. The play is being staged, but needs rewriting, so the producers bring Gaylord to New York. He meets the leading lady, Linda Paige, who initially mistakes him for an usher. The producer eventually loses faith in the play, but Linda persuades the other actors to continue on a cooperative basis. It becomes a success, and Gaylord and Linda get married. Gaylord proceeds to have four hits in four years, all starring Linda.\nAfter his most recent hit, Gaylord meets Amanda Swift at a party. She feels that his talents are being wasted writing comedies. At her urging, he writes a tragedy about immortality called The Way of the World. The play has no part for Linda. Gaylord eventually decides to divorce Linda and marry Amanda.  Linda then decides to marry Amanda's husband, Philo.\nThe Way of the World is a flop, with audiences laughing at unintentionally funny lines, prompting Amanda to drop Gaylord. However, Linda supports Gaylord in his time of need and they reconcile. She gets the idea for a comedy about smug, contemptible, callous stuffed shirts who think that dictators are inevitable and the average man is bloodthirsty and contemptible. Gaylord and Linda decide to start over, and even act out their initial meeting: Gaylord offers to buy Linda cigarettes as if he were an usher."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

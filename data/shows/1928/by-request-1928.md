@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315194"
 title: "By Request"
 slug: "by-request-1928"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "By Request may refer to:\n\nBy Request (Boyzone album), 1999\nBy Request (Brenda Lee album), 1964\nBy Request (Ernest Tubb album), 1966\nBy Request (George Jones album), 1984\nBy Request (Perry Como album), 1962\nBy Request, 1975 album by Wendy Carlos\nBy Request, a 1928 romance novel by Ethel M. Dell"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

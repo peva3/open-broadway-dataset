@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2397"
 title: "Beat the Band"
 slug: "beat-the-band-1942"
@@ -282,6 +282,10 @@ wikipedia:
   summary: "Beat the Band is a musical in two acts with music by Johnny Green, lyrics by George Marion Jr., and a book co-authored by Marion and George Abbott. Don Walker was the orchestrator of the music. The show features the only score composed by Green for Broadway where it premiered in 1942."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

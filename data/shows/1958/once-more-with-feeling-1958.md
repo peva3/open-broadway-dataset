@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322967"
 title: "Once More, With Feeling"
 slug: "once-more-with-feeling-1958"
@@ -211,6 +211,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-featured-role-play-03"
     award: "tony"

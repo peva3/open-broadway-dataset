@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332342"
 title: "John Lithgow: Stories By Heart"
 slug: "john-lithgow-stories-by-heart-2018"
@@ -232,6 +232,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "With equal measures of humor and heart, Tomy and Emmy Award winner John Lithgow creates a singularly intimate evening, as he evokes memories of family, explores and expands the limits of the actor’s craft, and masterfully conjures a cast of indelible characters from classic short stories by Ring Lardner and P. G. Wodehouse."
+  source: "playbill"
+  url: "https://playbill.com/production/john-lithgow-stories-by-heart-american-airlines-theatre-2017-2018"
 awards:
   - id: "playbill-332342-2018-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -259,7 +263,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -429,13 +432,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+With equal measures of humor and heart, Tomy and Emmy Award winner John Lithgow creates a singularly intimate evening, as he evokes memories of family, explores and expands the limits of the actor’s craft, and masterfully conjures a cast of indelible characters from classic short stories by Ring Lardner and P. G. Wodehouse.
+
+*Synopsis from [Playbill](https://playbill.com/production/john-lithgow-stories-by-heart-american-airlines-theatre-2017-2018).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -444,5 +448,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/john-lithgow-stories-by-heart-american-airlines-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

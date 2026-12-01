@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4584"
 title: "Flying High"
 slug: "flying-high-1930"
@@ -661,6 +661,10 @@ wikipedia:
   summary: "Flying High is a musical comedy with book by B. G. DeSylva, Lew Brown, and Jack McGowan, lyrics by B. G. DeSylva and Lew Brown, music by Ray Henderson. Set in Manhattan and Newark, New Jersey, the musical is about an inventor, Rusty Krouse, who is attempting to enter his \"Aerocopter\", in the upcoming 10th Annual Air Show at an airport.\nProduced by George White, the Broadway production opened on March 3, 1930 at the Apollo Theatre for a total run of 355 performances. The cast included Bert Lahr as Rusty Krouse, Oscar Shaw as Tod Addison, Kate Smith as Pansy Sparks, Russ Brown as Sport, Pearl Osgood as Bunny McHugh, Grace Brinkley as Eileen Cassidy, and the Gale Sisters: Jean Gale, June Gale, Joan Gale, and Jane Gale.\nThis was the last of the DeSylva, Brown and Henderson Broadway musicals.\nIt was adapted into a 1931 film of the same name."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

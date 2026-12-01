@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320713"
 title: "Under This Roof"
 slug: "under-this-roof-1942"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "Under This Roof is a 1940 play in 2 Acts and 7 scenes by Boston lawyer, activist and writer Herbert B. Ehrmann, who had earlier achieved fame as the defense attorney in the Sacco and Vanzetti trial in 1920. Set inside an old New England household outside of Boston, the play is a historical drama revolving around the lives of three generations of a single American family from 1864 to 1917. The central character is Cornelia Thayer who marries the wealthy and snobbish Boston financier Ezra Warren after rejecting a proposal from his brother Gibeon Warren; a man leaving to seek his fortune as a pioneer in the Western United States. The play had its world premiere at the Red Barn Theatre in Westboro, Massachusetts on July 23, 1940 with a cast that included Alice Wiley as Cornelia Warren (nee Thayer), Wendell Corey as Ezra Warren, Michael St. Angel as Gibeon Warren, Helen Walker as Eileen O'Shaughnessy, John Taylor as Senator Flower, and Conway Washburn as Mr. Gassaway.\nThe play was staged on Broadway at the Windsor Theatre; opening for performances on February 22, 1942 and closing the following March 7 after 17 performances. This production was produced by Russel Lewis and Rita Hassan, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

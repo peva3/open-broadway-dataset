@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-jeffrosstakeabananafortheride-2025-08-10"
 title: "Jeff Ross: Take a Banana For the Ride"
 slug: "jeff-ross-take-a-banana-for-the-ride-2025"
@@ -232,6 +232,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Legendary comic Jeff Ross returns home for his long-awaited Broadway debut in TAKE A BANANA FOR THE RIDE — a hilarious, heartfelt one-man show about laughing through the pain, the importance of having thick skin, and the vengeful pleasures of a Jewish comic owning a German dog. This 90-minute performance is the result of a 30-year journey in comedy: a cathartic mix of dangerous jokes, touching family stories, and songs that stay with you long after the curtain falls. No two shows are exactly alike, but each reveals the Roastmaster General at his most unguarded — raw, reflective, and ridiculously funny. It’ll be your most emotional night at the theater since Mufasa died in The Lion King! (Oh no, did we ruin it?)"
+  source: "playbill"
+  url: "https://playbill.com/production/jeff-ross-take-a-banana-for-the-ride-broadway-nederlander-theatre-2025"
 awards: []
 source_material:
   work: null
@@ -245,7 +249,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -412,13 +415,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Legendary comic Jeff Ross returns home for his long-awaited Broadway debut in TAKE A BANANA FOR THE RIDE — a hilarious, heartfelt one-man show about laughing through the pain, the importance of having thick skin, and the vengeful pleasures of a Jewish comic owning a German dog. This 90-minute performance is the result of a 30-year journey in comedy: a cathartic mix of dangerous jokes, touching family stories, and songs that stay with you long after the curtain falls. No two shows are exactly alike, but each reveals the Roastmaster General at his most unguarded — raw, reflective, and ridiculously funny. It’ll be your most emotional night at the theater since Mufasa died in The Lion King! (Oh no, did we ruin it?)
+
+*Synopsis from [Playbill](https://playbill.com/production/jeff-ross-take-a-banana-for-the-ride-broadway-nederlander-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -430,4 +434,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/jeff-ross-take-a-banana-for-the-ride-broadway-nederlander-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321343"
 title: "The Cold Wind and the Warm"
 slug: "the-cold-wind-and-the-warm-1958"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "The Cold Wind And The Warm is a dramatic stage play written by American playwright S. N. Behrman. The play premiered on Broadway at the Morosco Theatre in 1958. The play is semi-autobiographical and based on Behrman's memoirs originally published in The New Yorker and his book The Worcester Account that was published in 1954."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actress-play-04"
     award: "tony"

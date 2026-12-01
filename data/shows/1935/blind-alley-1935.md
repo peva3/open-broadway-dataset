@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318286"
 title: "Blind Alley"
 slug: "blind-alley-1935"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "Blind Alley is a 1926 play by the British author Dorothy Brandon. It is a drama about an unhappily married woman who begins to develop feelings for an actor.\nIt premiered at the Pleasure Gardens Theatre in Folkestone, as had her previous hit play The Outsider, before transferring to the Playhouse Theatre in London's West End. However, it was considerably less successful than her earlier works and ran for only thirteen performances. The cast included Elissa Landi, Sam Livesey and Annie Esmond."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

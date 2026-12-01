@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4634"
 title: "Fosse"
 slug: "fosse-1999"
@@ -1523,6 +1523,10 @@ wikipedia:
   summary: "Fosse is a three-act musical revue showcasing the choreography of Bob Fosse. The musical was conceived by Richard Maltby Jr., Chet Walker, and Ann Reinking."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1999-actor-featured-role-musical-01"
     award: "tony"
@@ -1749,7 +1753,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
-  - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
@@ -1794,7 +1798,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
-  - id: "playbill-4634-1999-outstanding-new-broadway-musical-00"
+  - id: "playbill-4634-1999-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 1999
     category: "Outstanding New Broadway Musical"
@@ -1839,7 +1843,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
-  - id: "playbill-4634-1999-outstanding-director-of-a-musical-00"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-02"
     award: "Outstanding Director of a Musical"
     year: 1999
     category: "Outstanding Director of a Musical"
@@ -1854,7 +1858,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
-  - id: "playbill-4634-1999-outstanding-director-of-a-musical-01"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-03"
     award: "Outstanding Director of a Musical"
     year: 1999
     category: "Outstanding Director of a Musical"

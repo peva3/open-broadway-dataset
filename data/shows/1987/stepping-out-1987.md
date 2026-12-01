@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323886"
 title: "Stepping Out"
 slug: "stepping-out-1987"
@@ -385,6 +385,10 @@ wikipedia:
   summary: "Stepping Out is a play written by Richard Harris in 1984. It was produced in the West End, London, where it received the Evening Standard Comedy of the Year Award, and on Broadway, New York."
   plot: "The play concerns eight individuals from disparate backgrounds and with differing motivations who attend the same weekly tap dancing class in a dingy North London church hall. Despite the students at first treating the classes as social occasions, and showing little co-ordination, they later develop a level of skill and cohesiveness. The dance routines are the background for the focus of the play, the relationship and interaction of different people."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1987-actress-featured-role-play-03"
     award: "tony"

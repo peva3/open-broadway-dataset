@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-itsawonderfullifealiveradioplay-2026-11-08"
 title: "It's a Wonderful Life: A Live Radio Play"
 slug: "it-s-a-wonderful-life-a-live-radio-play-2026"
@@ -263,6 +263,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5589"
 title: "The Light in the Piazza"
 slug: "the-light-in-the-piazza-2005"
@@ -939,6 +939,10 @@ wikipedia:
   summary: "The Light in the Piazza is an American musical with music and lyrics by Adam Guettel and book by Craig Lucas. \nBased on the 1960 novella by Elizabeth Spencer, the story is set in the 1950s and tells the story of Margaret Johnson, a wealthy woman from the American South, and Clara, her daughter, who is developmentally disabled due to a childhood accident. The two spend a summer together in Florence, Italy. When Clara falls in love with a young Italian man, Fabrizio, Margaret is forced to reconsider not only Clara's future, but her own deep-seated hopes and regrets as well.\nThe score breaks from the 21st century tradition of pop music on Broadway by moving into the territory of Neoromantic classical music and opera, with unexpected harmonic shifts and extended melodic structures, and is more heavily orchestrated than most Broadway scores. Many of the lyrics are in Italian or broken English, as many of the characters are fluent only in Italian."
   plot: "In the early morning of their first day in Florence, Margaret reads to Clara from her guide book as the piazza around them wakes up and comes to life (\"Statues and Stories\"). A breeze carries Clara's hat off her head and across the square. A young Italian man, Fabrizio, catches it, mid-air, and returns it to her. The two are instantly smitten, but Margaret steers her daughter away from the encounter, bringing her to the Uffizi Gallery where the marble statues and reaching figures in the paintings speak to Clara of her own yearnings (\"The Beauty Is\"). Fabrizio appears, hoping to arrange a time to meet with Clara, but Margaret intervenes again.\nFabrizio, alone, declares his love for Clara, along with a heartfelt cry of fear that she could never love anyone as lost and without position as he (\"Il Mondo Era Vuoto\"). Fabrizio begs his father, Signor Naccarelli, and his brother, Giuseppe, to help him appear more presentably for Clara. Giuseppe attempts to teach Fabrizio some dance steps as well (\"American Dancing\").\nAt the Duomo, Fabrizio catches up with Margaret and Clara, this time with Fabrizio's father, who is able to help penetrate Margaret's resistance to any further involvement. They all agree to meet later that day at sunset to take a walk and admire the view of the city from above at the Piazzale Michelangelo (\"Passeggiata\").\nMargaret and Clara are invited to have tea at the Naccarelli home. Giuseppe's wife, Franca, takes Clara on a tour of the apartment, and alone in a separate room, she warns Clara about how quickly love can stale in marriage (\"The Joy You Feel\"). Though the Naccarellis are universally impressed with Clara, Margaret tries without success to share her deep reservations. When she looks in Fabrizio's eyes and sees the love there, she cannot bring herself to disappoint him, as much as she feels she must; for there is something about Clara that none of these people know. Clara secretly makes plans to meet Fabrizio at midnight near the hotel.\nMargaret calls her husband Roy, who is back in the states. She tries to tell him what is happening with Clara and Fabrizio, but he is brusque and not very understanding, cutting short the conversation. Margaret, alone in her hotel room, reflects on the loneliness in her marriage (\"Dividing Day\"). She checks in Clara's room and finds that she is missing.\nOn her way to meet Fabrizio, Clara becomes lost in the maze-like streets of Florence. She loses all poise and control, becoming hysterical and screaming like a child (\"Hysteria\"). Her mother takes her back to the hotel and, as Clara sleeps, reveals the source of her disquiet to the audience. For Clara's 12th birthday party, her parents rented a Shetland pony, and the pony kicked Clara, causing traumatic brain injury and consequent abnormal development of her mental and emotional abilities.. Margaret feels that she must take Clara away from Florence at once, and she steps down into the lobby to have a drink. While she is away, Fabrizio comes to the room, distraught; he cannot find the right words to express his feelings, and Clara urges him to use any other means; Clara accepts Fabrizio's proposal of marriage, and the two are embracing, half undressed, as Margaret walks in on them (\"Say It Somehow\").\n\nMargaret takes Clara to Rome to distract her and put an end to the affair. Back in Florence, the Naccarelli household is in complete chaos. As the family despairs, Signora Naccarelli translates in an aside; Fabrizio believes he has ruined everything with Clara, his father attempts to comfort him, and Giuseppe and Franca desire finer details (\"Aiutami\").\nNo matter what Margaret tries, her daughter refuses to give her an inch, culminating in a painful confrontation wherein Margaret slaps Clara across the face. Clara erupts with a torrent of feeling, centered on Fabrizio and the nature of love (\"The Light in the Piazza\"). This causes Margaret to relent, to set aside her doubts and considerations, and to no longer stand in the way …"
   awards_text: null
+synopsis:
+  text: "A North Carolina mother and daughter with a secret visit Florence in the 1950s, where the daughter falls in love with a local young man against the mother's wishes. This musical adaptation of the Elizabeth Spencer novel features a score by Adam Guettel and book by Craig Lucas."
+  source: "playbill"
+  url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
 awards:
   - id: "tony-2005-actress-musical-00"
     award: "tony"
@@ -1345,7 +1349,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-director-of-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2005
     category: "Outstanding Director of a Musical"
@@ -1360,7 +1364,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
@@ -1375,7 +1379,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
@@ -1405,7 +1409,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
@@ -1420,7 +1424,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
@@ -1435,7 +1439,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5589-2005-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2005
     category: "Outstanding Actress in a Musical"
@@ -1450,7 +1454,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-costume-design-00"
+  - id: "playbill-5589-2005-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2005
     category: "Outstanding Costume Design"
@@ -1465,7 +1469,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
-  - id: "playbill-5589-2005-outstanding-lighting-design-00"
+  - id: "playbill-5589-2005-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2005
     category: "Outstanding Lighting Design"
@@ -1833,6 +1837,7 @@ No matter what Margaret tries, her daughter refuses to give her an inch, culmina
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Light in the Piazza (musical)](https://en.wikipedia.org/wiki/The_Light_in_the_Piazza_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

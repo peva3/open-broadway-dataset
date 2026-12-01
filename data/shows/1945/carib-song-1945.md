@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2463"
 title: "Carib Song"
 slug: "carib-song-1945"
@@ -351,6 +351,10 @@ wikipedia:
   summary: "Carib Song is a 1945 Broadway musical with book and lyrics by William Archibald and music by Baldwin Bergersen. It opened at the Adelphi Theatre on September 27, 1945, and closed on October 27 after 36 performances. It was billed as \"A Musical Play of the West Indies in Two Acts and Thirteen Scenes\". The show focuses heavily on \"Trinidadian folklore, ritual, and ethnographic dance\"."
   plot: "Setting: An unnamed island in the West Indies\nDuring Carnival, an unfaithful woman has an affair with a village fisherman. She becomes pregnant, leading to gossip; eventually she is cast out of her community and murdered by her husband. The first act ended with a \"stylized interpretation\" of a Shango ritual."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

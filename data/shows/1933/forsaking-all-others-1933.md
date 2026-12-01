@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316018"
 title: "Forsaking All Others"
 slug: "forsaking-all-others-1933"
@@ -188,6 +188,10 @@ wikipedia:
   summary: "Forsaking All Others is a 1934 American romantic comedy drama film directed by W. S. Van Dyke, and starring Robert Montgomery, Joan Crawford and Clark Gable. The screenplay was written by Joseph L. Mankiewicz, which was based upon a 1933 play by Edward Barry Roberts and Frank Morgan Cavett starring Tallulah Bankhead.\nIn this comedy of errors, three friends of long standing are involved in a love triangle lasting many years.\nForsaking All Others is the sixth of eight cinematic collaborations between Crawford and Gable."
   plot: "Ever since Jeff Williams was a child, he has been in love with Mary Clay. Returning from Madrid, Spain, he wants to propose to her firsthand. However, he comes to a halt, as he finds out that she is being married to Dillon 'Dill' Todd the very next day. The three had been friends since childhood, but no one besides the butler realized Jeff's feelings. So instead, he wishes all the best for the couple.\nHowever, the next day, Dill doesn't show up to the altar, as it turns out that the night before the wedding, he ran off and married Connie Barnes, a woman with whom he had had an affair in Europe some months before. Mary quickly gets out of her wedding dress and projects strength instead of fainting.\nAlthough what Dill did to Mary was terrible, she still has a soft spot for him. Jeff and Mary are invited to a party at Dill and Connie's house, and the two decide to attend in order to cause some havoc and shock the newlywed couple. While the tension between Mary and Connie is palpable, Dill is shocked to see Mary. Dill and Mary share a romantic moment outside, and Connie awkwardly walks in on them. Jeff tries to smooth the situation over, but Connie remains furious.\nLater, Dill calls Mary and Jeff finds out they intend to see each other. Mary knows she should not go, but the two go up to Aunt Paula's country house in Phoenicia, New York. The two share a romantic day, and they profess their love for each other. Dill calls his butler to tell him to pick them up tomorrow morning, but Connie overhears and sets off for Phoenicia. Aunt Paula also realizes the two are at her house, and goes there with Jeff in order to prevent the scandal from getting worse. In fact, the night previously, Dill accidentally burned himself, and the two did not sleep together.\nAs Connie arrives, Jeff and Mary pretend to be a couple, but Connie does not buy it. She wants to punish Dill for his perceived unfaithfulness, while Aunt Paula wants to avoid scandal. Connie accepts a lucrative settlement and leaves for Europe, thus leaving Dill free to marry Mary. Right before the ceremony, Jeff proclaims his love for Mary and tells her that he is leaving on a boat back to Spain. When the friend Shep, tells her the cornflowers sent to her last wedding were from Jeff and not Dill, Mary realizes she loves Jeff instead. She breaks off her marriage with Dill and joins Jeff on the boat—when Dill arrives at the wharf, the ship has already sailed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10126"
 title: "Souvenir"
 slug: "souvenir-2005"
@@ -273,6 +273,10 @@ wikipedia:
   summary: "Souvenir is a two-character play, with incidental music, by Stephen Temperley."
   plot: null
   awards_text: null
+synopsis:
+  text: "The bizarre career of Florence Foster Jenkins — a socialite who fancied herself an opera singer and, through an awfulness that curdled into a kind of cult, achieved dubious cult fame from 1932 to her sold-out Carnegie Hall swan song in 1944 — is viewed in flashback, replete with accompaniment by her equally mundane pianist."
+  source: "playbill"
+  url: "https://playbill.com/production/souvenir-lyceum-theatre-vault-0000007086"
 awards:
   - id: "tony-2006-actress-play-02"
     award: "tony"
@@ -312,7 +316,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -513,12 +516,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The bizarre career of Florence Foster Jenkins — a socialite who fancied herself an opera singer and, through an awfulness that curdled into a kind of cult, achieved dubious cult fame from 1932 to her sold-out Carnegie Hall swan song in 1944 — is viewed in flashback, replete with accompaniment by her equally mundane pianist.
+
+*Synopsis from [Playbill](https://playbill.com/production/souvenir-lyceum-theatre-vault-0000007086).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -526,6 +530,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Souvenir (play)](https://en.wikipedia.org/wiki/Souvenir_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/souvenir-lyceum-theatre-vault-0000007086): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

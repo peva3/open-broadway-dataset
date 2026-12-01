@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321446"
 title: "Dear Me, The Sky is Falling"
 slug: "dear-me-the-sky-is-falling-1963"
@@ -250,6 +250,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

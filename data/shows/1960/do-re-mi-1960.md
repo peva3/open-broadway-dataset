@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4265"
 title: "Do Re Mi"
 slug: "do-re-mi-1960"
@@ -781,6 +781,10 @@ wikipedia:
   summary: "Do Re Mi is a musical with music by Jule Styne, lyrics by Betty Comden and Adolph Green, and a book by Garson Kanin, who also directed the original 1960 Broadway production. The plot centers on a minor-league con man who decides to go (somewhat) straight by moving into the legitimate business of juke boxes and music promotion. The musical was headlined by the comedy couple of Phil Silvers and Nancy Walker, both of whom were Tony nominated. Popular songs introduced included \"Cry Like the Wind\" and \"Make Someone Happy\"."
   plot: "Hubie Cram is \"a loser endlessly scheming to win big.\" His long-suffering and patient wife Kay urges him to \"Take a Job,\" while he plots. He finds three pals, Fatso O'Rear, Brains Berman and Skin Demopoulos, and they scheme to enter the juke-box business (\"It's Legitimate\"). Soon they have 300 juke-boxes, which they plan on selling to John Henry Wheeler, a record producer.  Hubie discovers a naive singer, Tilda Mullen, and they plan their future (\"Ambition\"). At a fancy nightclub Hubie explains, and demonstrates, gangster's behavior that he learned from watching the Late Late Show. Kay compares her abandoned comfortable existence with the insecurity of life with Hubie (\"Adventure\").  Tilda and Wheeler fall in love (\"Make Someone Happy\"). In the end Hubie realizes that he has nothing except a wonderful marriage."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actor-musical-01"
     award: "tony"

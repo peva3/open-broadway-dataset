@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3195"
 title: "Animal Crackers"
 slug: "animal-crackers-1928"
@@ -605,6 +605,10 @@ wikipedia:
   summary: "Animal Crackers is a musical play with music and lyrics by Bert Kalmar and Harry Ruby and a book by George S. Kaufman and Morrie Ryskind. The musical starred the Marx Brothers and is set at the Long Island Home of Mrs. Rittenhouse; a character portrayed by Margaret Dumont in the 1928 production on Broadway. \nThe lyrics and music of several songs in Animal Crackers entered the public domain in the United States in 2024. The full script, copyrighted in 1929, entered the public domain in the United States in 2025."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

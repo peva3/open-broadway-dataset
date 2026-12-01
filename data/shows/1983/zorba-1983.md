@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8005"
 title: "Zorba"
 slug: "zorba-1983"
@@ -588,6 +588,10 @@ wikipedia:
   summary: "Zorba is a musical with a book by Joseph Stein, lyrics by Fred Ebb, and music by John Kander.  Adapted from the 1946 novel Zorba the Greek by Nikos Kazantzakis and the subsequent 1964 film of the same name, it focuses on the friendship that evolves between Zorba and Nikos, a young American who has inherited an abandoned mine on Crete, and their romantic relationships with a French woman and a local widow, respectively.\nThe musical premiered on Broadway in 1968 in a production directed by Harold Prince.  It was nominated for the Tony Award for Best Musical in a season that included Hair, Promises, Promises and 1776.  The last of these won the award. The original production ran for 305 performances, and a 1983 Broadway revival ran for 362 performances with a cast starring Anthony Quinn."
   plot: "The musical follows Nikos, an unworldly young American who travels to Greece after inheriting a mine on Crete. He befriends the carefree and charismatic Zorba, who accompanies him and becomes his guide to the local community. As the two attempt to reopen the mine, Zorba begins a romance with the aging French courtesan Madame Hortense, while Nikos is drawn to a withdrawn young widow.\nTheir plans and relationships are overtaken by a series of tragedies. The community's hostility toward the Widow leads to suicide, murder, and a blood feud, while an accident destroys the partners' hopes for the mine. Despite their losses, Zorba urges Nikos to accept both the joy and suffering of life."
   awards_text: null
+synopsis:
+  text: "Zorba the Greek teaches his life-embracing philosophy to a more uptight young student who has inherited a mine in Crete. Zorba maintains his joy in living despite several tragedies, in John Kander, Fred Ebb and Joseph Stein's musical adaptation of Nikos Kazantzakis' novel Zorba the Greek and its 1964 film."
+  source: "playbill"
+  url: "https://playbill.com/production/zorba-broadway-theatre-vault-0000012262"
 awards:
   - id: "tony-1984-actress-featured-role-musical-00"
     award: "tony"
@@ -910,5 +914,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/zorba-broadway-theatre-vault-0000012262): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

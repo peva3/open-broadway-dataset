@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315921"
 title: "Madame X"
 slug: "madame-x-1927"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "Madame X (original title La Femme X) is a 1908 play by French playwright Alexandre Bisson (1848–1912). It was novelized in English and adapted for the American stage; it was also adapted for the screen sixteen times over sixty-five years, including versions in Tagalog, Greek, Arabic and Spanish as well as English. The play has been cited as an example of the literary tradition of portraying the mother figure as being \"excessively punished for slight deviation from her maternal role\"."
   plot: "The protagonist is a woman who has been thrown out into the street without any money by her jealous husband, when he discovers she has been carrying on an affair. She is not even allowed to see their young son. She sinks into depravity.\nTwenty years later, she has become the mistress of a criminal. When he finds out that her husband is now the attorney general, her lover decides to blackmail him. Desperate to shield her son from her disgrace, she shoots and kills her lover.\nBy chance, the lawyer assigned to her turns out to be her own son, on his first case. He is puzzled and frustrated when she refuses to defend herself in court, or even to provide her name (which forces the tribunal to identify her as \"Madame X\"). During the trial, her husband shows up in support of his son. When the defendant sees that her husband recognizes her and is about to speak out, she makes an impassioned plea, not for mercy but for understanding of what drove her to murder. As she had intended, the hidden message silences her husband. When she faints from the strain, she is carried into a private chamber. There, she kisses her still-unaware son and dies."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

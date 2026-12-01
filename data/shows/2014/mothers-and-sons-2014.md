@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330823"
 title: "Mothers and Sons"
 slug: "mothers-and-sons-2014"
@@ -356,6 +356,10 @@ wikipedia:
   summary: "Mothers and Sons is a play by Terrence McNally, which is a follow-up to his previous play, Andre's Mother about a mother who lost her son to AIDS. The play premiered in 2013 at Bucks County Playhouse, before opening on Broadway in 2014. The play was nominated for the 2014 Tony Award for Best Play."
   plot: "The play takes place 20 years after the events in McNally's 1990 television play Andre's Mother. Katharine Gerard lost her son to AIDS 20 years ago, and now Katherine visits her son's partner, Cal, who has married Will. The two attempt to reconcile."
   awards_text: null
+synopsis:
+  text: "Mothers and Sons is about a mother who pays a surprise visit to the New York apartment of her late son’s ex-partner, who is now married to another man and has a young son. Challenged to face how society has changed around her—without her—she is finally able to see the rich life her son might have led."
+  source: "playbill"
+  url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
 awards:
   - id: "tony-2014-actress-play-01"
     award: "tony"
@@ -417,7 +421,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
-  - id: "playbill-330823-2014-outstanding-actress-in-a-play-00"
+  - id: "playbill-330823-2014-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2014
     category: "Outstanding Actress in a Play"
@@ -642,6 +646,7 @@ The play takes place 20 years after the events in McNally's 1990 television play
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

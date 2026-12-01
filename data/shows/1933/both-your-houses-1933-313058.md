@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313058"
 title: "Both Your Houses"
 slug: "both-your-houses-1933"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Both Your Houses is a 1933 play written by American playwright Maxwell Anderson. It was produced by the Theatre Guild and staged by Worthington Miner with scenic design by Arthur P. Segal. It opened at the Royale Theatre on March 5, 1933 and ran for 72 performances closing May 6, 1933. It was awarded the 1933 Pulitzer Prize for Drama, and included in Burns Mantle's The Best Plays of 1932–1933.\nThe title is an allusion to Mercutio's line \"a plague on both your houses\" in Romeo and Juliet."
   plot: "A magnificent ironic comedy, and a daring and forthright commentary on national politics. Here we have the story of a hard-fighting young and idealistic Congressman suddenly up against a group of old-time politicians, all at work on a big appropriations bill. The young idealist tries to draw up a relatively honest bill, but realizing that the fight seems hopeless, he turns around and makes the bill so ridiculously dishonest that he can only imagine it will be instantly killed. However, it is so pleasing to all parties that it goes through both Houses."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-313058-1933-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

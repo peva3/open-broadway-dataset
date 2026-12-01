@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316066"
 title: "Street Scene"
 slug: "street-scene-1929"
@@ -533,6 +533,10 @@ wikipedia:
   summary: "Street Scene is a 1929 American play by Elmer Rice. It opened January 10, 1929, at the Playhouse Theatre in New York City. After a total of 601 performances on Broadway, the production toured the United States and ran for six months in London. The action of the play takes place entirely on the front stoop of a New York City brownstone and in the adjacent street in the early part of the 20th century. It studies the complex daily lives of the people living in the building (and surrounding neighborhood) and the sense of despair that hovers over their interactions. Street Scene received the 1929 Pulitzer Prize for Drama."
   plot: null
   awards_text: "Street Scene received the 1929 Pulitzer Prize for Drama. It was included in Burns Mantle's The Best Plays of 1928–29."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-316066-1929-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

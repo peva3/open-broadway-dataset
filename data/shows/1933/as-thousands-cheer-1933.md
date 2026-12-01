@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3299"
 title: "As Thousands Cheer"
 slug: "as-thousands-cheer-1933"
@@ -727,6 +727,10 @@ wikipedia:
   summary: "As Thousands Cheer is a revue with a book by Moss Hart and music and lyrics by Irving Berlin, first performed in 1933. The revue contained satirical sketches and witty or poignant musical numbers, several of which became standards, including \"Heat Wave\", \"Easter Parade\" and \"Harlem on my Mind\". The sketches were loosely based on the news and the lives and affairs of the rich and famous, as well as other prominent personalities of the day, such as Joan Crawford, John D. Rockefeller Jr., Noël Coward, Josephine Baker, and Aimee Semple McPherson."
   plot: "Each of the 21 scenes was preceded by a related newspaper headline, and the sketches poked fun at a wide variety of subjects, including the marital woes of Barbara Hutton, Gandhi, and British royalty. The weather report was turned into a song (\"Heat Wave\"). Other notable scenes include President and Mrs. Hoover leaving the White House, with the President giving his cabinet a Bronx cheer; \"Supper Time\", an African-American woman's lament for her lynched husband; John D. Rockefeller refusing to accept Radio City Music Hall as a birthday gift; commercials interrupting the singing during a Metropolitan Opera broadcast (P.D.Q. Bach later did this); a hotel staff falling under the influence of Noël Coward; and a fictional Supreme Court decision that says musicals cannot end with reprises, resulting in a new number, \"Not for All the Rice in China\" (satirizing Barbara Hutton's relationship with Alexis Mdivani), as a finale."
   awards_text: null
+synopsis:
+  text: "This Depression-era musical revue features Moss Hart's sharp, witty and hilarious sketches, peppered with Irving Berlin songs, ranging from wry to satiric to poignant."
+  source: "playbill"
+  url: "https://playbill.com/production/as-thousands-cheer-music-box-theatre-vault-0000002684"
 awards: []
 source_material:
   work: null
@@ -979,3 +983,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [As Thousands Cheer](https://en.wikipedia.org/wiki/As_Thousands_Cheer) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/as-thousands-cheer-music-box-theatre-vault-0000002684): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321410"
 title: "Daughter of Silence"
 slug: "daughter-of-silence-1961"
@@ -361,6 +361,10 @@ wikipedia:
   summary: "Daughter of Silence (1961) is a crime novel by Australian author Morris West.\nThe book was a best seller in Australia and was adapted into a play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-featured-role-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311810"
 title: "Angels Fall"
 slug: "angels-fall-1983"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "Angels Fall is a play by Lanford Wilson. It premiered off-Broadway at the Circle Repertory Company in 1982. The play ran on Broadway in 1983 and was nominated for the Tony Award for Best Play."
   plot: "A nuclear accident has occurred in a remote section of New Mexico, and two couples who had been traveling through the area are forced to stop and seek shelter while awaiting further word from the authorities. They find shelter at a small Catholic mission ministering to impoverished local Native Americans.\nThe first couple consists of a middle-aged professor and his attractive young wife. He is being taken to a sanitarium near Phoenix after a recent nervous breakdown. The professor has become disillusioned with academia, and now likes to rant that education itself is an evil. The second couple are a wealthy middle-aged widow and her much younger lover, an aspiring tennis pro. He initially appears to be merely a toy, but it gradually becomes clear that she loves him deeply and is terrified of losing him.\nWhile at the mission, the couples encounter Father Doherty, an elderly priest who runs the mission. Doherty relies heavily on his foster son, Don Tabaha, a young Native American. Doherty wants desperately for Tabaha to stay in New Mexico and continue working at the mission, but Tabaha wants nothing more than to get away and leave the poverty of New Mexico.\nAll characters' future plans are put on hold, while they wait to learn whether the nuclear accident can be resolved. If the problem is fixed, they must all make difficult decisions and move on with their lives. If not, they may all die there at the mission."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-director-play-01"
     award: "tony"

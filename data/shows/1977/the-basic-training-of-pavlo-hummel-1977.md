@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323586"
 title: "The Basic Training of Pavlo Hummel"
 slug: "the-basic-training-of-pavlo-hummel-1977"
@@ -361,6 +361,10 @@ wikipedia:
   summary: "The Basic Training of Pavlo Hummel is a play by American playwright and screenwriter David Rabe.\nRabe's first play in his Vietnam War trilogy that continued with Sticks and Bones and Streamers, its story is bracketed by scenes depicting the death of the everyman-like title character, who mindlessly grabs at a live hand grenade tossed into the Saigon brothel he is visiting. A born loser who is drafted into the United States Army, Hummel immediately encounters difficulties with both his sergeants and fellow recruits, none of whom trust him. As he stumbles through basic training and comes ever closer to the battlefield, he is guided by Ardell, a mysteriously ambiguous character who seemingly is an officer but serves as Hummel's conscience and a Greek chorus-like figure as well. Although injured repeatedly, Hummel is so determined to be a soldier he passes up a chance to go home, a decision that ultimately proves fatal."
   plot: null
   awards_text: "Source: Playbill Vault\n\nAwards\n1971 Drama Desk Award for Most Promising Director – Jeff Bleckner\n1971 Drama Desk Award for Most Promising Playwright – David Rabe\n1971 Obie Award for Distinguished Direction – Jeff Bleckner\n1971 Theatre World Award – William Atherton\n1977 Drama Desk Award for Outstanding Actor in a Play – Al Pacino\n1977 Theatre World Award - Joe Fields\n1977 Tony Award for Best Actor in Play – Al Pacino\nNominations\n1977 Tony Award for Best Featured Actor in a Play – Joe Fields"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actor-play-00"
     award: "tony"

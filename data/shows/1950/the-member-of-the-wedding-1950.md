@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322768"
 title: "The Member of the Wedding"
 slug: "the-member-of-the-wedding-1950"
@@ -240,6 +240,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322768-1950-best-american-play-00"
     award: "Best American Play"

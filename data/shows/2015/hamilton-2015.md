@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331238"
 title: "Hamilton"
 slug: "hamilton-2015"
@@ -4301,6 +4301,10 @@ wikipedia:
   summary: "Hamilton: An American Musical, known simply as Hamilton, is a sung-and-rapped-through biographical musical with music, lyrics, and a book by Lin-Manuel Miranda. Based on the 2004 biography Alexander Hamilton by Ron Chernow, the musical covers the life of  American Founding Father Alexander Hamilton and his involvement in the American Revolution and the political history of the early United States. Composed from 2008 to 2015, the music draws heavily from hip hop, as well as R&B, pop, soul, and traditional-style show tunes. It casts non-white actors as the Founding Fathers of the United States and other historical figures. Miranda described Hamilton as about \"America then, as told by America now\".\nFrom its opening, Hamilton received near-universal acclaim. It premiered off-Broadway on February 17, 2015, at the Public Theater in Lower Manhattan, with Miranda playing the role of Alexander Hamilton, where its several-month engagement was sold out. The musical won eight Drama Desk Awards, including Outstanding Musical. It then transferred to the Richard Rodgers Theatre on Broadway, opening on August 6, 2015, where it received uniformly positive reviews and high box office sales. At the …"
   plot: "Hamilton narrates Alexander Hamilton's life in two acts, and details among other things his involvement in the American Revolutionary War as an aide-de-camp to George Washington, his marriage to Eliza Schuyler, his career as a lawyer and Secretary of the Treasury, and his interactions with Aaron Burr (the main narrator for most of the musical), which culminates in their duel that ends Hamilton's life."
   awards_text: null
+synopsis:
+  text: "From bastard orphan to Washington's right hand man, rebel to war hero, loving husband caught in the country's first sex scandal to Treasury head who made an untrusting world believe in the American economy, Hamilton is an exploration of a political mastermind. George Washington, Thomas Jefferson, Eliza Hamilton, and lifelong Hamilton friend and foe, Aaron Burr, all attend this revolutionary tale of America’s fiery past told through the sounds of the ever-changing nation we've become. SCHEDULE: December 1–6: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 8–13: Tuesday @7pm, Wednesday @1pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm December 15–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm"
+  source: "playbill"
+  url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
 awards:
   - id: "tony-2016-actor-musical-00"
     award: "tony"
@@ -4977,7 +4981,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
-  - id: "playbill-331238-2016-distinguished-performance-00"
+  - id: "playbill-331238-2016-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2016
     category: "Distinguished Performance"
@@ -5007,7 +5011,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
-  - id: "playbill-331238-2015-distinguished-performance-00"
+  - id: "playbill-331238-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -5097,7 +5101,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
-  - id: "playbill-331238-2015-outstanding-director-of-a-musical-00"
+  - id: "playbill-331238-2015-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2015
     category: "Outstanding Director of a Musical"
@@ -5112,7 +5116,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015"
-  - id: "playbill-331238-2015-outstanding-book-of-a-musical-00"
+  - id: "playbill-331238-2015-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2015
     category: "Outstanding Book of a Musical"
@@ -5694,6 +5698,7 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamilton (musical)](https://en.wikipedia.org/wiki/Hamilton_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

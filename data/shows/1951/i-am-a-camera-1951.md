@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322812"
 title: "I Am a Camera"
 slug: "i-am-a-camera-1951"
@@ -177,6 +177,10 @@ wikipedia:
   summary: "I Am a Camera is a 1951 Broadway play by John Van Druten adapted from Christopher Isherwood's 1939 novel Goodbye to Berlin, which is part of The Berlin Stories. \nThe title is a quotation taken from the novel's first page: \"I am a camera with its shutter open, quite passive, recording, not thinking.\" The original production was staged by John Van Druten, with scenic and lighting design by Boris Aronson and costumes by Ellen Goldsborough. It opened at the Empire Theatre in New York City on November 28, 1951, and ran for 214 performances before closing on July 12, 1952.\nThe production was a critically acclaimed success for both Julie Harris as the insouciant Sally Bowles, winning her the first of five Tony Awards of her career for Best Leading Actress in a play, and for Marian Winters, who won both the Theatre World Award and Tony Award for Featured Actress in a Play. The play also won for John Van Druten the New York Drama Critics' Circle for Best American Play (1952). The gossip columnist Walter Winchell reported that humorist Goodman Ace gave an extremely short review of, \"No Leica,\" to the play. This has later been attributed to Walter Kerr."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1952-actress-play-00"
     award: "tony"

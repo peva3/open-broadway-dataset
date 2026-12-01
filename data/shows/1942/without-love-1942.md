@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322642"
 title: "Without Love"
 slug: "without-love-1942"
@@ -194,6 +194,10 @@ wikipedia:
   summary: "Without Love is a 1945 romantic comedy film directed by Harold S. Bucquet and starring Spencer Tracy, Katharine Hepburn, and Lucille Ball. Based on a 1942 play by Philip Barry, the film's screenplay was written by Donald Ogden Stewart."
   plot: "Lonely widow Jamie Rowan helps the war effort by marrying a military research scientist, Patrick Jamieson, who has set up his lab in her house in Washington, D.C. Patrick has had all the worst of love, and Jamie all the best. They both believe a marriage could be a success without love, as it reduces the chances of jealousy and bickering and all the other marital disadvantages. But as the film progresses, the inevitable happens as they begin to fall in love with each other."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

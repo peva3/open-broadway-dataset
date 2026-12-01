@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7112"
 title: "Shenandoah"
 slug: "shenandoah-1975"
@@ -692,6 +692,10 @@ wikipedia:
   summary: "Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and book by Udell, Philip Rose, and James Lee Barrett. It is based on Barrett's original screenplay for the 1965 film Shenandoah."
   plot: "Charlie Anderson, a widower, lives with his large family in the Shenandoah Valley in Virginia, during the American Civil War.  Anderson does not wish to be involved with the war because he doesn't consider it \"his\" war, but he is forced to take action when his youngest son Robert is taken prisoner by Union soldiers. In the course of searching for Robert, Charlie, his daughter Jenny, and some of his sons rescue Sam (Jenny's newlywed Confederate soldier husband) from a Yankee POW train. After enduring the tragedy of losing his eldest son Jacob (to a sniper) and his second eldest son James and James' wife Anne (to deserters), Charlie and the rest of the family return home, defeated. In his despair, Charlie is reminded to return to church, where he, at long last, is reunited with Robert once more."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-musical-00"
     award: "tony"
@@ -798,7 +802,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
-  - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1975
     category: "Outstanding Featured Actress in a Musical"
@@ -858,7 +862,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
-  - id: "playbill-7112-1975-outstanding-performance-00"
+  - id: "playbill-7112-1975-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1975
     category: "Outstanding Performance"
@@ -888,7 +892,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
-  - id: "playbill-7112-1975-theatre-world-award-00"
+  - id: "playbill-7112-1975-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1975
     category: "Theatre World Award"

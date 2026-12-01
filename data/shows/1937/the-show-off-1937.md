@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321841"
 title: "The Show Off"
 slug: "the-show-off-1937"
@@ -67,6 +67,10 @@ wikipedia:
   summary: "The Show-Off is a 1924 stage play by George Kelly about a working-class North Philadelphian family's reluctance to accept their daughter's suitor Aubrey Piper, an overly confident Socialist buffoon. The play has been revived five times on Broadway and adapted for film four times; it is Kelly's most frequently produced play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

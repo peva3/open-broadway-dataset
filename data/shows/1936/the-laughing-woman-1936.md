@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314552"
 title: "The Laughing Woman"
 slug: "the-laughing-woman-1936"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "The Laughing Woman may refer to:\n\nThe Laughing Woman (film), a 1969 Italian erotic thriller film\nThe Laughing Woman (play), a 1934 British play by Gordon Daviot"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

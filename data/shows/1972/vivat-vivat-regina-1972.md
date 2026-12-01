@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321701"
 title: "Vivat!  Vivat Regina!"
 slug: "vivat-vivat-regina-1972"
@@ -444,6 +444,10 @@ wikipedia:
   summary: "Vivat! Vivat Regina! ( VY-vat rij-EYE-nə) is a play written by Robert Bolt. It debuted at Chichester in 1970 and later at the Piccadilly Theatre London. Principal actors were \nSarah Miles and Eileen Atkins. The play was directed by Peter Dews and designed by Carl Toms.  Richard Pearson also played a role. Later, the play had a successful run on Broadway in 1972.\nThe play tells the story of two rival monarchs who never met: Scotland's Mary, Queen of Scots and her cousin, Queen Elizabeth I of England. The play's title is Latin for \"Long live! Long live the Queen!\", and is taken from the acclamation at the Coronation Service.\nThe first act contrasts the personalities of the two monarchs, as they engage in a battle of wiles. Elizabeth is portrayed as a woman who has given up on love and family in order to maintain a firm grasp on power, while Mary is portrayed as a reckless, impulsive woman ready to risk power for love.\nThe second act concentrates on Mary's term as a prisoner of Elizabeth, during which time she reflected on her own pending execution.\nEileen Atkins played Elizabeth in the play's British and American debuts. Bolt's wife Sarah Miles played Mary in the original British …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actress-play-01"
     award: "tony"

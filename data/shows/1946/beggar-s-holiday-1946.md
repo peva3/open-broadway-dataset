@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3420"
 title: "Beggar's Holiday"
 slug: "beggar-s-holiday-1946"
@@ -530,6 +530,10 @@ wikipedia:
   summary: "Beggar's Holiday is a musical with a book and lyrics by John La Touche and music by Duke Ellington."
   plot: "The musical is set in a corrupt world inhabited by rakish mobsters and their double crossing gangs, raffish madams and their dissolute whores, panhandlers and street people as they conduct their dirty business, ply their trade, and struggle to survive in brothels, shanty towns, and prisons. The plot focuses on the exploits of MacHeath, a suave New York mobster, his three women, and their various trials and tribulations with the law."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

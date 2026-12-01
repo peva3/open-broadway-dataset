@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331376"
 title: "Waitress"
 slug: "waitress-2016"
@@ -2078,6 +2078,10 @@ wikipedia:
   summary: "Waitress is a musical with music and lyrics by Sara Bareilles and a book by Jessie Nelson. It is based on the 2007 film, written and directed by Adrienne Shelly. It tells the story of Jenna Hunterson, a baker and waitress in an abusive relationship with her husband, Earl. After Jenna unexpectedly becomes pregnant with Earl's child, she begins an affair with her obstetrician, Jim Pomatter. Looking for ways out of her troubles, and at the urging of her friends, she enters a pie-baking contest, seeing its grand prize as her chance.\nAfter a tryout at the American Repertory Theater in Cambridge, Massachusetts, in August 2015, Waitress premiered at the Brooks Atkinson Theatre on Broadway in April 2016, closing in January 2020, with direction by Diane Paulus and starring Jessie Mueller as Jenna. A US national tour ran from 2017 to 2019. From 2019 to 2020, the musical played at the Adelphi Theatre in London's West End. In September 2021, it returned to Broadway for a limited engagement at the Ethel Barrymore Theatre starring Bareilles as Jenna, mainly to produce a live stage recording that played in movie theaters in 2023. Further international, touring and regional productions have been …"
   plot: "Jenna is a waitress and expert pie baker at Joe's Pie Diner in the American South. She bakes pies to distract herself from her unhappiness with her home life (\"What's Inside\"). She begins another day at the diner with her boss Cal and fellow waitresses Becky and Dawn (\"Opening Up\"). After Jenna almost throws up, Becky and Dawn convince her to take a pregnancy test which, to Jenna's dismay, comes back positive; Jenna deduces the pregnancy came from a night when she drunkenly had sex with her abusive husband, Earl (\"The Negative\"). Earl comes to the diner and suggests he wants to make Jenna quit and give up her passion for baking. He takes the tips she has earned from working so far that day. She decides not to tell him about her pregnancy and recalls her late mother, who also found solace from an unhappy marriage in baking (\"What Baking Can Do\").\nAt her OB/GYN's office, Jenna is taunted by other pregnant women (\"Club Knocked Up\") and meets Dr. James \"Jim\" Pomatter, a new doctor from Connecticut. Jenna explains she does not want to raise a child but does not want an abortion, and leaves Dr. Pomatter with a Mermaid Marshmallow pie, which he eats and loves (\"Pomatter Pie\").\nWord of Jenna's pregnancy reaches Joe, the diner's elderly owner, who suggests she enter a local pie-baking contest with a cash prize of $20,000, which would give Jenna enough money to leave Earl. Dawn begins using an online dating platform but is terrified of every outcome (\"When He Sees Me\").\nJenna runs into Dr. Pomatter at the bus stop. He tells her he loved the Mermaid Marshmallow pie, saying it could \"win contests and ribbons and things\" (\"It Only Takes a Taste\"). Jenna arrives home to learn Earl has been fired from his job. He berates her, and his anger almost turns physical; out of impulse and fear, Jenna confesses she is pregnant. Earl softens up, but makes Jenna promise not to love the baby more than she loves him (\"You Will Still Be Mine\"). Jenna tells Dawn and Becky of her plan to enter the pie contest; if she wins, she will use the prize money to leave Earl and raise the baby herself. The three waitresses see their dreams of a better life within reach (\"A Soft Place to Land\"). Jenna begins to give Earl only half her earnings, hiding the other half around the house in order to save up for entering the pie contest.\nDawn's date, Ogie, visits the diner. Dawn believes that their first date did not go well, but Ogie insists on finding out more about Dawn and helping her overcome her anxiety (\"Never Ever Getting Rid of Me\"). Dawn and Ogie realize how much they have in common, such as their mutual enjoyment of American Revolution reenactments. Jenna makes an appointment with Dr. Pomatter, where he comes in two hours early just to see her again. Jenna confronts Dr. Pomatter, accusing him of being strange, but then she impulsively kisses him. Though both are married, they decide to escape their frustrating lives, and have sex in his office (\"Bad Idea\").\n\nAfter her tryst, Jenna discovers Becky and Cal making out at the diner. The married Becky is unashamed of giving in to passion (\"I Didn't Plan It\"). Jenna and Dr. Pomatter continue their affair, as do Becky and Cal; Dawn and Ogie begin their relationship (\"Bad Idea (Reprise)\"). Jenna wonders if having an affair is a mistake, but Dr. Pomatter reassures her. Jenna begins writing a letter to her baby (\"You Matter to Me\").\nAfter happily dating for several months, Dawn and Ogie get married at the diner (\"I Love You Like a Table\"). Jenna arrives with a tiered pie resembling a wedding cake. At the reception, Jenna asks if Cal, despite his affair, is truly happy; he responds that he is \"happy enough.\" Joe tells Jenna his sincere hopes for her (\"Take It from an Old Man\"). Earl drags Jenna home and uncovers the money she has been hiding. She meekly tells him she has been saving for the baby, but Earl leaves with the money. Jenna breaks down, lamenting her long-lost control over her life (\"She Used to Be Mine\").\nJenna …"
   awards_text: null
+synopsis:
+  text: "Jenna, a waitress and expert pie maker, is stuck in a small town and a loveless marriage. When a baking contest in a nearby county offers her a chance at escape, Jenna must weigh her commitments against a rare shot at freedom and recognition. Her customers, co-workers, and the town’s handsome new doctor all offer her conflicting recipes for happiness but Jenna must ultimately decide for herself."
+  source: "playbill"
+  url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
 awards:
   - id: "tony-2016-actress-musical-03"
     award: "tony"
@@ -2259,7 +2263,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
-  - id: "playbill-331376-2016-outstanding-actress-in-a-musical-00"
+  - id: "playbill-331376-2016-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2016
     category: "Outstanding Actress in a Musical"
@@ -2289,7 +2293,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
-  - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
@@ -2688,6 +2692,7 @@ Jenna …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

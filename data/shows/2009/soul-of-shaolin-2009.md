@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311896"
 title: "Soul of Shaolin"
 slug: "soul-of-shaolin-2009"
@@ -371,6 +371,10 @@ wikipedia:
   summary: "Soul of Shaolin was a theatrical event presented on Broadway by Nederlander Worldwide Entertainment to coincide with the celebration of the Lunar New Year in January 2009. The first production from the People’s Republic of China ever to appear on Broadway, its story is told through a display of Chinese martial arts, particularly Shaolin Kung Fu, handed down through generations in the Shaolin Monastery, a Chán Buddhist temple at Song Shan near Dengfeng in China."
   plot: "The primary focus is on Hui Guang, who as an infant was separated from his mother when she hid him, together with a broken piece of jade identifying his origin, during a period of civil conflict. Discovered by Na Luo, the baby is brought to the temple and raised by the monks who live there. His education includes instruction in the ways of Shaolin Kung Fu and the daily practice of Kung Fu skills. In later years, Hui Guang encounters his mother, now begging on the streets to support herself, being molested by a gang of men. In the ensuing struggle to rescue her, he drops the piece of jade, which she recognizes and pockets. Hoping to find her son, she sneaks into the forest on the temple grounds, where she is captured by Hui Guang. Following an interrogation, it becomes clear who she is. Her request to take her son with her is denied by the abbot, who declares if Hui Gang wants to leave the temple, he must fight his way out, according to the rules require. He does so, and mother and son finally are reunited."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311896-2009-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

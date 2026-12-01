@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2537"
 title: "Peter Pan"
 slug: "peter-pan-1950"
@@ -526,6 +526,10 @@ wikipedia:
   summary: "Peter Pan is a 1950 musical adaptation of J. M. Barrie's 1904 play Peter Pan, or The Boy Who Wouldn't Grow Up with music and lyrics by Leonard Bernstein; it opened on Broadway on April 24, 1950.  This version starred Jean Arthur as Peter Pan, Boris Karloff in the dual roles of George Darling and Captain Hook, and Marcia Henderson as Wendy. The show was orchestrated by Trude Rittmann and Hershy Kay and conducted by Benjamin Steinberg. The show ran for 321 performances, closing on January 27, 1951.\nThe production was initially intended as a full-blown musical, with Bernstein composing a complete score for it, but was staged with only five songs – \"Who Am I?\", \"Pirate's Song\", \"Plank Round\", \"Build My House\", and \"Peter Peter\" – to accommodate the limited vocal ranges of the principals.\nIn 1998, conductor Alexander Frey began research into whether there may have existed more material that Bernstein had composed for Peter Pan. Over the next seven years, as his schedule allowed, he discovered and restored almost an hour of previously unheard music, much of the material found (and not yet orchestrated) in the archives of the composer's manuscripts. The restored songs included \"Captain …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2537-1950-theatre-world-award-00"
     award: "Theatre World Award"

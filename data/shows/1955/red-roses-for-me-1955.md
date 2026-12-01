@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321247"
 title: "Red Roses for Me"
 slug: "red-roses-for-me-1955"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "Red Roses for Me is a four-act play written by Irish playwright Seán O'Casey which premiered at the Olympia Theatre in Dublin in 1943. The story is set against the backdrop of the Dublin Lockout of 1913, events in which O'Casey himself had participated."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-choreographer-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323225"
 title: "Borstal Boy"
 slug: "borstal-boy-1970"
@@ -589,6 +589,10 @@ wikipedia:
   summary: "Borstal Boy is a play adapted by Frank McMahon from the 1958 autobiographical novel of Irish nationalist Brendan Behan of the same title. The play debuted in 1967 at the Abbey Theatre in Dublin, with Frank Grimes as the young Behan.  McMahon won a New York Drama Critics' Circle Award in 1970 and Tony Award in 1970 for his adaptation."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-actor-play-02"
     award: "tony"
@@ -650,7 +654,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
-  - id: "playbill-323225-1970-outstanding-performance-00"
+  - id: "playbill-323225-1970-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1970
     category: "Outstanding Performance"
@@ -680,7 +684,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
-  - id: "playbill-323225-1970-outstanding-performance-00"
+  - id: "playbill-323225-1970-outstanding-performance-02"
     award: "Outstanding Performance"
     year: 1970
     category: "Outstanding Performance"
@@ -695,7 +699,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/borstal-boy-lyceum-theatre-vault-0000007138"
-  - id: "playbill-323225-1970-outstanding-performance-00"
+  - id: "playbill-323225-1970-outstanding-performance-03"
     award: "Outstanding Performance"
     year: 1970
     category: "Outstanding Performance"

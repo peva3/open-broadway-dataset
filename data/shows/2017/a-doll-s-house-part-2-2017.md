@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331687"
 title: "A Doll's House, Part 2"
 slug: "a-doll-s-house-part-2-2017"
@@ -478,6 +478,10 @@ wikipedia:
   summary: "A Doll's House, Part 2 is a 2017 play written by Lucas Hnath. The play premiered at the South Coast Repertory, in April 2017, before opening on Broadway at the John Golden Theatre. The play \"picks up after Henrik Ibsen's 1879 play A Doll's House concludes\"."
   plot: "The play begins with a knock on the door — the same door that was slammed shut fifteen years earlier when Nora exited at the end of Ibsen’s play. Nora has returned, and it is she who is knocking. After leaving her husband, children, and the nursemaid, Nora became a successful feminist novelist who writes under a pseudonym. The reason for her return is to finalize a divorce from Torvald; she needs him to sign the legal papers. After the wife of a prominent judge leaves her husband upon reading Nora's roman á clef about her marriage to Torvald, the judge tracks down Nora's real identity and discovers that she is married. As Nora has signed legal contracts that can only be signed by unmarried women, the judge blackmails her with his newfound knowledge; either she publicly recants the feminist ideas that she has voiced throughout her career, or the judge  reveals her marital status and deprives her of material comfort. The play begins at the Helmer home. Nora is questioned about what she has been doing, and the family and the nursemaid express their recriminations of her. Nora ultimately decides that she does not want a divorce, but that she will let herself be exposed, but Torvald reads Nora's novel and not wanting to be remembered by posterity as the character in Nora's novel, decides to divorce her in order to redeem himself. Nora ultimately makes her peace with Torvald and departs."
   awards_text: "Laurie Metcalf was nominated for the 2017 Drama Desk Award, Outstanding Actress in a Play, and Jayne Houdyshell was nominated for Outstanding Featured Actress in a Play.\nThe play was nominated for the 2017 Outer Critics Circle Awards: Outstanding New Broadway Play, Outstanding Actress in a Play (Laurie Metcalf) and Outstanding Featured Actress in a Play (Jayne Houdyshell).\nThe play received 8 Tony Award nominations in 2017: Best Play, Best Actor in a Play (Chris Cooper), Best Actress in a Play (Laurie Metcalf), Best Featured Actress in a Play (Jayne Houdyshell and Condola Rashad), Best Direction of a Play (Sam Gold) and Best Costume Design in a Play (David Zinn), with Metcalf eventually winning."
+synopsis:
+  text: "In the final scene of Ibsen's 1879 ground-breaking masterwork, Nora Helmer makes the shocking decision to leave her husband and children, and begin a life on her own. This climactic event — when Nora slams the door on everything in her life — instantly propelled world drama into the modern age. In A Doll’s House, Part 2, many years have passed since Nora’s exit. Now, there’s a knock on that same door. Nora has returned. But why? And what will it mean for those she left behind in Lucas Hnath’s bitingly funny, Tony-nominated stand-alone sequel to Ibsen’s revolutionary masterpiece?"
+  source: "playbill"
+  url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
 awards:
   - id: "tony-2017-actor-play-02"
     award: "tony"
@@ -674,7 +678,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
-  - id: "playbill-331687-2017-outstanding-actress-in-a-play-00"
+  - id: "playbill-331687-2017-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2017
     category: "Outstanding Actress in a Play"
@@ -689,7 +693,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
-  - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
@@ -927,6 +931,7 @@ The play begins with a knock on the door — the same door that was slammed shut
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House, Part 2](https://en.wikipedia.org/wiki/A_Doll%27s_House%2C_Part_2) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

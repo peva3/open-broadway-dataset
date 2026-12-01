@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323331"
 title: "Don't Step on My Olive Branch"
 slug: "don-t-step-on-my-olive-branch-1976"
@@ -259,6 +259,10 @@ wikipedia:
   summary: "Don't Step on My Olive Branch is a musical conceived by Jonathan Karmon, with music and lyrics by Ron Eliran and a book by Harvey Jacobs. It is an Israeli musical in English. It was originally presented with no intermission in revue form with the numbers commenting on international affairs (usually satirically)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

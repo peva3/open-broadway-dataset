@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2837"
 title: "Working"
 slug: "working-1978"
@@ -495,6 +495,10 @@ wikipedia:
   summary: "Working is a musical with a book by Stephen Schwartz and Nina Faso, music by Schwartz, Craig Carnelia, Micki Grant, Mary Rodgers, and James Taylor, and lyrics by Schwartz, Carnelia, Grant, Taylor, and Susan Birkenhead.\nThe musical is based on the Studs Terkel book Working: People Talk About What They Do All Day and How They Feel About What They Do (1974), which has interviews with people from different regions and occupations."
   plot: "In the morning all the workers are getting ready for their jobs (All the Livelong Day). Mike Dillard, a steelworker, talks about the dangers of his job. Some people get caught in a (Traffic Jam) on the highway. Some of the cars stop at an office building where Al Calinda, a parking lot attendant is working. He parks the cars and states that he has been parking cars his whole life, and probably will for the rest of his life (Lovin Al). On top of the parking lot there is an office building. Amanda McKenny is displeased that people stereotype her with her job. She has a strained relationship with her boss, Rex Winship, who tells us he wants to be a teacher. Rose Hoffman, a teacher who has one year left until retirement, is unhappy with the changes she sees in the school system (Nobody Tells Me How). She remembers a student of hers, Babe Secoli, who is now a checker at the Treasure Island Supermarket. Babe explains that her job requires work from every part of the body (I'm Just Movin). Her bag boy, Roberto Núñez, is unhappy with the music that is playing in the market, which is the Cuban Revolution celebratory song along with the hardships of working on a farm and hopes a better day will come (Un Mejor Día Vendrá). In the neighborhood, Conrad Swibel is on his UPS delivery route, talking about the perks of his job: meeting women, and the bad parts, getting chased by dogs. After he leaves, John Rushton delivers the newspaper and tells of his dreams for the future (Neat to be a Newsboy). His mother, Kate Rushton, a housewife, who complains that people doubt her intelligence because she chooses to stay at home and look after her family (Just a Housewife). Candy Cottingham says that she needs to separate people from their jobs for her job as a political fundraiser. Grace Clements explains that she does not want to see any young people doing her job as a millworker because of the physical stress on the body (Millwork). As evening rolls in, all the workers remember their dreams of old (If I Could've Been).\n\nAnthony Coelho likes his job because in a hundred years people will still see his work (The Mason). On the highway, Frank Decker and Dave are driving their truck (Brother Trucker). Frank explains that he barely sees his family because of his schedule. He makes a call and because of the signal is transferred to the operator, Heather Lamb. She, Sharon Atkins, and Enid DuBois explain that sometimes it's hard not to listen in on phone conversations. Dolores Dante loves her job and is proud to be a waitress (It's an Art). At the park Joe Zutty, a retired man, talks about his life (Joe). He spends his days as a volunteer firefighter. Tom Patrick, who also works as a firefighter, gets emotional talking about the lives he saved. Maggie Holmes talks about wanting a better life for her daughter (Cleanin' Women). Finally, Ralph Werner recounts his dream life. Mike Dillard comes back and relates how much time he has missed with his family because of work (Fathers and Sons). The ensemble boasts about their accomplishments as workers (Something to Point To)."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actor-featured-role-musical-01"
     award: "tony"
@@ -616,7 +620,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
-  - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1978
     category: "Outstanding Featured Actress in a Musical"
@@ -646,7 +650,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
-  - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1978
     category: "Outstanding Featured Actor in a Musical"

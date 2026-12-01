@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321999"
 title: "Tobacco Road"
 slug: "tobacco-road-1950"
@@ -155,6 +155,10 @@ wikipedia:
   summary: "Tobacco Road is a play by Jack Kirkland first performed in 1933, based on the 1932 novel of the same name by Erskine Caldwell. The play ran on Broadway for a total of 3,182 performances, surpassing Abie's Irish Rose to become the longest-running play in history at the time. As of December 2024, it was still the 21st longest-running Broadway show in history, as well as being the second-longest running non-musical ever on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Lester family of Georgia sharecroppers are the subject of Jack Kirkland's adaptation of Erskine Caldwell's novel."
+  source: "playbill"
+  url: "https://playbill.com/productions/tobacco-road-broadway-48th-street-theatre-1950"
 awards: []
 source_material:
   work: null
@@ -170,7 +174,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -297,7 +300,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Lester family of Georgia sharecroppers are the subject of Jack Kirkland's adaptation of Erskine Caldwell's novel.
+
+*Synopsis from [Playbill](https://playbill.com/productions/tobacco-road-broadway-48th-street-theatre-1950).*
 
 ## Data Gaps
 
@@ -306,7 +311,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -317,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tobacco Road (play)](https://en.wikipedia.org/wiki/Tobacco_Road_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/tobacco-road-broadway-48th-street-theatre-1950): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331011"
 title: "On Your Feet"
 slug: "on-your-feet-2015"
@@ -1417,6 +1417,10 @@ wikipedia:
   summary: "On Your Feet may refer to:\n\nOn Your Feet (The Movement album), 2004 debut album by rock/reggae band The Movement\nOn Your Feet (Spoken album), 1997 debut album by Christian rock band Spoken\nOn Your Feet!, a 2015 musical based on the lives of Emilio and Gloria Estefan"
   plot: null
   awards_text: null
+synopsis:
+  text: "Get in the groove with this smash-hit Broadway musical fiesta! Infused with the heartbeat of Little Havana, the ‘Rhythm is Gonna Get You’ in this inspiring true story about heart, heritage and two people whose belief in their talent—and each other—catapulted them to international stardom. With a seductive beat and smoking hot choreography, On Your Feet! roars through up-tempo dance numbers with swirling skirts and swiveling hips, overflowing with heartfelt emotion. A salsa-splashed showcase of the dance-floor hits that made Gloria Estefan and the Miami Sound Machine a radio and MTV staple."
+  source: "playbill"
+  url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
 awards:
   - id: "tony-2016-choreographer-04"
     award: "tony"
@@ -1463,7 +1467,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
-  - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1906,7 +1910,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2263,12 +2266,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Get in the groove with this smash-hit Broadway musical fiesta! Infused with the heartbeat of Little Havana, the ‘Rhythm is Gonna Get You’ in this inspiring true story about heart, heritage and two people whose belief in their talent—and each other—catapulted them to international stardom. With a seductive beat and smoking hot choreography, On Your Feet! roars through up-tempo dance numbers with swirling skirts and swiveling hips, overflowing with heartfelt emotion. A salsa-splashed showcase of the dance-floor hits that made Gloria Estefan and the Miami Sound Machine a radio and MTV staple.
+
+*Synopsis from [Playbill](https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -2276,6 +2280,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Feet](https://en.wikipedia.org/wiki/On_Your_Feet) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

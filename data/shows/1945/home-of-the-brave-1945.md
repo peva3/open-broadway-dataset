@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320930"
 title: "Home of the Brave"
 slug: "home-of-the-brave-1945"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "Home of the Brave is a 1945 play by Arthur Laurents. A film adaptation was made in 1949, directed by Mark Robson. The Broadway production was directed by Michael Gordon. The play opened at the Belasco Theater on December 27, 1945, and closed on February 23, 1946."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

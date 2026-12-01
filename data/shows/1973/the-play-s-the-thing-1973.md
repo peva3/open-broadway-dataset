@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322139"
 title: "The Play's the Thing"
 slug: "the-play-s-the-thing-1973"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "The Play's the Thing may refer to:\n\n\"The play's the thing\", a quotation from Shakespeare's play Hamlet Act 2, Scene 2\nActors Studio (TV series), a 1948–50 American television series later retitled The Play's the Thing\nThe Play's the Thing (TV series), a 1974 Canadian television series\nThe Play's the Thing (play), an adaptation by P. G. Wodehouse of The Play at the Castle by Ferenc Molnár\n\"The Play's the Thing\" (Arthur), a 2010 television episode\n\"The Play's the Thing\" (Boy Meets World), a 1994 television episode\n\"The Play's the Thing\" (Full House), a 1992 television episode\n\"The Play's the Thing\" (Quantum Leap), a 1992 television episode\n\"The Play's the Thing\" (SpongeBob SquarePants), a 2010 television episode\n\"The Play's the Thing\" (The Suite Life on Deck), a 2011 television episode\n\"The Play's the Thing\" (Upstart Crow), a 2016 television episode\nThe Play's the Thing (radio series), a radio program broadcast on National Public Radio"
   plot: null
   awards_text: null
+synopsis:
+  text: "Turai and his collaborator bring a young composer, Albert Adam, on a surprise visit to a castle on the Italian Riviera with their prima donna, Ilona, Albert’s fiancee. The pointed and deadly barbs fly fast and furiously among this group of charming sophisticates. When Albert overhears his beloved being wooed in her boudoir, Turai tells him it is all a silly mistake, explaining to the besotted young man that the passionate scene was merely a rehearsal for a new play. To support his fabrication, Turai stays up all night to write a play, including the overheard love talk. The next day during a public rehearsal the suggestive dialogue is reborn as an innocent, harmless bit of thetre-play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-plays-the-thing-bijou-theatre-vault-0000001390"
 awards: []
 source_material:
   work: null
@@ -173,7 +177,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -318,7 +321,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Turai and his collaborator bring a young composer, Albert Adam, on a surprise visit to a castle on the Italian Riviera with their prima donna, Ilona, Albert’s fiancee. The pointed and deadly barbs fly fast and furiously among this group of charming sophisticates. When Albert overhears his beloved being wooed in her boudoir, Turai tells him it is all a silly mistake, explaining to the besotted young man that the passionate scene was merely a rehearsal for a new play. To support his fabrication, Turai stays up all night to write a play, including the overheard love talk. The next day during a public rehearsal the suggestive dialogue is reborn as an innocent, harmless bit of thetre-play.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-plays-the-thing-bijou-theatre-vault-0000001390).*
 
 ## Data Gaps
 
@@ -326,7 +331,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -337,3 +341,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play's the Thing](https://en.wikipedia.org/wiki/The_Play%27s_the_Thing) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-plays-the-thing-bijou-theatre-vault-0000001390): production synopsis.

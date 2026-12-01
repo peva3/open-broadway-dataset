@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2934"
 title: "The Gospel at Colonus"
 slug: "the-gospel-at-colonus-1988"
@@ -354,6 +354,10 @@ wikipedia:
   summary: "The Gospel at Colonus is an African-American musical version of Sophocles's tragedy, Oedipus at Colonus.  The show was created in 1983 by the experimental-theatre director Lee Breuer, one of the founders of the seminal American avant-garde theatre company Mabou Mines, and composer Bob Telson. The musical was a finalist for the Pulitzer Prize for Drama. The show had a brief run on Broadway in 1988."
   plot: null
   awards_text: null
+synopsis:
+  text: "Soulful and stirring, The Gospel at Colonus reimagines the story of Oedipus as the centerpiece of an African American Pentecostal church service. A redemptive celebration, this one-of-a-kind theatrical event breathes new life into a classic myth with a score of powerful gospel music. A bold collaboration, The Gospel at Colonus builds upon the strengths and experiences of its artists to bring this smash hit to life with new clarity on Chicago’s South Side."
+  source: "playbill"
+  url: "https://playbill.com/production/the-gospel-at-colonus-lunt-fontanne-theatre-vault-0000005030"
 awards:
   - id: "tony-1988-book-musical-01"
     award: "tony"
@@ -378,7 +382,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -582,12 +585,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Soulful and stirring, The Gospel at Colonus reimagines the story of Oedipus as the centerpiece of an African American Pentecostal church service. A redemptive celebration, this one-of-a-kind theatrical event breathes new life into a classic myth with a score of powerful gospel music. A bold collaboration, The Gospel at Colonus builds upon the strengths and experiences of its artists to bring this smash hit to life with new clarity on Chicago’s South Side.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-gospel-at-colonus-lunt-fontanne-theatre-vault-0000005030).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -595,5 +599,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gospel at Colonus](https://en.wikipedia.org/wiki/The_Gospel_at_Colonus) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-gospel-at-colonus-lunt-fontanne-theatre-vault-0000005030): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

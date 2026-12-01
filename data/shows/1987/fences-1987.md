@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323913"
 title: "Fences"
 slug: "fences-1987"
@@ -612,6 +612,10 @@ wikipedia:
   summary: "Fences is a 1985 play by the American playwright August Wilson. Set in the 1950s, it is the sixth in Wilson's ten-part \"Pittsburgh Cycle\". Like all of the \"Pittsburgh\" plays, Fences explores the evolving African-American experience and examines race relations, among other themes. The play won the 1987 Pulitzer Prize for Drama and the 1987 Tony Award for Best Play. It was also included by Harold Bloom in his list of essential works constituting the Western Canon. Fences was first developed at the Eugene O'Neill Theater Center's 1983 National Playwrights Conference and premiered at the Yale Repertory Theatre in 1985."
   plot: "The focus of Wilson's attention in Fences is Troy, a 53-year-old, African American working-class head of household who struggles with providing for his family. The play takes place in Pittsburgh, Pennsylvania; although never officially named, it makes mention of several key locations in Pittsburgh. In his younger days, Troy was an excellent player in Negro league baseball and continued practicing baseball while serving time in prison for a murder he had committed during a robbery. Because the color barrier had not yet been broken in Major League Baseball, Troy was unable to get into the MLB to make good money or to save for the future. He now lives a menial, though respectable, blue-collar life of trash collecting; later in the play, he remarkably crosses the race barrier and becomes the first black truck driver in Pittsburgh instead of just a barrel lifter.\nTroy lives with his wife, Rose, and their teenage son, Cory. He has a younger brother, Gabe, a World War II veteran whose war injury to his head has caused him noticeable psychological damage. Gabe had received $3,000 from the government, and Troy took control of this money to purchase a home for his family, including a room for Gabe. A short time before the play's opening, Gabriel has rented a room elsewhere, but still in the neighborhood. Lyons is Troy's older son from a previous marriage, and lives outside the home. Bono is Troy's best friend and co-worker.\nThe play begins on payday, with Troy and Bono drinking and talking. Troy's character is revealed through his speech about how he went up to their boss, Mr. Rand, and asked why African-American men are not allowed to drive garbage trucks; Rose and Lyons join in the conversation. Lyons, a musician, has come to borrow money from Troy, confident that he will receive it, and promises to pay him back because his girlfriend Bonnie just got a job. Troy, who is a rigid believer in hard work and responsibility, belittles his son because he refuses to find a real job, as Troy did, rather than pursuing his dream of becoming a musician.\nCory tells Troy and Rose about an opportunity for a college football scholarship. Troy tells Cory he will not let his son play football for fear of racial discrimination, as Troy believes he experienced when he wanted a career in the major leagues. It is suggested later on that Troy told Cory's coach that his son is no longer able to play football. When Cory discovers this, he and Troy get into a fight, resulting in Troy sending Cory to his room. Later, it is revealed that Troy's age after serving a prison sentence, not his race, may have been the primary factor in his inability to join the major leagues. Father and son argue about Troy's actions, but Troy stubbornly does not back down from his argument and kicks Cory out of the house.\nAfter a talk with Bono, Troy admits to Rose that he has been having an affair and that his mistress Alberta is pregnant. Six months later, Alberta dies in childbirth, and Troy brings his baby daughter Raynell home. Rose agrees to raise the girl as her own and remains in the family home, but the couple are estranged; she refuses to accept Troy back into her life, saying: \"From right now... this child got a mother. But you a womanless man.\" Troy becomes more of a drunkard while Rose enjoys some personal freedom in attending church with baby Raynell.\nSeven years later, Troy has died. Cory comes home for a visit from the military where he is a corporal in the Marines. Lyons is in prison for cashing other people's checks and Gabriel has been institutionalized but they both are allowed to leave for the day to attend Troy's funeral. Cory initially refuses to go to the funeral due to long-standing resentment, but he is convinced by his mother to pay his respects to his father — the man who, though hard-headed and often poor at demonstrating affection, nevertheless loved his son. Raynell and Cory bond over a song that Troy used to sing about his old dog named Blue. The …"
   awards_text: null
+synopsis:
+  text: "Set in segregated Pittsburgh in the 1950s, Fences depicts the life of Troy Maxson, a former Negro League baseball star now scraping by as a sanitation worker. A towering figure facing thwarted aspirations, Troy attempts to assert control in his life through his relationships with his wife and son. But even as he takes responsibility for their safety and well-being, he betrays them each in ways that will forever alter their lives. Part of August Wilson’s 10-play Century Cycle, Fences explores the walls we build around ourselves and our loved ones, while also illuminating one family’s struggles in a racist society."
+  source: "playbill"
+  url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
 awards:
   - id: "tony-1987-actor-play-00"
     award: "tony"
@@ -823,7 +827,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
-  - id: "playbill-323913-1987-outstanding-actor-in-a-play-00"
+  - id: "playbill-323913-1987-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1987
     category: "Outstanding Actor in a Play"
@@ -883,7 +887,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
-  - id: "playbill-323913-1987-theatre-world-award-00"
+  - id: "playbill-323913-1987-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1987
     category: "Theatre World Award"
@@ -1138,6 +1142,7 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fences (play)](https://en.wikipedia.org/wiki/Fences_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fences-46th-street-theatre-vault-0000003088): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

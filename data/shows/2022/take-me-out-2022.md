@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333123"
 title: "Take Me Out"
 slug: "take-me-out-2022"
@@ -480,6 +480,10 @@ wikipedia:
   summary: "Take Me Out is a play by American playwright Richard Greenberg. After a staging at the Donmar Warehouse in London, it premiered Off-Broadway on September 5, 2002, at the Joseph Papp Public Theater. It made its Broadway debut on February 27, 2003, at the Walter Kerr Theatre, where it ran for 355 performances and won the 2003 Tony Award for Best Play. A Broadway revival opened at the Hayes Theater on April 4, 2022."
   plot: "Much of the play is set in the locker room of a professional baseball team, and as such has an all-male cast that explores themes of homophobia, racism, class, and masculinity in sports."
   awards_text: null
+synopsis:
+  text: "Richard Greenberg examines America's obsession with baseball in an unusual context. This play deals with a star ballplayer's coming out of the closet during a season filled with racial tension, violence and celebrity ego trips."
+  source: "playbill"
+  url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
 awards:
   - id: "tony-2022-best-revival-of-a-play-00"
     award: "tony"
@@ -571,7 +575,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
-  - id: "playbill-333123-2022-distinguished-performance-00"
+  - id: "playbill-333123-2022-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2022
     category: "Distinguished Performance"
@@ -616,7 +620,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
-  - id: "playbill-333123-2022-outstanding-actor-in-a-play-00"
+  - id: "playbill-333123-2022-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2022
     category: "Outstanding Actor in a Play"
@@ -646,7 +650,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022"
-  - id: "playbill-333123-2022-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-333123-2022-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2022
     category: "Outstanding Featured Actor in a Play"
@@ -932,6 +936,7 @@ Flags: `return-engagement`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Out (play)](https://en.wikipedia.org/wiki/Take_Me_Out_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/take-me-outhelen-hayes-theater-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

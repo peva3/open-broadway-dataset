@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311776"
 title: "Accomplice"
 slug: "accomplice-1990"
@@ -226,6 +226,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311776-1990-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324415"
 title: "Philadelphia, Here I Come!"
 slug: "philadelphia-here-i-come-1994"
@@ -363,6 +363,10 @@ wikipedia:
   summary: "Philadelphia, Here I Come! is a 1964 play by Irish dramatist Brian Friel. Set in the fictional town of Ballybeg, County Donegal, the play launched Friel onto the international stage. The play was first staged at the Gaiety Theatre, Dublin on September 28, 1964.\nIn 1966, in the United States, it ran for 326 performances, and received several Tony Award nominations, including for Best Play and Best Director. The play has since been produced and performed numerous times throughout the years."
   plot: "Philadelphia, Here I Come! centres on Gareth (Gar) O'Donnell's move to America, specifically Philadelphia. The play takes place on the night before and morning of Gar's departure to America. Gar is portrayed by two characters, Gar Public (\"the Gar that people see, talk to, talk about\") and Gar Private (\"the unseen man, the man within, the conscience\"). Gareth lives with his father, S. B. O'Donnell (\"a responsible, respectable citizen\") with whom he has never connected. Gar works for his father in his shop and their relationship is no different from that of Boss and Employee. Private often makes fun of S.B. calling him \"Screwballs\" and parodying his nightly routine as a fashion show.\nEssentially, this play is a tragicomedy. It contains many comical scenes, especially the scene with Lizzy Sweeney, Gar's aunt, in which Gar decides to go to America.  Despite the fact that Gar seems to have a relationship with his father no different from that of Boss and Employee, there are indications that there is love between them. In episode 1, Madge says \"It must have been near daybreak when he (SB O'Donnell) got to sleep last night. I could hear the bed creaking.\"  Other indications that SB is secretly devastated by his son's imminent departure, include his remembrance of Gar in a sailor suit proudly declaring he need not go to school, he'll work in his father's shop – a memory of an event that may not have happened, and the scene when he pretends to read the paper, but fails to notice that it has been upside-down.\nGar's reasons for going to America (he wanted to prove to Aunt Lizzie that he was not \"cold like the O'Donnells\"), along with his secret love for his uncommunicative father, and their desperate final, pathetic attempts to communicate make this play quite tragic.\nAll of the action in this play takes place within a period of a few hours on the evening of Gar's departure, but it also includes flashbacks to Gar's relationship with local girl Kate Doogan, and the visit from his Aunt Lizzie.\n\nI've stuck around this hole far too long. I'm telling you, it's a bloody quagmire, a backwater, a dead-end! And everybody in it goes crazy sooner or later! Everybody!"
   awards_text: null
+synopsis:
+  text: "Gareth O'Donnell leaves his life in Ireland behind for fame and fortune in America, expressing his feelings through his two sides — the shy and dutiful public side and the angry, defiant private side — in Brian Friel's comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/philadelphia-here-i-come-criterion-center-stage-right-vault-0000003821"
 awards: []
 source_material:
   work: null
@@ -581,4 +585,5 @@ I've stuck around this hole far too long. I'm telling you, it's a bloody quagmir
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Philadelphia, Here I Come!](https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/philadelphia-here-i-come-criterion-center-stage-right-vault-0000003821): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332102"
 title: "King Kong"
 slug: "king-kong-2018"
@@ -1269,6 +1269,10 @@ wikipedia:
   summary: "King Kong is a musical with music by Marius de Vries, lyrics by Michael Mitnick and Craig Lucas, a book by Lucas and additional musical and lyrical contributions by 3D, Sarah McLachlan, Guy Garvey, Justice and The Avalanches. It is based on the 1933, 1976 and 2005 films. The original production was mounted in Australia in 2013. A re-worked Broadway production premiered in October 2018."
   plot: "In the middle of The Great Depression in New York City, film director Carl Denham is pressured to find a leading lady for his next film (\"Hunting Season\"). He searches the city for a woman fitting for the role but with little success (\"Sweethearts on Parade/Brother Can You Spare a Dime\"). Meanwhile, Ann Darrow is also struggling to cope with life in the city (\"What's It Gonna Take\"). She is robbed by thugs who taunt her by tossing around her belongings (\"I Wanna Be Loved by You\"). Denham spots her and realises she is perfect for the role. Ann is almost arrested for trying to steal an apple but Denham is able to prevent it. He offers her a job to star in his picture which she reluctantly accepts. Ann boards his ship and meets the crew including Jack Driscoll with whom she does not get along at first. The ship leaves the port as Denham thinks about how successful his new film will be (\"Colossus\"). The next morning Ann is nervous about her screen test but later becomes confident as she gets ready (\"Special FX\"). She and Jack get to know each other a little better (\"Perfect') and eventually fall in love (\"Foxtrot\").\nThe ship eventually arrives at Skull Island, the crew argue about whether to turn back or explore the island but Denham insists they go ashore. They interrupt the natives' sacrificial ritual and a fight breaks out (\"Ritual\"). The crew head back to the ship but Ann is abducted and offered as a sacrifice to Kong (\"Ascent\"). The crew go to rescue her but are too late as Kong has already taken her. Jack, however is determined to get Ann back and ventures into the jungle (\"In the Face of Forever\"). Meanwhile, Ann wakes up to face Kong in his cave. At first she is frightened but she builds the courage to stand up to him. Kong protects her when she is almost attacked by a giant snake and they form a special bond (\"Full Moon Lullaby\"). While Kong falls asleep, Jack quietly approaches and Ann reluctantly goes back with him. Kong suddenly wakes and realizes Ann is gone and chases after them (\"The Chase\"). Denham and the crew capture Kong using gas bombs to knock him out and Ann as bait, much to her dismay. Denham decides to present Kong to the public in New York.\n\nNow back in New York, Ann contemplates her experiences on Skull Island (\"What's It Gonna Take\") while Denham advertises for his show in which he intends to present a now captive Kong to the audience (\"The Greatest Show on Earth\"). Jack proposes to Ann and she accepts (\"Dance with Me\"). The couple are about to enter the theatre when Ann asks for a moment alone before joining him as she is caught between starting a new life with Jack and her affection and sympathy for Kong (\"A Simple Prayer\"). Denham presents Kong in chains to the audience much to their astonishment. Ann and Jack rush onto the stage causing Denham to panic as he is worried they will try to turn the public against him. Ann tries to console Kong but when Denham orders the guards to remove her, despite Jack warning them not to touch her, Kong believes they are trying to hurt her and breaks free as Jack quickly escapes with Ann. Denham sends out the Avalanches to entertain and calm down the nervous crowd (\"Get Happy\").\nKong rampages through the city in search of Ann and kills few look-alikes, but Ann manages to find him and calm him down. He gently picks her up and takes her to the top of the Empire State Building as the public watch in awe. Denham is arrested despite his protests \"It was beauty killed the beast! Not me!\" (\"Rise\"). Atop, Ann and Kong share a moment (\"Full Moon Lullaby (Reprise)\") but it is cut short when airplanes begin to shoot at Kong. Ann desperately yells for them stop but they don't hear her. Kong is fatally shot in the neck and falls to his death (\"Amen, Opus 35\"). Below, Jack reunites with a devastated Ann while the crowd gather around to see Kong's dead body.\n\nAnn Darrow, a girl from the countryside, comes to New York City to seek out her dream of being on Broadway (\"Prologue\"). She …"
   awards_text: "The award for Outstanding Theatrical Achievement was created by the Industry Awards Panel and Helpmann Awards Administration Committee for the \"design, creation and operation of King Kong – the creature\". The panel and administration felt that the \"ground breaking Australian creation, the first of its kind in the world, was worthy of individual recognition\"."
+synopsis:
+  text: "A fearless young actor finds her big break thanks to a fast-talking filmmaker who promises to make her the star of his next big adventure movie. The two set sail to the mysterious Skull Island where they encounter a 20-foot-tall, 2,000-pound ape known only as Kong. She finds an unexpected kindred spirit in this untameable creature while her director hatches a plan to capture Kong and display him to the New York masses."
+  source: "playbill"
+  url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-scenic-design-of-a-musical-02"
     award: "tony"
@@ -1420,7 +1424,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
-  - id: "playbill-332102-2019-outstanding-projection-design-00"
+  - id: "playbill-332102-2019-outstanding-projection-design-01"
     award: "Outstanding Projection Design"
     year: 2019
     category: "Outstanding Projection Design"
@@ -1860,6 +1864,7 @@ Ann Darrow, a girl from the countryside, comes to New York City to seek out her 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Kong (2013 musical)](https://en.wikipedia.org/wiki/King_Kong_%282013_musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/king-kongbroadway-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314531"
 title: "Good Hunting"
 slug: "good-hunting-1938"
@@ -244,6 +244,10 @@ wikipedia:
   summary: "Good Hunting may refer to:\n\nGood Hunting, a play written by Nathanael West, in collaboration with Joseph Schrank\nEarlier title of short story \"Red Dog\" by Rudyard Kipling (also frequently used phrase in Kipling's The Jungle Book and The Second Jungle Book)"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

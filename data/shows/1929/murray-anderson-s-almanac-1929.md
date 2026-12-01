@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2144"
 title: "Murray Anderson's Almanac"
 slug: "murray-anderson-s-almanac-1929"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Murray Anderson's Almanac: A Revusical Comedy of Yesterday-Today-Tomorrow (1880–1930) was a Broadway show from 1929. \nIt was produced by the Almanack Theatrical Corporation with John Murray Anderson and Gil Boag as directors. It was based on the style of an almanac publication. The chronological order of the 28 scenes in the show was referred to by page numbers, and so scene 5 was described on page 5 in the program and so on. The theatrical corporation produced what it called the first edition of the show on August 14, 1929, at the Erlanger's Theater on Broadway in New York City.  \nThe authors of the comedy sketches were Harry Ruskin, Noël Coward, Paul Gerard Smith, Ronald Jeans, Peter Arno, Anna Wynne, and Rube Goldberg. \nMusic was by Henry Sullivan and Milton Ager with lyrics by Jack Yellen.\nA song that was produced for the show by Henry Sullivan was I May Be Wrong (but I Think You're Wonderful), which went on to become a popular song with multiple cover versions of it.\nThe show was directed by John Murray Anderson, Harry Ruskin, and William Holbrook.\nThe cast members were Trixie Friganza, Jimmy Savo, Roy Atwell, Eleanor Shaler, William Griffith, Fred Keating, Billie Gerber, and …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

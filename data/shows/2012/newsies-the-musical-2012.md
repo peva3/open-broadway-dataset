@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330148"
 title: "Newsies The Musical"
 slug: "newsies-the-musical-2012"
@@ -453,6 +453,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2012-actor-musical-02"
     award: "tony"

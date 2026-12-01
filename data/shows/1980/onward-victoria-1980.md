@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6429"
 title: "Onward Victoria"
 slug: "onward-victoria-1980"
@@ -472,6 +472,10 @@ wikipedia:
   summary: "Onward Victoria is a musical (1980) with a book and lyrics by Charlotte Anker and Irene Rosenberg, and music by Keith Herrmann. Its subject is Victoria Woodhull, the 19th-century woman who with her sister were the first women to operate a brokerage firm, at which they became millionaires, and started a newspaper."
   plot: null
   awards_text: "Theoni V. Aldredge was nominated for the Drama Desk Award for Outstanding Costume Design."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6429-1981-outstanding-costume-design-00"
     award: "Outstanding Costume Design"

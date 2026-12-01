@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322822"
 title: "The Grass Harp"
 slug: "the-grass-harp-1952"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "The Grass Harp is a play written by Truman Capote based on his novel of the same name. Producer Saint Subber staged it on Broadway in 1952. It was Capote's first play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7632"
 title: "Triumph of Love"
 slug: "triumph-of-love-1997"
@@ -568,6 +568,10 @@ wikipedia:
   summary: "Triumph of Love is a musical with a book by James Magruder, lyrics by Susan Birkenhead, and music by Jeffrey Stock. It is based on a play of the same name by the 18th-century French playwright Pierre de Marivaux."
   plot: "Resembling a chamber musical more than a traditional book musical, it is based on the 1732 Pierre de Marivaux commedia dell'arte play Le Triomphe de l'Amour. The story centers on Spartan princess Léonide, whose love for Agis is complicated by the fact her throne was wrongfully wrested by her family from the object of her affection. Agis has been raised an educated man ruled by reason rather than passion by his uncle Hermocrates and his aunt Hesione. The princess, conspiring with her servant Corine, disguises herself as Phocion in order to infiltrate the guarded \"men-only\" palace compound occupied by Agis, who is plotting her assassination. Complications ensue when both Agis and Hermocrates separately guess her secret, and she tells the former she's Cécile, on the lam from an undesirable paramour, and to the latter claims to be Aspasie, who wishes to study philosophy with him. Adding to the convoluted plot are Hermocrates' valet Harlequin and gardener Dimas."
   awards_text: null
+synopsis:
+  text: "The Greek princess Leonide falls for Agis, the heir to the kingdom Leonide's family took over. To win him, she disguises herself as a boy and deals with Agis's uncle and aunt, who favor reason over passion, in this musical adaptation of the Marivaux farce."
+  source: "playbill"
+  url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
 awards:
   - id: "tony-1998-actress-musical-01"
     award: "tony"
@@ -937,6 +941,7 @@ Resembling a chamber musical more than a traditional book musical, it is based o
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Triumph of Love (musical)](https://en.wikipedia.org/wiki/Triumph_of_Love_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

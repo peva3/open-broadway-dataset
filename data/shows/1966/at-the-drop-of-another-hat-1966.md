@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2692"
 title: "At the Drop of Another Hat"
 slug: "at-the-drop-of-another-hat-1966"
@@ -128,6 +128,10 @@ wikipedia:
   summary: "At the Drop of Another Hat is a musical revue by Flanders and Swann, similar in format to its long-running predecessor, At the Drop of a Hat (1956).  In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. Highlights included \"Ill Wind\", in which Flanders sings rapidly about a pilfered horn to the tune of the Rondo from Mozart's Horn Concerto No. 4 and \"New Built Up Area\", a soliloquy by Flanders in which a disgruntled resident of Salisbury Plain complains of the newly erected Stonehenge.\nThe revue premiered at the Haymarket Theatre in London on 2 October 1963 and ran until 21 March 1964.  It was revived on the West End, at the Globe Theatre, from 29 September 1965 to 19 February 1966.\nThe show toured widely, including tours in Australia (1964), Hong Kong and England (1965) and in 1966 Canada and the US. A Broadway production played at the Booth Theatre from 31 December 1966 to 9 April 1967."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

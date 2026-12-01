@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7844"
 title: "Whoopee!"
 slug: "whoopee-1979"
@@ -466,6 +466,10 @@ wikipedia:
   summary: "Whoopee! is a 1928 musical comedy play with a book based on Owen Davis's play, The Nervous Wreck. The musical libretto was written by William Anthony McGuire, with music by Walter Donaldson and lyrics by Gus Kahn. The musical premiered on Broadway in 1928, starring Eddie Cantor, and introduced the hit song \"Love Me or Leave Me\", sung by Ruth Etting. A film version opened in 1930."
   plot: "Setting: Mission Rest, Arizona; Black Top Canyon; The Bar \"M\" Ranch; the Wilderness; the Desert.\nSheriff Bob Wells and the daughter of a rancher Sally Morgan are getting married. She is in love with Wanenis, whose part-Indian heritage presents social difficulties for their romance. Sally abandons Sheriff Bob and their wedding, catching a ride with Henry Williams. As a hypochondriac, Henry has problems of his own, but Sally adds to his problems when she leaves a note saying they have eloped. A chase ensues, with the jilted Bob; Mary, Henry's nurse who is in love with him; and a cast of others. Along the way they arrive at the Indian Reservation where Wanenis lives.  The movie star Leslie Daw enters the proceedings and sings the torchy, sentimental \"Love Me, or Leave Me\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-choreographer-02"
     award: "tony"

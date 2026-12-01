@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2511"
 title: "My Romance"
 slug: "my-romance-1948"
@@ -417,6 +417,10 @@ wikipedia:
   summary: "My Romance is a musical comedy in three acts with book and lyrics by Rowland Leigh, and music by Sigmund Romberg. It was produced on Broadway in 1948."
   plot: "“My Romance” told the story of a minister who fell in love with an opera diva.  Edward Brewster Sheldon, who died in 1946 at the age of 60, wrote this sentimental drama in 1913 and it made the actress Doris Keane a memorable figure in American theatre."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

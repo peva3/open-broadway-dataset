@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322955"
 title: "Two for the Seesaw"
 slug: "two-for-the-seesaw-1958"
@@ -169,6 +169,10 @@ wikipedia:
   summary: "Two for the Seesaw is a three-act, two-person play written by William Gibson. The play opened on Broadway on January 16, 1958, at the Booth Theatre in New York and ran for 750 performances, closing on October 31, 1959. With the opening cast of Henry Fonda (Jerry Ryan) and Anne Bancroft (Gittel Mosca), the play was directed by Arthur Penn and produced by Fred Coe. A surprise hit, Two for the Seesaw earned Anne Bancroft, making her Broadway debut, her first Tony Award for Best Featured Actress in a Play. The play was adapted into a film of the same name in 1962, directed by Robert Wise and starring Robert Mitchum and Shirley MacLaine, and was later adapted into the musical Seesaw in 1973. The play marked the Broadway debut of writer William Gibson, who would later collaborate with Penn and Coe on the play and film adaptations of The Miracle Worker, which also featured Bancroft in the lead role.\nPublished in 1959, a year after Two for the Seesaw opened on Broadway, The Seesaw Log, Gibson's production notes on the development of Two for the Seesaw from his point of view as its author, provides a detailed history of the play from its formation to its opening night and subsequent …"
   plot: "Jerry Ryan, a recently divorced middle-aged attorney, moves from Omaha, Nebraska, to New York in order to separate himself from his ex-wife, Tess. Gittel Mosca, eccentric Bronx native, is a freewheeling dancer who struggles with ailments to her stomach. The play opens in September, with Ryan calling Mosca after an off-screen chance meeting. The two arrange a date, and the first act ends with Ryan and Mosca becoming romantically involved.\n\nTime has passed. It is now October, and the differences between Ryan and Mosca are becoming more pronounced as the two spend more time together. Mosca, who is characterized as someone who eternally gives and never receives, serves as a direct contrast to Ryan, who eternally leans on others. As Ryan tries to find work as an attorney, Mosca falls victim to a bleeding ulcer. The second act ends in February, with Ryan ushering Mosca off to a hospital.\n\nThe third act opens in March, with Mosca healing from her bleeding ulcer and Ryan taking care of her. During this act, Ryan's out-of-town calls with his ex-wife Tess become more frequent, leading him to reveal to Mosca that he is still in love with her. Ryan moves back to Nebraska to heal his relationship with Tess, while Mosca remains in New York. The play ends in May, with a final phone call between Ryan and Mosca, thanking each other for a brief, but meaningful, relationship."
   awards_text: null
+synopsis:
+  text: "A Nebraska lawyer moves to New York to escape his marriage and has a brief but passionate affair with an eccentric dancer."
+  source: "playbill"
+  url: "https://playbill.com/production/two-for-the-seesaw-booth-theatre-vault-0000001730"
 awards:
   - id: "tony-1958-actress-featured-role-play-00"
     award: "tony"
@@ -422,5 +426,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two for the Seesaw (play)](https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/two-for-the-seesaw-booth-theatre-vault-0000001730): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323037"
 title: "Midgie Purvis"
 slug: "midgie-purvis-1961"
@@ -244,6 +244,10 @@ wikipedia:
   summary: "Midgie Purvis is a comedic stage play written by American playwright Mary Chase. The show premiered on Broadway in 1961 and starred Tallulah Bankhead as the titular character. For her performance, Bankhead was nominated for the Tony Award for Best Actress in a Play. The play tells the story of a socialite who becomes bored with her life and decides to go to work as a nanny, altering her outlook on life in the process."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actress-play-01"
     award: "tony"

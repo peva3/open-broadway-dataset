@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320911"
 title: "Make Yourself at Home"
 slug: "make-yourself-at-home-1945"
@@ -196,6 +196,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A fading movie star takes over a Manhattan apartment to prepare for a Broadway play, but she finds that she has sublet the apartment to a Wall Street broker and his mistress and the play is a flop."
+  source: "playbill"
+  url: "https://playbill.com/production/make-yourself-at-home-ethel-barrymore-theatre-vault-0000004408"
 awards: []
 source_material:
   work: null
@@ -212,7 +216,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -337,7 +340,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A fading movie star takes over a Manhattan apartment to prepare for a Broadway play, but she finds that she has sublet the apartment to a Wall Street broker and his mistress and the play is a flop.
+
+*Synopsis from [Playbill](https://playbill.com/production/make-yourself-at-home-ethel-barrymore-theatre-vault-0000004408).*
 
 ## Data Gaps
 
@@ -346,7 +351,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -356,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/make-yourself-at-home-ethel-barrymore-theatre-vault-0000004408): production synopsis.

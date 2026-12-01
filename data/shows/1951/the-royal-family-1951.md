@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322009"
 title: "The Royal Family"
 slug: "the-royal-family-1951"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its premiere on Broadway was at the Selwyn Theatre on 28 December 1927, where it ran for 345 performances to close in October 1928. It was included in Burns Mantle's The Best Plays of 1927–1928."
   plot: "The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman and Edna Ferber comedy."
   awards_text: "Awards\n1975 Drama Desk Award for Outstanding Revival of a Play\n2010 Nominated for Best Revival of a Play"
+synopsis:
+  text: "In this thinly veiled parody of the Barrymore family circa 1927, a flamboyant theatrical family must cope with the dumbfounding fact that one of them wishes to marry someone outside of show business."
+  source: "playbill"
+  url: "https://playbill.com/production/the-royal-family-city-center-vault-0000013135"
 awards: []
 source_material:
   work: null
@@ -403,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-royal-family-city-center-vault-0000013135): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314047"
 title: "Abe Lincoln in Illinois"
 slug: "abe-lincoln-in-illinois-1938"
@@ -587,6 +587,10 @@ wikipedia:
   summary: "Abe Lincoln in Illinois is a play written by the American playwright Robert E. Sherwood in 1938, based principally on the 1926 biography Abraham Lincoln: The Prairie Years by Carl Sandburg. The play, in three acts, covers the life of President Abraham Lincoln from his childhood through his final speech in Illinois before he left for Washington. The play also covers his romance with Mary Todd and his debates with Stephen A. Douglas, and uses Lincoln's own words in some scenes. Sherwood received the Pulitzer Prize for Drama in 1939 for his work."
   plot: null
   awards_text: "1939 Pulitzer Prize for Drama\n1994 Drama Desk Award Outstanding Play Revival nominee\n1994 Drama Desk Award, Outstanding Actor in a Play (Waterston) nominee\n1994 Tony Award for Best Revival of a Play nominee\n1994 Tony Award, Best Actor in Play (Waterston) nominee\n1994 Tony Award, Best Direction of a Play (Gerald Gutierrez) nominee"
+synopsis:
+  text: "Abraham Lincoln's journey from unremarkable Illinois businessman to president of the United States is charted in Robert E. Sherwood's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/abe-lincoln-in-illinois-plymouth-theatre-vault-0000009665"
 awards:
   - id: "playbill-314047-1939-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"
@@ -616,7 +620,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -837,7 +840,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Abraham Lincoln's journey from unremarkable Illinois businessman to president of the United States is charted in Robert E. Sherwood's Pulitzer Prize-winning play.
+
+*Synopsis from [Playbill](https://playbill.com/production/abe-lincoln-in-illinois-plymouth-theatre-vault-0000009665).*
 
 ## Data Gaps
 
@@ -845,7 +850,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -855,4 +859,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abe Lincoln in Illinois (play)](https://en.wikipedia.org/wiki/Abe_Lincoln_in_Illinois_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/abe-lincoln-in-illinois-plymouth-theatre-vault-0000009665): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321421"
 title: "Great Day in the Morning"
 slug: "great-day-in-the-morning-1962"
@@ -211,6 +211,10 @@ wikipedia:
   summary: "Great Day in the Morning is a dramatic stage play written by American playwright Alice McCamley Cannon (1919–2017). The play premiered on Broadway at Henry Millers Theatre in 1962. Colleen Dewhurst was nominated for the Tony Award for Best Actress in a Play for her performance in the production. The play is semi-autobiographical and based on Cannon's Irish Catholic upbringing in St. Louis, Missouri."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330737"
 title: "A Night With Janis Joplin"
 slug: "a-night-with-janis-joplin-2013"
@@ -600,6 +600,10 @@ wikipedia:
   summary: "A Night with Janis Joplin is a musical that includes works of singer-songwriter Janis Joplin (1943–1970). Written and directed by Randy Johnson, the show has toured consistently since 2011, with a forthcoming stint at the Peacock Theatre in London beginning on August 20, 2024.\nThe show mounted at Portland Center Stage from May 24 through June 26, 2011 with Cat\nStephani in the lead role, before it traveled for stints at The Allen Theatre at the Cleveland\nPlayhouse, the Mead Center for American Theater, Milkwaukee Repertory Theater, and the\nArena Stage in Washington, DC in 2012 with Mary Bridget Davies. One review wrote of the\nopening night that “Davies not only filled in, she transcended, delivering a performance so raw,\nreal and in-the-moment that it brought people to their feet again and again.”\nA Night with Janis Joplin officially opened at the Lyceum Theatre on Broadway on October 10,\n2013 and closed in February, after 140 performances. The show was produced by Todd Gershwin and Daniel Chilewich, in association with The Estate of Janis Joplin and Jeffrey Jampol\nfor JAM, Inc.\nThe Broadway version garnered a Tony Award Nomination for the lead actress Mary Bridget\nDavies. Davies, …"
   plot: null
   awards_text: null
+synopsis:
+  text: "With a voice like whiskey and a laugh like pure joy, Janis Joplin took the music scene by storm. Simultaneously rough and vulnerable, Joplin was dubbed the Queen of Rock ‘n’ Roll, proving music wasn’t just a man’s world anymore. Packed with classic songs (“Piece of My Heart, “Summertime,” “Mercedes Benz”), the show also shines the spotlight on trailblazers who influenced Janis – like Bessie Smith, Etta James and Aretha Franklin."
+  source: "playbill"
+  url: "https://playbill.com/production/a-night-with-janis-joplin-lyceum-theatre-vault-0000014030"
 awards:
   - id: "tony-2014-actress-musical-01"
     award: "tony"
@@ -638,7 +642,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -902,11 +905,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+With a voice like whiskey and a laugh like pure joy, Janis Joplin took the music scene by storm. Simultaneously rough and vulnerable, Joplin was dubbed the Queen of Rock ‘n’ Roll, proving music wasn’t just a man’s world anymore. Packed with classic songs (“Piece of My Heart, “Summertime,” “Mercedes Benz”), the show also shines the spotlight on trailblazers who influenced Janis – like Bessie Smith, Etta James and Aretha Franklin.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-night-with-janis-joplin-lyceum-theatre-vault-0000014030).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -914,6 +918,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Night with Janis Joplin](https://en.wikipedia.org/wiki/A_Night_with_Janis_Joplin) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-night-with-janis-joplin-lyceum-theatre-vault-0000014030): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

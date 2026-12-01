@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3008"
 title: "Mandy Patinkin in Concert: Mamaloshen"
 slug: "mandy-patinkin-in-concert-mamaloshen-1998"
@@ -142,6 +142,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Tony Award winner Mandy Patinkin performs Yiddish and Yiddish-American songs loved by Jewish immigrants from Eastern Europe in the late nineteenth and early twentieth centuries, as well as a few contemporary surprises. \"Mamaloshen\" is Yiddish for \"mother tongue.\""
+  source: "playbill"
+  url: "https://playbill.com/production/mandy-patinkin-in-concert-mamaloshen-belasco-theatre-vault-0000010763"
 awards: []
 source_material:
   work: null
@@ -155,7 +159,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -300,14 +303,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Tony Award winner Mandy Patinkin performs Yiddish and Yiddish-American songs loved by Jewish immigrants from Eastern Europe in the late nineteenth and early twentieth centuries, as well as a few contemporary surprises. "Mamaloshen" is Yiddish for "mother tongue."
+
+*Synopsis from [Playbill](https://playbill.com/production/mandy-patinkin-in-concert-mamaloshen-belasco-theatre-vault-0000010763).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -317,4 +321,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/mandy-patinkin-in-concert-mamaloshen-belasco-theatre-vault-0000010763): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

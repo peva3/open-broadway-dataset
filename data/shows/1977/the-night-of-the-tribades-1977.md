@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323356"
 title: "The Night of the Tribades"
 slug: "the-night-of-the-tribades-1977"
@@ -212,6 +212,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323356-1978-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

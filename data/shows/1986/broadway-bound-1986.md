@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323917"
 title: "Broadway Bound"
 slug: "broadway-bound-1986"
@@ -676,6 +676,10 @@ wikipedia:
   summary: "Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last chapter in his Eugene trilogy, following Brighton Beach Memoirs and Biloxi Blues."
   plot: null
   awards_text: null
+synopsis:
+  text: "In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome (based on Simon) and his brother deal with their parents' crumbling marriage as they start careers as comedy writers."
+  source: "playbill"
+  url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
 awards:
   - id: "playbill-323917-1987-outstanding-new-play-00"
     award: "Outstanding New Play"
@@ -737,7 +741,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
-  - id: "playbill-323917-1987-outstanding-actress-in-a-play-00"
+  - id: "playbill-323917-1987-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1987
     category: "Outstanding Actress in a Play"
@@ -775,7 +779,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -981,12 +984,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome (based on Simon) and his brother deal with their parents' crumbling marriage as they start careers as comedy writers.
+
+*Synopsis from [Playbill](https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -994,5 +998,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

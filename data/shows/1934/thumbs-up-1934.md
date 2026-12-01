@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2295"
 title: "Thumbs Up!"
 slug: "thumbs-up-1934"
@@ -588,6 +588,10 @@ wikipedia:
   summary: "Thumbs Up! is a musical revue in two acts, with book by H. I. Phillips, Harold Atteridge, and Alan Baxter. The show had songs with lyrics by Ballard MacDonald and Earle Crooker and music by James F. Hanley and Henry Sullivan. Additional lyrics by Karl Stark, Ira Gershwin, John Murray Anderson, Irving Caesar, Jean Herbert, and Vernon Duke and additional music by Vernon Duke, Gerald Marks, and Steve Child. The show was produced by Eddie Dowling at the St. James Theatre. The show introduced two standards, \"Zing! Went the Strings of My Heart\" and \"Autumn in New York.\"\nThe revue opened on December 27, 1934. The production was staged by John Murray Anderson and directed by Edward Clarke Lilley. It was choreographed by Robert Alton, scenic design by Ted Weidhaas, James Reynolds, and Raoul Pene Du Bois, and costume design by James Reynolds, Raoul Pene Du Bois, Thomas Becher and James Morcom. The musical director was Gene Salzer. The music was by James Hanley and Henry Sullivan, and orchestrated by Hans Spialek, Conrad Salinger and David Raksin. It ran for 156 performances, closing on May 11, 1935. The cast headlined Eddie Dowling, Clark & McCullough, Ray Dooley, Paul Draper, Pickens …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

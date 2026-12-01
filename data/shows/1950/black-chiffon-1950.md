@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321109"
 title: "Black Chiffon"
 slug: "black-chiffon-1950"
@@ -146,6 +146,10 @@ wikipedia:
   summary: "Black Chiffon is a play in two acts written by Lesley Storm. Starring Flora Robson, the play premiered at the Westminster Theatre in London's West End on 3 May 1949, running for over 400 performances. The play debuted on Broadway on 27 September 1950 and ran until 13 January 1951, totalling 109 performances. That production starred Janet Barrow (Nannie), Richard Gale (Roy Christie), Patricia Hicks (Louise), Raymond Huntley (Robert Christie), Anthony Ireland (Dr. Bennett Hawkins), Patricia Marmont (Thea), and Flora Robson (Alicia Christie), and was produced by John Wildberg."
   plot: "On the eve of her beloved son's society wedding, the highly respected Alicia Christie makes one defiant criminal gesture - a cry for help - when she steals a black chiffon nightdress from a reputable department store. This play is a psychological study of a woman driven finally to the edge due to the cumulative stresses and strains placed upon her by her demanding and divided family. The results are absorbing and deeply moving to witness."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

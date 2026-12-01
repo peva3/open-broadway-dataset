@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330536"
 title: "A Time To Kill"
 slug: "a-time-to-kill-2013"
@@ -460,6 +460,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A Time to Kill tells the story of a young, idealistic lawyer, Jack Brigance, defending a black man, Carl Lee Hailey, for taking the law into his own hands following an unspeakable crime committed against his young daughter."
+  source: "playbill"
+  url: "https://playbill.com/production/a-time-to-kill-john-golden-theatre-vault-0000014029"
 awards: []
 source_material:
   work: null
@@ -470,7 +474,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -667,12 +670,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A Time to Kill tells the story of a young, idealistic lawyer, Jack Brigance, defending a black man, Carl Lee Hailey, for taking the law into his own hands following an unspeakable crime committed against his young daughter.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-time-to-kill-john-golden-theatre-vault-0000014029).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -682,4 +686,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-time-to-kill-john-golden-theatre-vault-0000014029): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

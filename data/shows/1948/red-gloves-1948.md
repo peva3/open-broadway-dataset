@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322749"
 title: "Red Gloves"
 slug: "red-gloves-1948"
@@ -197,6 +197,10 @@ wikipedia:
   summary: "Red Gloves is a play by Jean-Paul Sartre. It appeared on Broadway in 1948 in a production adapted by Daniel Taradash and starring John Dall, Joan Tetzel, and Charles Boyer.\nIt was originally called Crime Passionel. Jed Harris directed the Broadway production.\nSartre successfully sued the producers of the adaptation, fearing--unjustly, according to Harris--that it had become “a vulgar, common melodrama with an anti-Communist bias.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

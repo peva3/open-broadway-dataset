@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317064"
 title: "The Legend of Leonora"
 slug: "the-legend-of-leonora-1927"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "The Legend of Leonora is a play by J. M. Barrie.  It was featured on Broadway at the Empire Theatre in January 1914 and starred Maude Adams, running for 136 performances.  The play first appeared briefly in London in September 1913 under the title The Adored One.\nGrace George played Leonora in a 1927 revival of the play at the Ritz Theatre that ran for 16 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

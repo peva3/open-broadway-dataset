@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324454"
 title: "The Gin Game"
 slug: "the-gin-game-1997"
@@ -294,6 +294,10 @@ wikipedia:
   summary: "The Gin Game is a two-person, two-act play by Donald L. Coburn that premiered at American Theater Arts in Hollywood in September 1976, directed by Kip Niven. It was Coburn's first play, and the theater's first production. The play won the 1978 Pulitzer Prize for Drama."
   plot: "Weller Martin and Fonsia Dorsey, two elderly residents at a nursing home for senior citizens, strike up an acquaintance. Neither seems to have any other friends, and they start to enjoy each other's company. Weller offers to teach Fonsia how to play gin rummy, and they begin playing a series of games that Fonsia always wins. Weller's inability to win a single hand becomes increasingly frustrating to him, while Fonsia becomes increasingly confident.\nWhile playing their games of gin, they engage in lengthy conversations about their families and their lives in the outside world. Gradually, each conversation becomes a battle, much like the ongoing gin games, as each player tries to expose the other's weaknesses, to belittle the other's life, and to humiliate the other thoroughly."
   awards_text: "The Gin Game won the Pulitzer Prize for Drama for 1978. The Pulitzer jury, in awarding the prize, said: \"The one new play...of sufficient originality, invention and staying power was 'The Gin Game'\".\n\nAwards\n1978 Pulitzer Prize for Drama\n1978 Tony Award, Best Actress in a Play (Jessica Tandy)\nNominations\n1978 Drama Desk Award Outstanding New Play\n1978 Tony Award for Best Play\n1978 Tony Award, Actor in a Play (Hume Cronyn)\n1978 Tony Award for Best Direction of a Play\n1997 Drama Desk Award Outstanding Revival of a Play\n1997 Tony Award for Best Revival of a Play\n1997 Tony Award, Actress in a Play (Julie Harris)\n1997 Tony Award, Direction of a Play"
+synopsis:
+  text: "An elderly man and woman play repeated games of gin in their retirement home, slowly coming to grips with what is left of their lives in their old age, in Donald L. Coburn's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
 awards:
   - id: "tony-1997-actress-play-01"
     award: "tony"
@@ -385,7 +389,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
-  - id: "playbill-324454-1997-outstanding-revival-of-a-play-00"
+  - id: "playbill-324454-1997-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 1997
     category: "Outstanding Revival of a Play"
@@ -609,6 +613,7 @@ While playing their games of gin, they engage in lengthy conversations about the
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

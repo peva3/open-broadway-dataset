@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330564"
 title: "Breakfast at Tiffany's"
 slug: "breakfast-at-tiffany-s-2013"
@@ -529,6 +529,10 @@ wikipedia:
   summary: "Breakfast at Tiffany's may refer to:\n\nBreakfast at Tiffany's (novella), 1958 novella by Truman Capote\nBreakfast at Tiffany's (film), 1961\nBreakfast at Tiffany's: Music from the Motion Picture, by Henry Mancini\nBreakfast at Tiffany's (musical), a 1966 Broadway musical\nBreakfast at Tiffany's (play), 2009 and 2016 (two different plays)\n\"Breakfast at Tiffany's\" (song), by Deep Blue Something, 1995"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

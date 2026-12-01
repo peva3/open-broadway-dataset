@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315504"
 title: "Shadow and Substance"
 slug: "shadow-and-substance-1938"
@@ -178,6 +178,10 @@ wikipedia:
   summary: "Shadow and Substance is a four-act play written in 1937 by Paul Vincent Carroll. In 1938 it won the New York Drama Critics' Circle award for Best Foreign Play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-315504-1938-best-foreign-play-00"
     award: "Best Foreign Play"

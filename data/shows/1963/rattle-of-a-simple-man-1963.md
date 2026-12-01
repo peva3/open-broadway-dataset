@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321452"
 title: "Rattle of a Simple Man"
 slug: "rattle-of-a-simple-man-1963"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Rattle of a Simple Man is a 1964 British comedy-drama film directed by Muriel Box and starring Diane Cilento, Harry H. Corbett and Michael Medwin. It was written by Charles Dyer, based on his 1962 play La Crécelle (Rattle of a Simple Man).\nA naive Northern man on a trip to London becomes involved with a prostitute."
   plot: "Percy Winthram is a 39-year-old socially inept, anxious virgin who pretends to be younger. He travels by coach to London from Manchester with a group of friends to watch the FA Cup Final. The group have a night out in Soho and a £50 bet leads Percy to spend the evening with prostitute Cyrenne."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

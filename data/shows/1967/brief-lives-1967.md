@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321602"
 title: "Brief Lives"
 slug: "brief-lives-1967"
@@ -107,6 +107,10 @@ wikipedia:
   summary: "Brief Lives is a British play about John Aubrey, a 17th-century Englishman who met and kept accounts of many of the famous men of his day, including René Descartes, Thomas Hobbes and Christopher Wren. It premiered in 1967 and became one of the most successful one person shows in history. Roy Dotrice played Aubrey in many productions.\nThe play came out of an episode about Aubrey in Famous Gossips (1965), the BBC television series Garland made with Alan Bennett.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

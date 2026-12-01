@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321217"
 title: "All Summer Long"
 slug: "all-summer-long-1954"
@@ -158,6 +158,10 @@ wikipedia:
   summary: "All Summer Long is a 1954 American play by Robert Anderson.\nIt was based on a Donald Wetzel novel A Wreath and a Curse and was first produced in Washington in 1953.\nThe original Broadway production starred Carroll Baker. The New York Times called it a \"poignant and beautiful play.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

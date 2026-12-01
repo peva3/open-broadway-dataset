@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322121"
 title: "Antigone"
 slug: "antigone-1971"
@@ -239,6 +239,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "As Antigone mourns her brothers who have murdered each other in a civil war, she must decide if she will sacrifice her life to balance the scales of justice. Her victorious brother is posthumously exalted; her treasonous brother is left unburied by order of King Creon, Antigone’s uncle and adversary. Antigone deliberately defies the king’s edict and buries her traitorous brother, igniting a devastating chain of events and thrusting urgent questions of justice to the fore."
+  source: "playbill"
+  url: "https://playbill.com/production/antigone-vivian-beaumont-theatre-vault-0000011287"
 awards:
   - id: "playbill-322121-1971-theatre-world-award-00"
     award: "Theatre World Award"
@@ -268,7 +272,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -414,14 +417,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+As Antigone mourns her brothers who have murdered each other in a civil war, she must decide if she will sacrifice her life to balance the scales of justice. Her victorious brother is posthumously exalted; her treasonous brother is left unburied by order of King Creon, Antigone’s uncle and adversary. Antigone deliberately defies the king’s edict and buries her traitorous brother, igniting a devastating chain of events and thrusting urgent questions of justice to the fore.
+
+*Synopsis from [Playbill](https://playbill.com/production/antigone-vivian-beaumont-theatre-vault-0000011287).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -430,4 +434,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/antigone-vivian-beaumont-theatre-vault-0000011287): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

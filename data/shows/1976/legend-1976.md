@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323318"
 title: "Legend"
 slug: "legend-1976"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Legend is a play by Samuel A. Taylor. The Broadway production was directed by Robert Drivas and starred Elizabeth Ashley, F. Murray Abraham, and George Dzundza. After 18 previews it opened on May 13, 1976, at the Ethel Barrymore Theatre, where it ran for \nonly five performances.\nThe comedy is set in the Old West and tells the story of a mysterious, romantic girl who appears in a remote mining town in search of its legendary heroes. She finds what she is seeking in an Outlaw, a Sheriff, a Banker, and the rough but lovable men of the town.\nLegend was nominated for the Drama Desk Award for Outstanding Lighting Design (Thomas Skelton) and Outstanding Set Design (Santo Loquasto)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323318-1976-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"

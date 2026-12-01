@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2944"
 title: "Black and Blue"
 slug: "black-and-blue-1989"
@@ -917,6 +917,10 @@ wikipedia:
   summary: "Black and Blue is a musical revue celebrating the black culture of dance and music in Paris between World War I and World War II.\nBased on an idea by Mel Howard and conceived by Hector Orezzoli and Claudio Segovia, it consists of songs by artists such as W. C. Handy, Louis Armstrong, Duke Ellington, Fats Waller, Eubie Blake, and Big Maybelle and skits peppered with bits of bawdy humor."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actress-musical-00"
     award: "tony"

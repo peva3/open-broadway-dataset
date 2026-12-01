@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316433"
 title: "Ghosts"
 slug: "ghosts-1933"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Ghosts (Danish: Gengangere) is a play by the Norwegian playwright Henrik Ibsen. It was written in Danish and published in 1881, and first staged in 1882 in Chicago, Illinois, US, performed in Danish. \nLike many of Ibsen's plays, Ghosts is a scathing commentary on 19th-century morality. Because of its subject matter, which includes religion, venereal disease, incest, and euthanasia, it immediately generated strong controversy and adverse criticism. \nSince then, the play has come to be considered a \"great play\" that historically holds a position of \"immense importance\".\nTheater critic Maurice Valency wrote in 1963, \"From the standpoint of modern tragedy Ghosts strikes off in a new direction.... Regular tragedy dealt mainly with the unhappy consequences of breaking the moral code. Ghosts, on the contrary, deals with the consequences of not breaking it.\"\nIbsen disliked the English translator William Archer's use of the word \"Ghosts\" as the play's title, as the Danish or Norwegian Gengangere would be more accurately translated as \"The Revenants\", which literally means \"The Ones Who Return\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

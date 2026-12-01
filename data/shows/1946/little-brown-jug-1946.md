@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320938"
 title: "Little Brown Jug"
 slug: "little-brown-jug-1946"
@@ -136,6 +136,10 @@ wikipedia:
   summary: "Little Brown Jug may refer to:\n\n\"Little Brown Jug\" (song), an 1869 song by Joseph Winner\nLittle Brown Jug (college football trophy), an American award dating to 1892\nLittle Brown Jug (horse racing), an American harness race for Standardbreds first run in 1946, or its namesake horse\nLittle Brown Jug (actor) or Don Reynolds (1937–2019), American child performer\nLittle Brown Jug (plant) or  Hexastylis arifolia, a wildflower found in southeast United States\nLittle Brown Jug, a 1941 painting by American Thomas Hart Benton"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

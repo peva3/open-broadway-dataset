@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-motherplay-2024-04-07"
 title: "Mother Play"
 slug: "mother-play-2024"
@@ -259,6 +259,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s 1962, just outside of D.C., and matriarch Phyllis is supervising her teenage children, Carl and Martha, as they move into a new apartment. Phyllis has strong ideas about what her children need to do and be to succeed, and woe be the child who finds their own path. Bolstered by gin and cigarettes, the family endures — or survives — the changing world around them. Blending flares of imaginative theatricality, surreal farce, and deep tenderness, this beautiful rollercoaster ride reveals timeless truths of love, family, and forgiveness."
+  source: "playbill"
+  url: "https://playbill.com/production/mother-play-broadway-helen-hayes-theatre-2024"
 awards:
   - id: "tony-2024-best-play-03"
     award: "tony"
@@ -395,7 +399,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mother-play-broadway-helen-hayes-theatre-2024"
-  - id: "playbill-pb-motherplay-2024-04-07-2024-distinguished-performance-00"
+  - id: "playbill-pb-motherplay-2024-04-07-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -455,7 +459,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mother-play-broadway-helen-hayes-theatre-2024"
-  - id: "playbill-pb-motherplay-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-play-00"
+  - id: "playbill-pb-motherplay-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-play-01"
     award: "Outstanding Featured Performer in a Broadway Play"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
@@ -481,7 +485,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -671,13 +674,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s 1962, just outside of D.C., and matriarch Phyllis is supervising her teenage children, Carl and Martha, as they move into a new apartment. Phyllis has strong ideas about what her children need to do and be to succeed, and woe be the child who finds their own path. Bolstered by gin and cigarettes, the family endures — or survives — the changing world around them. Blending flares of imaginative theatricality, surreal farce, and deep tenderness, this beautiful rollercoaster ride reveals timeless truths of love, family, and forgiveness.
+
+*Synopsis from [Playbill](https://playbill.com/production/mother-play-broadway-helen-hayes-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -688,6 +692,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/mother-play-broadway-helen-hayes-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

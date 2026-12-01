@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329657"
 title: "Cyrano de Bergerac / Much Ado About Nothing"
 slug: "cyrano-de-bergerac-much-ado-about-nothing-1984"
@@ -61,6 +61,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-costume-designer-02"
     award: "tony"

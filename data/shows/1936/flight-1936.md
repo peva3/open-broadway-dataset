@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318282"
 title: "Flight"
 slug: "flight-1936"
@@ -75,6 +75,10 @@ wikipedia:
   summary: "Flight, or On the Run, is a play by Mikhail Bulgakov. It is set during the end of the Russian Civil War, when the remnants of the White Army are desperately resisting the Red Army on the Crimean isthmus. The lives of the abandoned Serafima Korzukhina, the university professor Sergei Golubkov and the White generals Charnota and Khludov are closely intertwined.\nWritten in 1927, the play was rehearsed but never allowed to be performed during Bulgakov's lifetime, as the authorities felt that it glorified the Whites. It wasn't played until 1957, 17 years after Bulgakov's death.\nThe play's English premiere was at the Bristol Old Vic Theatre in 1972, directed by Val May.\nThe play is the basis for the 1970 Soviet film The Flight.\nIn 1972 Valentin Bibik composed the opera Flight, op.12/45, based on the play. The final 1996 version of the opera was premiered in 2010 in Kyiv Philharmonic hall under conductor Roman Kofman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

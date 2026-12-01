@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323943"
 title: "M. Butterfly"
 slug: "m-butterfly-1988"
@@ -938,6 +938,10 @@ wikipedia:
   summary: "M. Butterfly is a play by David Henry Hwang. The story is inspired by the opera Madama Butterfly and on the real-life relationship between French diplomat Bernard Boursicot and Shi Pei Pu, a Beijing opera singer. The play premiered on Broadway in 1988 and won the 1988 Tony Award for Best Play. In addition, it was a Pulitzer Prize for Drama finalist in 1989."
   plot: "The first act introduces the main character, René Gallimard, a civil servant attached to the French embassy in China. In a prison, Gallimard is serving a sentence for treason. Through a series of flashbacks and imagined conversations, Gallimard tells an audience his story about a woman that he loved and lost. He falls in love with a beautiful Chinese opera singer, Song Liling. Gallimard is unaware that all female roles in traditional Beijing opera were actually played by men, as women were banned from the stage. The first act ends with Gallimard returning to France in shame and living alone after he asks his wife, Helga, for a divorce, admitting to her that he's had a mistress.\nIt is revealed in act 2 that Song had been acting as a spy for the Chinese government, and she is actually a man who has disguised himself as a woman to seduce Gallimard and extract information from him. They stay together for 20 years until the truth is revealed, and Gallimard is convicted of treason and imprisoned. Unable to face the fact that his \"perfect woman\" is a man, he retreats deep within himself and his memories. The action of the play is depicted as his disordered, distorted recollection of the events surrounding their affair.\nIn act three, Song reveals himself to the audience as a man, without makeup and dressed in men's clothing. Gallimard claims he only loved the idea of Butterfly, never Song himself. Gallimard throws Song and his clothing off the stage, but holds onto Butterfly's kimono. In scene three, the setting returns to Gallimard's prison cell, as he puts on makeup and Butterfly's wig and kimono. Then he stabs himself, committing suicide just as Butterfly does in the opera."
   awards_text: null
+synopsis:
+  text: "A French diplomat falls in love with a Chinese opera singer, who turns out to be a spy—and a man—in David Henry Hwang's Tony Award-winning play, which is based on a real-life incident."
+  source: "playbill"
+  url: "https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705"
 awards:
   - id: "tony-1988-actor-play-02"
     award: "tony"
@@ -1481,6 +1485,7 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

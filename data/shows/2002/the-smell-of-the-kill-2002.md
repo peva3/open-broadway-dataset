@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311841"
 title: "The Smell of the Kill"
 slug: "the-smell-of-the-kill-2002"
@@ -325,6 +325,10 @@ wikipedia:
   summary: "The Smell of the Kill is a play by Michele Lowe that premiered at Cleveland Play House in 1999. A dark comedy about housewives facing marital crises, and then opportunity, when their husbands accidentally trap themselves in a meat locker, opened on Broadway at the Helen Hayes Theatre March 26, 2002 and ran to April 28, 2002. The cast starred Lisa Emery, Claudia Shear and Jessica Stone, with direction by Christopher Ashley.\nIt closed after 40 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

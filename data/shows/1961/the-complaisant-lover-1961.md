@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321408"
 title: "The Complaisant Lover"
 slug: "the-complaisant-lover-1961"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "The Complaisant Lover is a 1959 comedy play by Graham Greene. Consisting of two acts, each of two scenes, the play revolves around an affair between Mary Rhodes and Clive Root, the book seller friend of her husband, Victor. The play takes place in the Rhodes family home and an Amsterdam guesthouse."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329652"
 title: "The Real Inspector Hound and The Fifteen Minute Hamlet"
 slug: "the-real-inspector-hound-and-the-fifteen-minute-hamlet-1992"
@@ -146,6 +146,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "An evening of two one-act plays by Tom Stoppard. In The Real Inspector Hound, two self-satisfied critics become part of the murder-mystery play they are reviewing. The Fifteen Minute Hamlet offers a breathless condensation of the entire plot of William Shakespeare's play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-real-inspector-hound-and-the-fifteen-minute-hamlet-criterion-center-stage-right-vault-0000003834"
 awards: []
 source_material:
   work: null
@@ -159,7 +163,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -279,14 +282,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An evening of two one-act plays by Tom Stoppard. In The Real Inspector Hound, two self-satisfied critics become part of the murder-mystery play they are reviewing. The Fifteen Minute Hamlet offers a breathless condensation of the entire plot of William Shakespeare's play.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-real-inspector-hound-and-the-fifteen-minute-hamlet-criterion-center-stage-right-vault-0000003834).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -296,4 +300,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-real-inspector-hound-and-the-fifteen-minute-hamlet-criterion-center-stage-right-vault-0000003834): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320345"
 title: "Sun-Up"
 slug: "sun-up-1930"
@@ -130,6 +130,10 @@ wikipedia:
   summary: "Sun-Up is a 1925 American silent drama film directed by Edmund Goulding based upon a successful 1924 play of the same name by Lula Vollmer. The film stars Lucille La Verne, replaying her successful New York stage role, Pauline Starke, and Conrad Nagel."
   plot: "As described in a film magazine reviews, Rufe, the son of a murdered Appalachian moonshiner, outpoints his rival, Sheriff Weeks, when he marries Emmy before going to serve in the War. A deserter is concealed by Rufe’s mother and later she learns that he is the son of the murderer of her husband. When she is about to kill the stranger in cold blood, she is notified that her son has been killed in the war and that he would not commit such a deed. She permits the young man to make his escape."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

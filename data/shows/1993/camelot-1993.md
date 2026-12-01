@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3803"
 title: "Camelot"
 slug: "camelot-1993"
@@ -774,6 +774,10 @@ wikipedia:
   summary: "Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.\nThe original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. \nIt spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.\nThe musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the \"Camelot Era\", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song."
   plot: "In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version."
   awards_text: "Source: IBDB"
+synopsis:
+  text: "King Arthur founds the kingdom of Camelot and the Knights of the Round Table, who fight for justice and right, only to see his ideal crumble when his wife Guenevere falls in love with his favorite knight, Sir Lancelot."
+  source: "playbill"
+  url: "https://playbill.com/production/camelot-george-gershwin-theatre-vault-0000011034"
 awards: []
 source_material:
   work: null
@@ -1085,4 +1089,5 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/camelot-george-gershwin-theatre-vault-0000011034): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

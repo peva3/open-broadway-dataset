@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331083"
 title: "An American in Paris"
 slug: "an-american-in-paris-2015"
@@ -1416,6 +1416,10 @@ wikipedia:
   summary: "An American in Paris is a musical play inspired by the 1951 film of the same name and adapted for the stage by Christopher Wheeldon. It first opened at the Théâtre du Châtelet in Paris in December 2014 and then at the Palace Theatre on Broadway in April 2015. Incorporating songs from George and Ira Gershwin, the book is by Craig Lucas. The musical won four Tony Awards.\nThe Broadway production closed in October 2016. A US national tour opened in the autumn of 2016 in Boston, Massachusetts, and a London West End production opened at the Dominion Theatre in March 2017. The Italian premiere took place in Genoa in Teatro Carlo Felice in October 2018."
   plot: "This synopsis reflects the American version of the musical play, which was revised after its premiere 2014 run in Paris.\nSetting:  Paris, 1945, at the end of the Second World War.\nAct I\nAdam Hochberg walks on stage and downs a cup of liquor. He sits at a piano and recounts the story of the day his friend, Jerry Mulligan, came to Paris. Just after the liberation of France, US Army Lieutenant Jerry Mulligan is struck by a mysterious girl after seeing her on the maze-like streets of Paris (\"Concerto in F\").  Ready to rebuild his life after the war, he deliberately misses his train home and decides to stay in Paris to nurture his passion for painting. He makes his way to a cafe/lodging house, where he meets Adam Hochberg, a fellow veteran and pianist, whose war injuries have left him with a permanent limp. Recognizing a kindred spirit, Adam helps Jerry find a place to live and helps him get started in Paris. Henri Baurel, the son of wealthy French industrialists, enters to rehearse the nightclub act he is putting together with Adam. Henri reveals his plans to run his family's American branch while becoming a nightclub star in secret, fearing his parents' disapproval of his dreams of being an entertainer. Both Henri and Jerry berate Adam for making his new song too dark when what Paris needs is light. Adam retorts that as artists, they have a duty to show the horrible things they've seen, and teases Henri about his fear of proposing to his girlfriend, whose name he will not tell Adam. The three bond in friendship as they imagine a brighter future (\"I Got Rhythm\").\nAdam takes Jerry to the Paris ballet, where he is accompanying auditions, to sketch the dancers. Jerry bumps into headstrong American philanthropist, Milo Davenport, who, struck by his talent and good looks, invites him to a party to introduce him to gallery owners. Henri's mother, Madame Baurel, arrives with Ballet Director Maestro Z, and introduces Milo to him as a potential donor. Dancers arrive for the audition, and the audition has begun when to Jerry's shock, the mysterious girl arrives, apologizing for being late. She is told to leave, but Adam convinces her to dance in the back. As the audition continues, the girl dances beautifully, impressing the Ballet Director, Milo and both Jerry and Adam (\"Second Prelude\"). The girl introduces herself as Lise Dassin, and Maestro Z recognizes her as the daughter of the famed ballerina Arielle Dassin. In gratitude for his help, she gives Adam a flower and a kiss on the cheek before hurriedly leaving for her job. Milo, charmed by Lise and her mysterious demeanor, tells the maestro she will fund his season only if he commissions a piece just for Lise with a score written by Adam. She then takes it a step further, demanding it be designed by the 'noted painter' Jerry Mulligan. Helpless at her charismatic hands, the maestro agrees, except for allowing Jerry to design the ballet—he has his own stable of designers. Immediately infatuated with Lise, Adam sits down, thrilled with the prospect of writing a ballet that joins French and American culture.\nJerry interrupts Lise at her job at a perfume counter to tell her that she got the job. Lise is reserved, and but Jerry will not be dissuaded as he tries to get her to agree to meet with him at the Seine that evening, causing a ruckus in the store until he is thrown out (\"I've Got Beginners' Luck\"). Madame Baurel enters and congratulates Lise she is to be the prima ballerina of the Théâtre du Châtelet Ballet. It is revealed Lise lives with the Baurel family, which they have not disclosed to the Ballet in order to avoid charges of nepotism.\nAt the Baurel home, Henri attempts to write a letter proposing to his girlfriend, who is revealed to be Lise. Meanwhile, Lise sits down at a cafe and writes a letter to her mother; although presumed dead, she still hopes they are alive and writes a letter every day. She begs for advice: whether to marry Henri as expected, or try for true love (\"The …"
   awards_text: "An American in Paris won four Tony Awards, three Outer Critics Circle Awards, a Drama League Award, two Theatre World Awards, four Drama Desk Awards, three Fred and Adele Astaire Awards, and an Actors Equity Association \"ACCA\" Award."
+synopsis:
+  text: "Hoping to start a new life, World War II veteran Jerry Mulligan chooses newly-liberated Paris as the place to make a name for himself as a painter. But Jerry's life becomes complicated when he meets Lise, a young Parisian shop girl with her own secret - and realizes he is not her only suitor. Inspired by the Academy Award-winning film and includes the Gershwin songs “I Got Rhythm,” “Liza,” “'S Wonderful,” “But Not for Me,” “Stairway to Paradise” and orchestral music including “Concerto in F,” “2nd Prelude,” “2nd Rhapsody,” “The Cuban Overture” and “An American In Paris.”"
+  source: "playbill"
+  url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
 awards:
   - id: "tony-2015-actor-musical-01"
     award: "tony"
@@ -1642,7 +1646,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-best-female-dancer-00"
+  - id: "playbill-331083-2015-best-female-dancer-01"
     award: "Best Female Dancer"
     year: 2015
     category: "Best Female Dancer"
@@ -1867,7 +1871,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-distinguished-performance-00"
+  - id: "playbill-331083-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -1882,7 +1886,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-outstanding-set-design-00"
+  - id: "playbill-331083-2015-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 2015
     category: "Outstanding Set Design"
@@ -1912,7 +1916,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-outstanding-director-of-a-musical-00"
+  - id: "playbill-331083-2015-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2015
     category: "Outstanding Director of a Musical"
@@ -1927,7 +1931,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
@@ -1942,7 +1946,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-outstanding-actress-in-a-musical-00"
+  - id: "playbill-331083-2015-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2015
     category: "Outstanding Actress in a Musical"
@@ -1957,7 +1961,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
-  - id: "playbill-331083-2015-outstanding-actor-in-a-musical-00"
+  - id: "playbill-331083-2015-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2015
     category: "Outstanding Actor in a Musical"
@@ -2431,6 +2435,7 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American in Paris (musical)](https://en.wikipedia.org/wiki/An_American_in_Paris_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

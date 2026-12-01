@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322890"
 title: "Witness for the Prosecution"
 slug: "witness-for-the-prosecution-1954"
@@ -316,6 +316,10 @@ wikipedia:
   summary: "Witness for the Prosecution is a play adapted by Agatha Christie from her 1925 short story \"Traitor's Hands\". The play opened in London on 28 October 1953 at the Winter Garden Theatre (although the first performance had been in Nottingham on 28 September). It was produced by Sir Peter Saunders."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1955-actor-featured-role-play-00"
     award: "tony"

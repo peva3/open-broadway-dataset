@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-interalia-2026-11-15"
 title: "Inter Alia"
 slug: "inter-alia-2026"
@@ -387,6 +387,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Jessica Parks is a maverick London Crown Court judge; sharp, compassionate, and determined to change a system she knows isn’t always just. But her career exists inter alia (“among other things”) as she balances motherhood, friendship and the elusive notion of having it all. So, when an unthinkable event rocks her finely tuned life, can she hold her family together—or will everything fall apart? Information is subject to change prior to opening night. SCHEDULE: November 30–December 6: Monday @7pm, Tuesday OPENING, Thursday @1pm and 7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @2pm"
+  source: "playbill"
+  url: "https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -399,7 +403,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No performance count recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -574,13 +577,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jessica Parks is a maverick London Crown Court judge; sharp, compassionate, and determined to change a system she knows isn’t always just. But her career exists inter alia (“among other things”) as she balances motherhood, friendship and the elusive notion of having it all. So, when an unthinkable event rocks her finely tuned life, can she hold her family together—or will everything fall apart? Information is subject to change prior to opening night. SCHEDULE: November 30–December 6: Monday @7pm, Tuesday OPENING, Thursday @1pm and 7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @2pm
+
+*Synopsis from [Playbill](https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No performance count recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -592,4 +596,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

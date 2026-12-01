@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2496"
 title: "Music In My Heart"
 slug: "music-in-my-heart-1947"
@@ -630,6 +630,10 @@ wikipedia:
   summary: "Music in My Heart is a 1940 Columbia Pictures romantic musical starring Tony Martin and Rita Hayworth. Hayworth's first musical for the studio, the film was recognized with an Academy Award nomination for the song, \"It's a Blue World\", performed by Martin and Andre Kostelanetz and His Orchestra."
   plot: null
   awards_text: "\"It's a Blue World\", a song by Chet Forrest and Bob Wright, was nominated as Best Original Song at the 13th Academy Awards. The song is performed in the film by Tony Martin and Andre Kostelanetz and His Orchestra."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

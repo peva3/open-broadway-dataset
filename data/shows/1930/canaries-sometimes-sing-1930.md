@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314647"
 title: "Canaries Sometimes Sing"
 slug: "canaries-sometimes-sing-1930"
@@ -107,6 +107,10 @@ wikipedia:
   summary: "Canaries Sometimes Sing is a comedy play by the British writer Frederick Lonsdale that was first staged in 1929 at the Globe Theatre in the West End. It represented the breakthrough role as a solo performer of the French comedienne Yvonne Arnaud."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

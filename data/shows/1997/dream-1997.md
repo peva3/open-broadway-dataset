@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4319"
 title: "Dream"
 slug: "dream-1997"
@@ -701,6 +701,10 @@ wikipedia:
   summary: "Dream is a musical revue based on the songs of Johnny Mercer. The book is by Jack Wrangler and co-producer Louise Westergaard. The show ran on Broadway in 1997."
   plot: null
   awards_text: "Tony Award for Best Choreography (Wayne Cilento, nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-choreographer-01"
     award: "tony"

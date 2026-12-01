@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5600"
 title: "The Lion King"
 slug: "the-lion-king-1997"
@@ -11000,6 +11000,10 @@ wikipedia:
   summary: "The Lion King is a stage musical with a book by Roger Allers and Irene Mecchi based on the 1994 Walt Disney Animation Studios' film of the same name. Directed by Julie Taymor, the musical features actors in animal costumes as well as giant, hollow puppets. The show is produced by Disney Theatrical Productions and features songs from the original film by Elton John and Tim Rice, while the majority of new songs were contributed by Lebo M, Mark Mancina, Jay Rifkin, Tsidii Le Loka, Taymor, and Hans Zimmer.\nThe musical debuted on July 8, 1997, in Minneapolis, Minnesota at the Orpheum Theatre and was an instant success before premiering on Broadway at the New Amsterdam Theater on October 15, 1997, in many previews with the official opening on November 13, 1997.  On June 13, 2006, the Broadway production moved to the Minskoff Theatre to make way for the musical version of Mary Poppins, where it is still running after more than 11,000 performances.  It is Broadway's third longest-running show in history and the highest grossing Broadway production of all time, having grossed more than $2 billion."
   plot: "As the sun rises, Rafiki the mandrill calls the animals to Pride Rock. She greets King Mufasa and Queen Sarabi before presenting their cub to the gathered animals (\"Circle of Life\"). Elsewhere, Mufasa's brother, Scar, laments his lost chance at becoming King. Back at her baobab tree, Rafiki paints an image of the cub and asks the spirits to conjure the new prince's name: Simba.\nTime passes and Simba grows into a lively young cub (\"Grasslands Chant\"). Mufasa shows Simba the Pride Lands from the top of Pride Rock and explains that everything exists in a delicate balance known as the Circle of Life. Mufasa warns Simba not to stray beyond the boundaries of the Pride Lands, pointing out a shadowy area in the distance. Zazu, a hornbill who acts as Mufasa's advisor, arrives and delivers his daily report on the state of affairs in the King's domain (\"The Morning Report\", now cut from the Broadway production).\nSimba goes to see his Uncle Scar. The scheming lion piques the cub's curiosity by mentioning the elephant graveyard, where Simba is forbidden to go. Meanwhile, the lionesses go hunting (\"The Lioness Hunt\"). Simba arrives and asks his best friend, a female cub named Nala, to come with him to the elephant graveyard. He lies to the lionesses about where they are going, and Sarafina (Nala's mother) and Sarabi allow the cubs to go, escorted by Zazu. Simba and Nala formulate a plan and manage to lose Zazu, while Simba brags about his future position (\"I Just Can't Wait to Be King\").\nThe cubs go to the graveyard and begin to explore. Zazu catches up, but they are confronted by three hyenas: Shenzi, Banzai and Ed. The hyenas intend to eat the trespassers and they gloat about their find (\"Chow Down\"). Mufasa rescues the cubs and frightens off the hyenas.\nMufasa is disappointed and angry at Simba's reckless disobedience, and explains the difference between bravery and bravado. Mufasa tells Simba about the great kings of the past and how they watch over everything from the stars (\"They Live in You\"). Mufasa says that he will always be there for his son. Later he discusses Simba's behavior with Zazu, who reminds Mufasa that he had the same tendency to get into trouble at Simba's age.\nBack at the elephant graveyard, Scar tells the hyenas of his plan to kill Mufasa and Simba so that he can become king. He raises an army of hyenas, promising that they will never go hungry again if they support him (\"Be Prepared\"). Scar takes Simba to a gorge and tells him to wait there. On Scar's signal, the hyenas start a wildebeest stampede into the gorge (\"The Stampede\"). Scar tells Mufasa that Simba is trapped in the gorge. Mufasa leaps into the stampede and manages to save his son, but as he tries to escape, Scar throws him off the cliff back into the stampede, killing him. Scar convinces Simba that his father's death was his fault and tells him to run away, but as he leaves, Scar orders the hyenas to kill him. Simba escapes but the hyenas tell Scar that he is dead. Rafiki and the lionesses mourn the deaths (\"Rafiki Mourns\"). Scar claims the throne and allows the hyenas into the Pride Lands (\"Be Prepared (Reprise)\"). Rafiki returns to her tree and smears the drawing of Simba, while Sarabi and Nala quietly grieve.\nOut in the desert, Simba collapses from heat exhaustion. Vultures begin to circle, but are scared away by Timon the meerkat and Pumbaa the warthog. Simba feels responsible for Mufasa's death, but the duo take the cub to their jungle home and show him their carefree way of life and bug diet (\"Hakuna Matata\"). Simba grows to adulthood in the jungle.\n\nThe chorus, dressed in colorful clothes with ornate bird puppets and kites, begin the second act (\"One by One\").  As the song ends, however, the beautiful birds are replaced by vultures and gazelle skeletons. Under Scar's rule, the Circle of Life is out of balance and a drought has hit the Pride Lands. Zazu, now a prisoner of Scar, listens to the king's woes. The hyenas are complaining about the lack …"
   awards_text: null
+synopsis:
+  text: "Based on the beloved 1994 film, Disney's THE LION KING is an epic journey of self-discovery, adventure, and belonging. In the heart of the Pridelands, a young lion prince named Simba dreams of one day becoming king. But when he is deceived by his bitter uncle Scar, Simba is forced to leave his home and his family behind. Out on his own, he meets some new friends and trades his royal responsibilities for a worry-free life, until he comes face to face with his past. Simba must decide whether he is going to continue running or answer the call of destiny and return to his pride. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 22–27: Tuesday @7pm, Wednesday @2pm and 7pm, Thursday @1pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 28–January 3: Monday @2pm, Tuesday @2pm and 7pm, Wednesday @2pm and 7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
 awards:
   - id: "tony-1998-actor-featured-role-musical-03"
     award: "tony"
@@ -11376,7 +11380,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
@@ -11466,7 +11470,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-director-of-a-musical-00"
+  - id: "playbill-5600-1998-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1998
     category: "Outstanding Director of a Musical"
@@ -11481,7 +11485,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-costume-design-00"
+  - id: "playbill-5600-1998-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1998
     category: "Outstanding Costume Design"
@@ -11496,7 +11500,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-choreography-00"
+  - id: "playbill-5600-1998-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1998
     category: "Outstanding Choreography"
@@ -11526,7 +11530,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-lighting-design-00"
+  - id: "playbill-5600-1998-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1998
     category: "Outstanding Lighting Design"
@@ -11541,7 +11545,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
-  - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1998
     category: "Outstanding Featured Actress in a Musical"
@@ -12513,6 +12517,7 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion King (musical)](https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331412"
 title: "Our Mother's Brief Affair"
 slug: "our-mother-s-brief-affair-2016"
@@ -275,6 +275,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "On the verge of death for the umpteenth time, Anna makes a shocking confession to her grown children: an affair from her past that just might have resonance beyond the family. But how much of what she says is true? While her children try to separate fact from fiction, Anna fights for a legacy she can be proud of."
+  source: "playbill"
+  url: "https://playbill.com/production/our-mothers-brief-affair-samuel-j-friedman-theatre-vault-0000014112"
 awards: []
 source_material:
   work: null
@@ -287,7 +291,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -454,13 +457,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On the verge of death for the umpteenth time, Anna makes a shocking confession to her grown children: an affair from her past that just might have resonance beyond the family. But how much of what she says is true? While her children try to separate fact from fiction, Anna fights for a legacy she can be proud of.
+
+*Synopsis from [Playbill](https://playbill.com/production/our-mothers-brief-affair-samuel-j-friedman-theatre-vault-0000014112).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -470,4 +474,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/our-mothers-brief-affair-samuel-j-friedman-theatre-vault-0000014112): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

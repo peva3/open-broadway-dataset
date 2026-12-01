@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7750"
 title: "Walking Happy"
 slug: "walking-happy-1966"
@@ -580,6 +580,10 @@ wikipedia:
   summary: "Walking Happy is a musical with music by Jimmy Van Heusen, lyrics by Sammy Cahn and book by Roger O. Hirson and Ketti Frings. The story is based on the 1916 play Hobson's Choice by Harold Brighouse. The musical was nominated for six Tony Awards, including Best Musical."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1967-actor-musical-03"
     award: "tony"

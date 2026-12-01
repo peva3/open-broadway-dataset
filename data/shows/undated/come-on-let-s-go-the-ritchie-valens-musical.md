@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333506"
 title: "COME ON, LET'S GO: The Ritchie Valens Musical"
 slug: "come-on-let-s-go-the-ritchie-valens-musical"
@@ -64,6 +64,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

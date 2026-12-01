@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7113"
 title: "Shenandoah"
 slug: "shenandoah-1989"
@@ -541,6 +541,10 @@ wikipedia:
   summary: "Shenandoah is a 1974 musical with music by Gary Geld, lyrics by Peter Udell, and book by Udell, Philip Rose, and James Lee Barrett. It is based on Barrett's original screenplay for the 1965 film Shenandoah."
   plot: "Charlie Anderson, a widower, lives with his large family in the Shenandoah Valley in Virginia, during the American Civil War.  Anderson does not wish to be involved with the war because he doesn't consider it \"his\" war, but he is forced to take action when his youngest son Robert is taken prisoner by Union soldiers. In the course of searching for Robert, Charlie, his daughter Jenny, and some of his sons rescue Sam (Jenny's newlywed Confederate soldier husband) from a Yankee POW train. After enduring the tragedy of losing his eldest son Jacob (to a sniper) and his second eldest son James and James' wife Anne (to deserters), Charlie and the rest of the family return home, defeated. In his despair, Charlie is reminded to return to church, where he, at long last, is reunited with Robert once more."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

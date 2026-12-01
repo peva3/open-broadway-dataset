@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315208"
 title: "The Uninvited Guest"
 slug: "the-uninvited-guest-1927"
@@ -116,6 +116,10 @@ wikipedia:
   summary: "The Uninvited Guest is a 1953 play by the British writer Mary Hayley Bell.\nIt premiered at the Kings Theatre, Southsea before transferring to St James's Theatre in the West End where it ran for 21 performances between 27 May and 13 June 1953. The West End cast included John Mills, Joan Greenwood, Cathleen Nesbitt, Clive Morton, and Lyndon Brook. Mills, who was married to the playwright, played a son returning home after some time spent in an insane asylum. A review in The Spectator described it as a \"modern and much diminished version of Oedipus emerging out of a background suggestive of Lady Chatterley's Lover\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

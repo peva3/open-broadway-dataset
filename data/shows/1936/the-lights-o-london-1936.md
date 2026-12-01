@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315857"
 title: "The Lights o' London"
 slug: "the-lights-o-london-1936"
@@ -191,6 +191,10 @@ wikipedia:
   summary: "The Lights o' London is a melodramatic play, by George R. Sims, first produced in London on 10 September 1881 at the Princess's Theatre, produced by and starring Wilson Barrett.  The play was a hit, running for 226 nights, and was frequently revived thereafter. It also opened in New York at the Union Square Theatre in December 1881 and was revived twice on Broadway.\nThe play was twice made into silent films, both titled Lights of London, in 1914, directed by Bert Haldane and 1923, directed by Charles Calvert."
   plot: "Harold Armytage and Bess Marks elope.  Harold's father is rich but after the elopement disowns him.  Clifford Armytage, Harold's scheming cousin, and Seth Preene, a friend of Harold's father, frame innocent Harold for a crime so that Clifford will inherit the father's money instead of Harold. Seth aids Clifford because he hopes that his daughter, Hetty (who declares \"I hate poor people\"), would then marry Clifford and become rich. Harold is convicted and sentenced to gaol but escapes and is helped by an elderly couple to find Bess again.  Meanwhile, Seth visits Hetty in London.  She has become Clifford's mistress.  After Harold rescues Seth from drowning, Seth decides to confess his crime so Harold will receive his inheritance and Clifford will get the punishment he deserves."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

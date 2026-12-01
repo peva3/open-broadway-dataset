@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2889"
 title: "Is there life after high school?"
 slug: "is-there-life-after-high-school-1982"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "Is There Life After High School? is a musical with a book by Jeffrey Kindley and music and lyrics by Craig Carnelia. It is loosely inspired by Ralph Keyes' best-selling book of the same name.\nThe show uses songs and monologues to recall the joys, terrors, envies, hates, and loves that most teenagers experience throughout their four years of high school.\nThe world premiere was mounted by the Hartford Stage Company in Hartford, Connecticut. The Broadway production was staged by Robert Nigro and choreographed by Larry Fuller. It had a long preview period of 48 performances before opening on May 7, 1982, at the Ethel Barrymore Theatre. It closed after 17 performances. The cast included Sandy Faison, Harry Groener, David Patrick Kelly, Alma Cuervo, and James Widdoes, who won the Theatre World Award for his performance. Scott Bakula was one of the understudies.\nAn original cast album was released on the Original Cast label, and was re-issued on CD by the same company in 1995, with bonus tracks sung by the composer/lyricist.\nProducer and director Robert Neal Marshall produced the critically acclaimed London West End debut at the Donmar Warehouse in the Summer of 1986 as a special limited …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2889-1982-theatre-world-award-00"
     award: "Theatre World Award"

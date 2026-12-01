@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323546"
 title: "The Rules of the Game"
 slug: "the-rules-of-the-game-1974"
@@ -275,6 +275,10 @@ wikipedia:
   summary: "The Rules of the Game (Italian: Il gi(u)oco delle parti [il ˈdʒ(w)ɔːko ˈdelle ˈparti]) is a play by Luigi Pirandello. It was written and first performed during 1918 (and first published in 1919) at the time when his wife was suffering from mental illness, but before she was committed to a mental hospital. It was first performed at the Teatro Quirino in Rome, with Ruggero Ruggeri as Leone. The Italian title means The Game of Roles, but the play is not usually published with that title in English.\nThe characters in Pirandello's better-known work Six Characters in Search of an Author (1921) are rehearsing this play."
   plot: "Leone is estranged from his wife Silia who is having an affair with a man called Guido. Rather than allow himself to feel betrayed and angry, Leone chooses to empty himself of all emotion, becoming — in his own words — like an empty eggshell. He manipulates Guido into taking his place in a duel, in which Guido dies. Other characters include a group of drunken young men, who give Silia the opportunity for her scheming, and one of whom becomes the duellist; two friends of Leone, Barelli and Dr Spiga; and Leone's servant, Philip."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323546-1975-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311688"
 title: "Tartuffe: Born Again"
 slug: "tartuffe-born-again-1996"
@@ -293,6 +293,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Orgon, the head of a prosperous family, has taken in and been taken in by Tartuffe, a man who purports to be holy, but is really a fraud. Orgon and his mother are the only ones to have fallen under the trickster's spell – the rest of Orgon's relatives, including his wife and brother-in-law, see right through Tartuffe. This updated version of Molière's Tartuffe was titled Tartuffe: Born Again."
+  source: "playbill"
+  url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000003228"
 awards: []
 source_material:
   work: null
@@ -306,7 +310,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -471,14 +474,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Orgon, the head of a prosperous family, has taken in and been taken in by Tartuffe, a man who purports to be holy, but is really a fraud. Orgon and his mother are the only ones to have fallen under the trickster's spell – the rest of Orgon's relatives, including his wife and brother-in-law, see right through Tartuffe. This updated version of Molière's Tartuffe was titled Tartuffe: Born Again.
+
+*Synopsis from [Playbill](https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000003228).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -488,3 +492,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000003228): production synopsis.

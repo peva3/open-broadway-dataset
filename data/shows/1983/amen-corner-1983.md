@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3164"
 title: "Amen Corner"
 slug: "amen-corner-1983"
@@ -453,6 +453,10 @@ wikipedia:
   summary: "Amen Corner is a musical with a book by Philip Rose and Peter Udell, lyrics by Udell,  music by Garry Sherman, orchestration by Garry Sherman and Dunn Pearson and dance arrangements by Dunn Pearson and George Butcher, based on the 1954 play of the same title by James Baldwin.  The score consists of mostly gospel-inspired music."
   plot: "Margaret Alexander, the pastor of a storefront church in Harlem in the early 1960s loses some of her sheen of righteousness in the eyes of her poor but devout, congregation, when her wayward jazz-trombonist husband Luke returns after many years, now ill.  Luke had always been trouble, and Sister Margaret had tried to keep him out of the life of her son, David, who she wants to become pastor some day.  Now David wants to see his father, and Luke claims to have changed.  Meanwhile, members of the church have seen David sneaking out to bars at night.  Some argue that Margaret should step down as pastor.\nMargaret struggles with her feelings for her husband, who says he still loves her, and her teenaged son, David, who has lost his faith and threatens to leave home.  She finally reconciles with her dying husband, which purges her of her bitterness, and finds the strength to continue her religious mission."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1984-actress-musical-01"
     award: "tony"

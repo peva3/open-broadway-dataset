@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322953"
 title: "The Dark at the Top of the Stairs"
 slug: "the-dark-at-the-top-of-the-stairs-1957"
@@ -239,6 +239,10 @@ wikipedia:
   summary: "The Dark at the Top of the Stairs is a 1957 play by William Inge about family conflicts during the early 1920s in a small Oklahoma town. It was nominated for the Tony Award for Best Play in 1958 and was made into a film of the same name in 1960.  It is the most autobiographical of all Inge plays."
   plot: "The drama centers on Cora Flood, the wife of traveling salesman Rubin Flood. After she learns that her husband might be having a romantic relationship with another woman, she plans to leave the marriage and move in with her sister. Meanwhile, their shy daughter prepares for her first dance and their pre-teen son takes refuge from bullies in a scrapbook of movie stars. Rubin, who has lost his job, returns, and Cora must decide whether to stand by her man."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actor-featured-role-play-03"
     award: "tony"

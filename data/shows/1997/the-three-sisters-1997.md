@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311579"
 title: "The Three Sisters"
 slug: "the-three-sisters-1997"
@@ -477,6 +477,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Sisters Olga, Masha and Irina long to leave their provincial military town for Moscow and grapple with frustrated love and disappointment, in Anton Chekhov's 1901 drama."
+  source: "playbill"
+  url: "https://playbill.com/production/the-three-sisters-criterion-center-stage-right-vault-0000003808"
 awards:
   - id: "playbill-311579-1997-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"
@@ -502,7 +506,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -713,12 +716,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Sisters Olga, Masha and Irina long to leave their provincial military town for Moscow and grapple with frustrated love and disappointment, in Anton Chekhov's 1901 drama.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-three-sisters-criterion-center-stage-right-vault-0000003808).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -727,5 +731,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-criterion-center-stage-right-vault-0000003808): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

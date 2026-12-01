@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11368"
 title: "Frost/Nixon"
 slug: "frost-nixon-2007"
@@ -469,6 +469,10 @@ wikipedia:
   summary: "Frost/Nixon is a 2006 British historical play by Peter Morgan. The play is based on a series of controversial televised interviews granted by former U.S. president Richard Nixon to English broadcaster David Frost in 1977. The interviews focused on Nixon's administration, including his role in the Watergate scandal that ultimately led to his resignation as president."
   plot: null
   awards_text: null
+synopsis:
+  text: "A dramatization of the events surrounding David Frost's 1977 television interviews with Richard Nixon — among the most famous political interviews of all time."
+  source: "playbill"
+  url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
 awards:
   - id: "tony-2007-actor-play-00"
     award: "tony"
@@ -620,7 +624,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
-  - id: "playbill-11368-2007-outstanding-actor-in-a-play-00"
+  - id: "playbill-11368-2007-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2007
     category: "Outstanding Actor in a Play"
@@ -650,7 +654,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
-  - id: "playbill-11368-2007-outstanding-director-of-a-play-00"
+  - id: "playbill-11368-2007-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2007
     category: "Outstanding Director of a Play"
@@ -673,7 +677,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -911,12 +914,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A dramatization of the events surrounding David Frost's 1977 television interviews with Richard Nixon — among the most famous political interviews of all time.
+
+*Synopsis from [Playbill](https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -924,6 +928,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frost/Nixon (play)](https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

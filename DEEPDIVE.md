@@ -64,10 +64,14 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 9. `tony.load()` parses the cached ceremony pages; `tony.link()` matches each
    printed production to a `Show` by title and ceremony window and resolves a
    person recipient to `person_id` through that show's cast credits.
-10. `render.render_show()` splits credits into cast (grouped by character) and
+10. `playbill_awards` and `playbill_synopsis` read the same cached production
+    pages for award tables and for the `SYNOPSIS:` block; Tony rows are dropped
+    from the award tables so the official site stays the Tony authority, and a
+    synopsis is only used when the Wikipedia article has no plot section.
+11. `render.render_show()` splits credits into cast (grouped by character) and
    departments, separates the New York house from any pre-Broadway venue, and
    writes front matter plus tables.
-11. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
+12. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
    `data/shows/undated/`.
 
 ## Key decisions

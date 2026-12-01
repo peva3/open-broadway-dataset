@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311818"
 title: "A Lesson From Aloes"
 slug: "a-lesson-from-aloes-1980"
@@ -193,6 +193,10 @@ wikipedia:
   summary: "A Lesson from Aloes is a 1978 play by South African playwright Athol Fugard.  It is the story of Piet Bezuidenhout, a red-faced, big-hearted Afrikaner, who is suspected of being an informer; Gladys, his fragile embittered wife, whose tenuous hold on sanity has been broken by a routine police raid during which her diaries were ransacked; and Steve Daniels, a Colored activist just out of jail and about to leave South Africa for England on an Exit visa (which means he can never return).\nThe play was first performed in the U.S. at Yale University in 1980, in a production starring James Earl Jones, Harris Yulin, and Maria Tucci."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-play-01"
     award: "tony"

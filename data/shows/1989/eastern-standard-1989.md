@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323928"
 title: "Eastern Standard"
 slug: "eastern-standard-1989"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Eastern Standard is a play by Richard Greenberg. Set in 1987, it focuses on yuppies, AIDS, the stock market and insider trading scandals, homelessness, and urban malaise."
   plot: "In the first act, very successful but disenchanted architect Stephen Wheeler is lunching with his best friend from their days at Dartmouth College, rising avant-garde gay artist Drew Paley, in a trendy restaurant on the Upper East Side of Manhattan. Seated at the adjoining table are Wall Street investment counselor Phoebe Kidde and her television producer brother Peter, who has just revealed he has AIDS to her. When boisterous homeless woman May Logan enters the restaurant and creates a scene, the four diners and their frazzled waitress Ellen find themselves thrown together, and they eventually strike up an unlikely alliance.\nIn the second act, six months have elapsed, and the sextet are spending the weekend at Stephen's summer house in The Hamptons. Stephen and Phoebe find they share a mutual attraction, while Peter, unprepared to discuss his recent diagnosis, is trying to discourage Drew's amorous advances. Representing the lower class are Ellen and May, whose presence forces everyone to reexamine their lives and reevaluate their priorities."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-featured-role-play-01"
     award: "tony"
@@ -321,7 +325,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
-  - id: "playbill-323928-1989-theatre-world-award-00"
+  - id: "playbill-323928-1989-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1989
     category: "Theatre World Award"

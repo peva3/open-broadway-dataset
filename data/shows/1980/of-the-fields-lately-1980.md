@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311825"
 title: "Of the Fields, Lately"
 slug: "of-the-fields-lately-1980"
@@ -137,6 +137,10 @@ wikipedia:
   summary: "Of the Fields, Lately is a Canadian theatrical play by David French, first staged by Tarragon Theatre in 1973. It is the second in his Mercer Plays series, following Leaving Home (1972) and preceding Salt-Water Moon (1984), 1949 (1988) and Soldier’s Heart (2001).\nThe play centres on Ben Mercer returning home to attend his aunt's funeral, two years after the events of Leaving Home. Its original cast included Tim Henry as Ben, Sean Sullivan as his father Jacob, Florence Paterson as his mother Mary, and Sandy Webster as his aunt's widower Wiff Roach.\nThe play was the winner of the Floyd S. Chalmers Canadian Play Award in 1973.\nThe play received a Broadway production at the Century Theatre in 1980, starring Chris Cooper as Ben, William Cain as Jacob, Mary Fogarty as Mary and John Leighton as Wiff. The production was directed by Jamie Brown.\nA 2009 revival of the play at Soulpepper Theatre starred Jeff Lillico as Ben, Kenneth Welsh as Jacob, Diane D'Aquila as Mary and Eric Peterson as Wiff."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

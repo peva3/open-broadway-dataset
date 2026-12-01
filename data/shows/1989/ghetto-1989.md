@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4768"
 title: "Ghetto"
 slug: "ghetto-1989"
@@ -396,6 +396,10 @@ wikipedia:
   summary: "Ghetto (Hebrew: גטו) is a play by Israeli playwright Joshua Sobol about the experiences of the Jews of the Vilna Ghetto under Nazi occupation during World War II.  The play focuses on the Jewish theatre in the ghetto, incorporating live music, and including as characters historical figures such as Jacob Gens, the chief of the Jewish Ghetto Police and later Head of the ghetto. It is part of a triptych of plays about the Jewish resistance movement, which also includes Adam and Underground. Ghetto premièred at the Haifa Municipal Theatre in Israel and the Freie Volksbühne, Berlin, in 1984, with folk and jazz singer Esther Ofarim as Hayyah.\nIt was performed in the Olivier Theatre at the Royal National Theatre, London, in an English-language version by David Lan, based on a translation by Miriam Schlesinger. This production opened on 27 April 1989. It was directed by Nicholas Hytner and designed by Bob Crowley. Alex Jennings played Kittel, Jonathan Cullen played Srulik, and Maria Friedman played Hayyah. It won the 1989 Evening Standard Theatre Award for Best Play. A production directed by Gedalia Besser opened at the Circle in the Square Theatre in New York on 30 April 1989."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-featured-role-play-03"
     award: "tony"

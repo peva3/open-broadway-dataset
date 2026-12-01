@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324060"
 title: "Sex and Longing"
 slug: "sex-and-longing-1996"
@@ -334,6 +334,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-324060-1997-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4422"
 title: "An Evening with Mike Nichols and Elaine May"
 slug: "an-evening-with-mike-nichols-and-elaine-may-1960"
@@ -169,6 +169,10 @@ wikipedia:
   summary: "An Evening with Mike Nichols and Elaine May is a live comedy album by Nichols and May.\nThe album features selected pieces from the Broadway presentation of An Evening with Mike Nichols and Elaine May. The show opened October 8, 1960, in the Golden Theatre and was a smash with reviewers and audiences.\nIt peaked at 10 on the Billboard 200 and won the Grammy Award in 1962 for Best Comedy Performance Single or Album, Spoken or Musical."
   plot: null
   awards_text: null
+synopsis:
+  text: "The improvisational comedy duo of Mike Nichols and Elaine May appear together for the first time on Broadway."
+  source: "playbill"
+  url: "https://playbill.com/production/an-evening-with-mike-nichols-and-elaine-may-john-golden-theatre-vault-0000008447"
 awards: []
 source_material:
   work: null
@@ -182,7 +186,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -333,14 +336,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The improvisational comedy duo of Mike Nichols and Elaine May appear together for the first time on Broadway.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-evening-with-mike-nichols-and-elaine-may-john-golden-theatre-vault-0000008447).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -351,3 +355,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Evening with Mike Nichols and Elaine May](https://en.wikipedia.org/wiki/An_Evening_with_Mike_Nichols_and_Elaine_May) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-mike-nichols-and-elaine-may-john-golden-theatre-vault-0000008447): production synopsis.

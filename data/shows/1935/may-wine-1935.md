@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2304"
 title: "May Wine"
 slug: "may-wine-1935"
@@ -386,6 +386,10 @@ wikipedia:
   summary: "May Wine is a musical with a book by Frank Mandel, lyrics by Oscar Hammerstein II, and music by Sigmund Romberg. The show was adapted from the novel The Happy Alienist by Eric von Stroheim and Wallace Smith.  The story concerns the rich and absent-minded psychology professor, Johann Volk, who falls in love with Marie (Baroness von Schlewitz). The malevolent Baron Kuno Adelhorst, who also loves Marie, tries to get the professor's money by having Marie marry him, but after they are married she comes to love the professor and does not want to blackmail him. However, the Professor thinks he has been deceived and tries to shoot Marie. He does not hurt her, and all ends well. The subplot involves an artist's model, Friedl, who wants a man's attention and gets it from the Baron.\nThe Broadway production opened on December 5, 1935 at the St. James Theatre, where it ran for a modestly successful 213 performances despite the reservations of reviewers about the book.  Romberg's Viennese-style score was praised.  The cast included Walter Slezak as Johann, Nancy McCord as Marie, Betty Allen as Friedl and Walter Woolf King as Kuno.  The orchestrations were by Don Walker, who later worked with …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

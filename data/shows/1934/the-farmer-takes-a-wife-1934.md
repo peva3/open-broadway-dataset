@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318302"
 title: "The Farmer Takes a Wife"
 slug: "the-farmer-takes-a-wife-1934"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "The Farmer Takes a Wife is a 1934 play by Frank B. Elser and Marc Connelly based on the 1929 novel Rome Haul by Walter D. Edmonds. It was well-received upon its opening night on Broadway on October 30, 1934, at the 46th Street Theatre. The production was directed by Marc Connelly, used set designs by Donald Oenslager, and starred Henry Fonda as Dan Harrow and June Walker as Molly Larkins. It ran for 104 performances, closing on January 16, 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

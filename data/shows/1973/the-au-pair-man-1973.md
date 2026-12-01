@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323271"
 title: "The au Pair Man"
 slug: "the-au-pair-man-1973"
@@ -179,6 +179,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actress-play-02"
     award: "tony"

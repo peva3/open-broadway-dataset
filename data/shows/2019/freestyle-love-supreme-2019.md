@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333147"
 title: "Freestyle Love Supreme"
 slug: "freestyle-love-supreme-2019"
@@ -486,6 +486,10 @@ wikipedia:
   summary: "Freestyle Love Supreme is an improvisational hip-hop (also known as freestyle rap) comedy musical group started by Lin-Manuel Miranda and Anthony Veneziale in 2004 and directed by Thomas Kail. In 2022, the  group completed a Broadway musical run at the Booth Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

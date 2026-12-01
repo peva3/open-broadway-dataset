@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5060"
 title: "Henry, Sweet Henry"
 slug: "henry-sweet-henry-1967"
@@ -581,6 +581,10 @@ wikipedia:
   summary: "Henry, Sweet Henry is a musical with a book by Nunnally Johnson and music and lyrics by Bob Merrill.\nBased on the 1964 novel The World of Henry Orient by Johnson's daughter Nora and the subsequent film of the same name, the plot focuses on Valerie and Marian, two wealthy, love-struck teenagers who stalk an avant-garde composer and aging philanderer."
   plot: null
   awards_text: "Source: Playbill\n\nTony Award for Best Featured Actress in a Musical (Playten, nominee)\nTony Award for Best Choreography (Bennett, nominee)\nTheatre World Award (Playten, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-featured-role-musical-03"
     award: "tony"

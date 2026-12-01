@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321041"
 title: "Sleepy Hollow"
 slug: "sleepy-hollow-1948"
@@ -437,6 +437,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1949-scenic-designer-00"
     award: "tony"

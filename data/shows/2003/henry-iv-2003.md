@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311568"
 title: "Henry IV"
 slug: "henry-iv-2003"
@@ -681,6 +681,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "King Henry IV struggles to hold on to the English throne, while Prince Hal confronts his destiny when the throne is seriously threatened by the rebellious Hotspur."
+  source: "playbill"
+  url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
 awards:
   - id: "tony-2004-actor-play-02"
     award: "tony"
@@ -892,7 +896,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
-  - id: "playbill-311568-2004-outstanding-director-of-a-play-00"
+  - id: "playbill-311568-2004-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2004
     category: "Outstanding Director of a Play"
@@ -922,7 +926,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
-  - id: "playbill-311568-2004-outstanding-actor-in-a-play-00"
+  - id: "playbill-311568-2004-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2004
     category: "Outstanding Actor in a Play"
@@ -937,7 +941,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
-  - id: "playbill-311568-2004-outstanding-costume-design-00"
+  - id: "playbill-311568-2004-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2004
     category: "Outstanding Costume Design"
@@ -961,7 +965,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1237,12 +1240,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+King Henry IV struggles to hold on to the English throne, while Prince Hal confronts his destiny when the throne is seriously threatened by the rebellious Hotspur.
+
+*Synopsis from [Playbill](https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1251,6 +1255,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

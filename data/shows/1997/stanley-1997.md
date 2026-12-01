@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324068"
 title: "Stanley"
 slug: "stanley-1997"
@@ -361,6 +361,10 @@ wikipedia:
   summary: "Stanley is a 1996 play written by English playwright Pam Gems. The play premiered at the Royal National Theatre's Cottesloe Theatre in London."
   plot: null
   awards_text: "Awards\n1996 Evening Standard Award for Best Play\n1997 Laurence Olivier Award for Best New Play\n1997 Laurence Olivier Award for Best Actor- Antony Sher\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Deborah Findlay\n1997 Laurence Olivier Award for Best Set Designer- Tim Hatley\nNominations\n1997 Tony Award for Best Play\n1997 Tony Award for Best Actor in a Play- Antony Sher\n1997 Tony Award for Best Direction of a Play- John Caird\n1997 Laurence Olivier Award for Best Actress in a Supporting Role- Anna Chancellor"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actor-play-03"
     award: "tony"

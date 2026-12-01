@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321479"
 title: "Fair Game for Lovers"
 slug: "fair-game-for-lovers-1964"
@@ -209,6 +209,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321479-1964-theatre-world-award-00"
     award: "Theatre World Award"

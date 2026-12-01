@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323361"
 title: "The Merchant"
 slug: "the-merchant-1977"
@@ -369,6 +369,10 @@ wikipedia:
   summary: "The Merchant is a 1976 play in two acts by the English dramatist Arnold Wesker. It is based on William Shakespeare's The Merchant of Venice, and focuses on the Jewish Shylock character, that play's principal antagonist.\nWesker began writing the play after seeing a 1973 performance by Laurence Olivier. It premiered in Stockholm in 1976 and was later renamed Shylock.\nA Broadway production was planned for fall 1977, with Zero Mostel in the lead, following a pre-Broadway tryout at the Forrest Theatre in Philadelphia and the Kennedy Center in Washington, D.C. John Dexter served as director. The production played one preview on Friday, September 2, 1977, after which Mostel fell ill and was taken to the hospital. Performances were canceled until he could return, however Mostel died on September 8 from cardiac arrest.\nThe remainder of the Philadelphia engagement of The Merchant was canceled. The production played the Kennedy Center's Eisenhower Theatre, with Mostel's understudy, Joseph Leon, in the leading role of Shylock Kolner. Previews began on September 28, the play opened on September 30 and closed November 5.\nThe Merchant moved to Broadway, beginning previews on November 9 and …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323361-1978-outstanding-new-play-00"
     award: "Outstanding New Play"

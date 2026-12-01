@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4291"
 title: "Don't Bother Me, I Can't Cope"
 slug: "don-t-bother-me-i-can-t-cope-1972"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "Don't Bother Me, I Can't Cope is a musical revue first staged in 1971 with music, lyrics and book by Micki Grant. It was originally produced by Edward Padula."
   plot: null
   awards_text: "Outer Critics Circle Award, best musical, 1972\nDrama Desk Award for Outstanding Performance (Grant)\nDrama Desk Award for Most Promising Lyricist\nObie Award for Best Actor in a Musical (Bradford)\nGrammy Award for Best Score from an Original Cast Show Album (Grant & Ragavoy)\nLos Angeles Drama Critics Circle Award, Distinguished Direction, 1972 (Carroll)\nLos Angeles Drama Critics Circle Award, Distinguished Performance (Kelly)\nLos Angeles Drama Critics Circle Award, Distinguished Choreography (Claude Thompson)\nLos Angeles Drama Critics Circle Award, Distinguished Musical Direction and Arranging (H.B. Barnum)\nnominee, Tony Award for Best Musical, 1973\nnominee, Tony Award for Best Book of a Musical\nnominee, Tony Award for Best Original Score\nnominee, Tony Award for Best Direction of a Musical"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-book-musical-01"
     award: "tony"

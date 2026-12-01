@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311873"
 title: "The Weir"
 slug: "the-weir-1999"
@@ -417,6 +417,10 @@ wikipedia:
   summary: "The Weir is a play written by Conor McPherson in 1997. It was first produced at The Royal Court Theatre Upstairs in London, England, on 4 July 1997. It opened on Broadway at the Walter Kerr Theatre on 1 April 1999. As well as several other locations in the UK and the U.S., the play has been performed in Ireland, Germany, the Czech Republic, Slovenia, Australia and Canada."
   plot: "The play opens in a County Leitrim pub with Brendan, the publican, and Jack, a car mechanic and garage owner. These two begin to discuss their respective days and are soon joined by Jim. The three then discuss Valerie, a pretty young woman from Dublin who has just rented an old house in the area.\nFinbar, a businessman, arrives with Valerie, and the play revolves around reminiscences and banter. After a few drinks, the group begin telling stories with a supernatural slant, related to their own experience or those of others in the area, and which arise out of the popular preoccupations of  Irish folklore: ghosts, fairies and mysterious happenings.\nAfter each man (except Brendan) has told a story, Valerie tells her own: the reason why she has left Dublin. Valerie's story is melancholy and undoubtedly true, with a ghostly twist which echoes the earlier tales, and shocks the men who become softer, kinder, and more real. There is the hint that the story may lead to salvation and, eventually, a happy ending for two of the characters. Finbar and Jim leave, and in the last part of the play, Jack's final monologue is a story of personal loss which, he comments, is at least not a ghostly tale but in some ways is nonetheless about a haunting.\nThe building of a hydroelectric dam, or weir, on a local waterway many years before is mentioned early in the conversation."
   awards_text: "1999 Laurence Olivier Award for Best New Play"
+synopsis:
+  text: "In a remote country pub in Ireland, newcomer Valerie finds herself drawn into an evening of ghost stories shared by the local bachelors who gather there to drink. With the wind howling outside and a hint of tension in the air, what begins as playful blarney soon drifts into the supernatural realm when Valerie shares her own haunting tale."
+  source: "playbill"
+  url: "https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044"
 awards:
   - id: "playbill-311873-1999-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"
@@ -663,5 +667,6 @@ The building of a hydroelectric dam, or weir, on a local waterway many years bef
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Weir](https://en.wikipedia.org/wiki/The_Weir) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

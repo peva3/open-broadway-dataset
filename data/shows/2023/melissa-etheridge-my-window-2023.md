@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-melissaetheridgemywindow-2023-09-17"
 title: "Melissa Etheridge: My Window"
 slug: "melissa-etheridge-my-window-2023"
@@ -228,6 +228,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Known for her confessional lyrics and raspy, smoky vocals, Melissa Etheridge has lit up airwaves and arenas across the world for more than two decades with instant classics like “I'm the Only One,” “Come to My Window,” “I Want to Come Over,” and more. Melissa Etheridge: My Window is an intimate experience like never before, inviting theatergoers into an exhilarating evening of storytelling and music. From tales of her childhood in Kansas to her groundbreaking career highlights – with all of life’s hits and deep cuts between – Etheridge opens her heart and soul on stage to fearlessly dazzle audiences of all generations."
+  source: "playbill"
+  url: "https://playbill.com/production/melissa-etheridge-my-window-broadway-circle-in-the-square-theatre-2023"
 awards:
   - id: "playbill-pb-melissaetheridgemywindow-2023-09-17-2024-outstanding-projection-and-video-design-00"
     award: "Outstanding Projection and Video Design"
@@ -269,7 +273,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -429,12 +432,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Known for her confessional lyrics and raspy, smoky vocals, Melissa Etheridge has lit up airwaves and arenas across the world for more than two decades with instant classics like “I'm the Only One,” “Come to My Window,” “I Want to Come Over,” and more. Melissa Etheridge: My Window is an intimate experience like never before, inviting theatergoers into an exhilarating evening of storytelling and music. From tales of her childhood in Kansas to her groundbreaking career highlights – with all of life’s hits and deep cuts between – Etheridge opens her heart and soul on stage to fearlessly dazzle audiences of all generations.
+
+*Synopsis from [Playbill](https://playbill.com/production/melissa-etheridge-my-window-broadway-circle-in-the-square-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -445,5 +449,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/melissa-etheridge-my-window-broadway-circle-in-the-square-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

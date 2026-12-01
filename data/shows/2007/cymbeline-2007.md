@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11350"
 title: "Cymbeline"
 slug: "cymbeline-2007"
@@ -638,6 +638,10 @@ wikipedia:
   summary: "Cymbeline (), also known as The Tragedie of Cymbeline or Cymbeline, King of Britain, is a play by William Shakespeare set in Ancient Britain (c. 10–14 AD) and based on legends that formed part of the Matter of Britain concerning the early historical Celtic British King Cunobeline. Although it is listed as a tragedy in the First Folio, modern critics often classify Cymbeline as a romance or even a comedy. Like Othello and The Winter's Tale, it deals with the themes of innocence and jealousy. While the precise date of composition remains unknown, the play was certainly produced as early as 1611."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

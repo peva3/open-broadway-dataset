@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316393"
 title: "Laburnum Grove"
 slug: "laburnum-grove-1935"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Laburnum Grove is a comedy-drama play by the British writer J.B. Priestley which was first staged in 1933. It was one of Priestley's earliest hits. The play premiered at the Duchess Theatre on 28 November 1933. In its initial run it had over 300 performances. It made its Broadway debut at Booth's Theatre on 14 January 1935 and ran for 131 performances."
   plot: "In order to get rid of his sponging relatives, a man declares to them that he is a master forger. Considerable doubt begins to arise about whether he may actually be telling the truth."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

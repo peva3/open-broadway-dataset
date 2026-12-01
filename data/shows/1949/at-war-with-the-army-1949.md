@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322757"
 title: "At War With the Army"
 slug: "at-war-with-the-army-1949"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "At War with the Army is a 1950 American musical comedy film directed by Hal Walker and released by Paramount Pictures. It stars the comedy team of Martin and Lewis and introduces Polly Bergen. Filmed from July through August 1949, the film premiered in San Francisco on New Year's Eve 1950 before opening nationwide on January 17, 1951. It was rereleased in 1958 by OMAT Pictures."
   plot: "In a United States Army base in Kentucky at the end of 1944 during World War II, First Sergeant Vic Puccinelli and Private First Class Alvin Korwin, who were partners in a nightclub song-and-dance act, enlist.\nPuccinelli wants to be transferred from his dull job to active duty overseas, but he is refused transfer and is to be promoted to the rank of warrant officer. Korwin wants a pass to see his wife and new baby. In addition, they have to rehearse for the base talent show and avoid the wrath of Alvin's platoon sergeant McVey. They sing songs and perform an impression of Bing Crosby and Barry Fitzgerald by recreating a scene from Going My Way (1944) for the talent show."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

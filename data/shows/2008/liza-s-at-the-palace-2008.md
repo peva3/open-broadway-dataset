@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311748"
 title: "Liza's at The Palace...!"
 slug: "liza-s-at-the-palace-2008"
@@ -300,6 +300,10 @@ wikipedia:
   summary: "Liza's at the Palace.... was a concert presented by Liza Minnelli at the Palace Theatre on Broadway from December 3, 2008, through January 4, 2009. It was produced by John Scher and Metropolitan Talent Presents.\nIt was directed and choreographed by Ron Lewis, with vocal arrangements by Kay Thompson and Billy Stritch. Minnelli performed with four dancer-singers: Cortes Alexander, Jim Caruso, Tiger Martina, and Johnny Rodgers. The concert contained songs written by Kander and Ebb, among others.\nThe first act included a revised version of a vaudeville tribute her mother once performed at the Palace. The second act included a \"re-creation of [Kay] Thompson's celebrated nightclub act with the four Williams brothers\"."
   plot: null
   awards_text: "Minnelli won the 2009 Independent Theatre Reviewers Association Award for Best Female Theatrical Performance and a Drama Desk Award \"Special Award\" for a \"beloved American musical theater icon, for her enduring career of sustained excellence, and her glorious performance in Liza's at The Palace.\" The show also won the Tony Award for Best Special Theatrical Event.\nThe production was nominated for the Drama Desk Award for Outstanding Musical and the Drama League Award for Distinguished Production of a Musical."
+synopsis:
+  text: "In her Tony-winning solo concert, Liza Minnelli revisits her mother Judy Garland's 1951 Palace engagement and pays tribute to her godmother Kay Thompson's nightclub act."
+  source: "playbill"
+  url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
 awards:
   - id: "playbill-311748-2009-special-award-00"
     award: "Special Award"
@@ -356,7 +360,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -546,13 +549,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In her Tony-winning solo concert, Liza Minnelli revisits her mother Judy Garland's 1951 Palace engagement and pays tribute to her godmother Kay Thompson's nightclub act.
+
+*Synopsis from [Playbill](https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -562,5 +566,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Liza's at The Palace....](https://en.wikipedia.org/wiki/Liza%27s_at_The_Palace....) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11549"
 title: "On Golden Pond"
 slug: "on-golden-pond-1979"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "On Golden Pond is a 1979 play by Ernest Thompson. It opened on February 28, 1979 at the New Apollo Theatre, where it ran for 126 performances.The plot focuses on an aging couple, Ethel and Norman Thayer, who spend each summer at their home on a lake called Golden Pond. During the year the story takes place, they are visited by their daughter, Chelsea, her fiancé, Billy Ray, and his son, Billy Ray Jr. The play explores Chelsea and Norman's turbulent relationship, and the difficulties faced by a couple in the twilight years of a long marriage.\nThe play was adapted into the 1981 award-winning film of the same name starring Henry Fonda, Katharine Hepburn, and Jane Fonda."
   plot: "May\nNorman and Ethel arrive at the summer house, finding it in need of repairs. There are hints that Norman is having problems with his memory.\n\nJune\nTo Ethel's chagrin, Norman makes a nominal effort to find a job in the classified ads. The mailman, Charlie, stops by and reminisces about the Thayers' daughter, Chelsea, whom he used to date. A letter arrives from Chelsea saying that she is coming from California with her boyfriend, Bill Ray, to celebrate Norman's 80th birthday. It becomes clearer that Norman is struggling with memory loss, as he continues to forget names and places that should be familiar.\n\nJuly\nChelsea arrives with Bill and his 13-year-old son, Billy Ray Jr. Chelsea asks her parents if Billy Jr. can stay with them while she and Bill go to Europe. Ethel and a reluctant Norman agree to house Billy Jr. for the summer.\n\nAugust\nNorman and Billy Jr. have become friends, and spend much of their time fishing. Chelsea returns, and reveals that she and Bill are now married. Ethel shows her impatience with Chelsea's habit of bitterly harping on the past. Chelsea confronts her father about their troubled relationship, and the two have a reconciliation.\n\nSeptember\nNorman and Ethel are packing to leave for the winter. Chelsea calls, and they agree to go visit her in California. Norman seems to suffer a heart attack while picking up a box of his mother-in-law's heavy china, but recovers, and the pair leave their home on Golden Pond."
   awards_text: null
+synopsis:
+  text: "An elderly couple enjoy their latest summer in a cottage on a Maine lake, as they come to terms with the husband's advancing age and his ongoing estrangement from his newly engaged daughter."
+  source: "playbill"
+  url: "https://playbill.com/production/on-golden-pond-century-theatre-vault-0000013441"
 awards: []
 source_material:
   work: null
@@ -342,3 +346,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/on-golden-pond-century-theatre-vault-0000013441): production synopsis.

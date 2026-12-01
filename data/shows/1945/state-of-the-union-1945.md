@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320922"
 title: "State of the Union"
 slug: "state-of-the-union-1945"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "State of the Union is a play by American playwrights Russel Crouse and Howard Lindsay about a fictional Republican presidential candidate."
   plot: "In 1946, several friends gather in the house of James Conover in Washington, DC. James is about 60; with him are Spike MacManus, a long-time political reporter and Grant Matthews, in his 40s, a businessman and Katherine (Kay) Thorndike, late 30s.\nThe Republicans have chosen Grant Matthews to run for President. Grant is estranged from his wife Mary, and he has become romantically involved with Kay Thorndike, a newspaper publisher."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320922-1946-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331157"
 title: "Something Rotten!"
 slug: "something-rotten-2015"
@@ -1367,6 +1367,10 @@ wikipedia:
   summary: "Something Rotten! is a musical comedy with a book by John O'Farrell and Karey Kirkpatrick and music and lyrics by Karey and Wayne Kirkpatrick. Set in 1595, the story follows the Bottom brothers, Nick and Nigel, who struggle to find success in the theatrical world as they compete with the wild popularity of their contemporary William Shakespeare.\nSomething Rotten! opened on Broadway at the St. James Theatre on April 22, 2015, where it played for 708 performances. It was nominated for ten Tony Awards, including Best Musical, and won one for Best Featured Actor in a Musical (Christian Borle). Tours and international productions have followed."
   plot: "The Minstrel welcomes everyone (\"Welcome to the Renaissance\"). Nick Bottom runs a theatre troupe with his brother Nigel. They are rehearsing their upcoming play, Richard II, when Lord Clapham, a patron of the troupe, announces that Shakespeare is doing Richard II. The news outrages Nick, as Shakespeare has already done Richard III, and the thought of going backwards seems absurd to him. Lord Clapham tells the brothers he is stopping their funds unless they have another play by the next morning, sending Nick into a rant: \"God, I Hate Shakespeare\".\nOn the way home, Nick encounters Shylock the Jew who wants to help fund the troupe, but Nick rejects this as it is illegal to employ a Jew. Nick and his wife Bea are saving for a better life, and when Nick tries to open the Money Box, Bea pulls it away, instead offering to help them by working, but Nick is adamant (\"Right Hand Man\"). Despite Nick's arguments, Bea goes out to do jobs that Nick claims are for men. Nick reveals that he hates Shakespeare because he is jealous of Shakespeare's success (\"God, I Hate Shakespeare\" (reprise)). He seeks a way to top Shakespeare and steals from the Money Box to see a soothsayer named Thomas Nostradamus (the nephew of Nostradamus). Nick asks him what the next big thing in theatre will be, and Nostradamus says that it will be \"a musical\", where the speaking stops, and the story is told through songs. Nick finds this ridiculous but quickly warms up to the idea (\"A Musical\").\nNigel has just met Portia, the daughter of Brother Jeremiah, and they immediately fall in love. Nick tells him that he shouldn't pursue her because she is a Puritan. Nick soon tells Nigel about the musical idea but does not tell him about seeing Nostradamus. Nigel wants to musicalize \"The Brothers from Cornwall\", the story of how they came to England, but Nick says it has to be bigger and decides to adapt the Black Death. The troupe performs a song for Lord Clapham (\"The Black Death\"). Lord Clapham is disgusted and deserts the troupe, and Brother Jeremiah threatens to have Nick executed if he continues with his work.\nNigel tries to write a new play. Portia sneaks out to see him; they discover that they both love poetry (\"I Love the Way\"). Nigel tells Portia he sent one of his sonnets to Shakespeare for feedback. A messenger arrives with an invitation for Nigel to attend Shakespeare in the Park and an after-party. Nigel takes Portia as his \"plus one\", and they watch Shakespeare perform (\"Will Power\"). \nBea tells Nick she's pregnant, and he is ecstatic, yet also worried. Shylock also has an invitation to the after-party and tells Nick that Nigel is attending it. Furious at Nigel, Nick goes to the party to tell him off. There, Portia gets drunk, and Shakespeare asks to read Nigel's journal of poems and writings. Nick chastises Shakespeare for trying to steal Nigel's ideas and reprimands Nigel for his naiveté. Brother Jeremiah arrives to find a drunk Portia and once again admonishes Nigel. Desperate and out of options, Nick agrees to let Shylock invest in his play.\nNick goes back to Nostradamus with the remaining money from the Money Box to ask what Shakespeare's new hit is going to be. Nostradamus sees Hamlet but misinterprets it as \"Omelette\" and sees the protagonist eating a danish pastry rather than being a Danish prince. Nick dreams of a future in which crowds cheer for him and Shakespeare bows down to him (\"Bottom's Gonna Be on Top\").\n\nThe Minstrel notes the stresses that the Bottom brothers and Shakespeare face (\"Welcome to the Renaissance\" (reprise)). Shakespeare laments trying to write hits while managing his fame. A spy tells him that the brothers are trying to steal his upcoming hit. Shakespeare decides to disguise himself as \"Toby Belch\" and audition for the brothers' troupe to steal the play (\"Hard to Be the Bard\").\nThe troupe is rehearsing Omelette: The Musical (\"It's Eggs!\"). Shylock is their new investor, but they cannot find a title that would make his role legal. …"
   awards_text: null
+synopsis:
+  text: "Not content to let William Shakespeare get all the attention, the conniving but clueless Bottom brothers hatch a plan to cook up the next big stage hit. After an ill-advised trip to see Nostradamus’s food-obsessed nephew, they risk everything to produce what they believe will be the show of the future: the musical! Combining everything you love about Broadway—big dance numbers, bold costumes, and eye-rolling off-stage antics!"
+  source: "playbill"
+  url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
 awards:
   - id: "tony-2015-actor-musical-02"
     award: "tony"
@@ -1593,7 +1597,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
@@ -1743,7 +1747,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-distinguished-performance-00"
+  - id: "playbill-331157-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -1758,7 +1762,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2015
     category: "Outstanding Actor in a Musical"
@@ -1803,7 +1807,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-director-of-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2015
     category: "Outstanding Director of a Musical"
@@ -1833,7 +1837,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-book-of-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-book-of-a-musical-02"
     award: "Outstanding Book of a Musical"
     year: 2015
     category: "Outstanding Book of a Musical"
@@ -1863,7 +1867,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
@@ -1878,7 +1882,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
-  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-00"
+  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2015
     category: "Outstanding Actor in a Musical"
@@ -2313,6 +2317,7 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Rotten!](https://en.wikipedia.org/wiki/Something_Rotten%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

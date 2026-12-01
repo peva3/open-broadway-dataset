@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-840"
 title: "A Trip to Chinatown"
 slug: "a-trip-to-chinatown"
@@ -60,6 +60,10 @@ wikipedia:
   summary: "A Trip to Chinatown is a musical comedy in three acts with a book by Charles H. Hoyt, music by Percy Gaunt and lyrics by Hoyt. In addition to the Gaunt and Hoyt score, many songs were interpolated into the score at one time or another during the run, as was fashionable for musicals of the era. The story concerns a widow who accidentally maneuvers two young suburban couples into a big city restaurant and brings romance to them and herself. It is loosely based on an 1835 English one-act farce, A Day Well Spent, by John Oxenford.\nAfter almost a year of touring, the musical opened at Broadway’s Madison Square Theatre on November 9, 1891, and ran for 657 performances, or just short of two years. This was the longest-running Broadway musical in history up to that time (although London had seen a few longer runs), and it held that record until Irene in 1919. The show was such a hit that several road companies played it throughout the country simultaneously with the Broadway production, and at one point a second company was even opened in New York while the original company was still performing on Broadway. The cast included Trixie Friganza and Harry Conor, who introduced the song \"The …"
   plot: "Two young men in San Francisco tell their wealthy but strict guardian, Uncle Ben, that they are going on an educational sightseeing trip to Chinatown. They really plan a double date night out on the town, with dinner and dancing. The men have engaged a chaperone, Mrs. Guyer, but her letter of acceptance is received by Uncle Ben, who misinterprets it as an invitation to a rendezvous.  At \"The Riche\", the restaurant mentioned in the letter, where the young people have booked a table, the old man gets drunk. He does not see the young couples or Mrs. Guyer, and when he gets everyone's bill, it turns out that he has forgotten his wallet, which leads to humorous complications. Ben is unable to scold the young people for deceiving him, as they point out that they know about his own night out."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

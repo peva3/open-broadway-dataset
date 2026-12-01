@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322950"
 title: "Nude With Violin"
 slug: "nude-with-violin-1957"
@@ -211,6 +211,10 @@ wikipedia:
   summary: "Nude with Violin is a play in three acts (later revised into two acts) by Noël Coward. A light comedy of manners, the play is a satire on \"Modern Art\", criticism, artistic pretension and the value placed on art. It is set in Paris in 1956 and portrays the effect on the family and associates of a famous artist when it is revealed after his death that he painted none of the pictures signed by him and sold for large sums. The action is mostly under the discreet control of the artist's valet, Sebastien, who manipulates events to bring about a happy ending for all the characters.\nIts original London production, opening on 7 November 1956, was successful, running for more than a year, starring, successively, John Gielgud, Michael Wilding and Robert Helpmann. Coward played the lead role in the Broadway production in 1957. The play has rarely been professionally revived."
   plot: "The play was originally in three acts, with one scene in the first and two in the second and third. By the time of the London opening Coward had regrouped it into two acts, of two and three scenes. The play is set throughout in the studio of the late Paul Sorodin, in Paris in 1954. The studio is large and luxuriously furnished, but shows no evidence of Sorodin's own work."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-scenic-designer-04"
     award: "tony"

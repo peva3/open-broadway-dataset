@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6597"
 title: "Peter Pan"
 slug: "peter-pan-1990"
@@ -609,6 +609,10 @@ wikipedia:
   summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
   plot: null
   awards_text: null
+synopsis:
+  text: "The boy who would not grow up visits the Darling children and takes them on a magical adventure to Never-Never Land in this beloved musical version of the classic J.M. Barrie play."
+  source: "playbill"
+  url: "https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000005023"
 awards: []
 source_material:
   work: null
@@ -618,7 +622,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -868,12 +871,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The boy who would not grow up visits the Darling children and takes them on a magical adventure to Never-Never Land in this beloved musical version of the classic J.M. Barrie play.
+
+*Synopsis from [Playbill](https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000005023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -882,4 +886,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000005023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

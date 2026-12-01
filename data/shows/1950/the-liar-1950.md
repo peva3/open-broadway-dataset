@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2534"
 title: "The Liar"
 slug: "the-liar-1950"
@@ -341,6 +341,10 @@ wikipedia:
   summary: "The Liar is a musical comedy in two acts with a book by Alfred Drake and Edward Eager, music by John Mundy and lyrics by Mr. Eager. It was produced on Broadway in 1950."
   plot: "Title character Lelio can't stop lying and can't stop chasing the ladies, including the two daughters of Doctor Balanzoni who are respectively and romantically involved with Florindo and Octavio. Moreover, Lelio's servant Arlecchino becomes interested in Columbina, although she too is involved with another.  But the romantic misadventures are resolved when it is revealed that Lelio is already married to Cleonice. So Lelio, Cleonice, and Arlecchino head for home, and the various Venetian couples pairing up without interference from Lelio and Arlecchino."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

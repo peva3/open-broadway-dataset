@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321472"
 title: "Nobody Loves an Albatross"
 slug: "nobody-loves-an-albatross-1963"
@@ -256,6 +256,10 @@ wikipedia:
   summary: "Nobody Loves an Albatross is a 1963 comedy play written by Ronald Alexander, which was performed at the Lyceum Theatre of Broadway, New York between 19 December 1963 and June 20, 1964.\nIt was produced by Elliot Martin and Philip Rose, directed by Gene Saks, scenery and lighting were by Will Steven Armstrong, costume design by Florence Klotz. The play, set in the \"living room of Nathaniel Bentley's house in Beverly Hills\", is a satire of the US television industry. It featured Robert Preston in the lead role."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

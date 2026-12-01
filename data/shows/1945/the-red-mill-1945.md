@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6845"
 title: "The Red Mill"
 slug: "the-red-mill-1945"
@@ -657,6 +657,10 @@ wikipedia:
   summary: "The Red Mill is an operetta written by Victor Herbert, with a libretto by Henry Blossom. The farcical story concerns two American vaudevillians who wreak havoc at an inn in the Netherlands, interfering with two marriages; but all ends well. The musical premiered on Broadway on September 24, 1906, at the Knickerbocker Theatre and ran for 274 performances, starring comedians Fred Stone and David C. Montgomery. It also had a London run and toured extensively, and in 1945 had a long-running Broadway revival.  The Red Mill includes the famous songs \"Every Day is Lady's Day with Me\", \"The Streets of New York\", \"You Never Can Tell About a Woman\", and \"Because You're You\"."
   plot: "In a village in the Netherlands, two American vaudevillians, Con and Kid, who have been travelling in Europe but itch to get back to New York, are stranded penniless at a little inn. As painters and their models sing about the troubles of being a poor artist, the models try to convince the painters to quit their work and have some fun (\"By the Side of the Mill\").  Overhearing the models complaining, Tina points out that at least the girls have boyfriends. Prompted by this statement Flora discloses that she longs for her painter to say that he loves her, and will one day, marry her (\"Loved But Me\"). Con and Kid try to sneak out of the inn without paying their bill, but they are discovered and sent to jail. However, Willem, the innkeeper, takes pity on them and arranges for them to work at the inn to pay off their debt. \nThe Burgomaster's daughter, Gretchen, loves Captain Doris van Damm. Her father, however, wishes her to marry the Governor of Zeeland. Con and Kid agree to help Gretchen and the Captain to elope, but Willem overhears and tells the Burgomaster, who locks Gretchen in the windmill. The Americans try to rescue her while the Burgomaster finishes preparations for an immediate wedding. Plotting with Tina, the two Americans finally help Gretchen to escape. At the wedding festivities (which are missing the bride) Con and Kid appear disguised as Sherlock Holmes and Watson, and  \"help\" the Burgomaster find his daughter. Bertha replaces Gretchen as the bride, as the governor was her childhood sweetheart. When Bertha's identity is then revealed, it turns out that Captain Van Damm is heir to a large fortune, and her father allows Gretchen to marry him. The Americans can finally return home to New York (\"New York\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323209"
 title: "Indians"
 slug: "indians-1969"
@@ -613,6 +613,10 @@ wikipedia:
   summary: "Indians is a 1968 play by Arthur Kopit.\nAt its core is Buffalo Bill Cody and his Buffalo Bill's Wild West Show. The play examines the contradictions of Cody's life and his work with Native Americans. Alvin Klein, writing in The New York Times, wrote that the play intended \"...to open up the real savage story of how the West was won, to demythologize that old game of cowboys and Indians...\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-actor-play-03"
     award: "tony"

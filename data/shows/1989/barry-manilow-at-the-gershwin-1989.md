@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3386"
 title: "Barry Manilow at the Gershwin"
 slug: "barry-manilow-at-the-gershwin-1989"
@@ -195,6 +195,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321739"
 title: "The River Niger"
 slug: "the-river-niger-1973"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "The River Niger is a play by Joseph A. Walker, first performed by New York City's Negro Ensemble Company off-Broadway in 1972. The production made its Broadway debut with a transfer to the Brooks Atkinson Theatre on March 27, 1973, for a run of 162 performances. \nCritically acclaimed, The River Niger won the Tony Award for Best Play in 1974, and was adapted into a film starring James Earl Jones and Cicely Tyson in 1976."
   plot: null
   awards_text: "Awards\n\n1973 Drama Desk Award for Most Promising Playwright – Joseph A. Walker\n1973 Obie Award for Best American Play\n1974 Tony Award for Best Play\nNominations\n\n1974 Tony Award for Best Featured Actor in a Play – Douglas Turner Ward\n1974 Tony Award for Best Featured Actress in a Play – Roxie Roker"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actor-featured-role-play-02"
     award: "tony"

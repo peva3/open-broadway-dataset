@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323824"
 title: "Play Memory"
 slug: "play-memory-1984"
@@ -281,6 +281,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1984-actress-featured-role-play-01"
     award: "tony"

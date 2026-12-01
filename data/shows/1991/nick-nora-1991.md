@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6238"
 title: "Nick & Nora"
 slug: "nick-nora-1991"
@@ -560,6 +560,10 @@ wikipedia:
   summary: "Nick & Nora is a musical with a book by Arthur Laurents, lyrics by Richard Maltby, Jr., and music by Charles Strouse.\nThe plot involves witty and urbane high society couple Nick and Nora Charles, characters created by Dashiell Hammett in his novel The Thin Man, which inspired six films, a radio show, and a television series. In this version, the two are attempting to solve the murder of a bookkeeper on a film production in Hollywood.  Crucially, the musical departs from the formula of previous incarnations, defined by the chemistry between Nick and Nora, by creating a subplot of marital woes and tensions between them.\nThe show had a brief run of nine performances on Broadway in 1991, and was remounted for the first and only time by San Francisco's 42nd Street Moon in April 2015."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6238-1992-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"

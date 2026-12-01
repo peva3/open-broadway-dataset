@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323787"
 title: "Monday After the Miracle"
 slug: "monday-after-the-miracle-1982"
@@ -225,6 +225,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323787-1983-theatre-world-award-00"
     award: "Theatre World Award"

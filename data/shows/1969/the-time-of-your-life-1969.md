@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322107"
 title: "The Time of Your Life"
 slug: "the-time-of-your-life-1969"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "The Time of Your Life is a 1939 five-act play by American playwright William Saroyan. The play is the first drama to win both the Pulitzer Prize for Drama and the New York Drama Critics Circle Award. The play opened on Broadway in 1939."
   plot: "The play is set in  Nick's Pacific Street Saloon, Restaurant and Entertainment Palace, a run-down dive bar in San Francisco. Much of the action of the play centers around Joe, a young loafer with money who encourages each of the bar's patrons in their eccentricities. Joe helps out a would-be dancer, Harry, and sets up his flunky, Tom, with a prostitute, Kitty Duval. The bar is frequented by a number of colorful characters, including a frenetic young man in love, an old man who looks like Kit Carson, and a wealthy society couple.\nNick's saloon is based on the café operated by Izzy Gomez in San Francisco, which Saroyan frequented."
   awards_text: "Awards\n1940 New York Drama Critics' Circle Award for Best American Play\n1940 Pulitzer Prize for Drama"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

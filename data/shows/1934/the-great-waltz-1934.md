@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4914"
 title: "The Great Waltz"
 slug: "the-great-waltz-1934"
@@ -1439,6 +1439,10 @@ wikipedia:
   summary: "The Great Waltz is a  musical conceived by Hassard Short with a book by Moss Hart and lyrics by Desmond Carter, using themes by Johann Strauss I and Johann Strauss II.  It is based on a pasticcio by Erich Wolfgang Korngold and Julius Bittner called Walzer aus Wien, first performed in Vienna in 1930.  The story of the musical is loosely based on the real-life feud between the older and younger Strauss, allegedly because of the father's jealousy of his son's greater talent.\nThe Great Waltz debuted on Broadway at the Center Theatre on September 22, 1934 and ran for 289 performances. The production was directed by Hassard Short and presented by Max Gordon, with choreography by Albertina Rasch, settings by Albert Johnson and costumes by Doris Zinkeisen together with Marion Claire, Marie Burke and Guy Robertson.  The musical was made into a motion picture by MGM in 1938 with a screenplay and new lyrics by Oscar Hammerstein II.  \nIn 1949 impresario Edwin Lester hired Robert Wright and George Forrest to adapt Strauss's German lyrics and music for a production at the Los Angeles Civic Light Opera starring Dorothy Kirsten and John Charles Thomas. This version was used for a London revival …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

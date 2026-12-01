@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11513"
 title: "Marc Salem's Mind Games on Broadway"
 slug: "marc-salem-s-mind-games-on-broadway-2004"
@@ -198,6 +198,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

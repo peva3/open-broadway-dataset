@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321487"
 title: "Never Live Over a Pretzel Factory"
 slug: "never-live-over-a-pretzel-factory-1964"
@@ -275,6 +275,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321487-1964-theatre-world-award-00"
     award: "Theatre World Award"
@@ -291,7 +295,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/never-live-over-a-pretzel-factory-eugene-oneill-theatre-vault-0000004734"
-  - id: "playbill-321487-1964-theatre-world-award-00"
+  - id: "playbill-321487-1964-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1964
     category: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6522"
 title: "Pardon My English"
 slug: "pardon-my-english-1933"
@@ -728,6 +728,10 @@ wikipedia:
   summary: "Pardon My English is a musical with a book by Herbert Fields and Morrie Ryskind, lyrics by Ira Gershwin, and music by George Gershwin.  Set in 1933 Dresden, the farcical plot satirizes the Prohibition era."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

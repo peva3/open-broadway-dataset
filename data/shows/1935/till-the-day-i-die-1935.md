@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315865"
 title: "Till the Day I Die"
 slug: "till-the-day-i-die-1935"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "Till the Day I Die is a play by Clifford Odets performed on Broadway in 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

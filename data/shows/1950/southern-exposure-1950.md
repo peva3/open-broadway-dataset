@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321108"
 title: "Southern Exposure"
 slug: "southern-exposure-1950"
@@ -275,6 +275,10 @@ wikipedia:
   summary: "Southern Exposure may refer to:\n\nSouthern Exposure (album), a 1993 album by Maceo Parker\nSouthern Exposure, a 2007 album by Bill Leverty\nSouthern Exposure (art space), a San Francisco non-profit art space\nSouthern Exposure (festival), a three-day event, held annually in Greenville, South Carolina\nSouthern Exposure (film), a 1934 short film, a musical parody of Uncle Tom's Cabin\nSouthern Exposure (magazine), a political and cultural magazine published by the Institute for Southern Studies\nSouthern exposure (terminology)\nSouthern Exposure Seed Exchange, a seed company specializing in heirloom varieties\nDaffy's Southern Exposure, a 1942 short film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321108-1951-theatre-world-award-00"
     award: "Theatre World Award"

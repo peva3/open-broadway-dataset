@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315895"
 title: "Michael and Mary"
 slug: "michael-and-mary-1929"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Michael and Mary is a play by the British author A.A. Milne. It was staged at the Charles Hopkins Theatre in New York City, running for 246 performances between December 1929 and July 1930. It had by then transferred to the St James's Theatre in London's West End where it ran for 159 performances between 1 February and 21 June 1930. The original West End cast included Herbert Marshall, Edna Best, Elizabeth Allan, Frank Lawton, D.A. Clarke-Smith, Reginald Bach, Oliver Wakefield, J. Fisher White, Torin Thatcher, Olwen Brookes and Margaret Scudamore."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

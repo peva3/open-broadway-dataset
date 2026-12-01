@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323099"
 title: "The Chinese Prime Minister"
 slug: "the-chinese-prime-minister-1964"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "The Chinese Prime Minister is a 1974 American TV film. It was an episode of Hollywood Television Theatre on PBS.\nIt was based on a play by Enid Bagnold. This was presented on Broadway in 1965 with Edith Evans."
   plot: "A 70 year old actress has retired from the stage but not life."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

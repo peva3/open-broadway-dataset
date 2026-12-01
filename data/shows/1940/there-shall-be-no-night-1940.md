@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320608"
 title: "There Shall Be No Night"
 slug: "there-shall-be-no-night-1940"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "There Shall Be No Night is a three-act play written by the American playwright Robert E. Sherwood."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320608-1941-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

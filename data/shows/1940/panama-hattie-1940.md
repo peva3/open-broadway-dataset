@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6516"
 title: "Panama Hattie"
 slug: "panama-hattie-1940"
@@ -630,6 +630,10 @@ wikipedia:
   summary: "Panama Hattie is a 1940 American musical with music and lyrics by Cole Porter and book by Herbert Fields and B. G. DeSylva. The musical is about a nightclub owner, Hattie Maloney, who lives in the Panama Canal Zone and ends up dealing with both romantic and military intrigue. The title is a play on words, referring to the popular Panama hat.\nThe musical was adapted as the 1942 Metro-Goldwyn-Mayer musical film Panama Hattie, and again in 1954 as an episode of the CBS TV series The Best of Broadway."
   plot: "Act I\nHattie Maloney owns a night club in the Panama Canal Zone where she also performs.  Three sailors from the S.S. Idaho, Skat Briggs, Windy Deegan and Woozy Hoga, ask her to sing at a party they are organizing (\"Join It Right Away\").  Nick Bullet, Hattie's fiancé, is a wealthy Navy officer.  They are about to meet his eight-year-old daughter Geraldine (Jerry), off the boat from Philadelphia.  He tells Hattie, \"My Mother Would Love You\".  Hattie, eager to make a good impression on her prospective stepdaughter, spends three weeks' wages on her elaborately frilly outfit.  But when she arrives, Jerry makes fun of Hattie's clothing and way of speaking.  Feeling that her marriage is off, Hattie gets drunk on rum (\"I’ve still Got my Health\").  Kitty-Belle, the daughter of Admiral Whitney Randolph, wants to marry Nick, and she schemes to end his romance with Hattie.\nFlorrie, a singer in the night club, develops a crush on Nick's very proper butler Vivian Budd (\"Fresh as a Daisy\").  Nick's efforts to persuade Jerry and Hattie to get along with each other finally succeed, with Jerry making the still hungover Hattie cut the bows off her dress and shoes (\"Let’s Be Buddies\").  Jerry gives Hattie advice on how to behave like a lady at a party where she is to be presented to Nick's boss, the Admiral (\"I’m Throwing a Ball Tonight\").  Admiral Randolph is to be presented with a cup, and his daughter Leila suggests that Hattie might present it filled with goldenrod. This gives Whitney hay fever; Hattie is blamed, and Nick is ordered not to marry Hattie.\n\nAct II\nThe sailors from the S. S. Idaho uncover a spy plot involving saboteurs.  Hattie swears off rum (\"Make It Another Old Fashioned Please\").  Hattie has it out with Leila, whose boyfriend keeps being called in whenever Hattie is on the verge of hitting her.  Meanwhile, Florrie continues to try to attract the romantic attention of Budd (\"All I’ve Got to Get Now is My Man\").  Hattie, two of the sailors and Budd meet regarding these various threads (\"You Said It\").   Mildred Hunter, Leila's best friend, turns out to be a terrorist.  She gives Jerry a secret package to put in Nick's desk.  Hattie overhears the plot to blow up the Panama Canal control room, finds the bomb and throws it out, saving the day.  The grateful Admiral Whitney retracts his order and the sailors praise Hattie (\"God Bless the Woman\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

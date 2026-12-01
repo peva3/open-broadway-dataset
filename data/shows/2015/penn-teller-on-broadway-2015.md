@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331253"
 title: "Penn & Teller on Broadway"
 slug: "penn-teller-on-broadway-2015"
@@ -206,6 +206,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "For the first time in almost 25 years Penn and Teller come home, where they will bring astonishing tricks from their record-breaking Vegas act, along with their most outrageous classics, to the Marquis Theatre. Information is subject to change prior to opening night."
+  source: "playbill"
+  url: "https://playbill.com/production/penn-teller-on-broadway-marquis-theatre-vault-0000014117"
 awards: []
 source_material:
   work: null
@@ -218,7 +222,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -372,13 +375,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+For the first time in almost 25 years Penn and Teller come home, where they will bring astonishing tricks from their record-breaking Vegas act, along with their most outrageous classics, to the Marquis Theatre. Information is subject to change prior to opening night.
+
+*Synopsis from [Playbill](https://playbill.com/production/penn-teller-on-broadway-marquis-theatre-vault-0000014117).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -388,4 +392,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/penn-teller-on-broadway-marquis-theatre-vault-0000014117): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

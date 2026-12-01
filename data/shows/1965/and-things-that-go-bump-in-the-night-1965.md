@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321521"
 title: "And Things That Go Bump in the Night"
 slug: "and-things-that-go-bump-in-the-night-1965"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "And Things That Go Bump in the Night is a play by Terrence McNally.  It premiered on February 4, 1964, at the Guthrie Theater in Minneapolis and ran on Broadway in 1965 for 16 performances. McNally was awarded a Rockefeller Foundation grant to write this play."
   plot: "The play depicts a vaguely apocalyptic and futuristic family transformed by fear, living in their basement, and treating each other with suspicion, threats, and contempt. Family loyalty has been destroyed and everyone engages in dark and disturbing games. The mother Ruby, a faded opera diva, is egotistical and manipulative. Thirteen-year-old daughter Lakme engages in malicious sibling rivalry with her brother Sigfrid, charming but unfeeling. The father Fa spends most of his time sleeping in his chair ignoring the chaos around him.  Into this mix a friend named Clarence visits for the evening. Since Clarence is hopeful and idealistic, the family feels compelled to destroy him. Clarence fights a losing battle against the culture of fear surrounding him aided sometimes by crotchety Grandfa who remembers when the family was not ruled by fear."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

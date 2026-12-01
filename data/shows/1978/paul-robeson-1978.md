@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8608"
 title: "Paul Robeson"
 slug: "paul-robeson-1978"
@@ -140,6 +140,10 @@ wikipedia:
   summary: "Paul Leroy Robeson ( ROHB-sən; April 9, 1898 – January 23, 1976) was an American bass-baritone concert artist, actor, professional football player, and activist who became famous both for his cultural accomplishments and for his political stances.\nIn 1915, Robeson won an academic scholarship to Rutgers College in New Brunswick, New Jersey, where he was the only African-American student. While at Rutgers, he was twice named a consensus All-American in football and was elected class valedictorian. He earned his LLB degree from Columbia Law School while playing in the National Football League (NFL). After graduation, he became a figure in the Harlem Renaissance, with performances in Eugene O'Neill's The Emperor Jones and All God's Chillun Got Wings.\nRobeson performed in Britain in the touring melodrama Voodoo in 1922, and in Emperor Jones in 1925. In 1928, he scored a major success in the London premiere of Show Boat. Living in London for several years with his wife Eslanda, Robeson continued to establish himself as a concert artist, and he starred in a London production of Othello, the first of three productions of the play over the course of his career. He also gained attention in …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-8608-1978-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

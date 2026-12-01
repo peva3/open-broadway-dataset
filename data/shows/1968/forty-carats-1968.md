@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323199"
 title: "Forty Carats"
 slug: "forty-carats-1968"
@@ -368,6 +368,10 @@ wikipedia:
   summary: "Forty Carats is a play by Jay Presson Allen. Adapted from the French original by Pierre Barillet and Jean-Pierre Gredy, the comedy revolves around a 40-year-old American divorcee who is assisted by a 22-year-old when her car breaks down during a vacation in Greece. Their ensuing romantic interlude changes from a brief encounter to a potentially serious relationship when he turns up on her New York City doorstep to take her 17-year-old daughter on a date. Finding the attraction between them still irresistibly strong, she must overcome her resistance to a May–December romance while contending with her mother, ex-husband, and a real estate client who wants to discuss more than business.\nAfter two previews, the Broadway production, directed by Abe Burrows, opened on December 26, 1968, at the Morosco Theatre, where it ran for 780 performances. The opening-night cast included Julie Harris (Ann Stanley), Marco St. John (Peter Latham), Iva Withers (Mrs. Adams), Polly Rowles (Mrs. Margolin), Murray Hamilton (Billy Boylan), Franklin Cover (Eddy Edwards), Glenda Farrell (Maud Hayes), Gretchen Corbett (Trina Stanley), Nancy Marchand (Mrs. Latham), John Cecil Holm (Mr. Latham), and Michael …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actress-play-00"
     award: "tony"

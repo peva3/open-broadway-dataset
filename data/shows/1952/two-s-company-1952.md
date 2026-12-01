@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7664"
 title: "Two's Company"
 slug: "two-s-company-1952"
@@ -880,6 +880,10 @@ wikipedia:
   summary: "Two's Company is a musical revue with principal sketches by Charles Sherman and Peter DeVries, principal lyrics by Ogden Nash and Sammy Cahn, and principal music by Vernon Duke.\nThe evening consisted of a series of show business-themed comedy sketches and song-and-dance routines tailored for the talents of its centerpiece, Bette Davis, who accepted the challenge of an eight-shows-a-week schedule when good film roles failed to follow her triumph in All About Eve.\nThe out-of-town tryout opened at the Shubert Theatre in Detroit on October 19, 1952. In the middle of the third chorus of her first song, an overworked Davis collapsed. Revived by her then-husband Gary Merrill, she walked to the apron of the stage and with a smile commented to the audience, \"Well, you can't say I didn't fall for you!,\" winning over both them and the critics, whose reviews were kind. \nFrom there the show moved to Pittsburgh, where it was met with less enthusiasm, and the creative team began reshaping it on a nightly basis. By the time it reached Boston it was in serious trouble, and noted play doctor and Davis friend John Murray Anderson was called in for consultation. Roles were recast, sketches were …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1953-actor-featured-role-musical-00"
     award: "tony"

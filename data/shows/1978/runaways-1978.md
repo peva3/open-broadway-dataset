@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2835"
 title: "Runaways"
 slug: "runaways-1978"
@@ -493,6 +493,10 @@ wikipedia:
   summary: "Runaways is a musical which was written, composed, choreographed and directed by Elizabeth Swados, about the lives of children who run away from home and live on the city streets.  The characters were taken from workshops conducted by Swados with real-life runaways in the late 1970s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-book-musical-02"
     award: "tony"

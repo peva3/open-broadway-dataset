@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322614"
 title: "My Sister Eileen"
 slug: "my-sister-eileen-1940"
@@ -421,6 +421,10 @@ wikipedia:
   summary: "My Sister Eileen is an American comedy stage production, written by Joseph A. Fields and Jerome Chodorov, based on autobiographical short stories by Ruth McKenney. The stories were originally published in The New Yorker and then collected and published as the book My Sister Eileen in 1938.\nThe plot focuses on Ruth and Eileen Sherwood, sisters from Ohio who relocate to New York City in search of fame and fortune. Witty Ruth aspires to be a published writer, while pretty Eileen dreams of success as an actress. Their financial circumstances force them to rent a dingy basement studio apartment in a Greenwich Village building owned by Mr. Appopoulos, one of many colorful characters who cross their path.\nThe Broadway production, produced by Max Gordon and directed by George S. Kaufman, opened 26 December 1940 at the Biltmore Theatre. It transferred three times during its run of 864 performances: to the Martin Beck Theatre, opening 4 August 1942; to the Ritz Theatre, opening 23 November 1942; and to the Broadway Theatre, opening 13 December 1942.\nThe original cast included Shirley Booth as Ruth Sherwood, Jo Ann Sayers as Eileen Sherwood, Morris Carnovsky as Mr. Appopoulos, and Richard …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

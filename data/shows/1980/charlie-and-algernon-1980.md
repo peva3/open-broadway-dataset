@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3929"
 title: "Charlie and Algernon"
 slug: "charlie-and-algernon-1980"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "Charlie and Algernon is a musical with a book and lyrics by David Rogers and music by Charles Strouse. It is based on the 1966 novel Flowers for Algernon by Daniel Keyes. It received its premiere on December 21, 1978, at The Citadel Theater, in Edmonton, Canada."
   plot: null
   awards_text: null
+synopsis:
+  text: "A medical experiment attempts to turn a brain-damaged man into a genius in this musical adaptation of Daniel Keyes' novel Flowers for Algernon and the film based on it."
+  source: "playbill"
+  url: "https://playbill.com/production/charlie-and-algernon-helen-hayes-theatre-vault-0000004466"
 awards:
   - id: "tony-1981-original-musical-score-01"
     award: "tony"
@@ -324,7 +328,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -510,14 +513,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A medical experiment attempts to turn a brain-damaged man into a genius in this musical adaptation of Daniel Keyes' novel Flowers for Algernon and the film based on it.
+
+*Synopsis from [Playbill](https://playbill.com/production/charlie-and-algernon-helen-hayes-theatre-vault-0000004466).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -527,4 +531,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charlie and Algernon](https://en.wikipedia.org/wiki/Charlie_and_Algernon) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/charlie-and-algernon-helen-hayes-theatre-vault-0000004466): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

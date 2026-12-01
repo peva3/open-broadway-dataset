@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5123"
 title: "Home Sweet Homer"
 slug: "home-sweet-homer-1976"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "Home Sweet Homer is a 1976 musical with a book by Roland Kibbee and Albert Marre, lyrics by Charles Burr and Forman Brown, and music by Mitch Leigh. Loosely based on Homeric legend, the plot centers on Odysseus and Penelope, awaiting his return to Ithaca.\nIt is one of the most notorious flops in Broadway theatre history, with only a single performance before closing."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322748"
 title: "The Silver Whistle"
 slug: "the-silver-whistle-1948"
@@ -238,6 +238,10 @@ wikipedia:
   summary: "The Silver Whistle is a play by Robert E. McEnroe. It ran for 219 performances on Broadway from November 24, 1948 to May 28, 1949, with Jose Ferrer in the lead.  The play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
   plot: "Wilfred Tasbinder impersonates 77 year old Oliver Erwenter to get in an old-folks home. While there he shows the inmates that they are only as old as they feel. He helps a reverend have a romance."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

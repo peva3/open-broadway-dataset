@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317481"
 title: "Ritzy"
 slug: "ritzy-1930"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Ritzy is a 1930 comedy play by Sidney Toler and Viva Tattersall. It ran for 32 performances at the Longacre Theatre on Broadway with a cast that included Miriam Hopkins and Ernest Truex. A financially struggling couple living in a cheap hotel believe they have inherited a huge sum of money, until the discovery of closer relatives means they will not receive the fortune."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

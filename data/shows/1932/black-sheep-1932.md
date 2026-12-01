@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315117"
 title: "Black Sheep"
 slug: "black-sheep-1932"
@@ -164,6 +164,10 @@ wikipedia:
   summary: "Black Sheep is a 2001 play by American playwright Lee Blessing. It concerns a black man raised by a wealthy white family who returns home after being released from prison for shooting his half-brother."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

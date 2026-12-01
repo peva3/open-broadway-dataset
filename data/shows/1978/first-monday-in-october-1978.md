@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323378"
 title: "First Monday in October"
 slug: "first-monday-in-october-1978"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "First Monday in October is a 1978 play by Jerome Lawrence and Robert E. Lee.  The title refers to the day on which the United States Supreme Court traditionally convenes following its summer recess."
   plot: "The play begins after the death of Stanley Moorehead, an Associate Justice of the United States Supreme Court.  The remaining justices speculate about whom the President of the United States will appoint to fill the vacancy, with jokes among the justices that the appointee may be a black man, or a woman.  While playing tennis, Ruth Loomis, a staunch conservative judge from the United States Court of Appeals for the Ninth Circuit in California, learns that she is to be the nominee.  Associate Justice Daniel Snow is appalled to learn this, as her conservative views are strongly in conflict with his own liberal thinking.\nLoomis testifies before the United States Senate, and is questioned about the business ties of her late husband.  The Senate confirms her, and she is the first woman appointed to the US Supreme Court.  On the court, Loomis and Snow immediately clash on their opposing legal and philosophical viewpoints, on such matters as freedom of speech and individual rights vs. the rights of society as a whole.  One case concerns a fictional pornographic film, The Naked Nymphomaniac.\nAlthough Snow and Loomis never concur on any of the issues before the Court, they learn to develop a respect and affection for one another with the passing of time."
   awards_text: null
+synopsis:
+  text: "Jerome Lawrence and Robert E. Lee's play imagines the first woman appointed as a Supreme Court judge as a conservative who attracts the most liberal member of the Court despite her politics."
+  source: "playbill"
+  url: "https://playbill.com/production/first-monday-in-october-majestic-theatre-vault-0000007827"
 awards:
   - id: "tony-1979-actress-play-02"
     award: "tony"
@@ -499,4 +503,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Monday in October](https://en.wikipedia.org/wiki/First_Monday_in_October) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/first-monday-in-october-majestic-theatre-vault-0000007827): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

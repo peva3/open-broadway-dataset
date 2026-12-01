@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11488"
 title: "Match"
 slug: "match-2004"
@@ -312,6 +312,10 @@ wikipedia:
   summary: "Match is a dramatic comedy by Stephen Belber."
   plot: "Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quiet life is interrupted when Mike and Lisa enter his home under the pretense of interviewing him for Lisa's thesis."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-actor-play-03"
     award: "tony"
@@ -358,7 +362,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
-  - id: "playbill-11488-2004-outstanding-actor-in-a-play-00"
+  - id: "playbill-11488-2004-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2004
     category: "Outstanding Actor in a Play"

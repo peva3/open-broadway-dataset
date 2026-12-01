@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314145"
 title: "Little Women"
 slug: "little-women-1931"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Little Women is a play in four acts by Marian de Forest which was adapted from the novel of the same name by Louisa May Alcott. The only full-length stage adaptation of the work authorized by the Alcott family, the work was first staged on Broadway at the Playhouse Theatre in 1912. It was subsequently revived on Broadway in 1917, 1931, 1944, and 1946. The play was frequently performed in regional theatre in the United States during the early to mid 20th century."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

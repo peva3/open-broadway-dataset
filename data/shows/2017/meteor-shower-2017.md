@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332190"
 title: "Meteor Shower"
 slug: "meteor-shower-2017"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "Meteor Shower is a 2016 play written by Steve Martin. The play, a comedy, is set in 1993 in Ojai, California. It premiered on Broadway in 2017. Amy Schumer received the production's sole Tony Award nomination."
   plot: "In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm invite another couple for dinner, Gerald and Laura. Over the course of the evening, Gerald and Laura are belligerent and aggressive."
   awards_text: "2018 Original Broadway Production"
+synopsis:
+  text: "It’s a hot night in Ojai, California, and Corky and her husband Norm are having another couple over for dinner. Laura and Gerald, though, aren't looking for a casual evening of polite small talk with new friends. Eventually, the two couples find themselves in a marital free-fall matched in velocity and peril only by the smoldering space rocks tearing through the sky."
+  source: "playbill"
+  url: "https://playbill.com/production/meteorshoweropening"
 awards:
   - id: "tony-2018-actress-play-03"
     award: "tony"
@@ -429,7 +433,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/meteorshoweropening"
-  - id: "playbill-332190-2018-distinguished-performance-00"
+  - id: "playbill-332190-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -657,6 +661,7 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meteor Shower (play)](https://en.wikipedia.org/wiki/Meteor_Shower_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/meteorshoweropening): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

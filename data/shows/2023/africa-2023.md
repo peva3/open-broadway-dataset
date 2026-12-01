@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-743"
 title: "Africa"
 slug: "africa-2023"
@@ -299,6 +299,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Welcome to Jaja’s bustling hair braiding salon in Harlem where every day, a lively and eclectic group of West African immigrant hair braiders are creating masterpieces on the heads of neighborhood women. During one sweltering summer day, love will blossom, dreams will flourish and secrets will be revealed. The uncertainty of their circumstances simmers below the surface of their lives and when it boils over, it forces this tight-knit community to confront what it means to be an outsider on the edge of the place they call home."
+  source: "playbill"
+  url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
 awards:
   - id: "tony-2024-best-play-01"
     award: "tony"
@@ -507,7 +511,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -695,14 +698,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Welcome to Jaja’s bustling hair braiding salon in Harlem where every day, a lively and eclectic group of West African immigrant hair braiders are creating masterpieces on the heads of neighborhood women. During one sweltering summer day, love will blossom, dreams will flourish and secrets will be revealed. The uncertainty of their circumstances simmers below the surface of their lives and when it boils over, it forces this tight-knit community to confront what it means to be an outsider on the edge of the place they call home.
+
+*Synopsis from [Playbill](https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -711,5 +715,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

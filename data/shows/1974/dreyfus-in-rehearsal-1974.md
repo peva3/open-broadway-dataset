@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321769"
 title: "Dreyfus in Rehearsal"
 slug: "dreyfus-in-rehearsal-1974"
@@ -239,6 +239,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321769-1975-special-award-00"
     award: "Special Award"

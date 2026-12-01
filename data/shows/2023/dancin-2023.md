@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-dancin-2023-03-05"
 title: "Dancin'"
 slug: "dancin-2023"
@@ -588,6 +588,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "This anthology of dance vignettes, using a wide variety of styles, existing songs and no book, is directed and choreographed by Bob Fosse."
+  source: "playbill"
+  url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
 awards:
   - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
     award: "Outstanding Dancer in a Broadway Show"
@@ -604,7 +608,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -619,7 +623,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-02"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -634,7 +638,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-03"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -649,7 +653,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-04"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -664,7 +668,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-05"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -734,7 +738,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -974,12 +977,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This anthology of dance vignettes, using a wide variety of styles, existing songs and no book, is directed and choreographed by Bob Fosse.
+
+*Synopsis from [Playbill](https://playbill.com/production/dancin-broadway-music-box-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -990,5 +994,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/dancin-broadway-music-box-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

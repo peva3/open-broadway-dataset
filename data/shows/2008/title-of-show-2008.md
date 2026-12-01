@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311616"
 title: "[title of show]"
 slug: "title-of-show-2008"
@@ -340,6 +340,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2009-book-musical-03"
     award: "tony"

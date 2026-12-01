@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7460"
 title: "Taboo"
 slug: "taboo-2003"
@@ -713,6 +713,10 @@ wikipedia:
   summary: "Taboo is a stage musical with a book by Mark Davies Markham (extensively rewritten for the Broadway production by Charles Busch), lyrics by Boy George, and music by George, John Themis, Richie Stevens, and Kevan Frost.\nSet in an abandoned London warehouse, the show tells the story of a group of people (partly based on real people and partly fictional), some of whom had been connected to the New Romantic club scene some years earlier, culminating with the opening of the now-legendary Taboo (1985–87) of the title, which was the creation of Leigh Bowery, at the end of Act I. Boy George is featured as one of the club's regulars, as he was known to have been in the 1980s, and the show also focuses on George's life prior to and after achieving fame."
   plot: "The show starts with Philip Sallon introducing the audience to the New Romantics in London's Soho district (\"Ode To Attention Seekers\").\nThe focus moves to the James family home in Bromley, where Billy lives with his mum, Josie, and dad, Derek, who is unemployed thanks to the new laws brought by the Thatcher era. Billy's dad disapproves of him wanting to be a photographer and, after another fight, Billy snaps and decides to move to London (\"Safe In the City\").\nHere, Billy runs into Sallon, who tells him he knows of a place where he can stay, squatting with a few other people (\"Gimme A Freak\"). Billy meets Kim, a punk girl who wants to be a fashion designer, and George, her housemate. Billy is fascinated by George, the two start talking and George shares that his father never approved of him, only his mother understood and loved him (\"Stranger In This World\"). George kisses Billy, taking him by surprise, Billy runs off scared.\nThe audience is introduced to Steve Strange, who is acting as bouncer at the local night club. Kim, Billy, Philip and George arrive at the club and Billy is fascinated by the club's patrons and begins to take pictures. Steve Strange premieres his new hit record (\"Fade To Grey\"), but the audience of the club don't appreciate hearing it again, so they pull the plug halfway through his performance. The audience is then introduced to another popular face on the New Romantic scene, Marilyn, dressed up like Marilyn Monroe (\"Genocide Peroxide\").\nLeigh Bowery, a fashion designer and performance artist who travelled from Australia to be a part of the New Romantic scene, is in the men's bathroom of the club. Billy enters and is amazed by Leigh's outlandish look.  Leigh is instantly attracted to the photographer (\"I'll Have You All\") and gives him his number (\"I'll Have You - Reprise\").\nWith time Kim and Billy become closer and start falling for each other (\"Love Is a Question Mark\"). Just when they are about to take the next step in their relationship, George comes home and makes a scene by flirting with Billy. George and Kim start to argue, which makes Billy runs off again, being sick of the fighting. Out on the street late at night, Petal is selling drugs (\"Shelter\"), Billy bumps into him and expresses his disgust at Petal and is almost attacked by him, but escapes.\nBilly's mom is on the phone with Kim. After the call, Kim starts to question whether Billy will still like her even if she removes all her makeup and opens up to him (\"Pretty Lies\"). Billy arrives and shares with Kim how beautiful she looks without her makeup. Kim apologizes and the conversation leads to Kim and Billy moving to the bedroom. (\"Love Is A Question Mark - Reprise\")\nGeorge, annoyed that Billy wants to be with Kim instead of him, joins Marilyn and heads down to Selfridges to do some shopping. George tells Marilyn that he's met a drummer who wants him to sing in his band, Culture Club. The two discuss their fantasies of being famous (\"Guttersnipe\").\nJosie is at home missing Billy and wondering where her life went so wrong, she doesn't love her abusive husband anymore and her life is just going in no direction (\"Talk Amongst Yourselves\"). She calls Billy and Phillip answers the phone instead. He invites Josie down to London and Josie wholeheartedly decides to go.\nGeorge is recording a demo with his new group and the session is stopped when the producer realises that George was singing about another man(\"The Eyes of Medusa\"). George records a different song to keep the producer happy (\"Do You Really Want To Hurt Me\"). Culture Club start to rise to fame and their single hits number 1.\nGeorge runs into Jayney, a journalist who now works for the Sun magazine, she is interested in George after his success and begs him for an interview. As Jane leaves, Billy bumps into her and tells her he's got some pictures of George and asks if the paper would buy them. Jane isn't interested but, she hands Billy her card if he ever has any juicy stories about …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-actor-musical-03"
     award: "tony"
@@ -834,7 +838,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
-  - id: "playbill-7460-2004-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7460-2004-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2004
     category: "Outstanding Featured Actor in a Musical"
@@ -894,7 +898,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/taboo-plymouth-theatre-vault-0000009546"
-  - id: "playbill-7460-2004-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7460-2004-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2004
     category: "Outstanding Actor in a Musical"

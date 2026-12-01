@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323847"
 title: "The Loves of Anatol"
 slug: "the-loves-of-anatol-1985"
@@ -331,6 +331,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323847-1985-outstanding-costume-design-00"
     award: "Outstanding Costume Design"

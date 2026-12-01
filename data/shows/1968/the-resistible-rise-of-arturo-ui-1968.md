@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322099"
 title: "The Resistible Rise of Arturo Ui"
 slug: "the-resistible-rise-of-arturo-ui-1968"
@@ -269,6 +269,10 @@ wikipedia:
   summary: "The Resistible Rise of Arturo Ui (German: Der aufhaltsame Aufstieg des Arturo Ui), subtitled \"A parable play\", is a 1941 play by the German playwright Bertolt Brecht. It chronicles the rise of Arturo Ui, a fictional 1930s Chicago mobster, and his attempts to control the cauliflower racket by ruthlessly disposing of the competition. The play is a satirical allegory of the rise of Adolf Hitler and the Nazi Party in Germany prior to World War II."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

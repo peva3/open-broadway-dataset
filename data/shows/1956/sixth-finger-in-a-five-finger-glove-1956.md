@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321265"
 title: "Sixth Finger in a Five Finger Glove"
 slug: "sixth-finger-in-a-five-finger-glove-1956"
@@ -208,6 +208,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

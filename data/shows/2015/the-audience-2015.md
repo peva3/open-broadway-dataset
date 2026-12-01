@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331102"
 title: "The Audience"
 slug: "the-audience-2015"
@@ -522,6 +522,10 @@ wikipedia:
   summary: "The Audience is a play by the British playwright and screenwriter Peter Morgan. The play centres on weekly meetings, called audiences, between Queen Elizabeth II (originally played by Helen Mirren) and her prime ministers. The original West End production premiered at the Gielgud Theatre in 2013. It opened on Broadway in 2015, also starring Mirren. A West End revival played in London in 2015 starring Kristin Scott Thomas in the lead role."
   plot: null
   awards_text: null
+synopsis:
+  text: "For sixty years Elizabeth II has met each of her twelve Prime Ministers in a weekly audience at Buckingham Palace. Both parties have an unspoken agreement never to repeat what is said, not even to their spouses. The Audience breaks this contract of silence and imagines a series of pivotal meetings between the Downing Street incumbents and their Queen."
+  source: "playbill"
+  url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
 awards:
   - id: "tony-2015-actress-play-00"
     award: "tony"
@@ -628,7 +632,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
-  - id: "playbill-331102-2015-distinguished-performance-00"
+  - id: "playbill-331102-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -688,7 +692,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
-  - id: "playbill-331102-2015-outstanding-actress-in-a-play-00"
+  - id: "playbill-331102-2015-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2015
     category: "Outstanding Actress in a Play"
@@ -718,7 +722,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
-  - id: "playbill-331102-2015-outstanding-costume-design-00"
+  - id: "playbill-331102-2015-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2015
     category: "Outstanding Costume Design"
@@ -740,7 +744,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -966,11 +969,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+For sixty years Elizabeth II has met each of her twelve Prime Ministers in a weekly audience at Buckingham Palace. Both parties have an unspoken agreement never to repeat what is said, not even to their spouses. The Audience breaks this contract of silence and imagines a series of pivotal meetings between the Downing Street incumbents and their Queen.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -978,6 +982,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Audience (2013 play)](https://en.wikipedia.org/wiki/The_Audience_%282013_play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311821"
 title: "Electra"
 slug: "electra-1998"
@@ -322,6 +322,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "This new version by Frank McGuinness, commissioned by the Donmar Warehouse, opened at the Chichester Festival Theatre on September 11, 1997, at the Donmar Warehouse Theatre on October 21, 1997 and on September 18, 1998 at McCarter Theatre,Princeton, NJ, Emily Mann, Artistic Director/Jeffrey Woodward, Managing Director"
+  source: "playbill"
+  url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
 awards:
   - id: "tony-1999-actress-play-03"
     award: "tony"
@@ -428,7 +432,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
-  - id: "playbill-311821-1999-outstanding-actress-in-a-play-00"
+  - id: "playbill-311821-1999-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1999
     category: "Outstanding Actress in a Play"
@@ -443,7 +447,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301"
-  - id: "playbill-311821-1999-outstanding-revival-of-a-play-00"
+  - id: "playbill-311821-1999-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 1999
     category: "Outstanding Revival of a Play"
@@ -484,7 +488,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -676,13 +679,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This new version by Frank McGuinness, commissioned by the Donmar Warehouse, opened at the Chichester Festival Theatre on September 11, 1997, at the Donmar Warehouse Theatre on October 21, 1997 and on September 18, 1998 at McCarter Theatre,Princeton, NJ, Emily Mann, Artistic Director/Jeffrey Woodward, Managing Director
+
+*Synopsis from [Playbill](https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -691,6 +695,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

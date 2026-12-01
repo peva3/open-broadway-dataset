@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321409"
 title: "Sunday in New York"
 slug: "sunday-in-new-york-1961"
@@ -174,6 +174,10 @@ wikipedia:
   summary: "Sunday in New York was a 1961 American romantic comedy Broadway play written by Norman Krasna, produced by David Merrick, directed by Garson Kanin, and starring Robert Redford. It ran for 188 performances.\nIt was made into a 1963 film, Sunday in New York, starring Jane Fonda, Rod Taylor and Cliff Robertson. Krasna wrote the screenplay."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-featured-role-play-03"
     award: "tony"

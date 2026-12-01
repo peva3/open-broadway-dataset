@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3959"
 title: "Chicago"
 slug: "chicago-1996"
@@ -10638,6 +10638,10 @@ wikipedia:
   summary: "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse. Set in Chicago in the Jazz Age, the musical is based on the 1926 play of the same name by Maurine Dallas Watkins, then a journalist covering the city's courthouse beat. A satire on corruption in the administration of criminal justice, the plot follows felons who manipulate their stories to develop celebrity status.\nThe original Broadway production opened in June 1975 at the 46th Street Theatre and ran for 936 performances, closing in August 1977. Fosse directed and choreographed the original production, and his style is strongly identified with the show. The original West End production opened in 1979, running for 600 performances.\nThe ongoing 1996 revival of Chicago is the longest-running show currently on Broadway, holding the record as the longest-running musical revival and the longest-running American musical in Broadway history. The lengthy run ranks second only to The Phantom of the Opera, having surpassed Cats on November 23, 2014, upon its 7,486th performance. The 1997 West End revival became the longest-running American musical in West End history. Chicago has …"
   plot: "Velma Kelly is a vaudevillian who welcomes the audience to tonight's show (\"All That Jazz\"). Interplayed with the opening number, the scene cuts to February 14, 1928 in the bedroom of a wannabe star Roxie Hart. Roxie fatally shoots Fred Casely as he attempts to break off an affair with her.\nRoxie convinces her husband Amos that the victim was a burglar; Amos agrees to take the blame. Roxie expresses her appreciation of her husband's willingness to do anything for her (\"Funny Honey\"). However, when the police mention the deceased's name, Amos belatedly realizes that Roxie has lied to him. With both Roxie and Amos furious at each other for the other's betrayal, Roxie confesses and is arrested. She is sent to the women's block in the Cook County Jail, where several women accused of killing their lovers are held (\"Cell Block Tango\"); among the inmates is Velma Kelly, revealing herself to have been involved in the death of her husband and sister after she caught them having sex, though she denies committing the act on account of blacking out from the sight. The block is presided over by Matron \"Mama\" Morton, whose system of taking bribes (\"When You're Good to Mama\") perfectly suits her better-heeled clientele. She has helped Velma become the media's top murderer-of-the-week and is acting as a booking agent for Velma's big return to vaudeville.\nVelma is not happy to see Roxie, who is stealing not only her limelight but also her lawyer, Billy Flynn. Roxie convinces Amos to pay for Billy Flynn to be her lawyer (\"A Tap Dance\"), though Amos lacks the funds. Nonetheless, Billy takes the case. Eagerly awaited by his all-woman clientele at the prison, Billy sings his anthem, complete with a chorus of fan dancers (\"All I Care About\"). Amos can only raise half the amount Billy demands as a retainer. To make up the difference, Billy turns the case into a media circus and rearranges Roxie's story for public consumption with help from sympathetic tabloid columnist Mary Sunshine (\"A Little Bit of Good\"), hoping to raise funds by auctioning off Roxie's belongings at inflated prices. Roxie's press conference turns into a ventriloquist act, with Billy dictating a new version of the truth (\"We Both Reached for the Gun\") to the reporters while Roxie mouths the words.\nRoxie becomes the most popular celebrity in Chicago, as she boastfully proclaims while planning for her future career in vaudeville (\"Roxie\"). As Roxie's fame grows, Velma's notoriety subsides, and in an act of desperation she tries to talk Roxie into recreating the sister act (\"I Can't Do It Alone\"). Roxie turns her down, only to find her own headlines replaced by a newer sordid and sanguinary crime of passion by a woman (Go-To-Hell-Kitty) who kills her husband and the two women she found with him in bed (\"I Can't Do It Alone (Reprise)\"). Separately, Roxie and Velma realize there is no one they can count on but themselves (\"My Own Best Friend\"), and Roxie decides that being pregnant in prison would put her back on the front page.\n\nVelma returns to introduce the opening act, resentful of Roxie's manipulation of the system (\"I Know a Girl\") and ability to seduce a doctor into saying Roxie is pregnant; as Roxie emerges, she sings gleefully of the future of her unborn (nonexistent) child (\"Me and My Baby\"). Amos proudly claims paternity, but still, nobody notices him, and Billy exposes holes in Roxie's story by noting that she and Amos had not had sex in four months, meaning if she were pregnant, the child was not Amos's, in hopes that Amos will divorce her and look like a villain, which Amos almost does (\"Mister Cellophane\"). Velma tries to show Billy all the tricks she has planned for her trial (\"When Velma Takes The Stand\"), which Roxie treats skeptically. Roxie, upset with being treated like a \"common criminal\" and considering herself a celebrity, has a heated argument with Billy and fires him; Billy warns her that her kind of celebrity is fleeting and that she would be just as famous …"
   awards_text: null
+synopsis:
+  text: "In the Roaring Twenties, aspiring chorus girl Roxie Hart and fading vaudeville star Velma Kelly each face trial for murder. Both as cynical as they are sexy, the two women compete for the services of shady lawyer Billy Flynn, who promises to make them media celebrities and win them acquittals. With its killer score and all-new knock-’em-dead dance numbers, this deliciously lurid tale of adultery, murder and justice as showbiz packs some serious heat. SCHEDULE: November 30–December 20: Monday @7pm, Tuesday @7pm, Thursday @7pm, Friday @8pm, Saturday @2:30pm and 8pm, Sunday @2pm and 7pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @7pm, Friday @8pm, Saturday @8pm, Sunday @2pm and 7pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7pm, Wednesday @2pm and 7pm, Friday @8pm, Saturday @2:30pm and 8pm, Sunday @7pm"
+  source: "playbill"
+  url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
 awards:
   - id: "tony-1997-actor-musical-00"
     award: "tony"
@@ -10909,7 +10913,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-lighting-design-00"
+  - id: "playbill-3959-1997-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1997
     category: "Outstanding Lighting Design"
@@ -10924,7 +10928,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-director-of-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1997
     category: "Outstanding Director of a Musical"
@@ -10939,7 +10943,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
@@ -10954,7 +10958,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
@@ -10969,7 +10973,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-revival-of-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 1997
     category: "Outstanding Revival of a Musical"
@@ -10984,7 +10988,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1997
     category: "Outstanding Actor in a Musical"
@@ -10999,7 +11003,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
-  - id: "playbill-3959-1997-outstanding-actress-in-a-musical-00"
+  - id: "playbill-3959-1997-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1997
     category: "Outstanding Actress in a Musical"
@@ -11796,6 +11800,7 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

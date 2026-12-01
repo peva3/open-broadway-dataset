@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11552"
 title: "Shrek the Musical"
 slug: "shrek-the-musical-2008"
@@ -1090,6 +1090,10 @@ wikipedia:
   summary: "Shrek the Musical is a musical with music by Jeanine Tesori and book and lyrics by David Lindsay-Abaire. It is based on the 2001 DreamWorks Animation film Shrek, along with elements of its sequels: Shrek 2, Shrek Forever After and William Steig's 1990 book Shrek!. After a trial run in Seattle, the original Broadway production opened in December 2008 and closed after a run of over 12 months in January 2010. It was followed by a tour of the United States which opened in 2010, and a re-vamped West End production from June 2011 to February 2013.\nA high definition filming of the Broadway production, shot by RadicalMedia, was released on DVD, Blu-ray, and digital download on October 15, 2013, in North America and December 2, 2013, in the United Kingdom. The digital version of the film was made available to stream beginning in December 2013."
   plot: null
   awards_text: null
+synopsis:
+  text: "A benign green ogre and his sidekick Donkey save the land from an evil lord and rescue a lovely princess from a terrible fate. Based on the blockbuster movie and the book by William Steig."
+  source: "playbill"
+  url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
 awards:
   - id: "tony-2009-actor-musical-02"
     award: "tony"
@@ -1301,7 +1305,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2009
     category: "Outstanding Actor in a Musical"
@@ -1406,7 +1410,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-costume-design-00"
+  - id: "playbill-11552-2009-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2009
     category: "Outstanding Costume Design"
@@ -1421,7 +1425,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-director-of-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2009
     category: "Outstanding Director of a Musical"
@@ -1436,7 +1440,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
@@ -1451,7 +1455,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2009
     category: "Outstanding Featured Actor in a Musical"
@@ -1511,7 +1515,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2009
     category: "Outstanding Actor in a Musical"
@@ -1526,7 +1530,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
-  - id: "playbill-11552-2009-outstanding-actress-in-a-musical-00"
+  - id: "playbill-11552-2009-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2009
     category: "Outstanding Actress in a Musical"
@@ -1564,7 +1568,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1937,12 +1940,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A benign green ogre and his sidekick Donkey save the land from an evil lord and rescue a lovely princess from a terrible fate. Based on the blockbuster movie and the book by William Steig.
+
+*Synopsis from [Playbill](https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1950,6 +1954,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shrek the Musical](https://en.wikipedia.org/wiki/Shrek_the_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

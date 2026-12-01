@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323992"
 title: "Death and the Maiden"
 slug: "death-and-the-maiden-1992"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "Death and the Maiden (Spanish: La muerte y la doncella) is a 1990 play by Chilean playwright Ariel Dorfman. Set in an unspecified country that has recently transitioned from a dictatorship to a democratic government, it depicts the conflict between a former political prisoner, a doctor who may have tortured her, and her husband who is a lawyer and a member of the investigation commission of the new government. The play was translated into English by the author. \nThe world premiere was performed at the Royal Court Theatre in London on 9 July 1991, directed by Lindsay Posner. In 1994, the play was adapted into a film of the same name, directed by Roman Polanski and starring Sigourney Weaver and Ben Kingsley."
   plot: "Paulina Salas is a former political prisoner from an unnamed Latin American country who was raped by her captors, including a sadistic doctor whose face she never saw. During her torture, the doctor played Schubert's String Quartet No. 14, subtitled Death and the Maiden.\nYears later, after the repressive regime has fallen, Paulina lives in an isolated country house with her husband, Gerardo Escobar. When Gerardo returns home from a visit to the president, he gets a flat tire and is helped by a stranger named Dr. Miranda. Later that night, Dr. Miranda returns and Paulina recognizes his voice and mannerisms as that of her rapist. She takes him captive in order to put him on trial and extract a confession from him.\nGerardo acts as Dr. Miranda's lawyer and attempts to save his life, but after hearing the full story of Paulina's captivity, he formulates a confession with Dr. Miranda based on the specific details Paulina shared with him. Paulina records the entire confession and has Dr. Miranda sign it. She then sends Gerardo to get Dr. Miranda's car so he can go home. While they are alone for the last time, Paulina accuses Dr. Miranda of being unrepentant and guilty beyond a reasonable doubt. She shares that she purposely altered small details of her story when sharing it with Gerardo, and Dr. Miranda corrected those details in his own confession. Although Dr. Miranda denies this, Paulina is completely convinced of his guilt and prepares to execute him.\nThe play then skips forward in time, and the audience sees Paulina and Gerardo attending a concert. It is never revealed whether Paulina ultimately killed Dr. Miranda. As the concert orchestra begins to play Schubert's Death and the Maiden, Paulina sees Dr. Miranda across the room cast in a \"phantasmagoric\" light, and the audience is left to wonder whether he is truly there or only in Paulina's mind."
   awards_text: "1992 Laurence Olivier Award for Best New Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-actress-play-00"
     award: "tony"
@@ -370,7 +374,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-and-the-maiden-brooks-atkinson-theatre-vault-0000008008"
-  - id: "playbill-323992-1992-outstanding-actress-in-a-play-00"
+  - id: "playbill-323992-1992-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1992
     category: "Outstanding Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5705"
 title: "The Look of Love"
 slug: "the-look-of-love-2003"
@@ -513,6 +513,10 @@ wikipedia:
   summary: "The Look of Love is a musical revue of the songs of Burt Bacharach and Hal David. The revue was conceived by David Thompson, Scott Ellis, David Loud and Ann Reinking.  It had a limited engagement on Broadway in 2003."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

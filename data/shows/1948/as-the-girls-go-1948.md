@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3298"
 title: "As the Girls Go"
 slug: "as-the-girls-go-1948"
@@ -1027,6 +1027,10 @@ wikipedia:
   summary: "As the Girls Go is a musical with music by Jimmy McHugh, lyrics by Harold Adamson and a book by William Roos.\nAfter an out-of-town tryout at the Opera House in Boston in October 1948, the original Broadway production of As the Girls Go opened at the Winter Garden Theatre on November 13, 1948, transferred to The Broadway Theatre and ran for a total of 420 performances.  The production was directed by Howard Bay, choreographed by Hermes Pan and produced by Michael Todd. It starred Bobby Clark and Irene Rich and featured Hobart Cavanaugh, Betty Jane Watson (replaced by Fran Warren), June Kirby, Jo Sullivan, and Pauline Hahn. A teenaged Abbe Lane, billed as Abbe Marshall, was in the ensemble. The production's musical director, Max Meth won a Tony Award for his work."
   plot: "In 1953 (four years ahead), a woman (Lucille Thompson Wellington) is elected President of the United States.  The First Husband (Waldo Wellington) gets around town quite a bit, presiding at events, receiving honorary degrees, and making a mess of protocol.  The first female president's foes try to cook up a scandal by throwing women into the path of the flirty First Spouse, but they have no luck."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1949-conductor-and-musical-director-00"
     award: "tony"

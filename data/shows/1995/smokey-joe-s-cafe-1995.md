@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7216"
 title: "Smokey Joe's Cafe"
 slug: "smokey-joe-s-cafe-1995"
@@ -1890,6 +1890,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1995-actor-featured-role-musical-03"
     award: "tony"

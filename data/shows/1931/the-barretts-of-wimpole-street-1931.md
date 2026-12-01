@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314146"
 title: "The Barretts of Wimpole Street"
 slug: "the-barretts-of-wimpole-street-1931"
@@ -253,6 +253,10 @@ wikipedia:
   summary: "The Barretts of Wimpole Street is a 1930 play by the Dutch/English dramatist Rudolf Besier, based on the romance between Robert Browning and Elizabeth Barrett, and her domineering father's unwillingness to allow them to marry. Presented first at the Malvern Festival in August 1930, the play transferred to the West End, where it ran for 528 performances. An American production, produced by and starring Katharine Cornell, opened in 1931 and ran on Broadway for 370 performances. The play has subsequently been revived onstage and adapted for television and the cinema.\nThe play caused some protests from the descendants of one of the central characters, Edward Moulton-Barrett, objecting to what they saw as his depiction as a depraved monster, although the author and original director denied that the play did so."
   plot: "The action of the play takes place in Elizabeth Barrett's bed-sitting room in her father's house. She is an invalid, taking comfort from her pet spaniel, Flush. Her sister Henrietta tells her that their father is in a fury because of the impending visit of their cousin Bella, who is about to marry – something Barrett will not allow his daughters to do: \"So long as Papa's alive none of us will ever be able to marry with his consent – and to marry without it is unthinkable\". To Moulton-Barrett, love entails \"cruelty and loathing and degradation and remorse ... With the help of God, and through years of tormenting abstinence, I strangled it in myself. And so long as I have breath in my body, I'll keep it away from those I was given to protect and care for\".\nWhen Bella arrives, Elizabeth confesses that she too has an admirer – the handsome young poet Robert Browning. Invigorated by his renewed declaration of love, she gets up and walks for the first time in years.\nSome months later, Elizabeth is so much better that she is planning a trip to Italy, on her doctor's advice. Her father cannot bear to let her go. When Browning begs her to marry him and leave for Italy together, Elizabeth pleads for time. When Barrett discovers that Henrietta has an admirer, he is so angry that he assaults her and makes her swear never to see him again. Elizabeth, realising that she must act, secretly marries Browning and elopes with him, leaving a note for her father. Barrett, devastated, wants revenge. \"A smile of indescribable ugliness flickers across his face\" and he orders Elizabeth's beloved dog to be destroyed – but she has taken Flush with her. Learning from Henrietta that his cruel vengeance has been thwarted, Barrett stands perfectly still, \"staring straight before him and mechanically tearing Elizabeth's letter into little pieces, which drop to his feet\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314130"
 title: "The Great Magoo"
 slug: "the-great-magoo-1932"
@@ -325,6 +325,10 @@ wikipedia:
   summary: "The Great Magoo was an unsuccessful 1932 Broadway play written by Ben Hecht and Gene Fowler.\nThe play follows Nicky, a songwriter, and Julie, a dancer, in a tumultuous relationship.\nThe Coney Island dancehall girl becomes, briefly, a celebrity as a singer on the radio with her boyfriend's song, \"It's Only a Paper Moon\". The song is frequently reprised by the voice of the leading lady. The song's music is by Harold Arlen and lyrics by Yip Harburg and Billy Rose.\nThe play debuted at the Selwyn Theatre on Broadway on December 2, 1932, produced by Billy Rose and directed by George Abbott, starring Claire Carleton and Paul Kelly but was not well received by critics and closed after 11 performances. Brooks Atkinson of The New York Times praised the director and the performers but called it \"rather stale and malodorous.\"\nThe play was filmed as Shoot the Works in 1934, directed by Wesley Ruggles and starring Jack Oakie, Ben Bernie and Dorothy Dell."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

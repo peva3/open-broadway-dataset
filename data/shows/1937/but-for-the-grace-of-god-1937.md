@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317851"
 title: "But For the Grace of God"
 slug: "but-for-the-grace-of-god-1937"
@@ -341,6 +341,10 @@ wikipedia:
   summary: "But for the Grace of God is a play by the British writer Frederick Lonsdale. A murder melodrama, different from his standard light comedies, it ran for 203 performances at St James's Theatre in the West End between 3 September 1946 and 1 March 1947. The original cast included Michael Gough, A. E. Matthews, Mary Jerrold and Yvonne Owen."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

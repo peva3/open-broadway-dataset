@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331751"
 title: "Prince of Broadway"
 slug: "prince-of-broadway-2017"
@@ -508,6 +508,10 @@ wikipedia:
   summary: "Prince of Broadway is a musical revue showcasing the producing career of Harold Prince. Prince himself directed the production, his final Broadway credit.\nThe show features a book by two-time Tony Award nominee David Thompson and is co-directed and choreographed by five-time Tony winner Susan Stroman. Jason Robert Brown is the musical's arranger, musical director, and orchestrator.\nThe musical premiered in October 2015 in Japan and made its Broadway debut on August 3, 2017 at the Manhattan Theatre Club's Samuel J. Friedman Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: "Harold Prince is a legend in the American theatre—the acclaimed director and producer behind a long list of America’s most iconic musicals and the winner of a staggering, record-breaking 21 Tony Awards. Now, he's bringing together six decades of magical moments in a new musical event, Prince of Broadway. This thrilling night of theatre includes hits from such celebrated musicals as West Side Story, A Funny Thing Happened on the Way to the Forum, Fiddler on the Roof, Cabaret, Evita, Company, Follies, A Little Night Music, Sweeney Todd, The Phantom of the Opera and more, in an unforgettable tribute to an unmatched Broadway career."
+  source: "playbill"
+  url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
 awards:
   - id: "playbill-331751-2018-outstanding-male-dancer-in-a-broadway-show-00"
     award: "Outstanding Male Dancer in a Broadway Show"
@@ -584,7 +588,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
-  - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
@@ -621,7 +625,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -870,11 +873,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Harold Prince is a legend in the American theatre—the acclaimed director and producer behind a long list of America’s most iconic musicals and the winner of a staggering, record-breaking 21 Tony Awards. Now, he's bringing together six decades of magical moments in a new musical event, Prince of Broadway. This thrilling night of theatre includes hits from such celebrated musicals as West Side Story, A Funny Thing Happened on the Way to the Forum, Fiddler on the Roof, Cabaret, Evita, Company, Follies, A Little Night Music, Sweeney Todd, The Phantom of the Opera and more, in an unforgettable tribute to an unmatched Broadway career.
+
+*Synopsis from [Playbill](https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -882,5 +886,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prince of Broadway](https://en.wikipedia.org/wiki/Prince_of_Broadway) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

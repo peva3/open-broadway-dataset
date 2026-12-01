@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10227"
 title: "Ring of Fire"
 slug: "ring-of-fire-2006"
@@ -628,6 +628,10 @@ wikipedia:
   summary: "Ring of Fire is a jukebox musical based on the music of Johnny Cash."
   plot: null
   awards_text: null
+synopsis:
+  text: "Johnny Cash was one of the most revered storytellers in American music. Now, his remarkable life story is told through his iconic songbook—from “I Walk the Line” and “Folsom Prison Blues” to “Country Boy” and “A Boy Named Sue.” With a cast of performers playing their own instruments, Ring of Fire takes audiences on a rousing adventure of love, faith, and struggle—told with the strength, humor, and authenticity that made Cash a music legend."
+  source: "playbill"
+  url: "https://playbill.com/production/ring-of-fire-ethel-barrymore-theatre-vault-0000004293"
 awards: []
 source_material:
   work: null
@@ -637,7 +641,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -895,12 +898,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Johnny Cash was one of the most revered storytellers in American music. Now, his remarkable life story is told through his iconic songbook—from “I Walk the Line” and “Folsom Prison Blues” to “Country Boy” and “A Boy Named Sue.” With a cast of performers playing their own instruments, Ring of Fire takes audiences on a rousing adventure of love, faith, and struggle—told with the strength, humor, and authenticity that made Cash a music legend.
+
+*Synopsis from [Playbill](https://playbill.com/production/ring-of-fire-ethel-barrymore-theatre-vault-0000004293).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -909,4 +913,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ring of Fire (musical)](https://en.wikipedia.org/wiki/Ring_of_Fire_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/ring-of-fire-ethel-barrymore-theatre-vault-0000004293): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

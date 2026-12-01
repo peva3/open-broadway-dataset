@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320589"
 title: "Night Music"
 slug: "night-music-1940"
@@ -316,6 +316,10 @@ wikipedia:
   summary: "Night Music is a 1940 play by Clifford Odets. Written in 1939 and produced by the Group Theatre, the play was a commercial failure, closing after 20 performances.\nThe play's failure contributed to the dissolution of the Group Theatre. Odets would ultimately spend several months in Hollywood, California in 1940 preparing a screenplay for Night Music, but the screenplay was never produced. It was Odets' last play for the Group Theatre, which was closed in early 1941.\nThe play, Odets' first attempt at comedy, tells the story of Steve Takis, a young film studio employee who is sent to New York City to collect two trained monkeys and bring them back to Hollywood. One of the monkeys discards his wallet and identity papers, causing havoc, and Takis winds up in jail. He is befriended by a policeman, Detective Rosenberger, and falls in love with a young actress, Fay Tucker. In her 1990 book on the Group Theatre, Real Life Drama, author Wendy Smith called the plot premise \"absurd\" and described it as a serious flaw, along with the portrayal of Takis as hostile and arrogant.\nAt the time of the production of Night Music, Group members were yearning for a commercial success that would keep the …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316537"
 title: "The Jazz Singer"
 slug: "the-jazz-singer-1927"
@@ -218,6 +218,10 @@ wikipedia:
   summary: "The Jazz Singer is a play written by Samson Raphaelson, based on his short story \"The Day of Atonement\". Producers Albert Lewis and Max Gordon staged it on Broadway, where it debuted at the Fulton Theatre in 1925. A highly influential movie adaptation was released in 1927."
   plot: "Jakie Rabinowitz, the son of Jewish immigrants, has launched a career as a jazz singer, performing in blackface under the name Jack Robin. His father, a cantor for an Orthodox synagogue on the East Side of Manhattan, disapproves of Jack's choices. In the first act, Jack visits on his father's 60th birthday. They argue, and Jack is thrown out. In the second act, Jack is preparing for his Broadway debut, which he expects to be a breakthrough for his career. Jack learns that father is seriously ill, but he first refuses to leave his rehearsals. In the third act, Jack visits his parents' home before his show, but his father has been taken to a hospital, where he dies. Rather than returning to the show, Jack goes to the synagogue to take his father's place for the Yom Kippur services."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

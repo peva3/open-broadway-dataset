@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5819"
 title: "The Magic Show"
 slug: "the-magic-show-1974"
@@ -526,6 +526,10 @@ wikipedia:
   summary: "The Magic Show is a one-act musical with a score by Stephen Schwartz and a book by Bob Randall, starring magician Doug Henning. Produced by Edgar Lansbury, Joseph Beruh, and Ivan Reitman, it opened on Broadway on May 28, 1974, at the Cort Theatre, where it ran for 1,920 performances, closing on December 31, 1978. Henning was nominated for the Tony Award for Best Featured Actor in a Musical and director Grover Dale was nominated for the Tony Award for Best Direction of a Musical.\nThe show originally began life as Spellbound, produced by Reitman with a book by David Cronenberg and music by Howard Shore. That version premiered at the Royal Alexandra Theatre in Toronto in 1973, starring Henning and Jennifer Dale. When Reitman took it to New York, the book and score were entirely replaced, but Henning's illusions and magic tricks remained unchanged.\nThe Magic Show was a rare Broadway musical with a star who could neither sing nor dance. As composer-lyricist Stephen Schwartz told critic Peter Filichia, \"This wasn't the case of writing for a star, but writing around a star.\""
   plot: "The setting for the show is a seedy nightclub, the Top Hat, where an aging alcoholic magician, Feldman the Magnificent, chews the scenery in his overly grand performance.  Manny, the Top Hat owner, wants to replace him and brings in Doug, who is very unconventional and has an assistant named Cal. Cal is in love with Doug, but he does not notice her and is focused on advancing his career. Donna and Dina are the rock act in the club. One of them dates the nephew of a big agent named Goldfarb, who is coming to the club to check out Donna and Dina's act, and everyone is excited.\nMeanwhile, Doug pays little attention to Cal and decides that he needs a \"beautiful assistant\". Cal is hurt, as Doug conjures up the beautiful Charmin.  Donna and Dina get jealous, and along with Feldman, plot to expose the secrets to Doug's tricks during the show.  Doug finally realizes he loves Cal, and gets to her before she leaves. Charmin is sent back to wherever she came from, and all ends up well."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-featured-role-musical-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323268"
 title: "Boom Boom Room"
 slug: "boom-boom-room-1973"
@@ -332,6 +332,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actress-play-03"
     award: "tony"

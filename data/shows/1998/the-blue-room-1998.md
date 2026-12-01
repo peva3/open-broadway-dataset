@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311878"
 title: "The Blue Room"
 slug: "the-blue-room-1998"
@@ -263,6 +263,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The Blue Room, David Hare's adaptation of Arthur Schnitzler's La Ronde, concerns a daisy-chain series of sexual encounters, with an actor and an actress portraying five characters each. Bringing satiric wit to scenes of romance, sex, isolation and hypocrisy, Hare constructs a window on the most complex of human relationships."
+  source: "playbill"
+  url: "https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480"
 awards:
   - id: "playbill-311878-1999-special-citation-00"
     award: "Special Citation"
@@ -305,7 +309,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -479,13 +482,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Blue Room, David Hare's adaptation of Arthur Schnitzler's La Ronde, concerns a daisy-chain series of sexual encounters, with an actor and an actress portraying five characters each. Bringing satiric wit to scenes of romance, sex, isolation and hypocrisy, Hare constructs a window on the most complex of human relationships.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -494,5 +498,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

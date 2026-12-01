@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317465"
 title: "Death Takes a Holiday"
 slug: "death-takes-a-holiday-1931"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Death Takes a Holiday is a 1934 American pre-Code romantic drama film directed by Mitchell Leisen and starring Fredric March, Evelyn Venable and Guy Standing. It is based on the 1924 Italian play La morte in vacanza by Alberto Casella (1891–1957), as adapted in English for Broadway in 1929 by Walter Ferris. The film received generally positive reviews from critics."
   plot: "After years of questioning why people fear him, Death takes on human form as Prince Sirki for three days so that he can mingle among mortals and find an answer. He finds a host in Duke Lambert after revealing himself and his intentions to the Duke, and he takes up temporary residence in the Duke's villa. However, Death falls in love with the beautiful young Grazia. As he does so, Duke Lambert, the father of Grazia's mortal lover Corrado, begs him to give Grazia up and leave her among the living.\nDeath is torn between seeking his own happiness or sacrificing it so that Grazia may live. After listening to the pleas from the Duke and his houseguests, Death finally decides to let Grazia live and returns to his true self, a black shadow. As he prepares to depart, Grazia chooses to go with him, telling him that she knew all along who he really was. Death then proclaims that love is greater than illusion and is as strong as death. He puts his arm around Grazia, and they both disappear in a flash of light."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

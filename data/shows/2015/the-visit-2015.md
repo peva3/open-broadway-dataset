@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331176"
 title: "The Visit"
 slug: "the-visit-2015"
@@ -583,6 +583,10 @@ wikipedia:
   summary: "The Visit is a musical with a book by Terrence McNally, lyrics by Fred Ebb, and music by John Kander.\nBased on Friedrich Dürrenmatt's 1956 satirical play about greed and revenge Der Besuch der alten Dame, it focuses on the world's wealthiest woman, Claire Zachanassian, who returns to her financially depressed hometown and offers its residents a new lease on life in exchange for the murder of Anton Schell, the man who abandoned her years ago."
   plot: "\"The citizens of Brachen are awaiting the visit of their very own Claire Wascher, now Claire Zachanassian, the oft-widowed, richest woman in the world. It's been a lifetime's absence during which they have fallen into utter bankruptcy. In anticipation of this visit, Anton Shell, a once prosperous shop keeper, remembers himself and Claire as young lovers (\"Prelude\"). The Mayor and the School Master have prepared a special welcome for their distinguished visitor (\"Out of the Darkness\"). All Brachen marvels at their visitor's glamorous, bejeweled presence (\"At Last\"). Claire explains the reason for it (\"I Walk Away\"). Her warm greeting to Anton makes the Mayor realize that Anton is the key to asking Claire to relieve them from their misery. Anton is confident he can (\"I Know Claire\"). He leaves to rendezvous with Claire and their old trysting place, Konrad's Village Wood, while the others exult in their good fortune. Only the School Master has forebodings about her visit (\"A Happy Ending\"). Alone in the woods, the two old lovers and their younger selves reminisce (\"You, You, You\"). Anton is convinced that she will be their salvation (\"I Must Have Been Something\"). Everyone prepares for the gala banquet that evening at the Golden Apostle Hotel in Claire's honor (\"Look at Me\"). The Mayor and the citizens tell Claire of their inexplicable decline from prosperity to utter bankruptcy (\"A Masque\"). Claire then recounts her version of events, which differs considerably from theirs (\"Eunuch's Testimony\"). In exchange for rescuing them from financial calamity, she asks for the life of Anton Shell (\"Winter\"). The Mayor expresses outrage but the seeds have been planted, and the citizens begin making purchases at Anton's store on credit (\"Yellow Shoes\").\n\nClaire reveals that it is she herself who destroyed Brachen's once booming economy (\"A Confession\"). She is resolute in her terms: Anton's death. Claire's entourage, her Butler and two Eunuchs, swear eternal fealty to her (\"I Would Never Leave You\"). Alone in the attic above his shop, Anton wrestles with his fears (\"Back and Forth\"). The School Master visits Anton and tells him how the village is turning against him (\"The Only One\"). Anton struggles with his conscience (\"Fear\"). Embracing his fate and at peace with himself, he invites family for a drive in his son's new automobile, bought, like everything else in Brachen now, on credit (\"A Car Ride\"). Knowing Anton will join her in their old trysting place, Claire reflects on the incidents that have brought her to this moment in her life (\"Love and Love Alone\"). The lovers meet for a last time to discuss their whole past, including a child who died, before the town meeting that will decide Anton's fate (\"In the Forest Again\"). Agreeing to the terms, the townspeople murder Anton, with the town doctor recording that he \"died of joy.\" The visit over, Claire tells her butler, \"Rudi, get the bags packed. We are going to Capri\" (\"Finale\")."
   awards_text: null
+synopsis:
+  text: "Based on the satirical play by Friedrich Dürrenmatt as adapted by Maurice Valency, The Visit is about greed, love, and one woman’s carefully plotted revenge. The oft-widowed Claire Zachanassian (Rivera), richest woman in the world, returns to the hardship-stricken town of her birth. The locals pray that her wealth will bring them a new lease on life, but her arrival carries a dreadful price. Rees co-stars as Anton Schell, the man who scorned Claire years ago. Sardonic and morally complex, The Visit asks \"What can your heart afford?\""
+  source: "playbill"
+  url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
 awards:
   - id: "tony-2015-actress-musical-04"
     award: "tony"
@@ -794,7 +798,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
-  - id: "playbill-331176-2015-distinguished-performance-00"
+  - id: "playbill-331176-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -839,7 +843,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
-  - id: "playbill-331176-2015-outstanding-actress-in-a-musical-00"
+  - id: "playbill-331176-2015-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2015
     category: "Outstanding Actress in a Musical"
@@ -854,7 +858,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
-  - id: "playbill-331176-2015-outstanding-book-of-a-musical-00"
+  - id: "playbill-331176-2015-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2015
     category: "Outstanding Book of a Musical"
@@ -1184,6 +1188,7 @@ Claire reveals that it is she herself who destroyed Brachen's once booming econo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Visit (musical)](https://en.wikipedia.org/wiki/The_Visit_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

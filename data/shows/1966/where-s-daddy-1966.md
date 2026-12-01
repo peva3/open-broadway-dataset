@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321547"
 title: "Where's Daddy?"
 slug: "where-s-daddy-1966"
@@ -192,6 +192,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321547-1966-theatre-world-award-00"
     award: "Theatre World Award"

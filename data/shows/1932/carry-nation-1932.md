@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314602"
 title: "Carry Nation"
 slug: "carry-nation-1932"
@@ -377,6 +377,10 @@ wikipedia:
   summary: "Carry Nation is an historical play by Frank McGrath about the temperance leader Carrie Nation. It ran on Broadway and starred American film actress Esther Dale in the title role."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

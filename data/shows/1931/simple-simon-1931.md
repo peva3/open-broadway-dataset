@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2220"
 title: "Simple Simon"
 slug: "simple-simon-1931"
@@ -376,6 +376,10 @@ wikipedia:
   summary: "Simple Simon is a Broadway musical with book by Guy Bolton, and Ed Wynn, lyrics by Lorenz Hart, music by Richard Rodgers, produced by Florenz Ziegfeld Jr., and starring Ed Wynn.\nIt originally played from February 18, 1930, to June 14, 1930, at the Ziegfeld Theatre, then reopened on March 9, 1931, at the Majestic Theatre.\nThe play, a loose plot designed to show off Ed Wynn's fumbling, clowning, punning style, cast him as a newspaper vendor who spends his time in a fairy-tale land where bad news does not exist. The song \"Ten Cents a Dance\" was introduced by Ruth Etting in this show. \"Love Me or Leave Me\" by Gus Kahn and Walter Donaldson was interpolated into the show about two months after it opened. \"I'm Yours\", by Johnny Green and Yip Harburg, was added for the tour.\n\"Dancing on the Ceiling\", cut during the Broadway previews, was eventually sung by Jessie Matthews in the London production of Ever Green, and became a standard.\nThe musical numbers written for the show included:\n\n\"Coney Island\"\n\"Don't Tell Your Folks\"\n\"Magic Music\"\n\"I Still Believe in You\"\n\"Send for Me\"\n\"Dull and Gay\"\n\"Sweetenheart\"\n\"Hunting the Fox\"\n\"Come On, Men\"\n\"Ten Cents a Dance\"\n\"Rags and Tatters\"\n\"Dancing on …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

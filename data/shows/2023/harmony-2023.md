@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-harmony-2023-10-22"
 title: "Harmony"
 slug: "harmony-2023"
@@ -696,6 +696,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the 1920s and 30s, The Comedian Harmonists sold millions of records, made dozens of films, and sold-out the biggest theaters around the world. Their heavenly harmonies and musical comedy antics catapulted these six talented young men from singing in the subway tunnels of Berlin to international superstardom. What happened next is the story of Harmony"
+  source: "playbill"
+  url: "https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023"
 awards:
   - id: "playbill-pb-harmony-2023-10-22-2024-outstanding-production-of-a-musical-00"
     award: "Outstanding Production of a Musical"
@@ -736,7 +740,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -969,11 +972,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the 1920s and 30s, The Comedian Harmonists sold millions of records, made dozens of films, and sold-out the biggest theaters around the world. Their heavenly harmonies and musical comedy antics catapulted these six talented young men from singing in the subway tunnels of Berlin to international superstardom. What happened next is the story of Harmony
+
+*Synopsis from [Playbill](https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -984,5 +988,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

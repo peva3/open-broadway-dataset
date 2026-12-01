@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322793"
 title: "Darkness at Noon"
 slug: "darkness-at-noon-1951"
@@ -288,6 +288,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1951-actor-play-00"
     award: "tony"

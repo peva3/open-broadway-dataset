@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321159"
 title: "One Bright Day"
 slug: "one-bright-day-1952"
@@ -208,6 +208,10 @@ wikipedia:
   summary: "One Bright Day is a stage play written by Sigmund Miller. It has been adapted for television at least three times."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

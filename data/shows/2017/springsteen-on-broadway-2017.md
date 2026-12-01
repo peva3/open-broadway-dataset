@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332199"
 title: "Springsteen on Broadway"
 slug: "springsteen-on-broadway-2017"
@@ -383,6 +383,10 @@ wikipedia:
   summary: "Springsteen on Broadway is a concert residency by Bruce Springsteen held at the Walter Kerr Theatre and St. James Theatre in New York City. The original residency at the Walter Kerr Theatre consisted of Springsteen performing five shows a week, Tuesday through Saturday. Preview performances began on October 3, 2017, followed by the official opening on October 12, 2017. The run was originally expected to conclude on November 26, 2017; however, due to high demand for tickets and issues with scalpers, additional dates were added through June 30, 2018. The show was extended a second time on March 20, 2018, extending the run through December 15, 2018. On June 7, 2021, Springsteen announced a limited 31-show run of Springsteen on Broadway at the St. James Theatre beginning on June 26, 2021, with additional performances through September 4, 2021.\nThe shows featured Springsteen, solo, playing guitar and piano, performing his music, restating incidents from his 2016 autobiography, Born to Run, and performing other spoken reminiscences written for the show. Springsteen's wife, Patti Scialfa, also appeared at most shows. The residency at the Walter Kerr Theatre grossed over $113 million from …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Springsteen on Broadway is a solo acoustic performance written and performed by Bruce Springsteen under the lights of Broadway. It is an intimate night with Bruce, his guitar, a piano, and his stories."
+  source: "playbill"
+  url: "https://playbill.com/production/springsteen-on-broadwaywalter-kerr-theatre-2017-2018"
 awards: []
 source_material:
   work: null
@@ -395,7 +399,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -549,14 +552,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Springsteen on Broadway is a solo acoustic performance written and performed by Bruce Springsteen under the lights of Broadway. It is an intimate night with Bruce, his guitar, a piano, and his stories.
+
+*Synopsis from [Playbill](https://playbill.com/production/springsteen-on-broadwaywalter-kerr-theatre-2017-2018).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -567,4 +571,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Springsteen on Broadway](https://en.wikipedia.org/wiki/Springsteen_on_Broadway) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/springsteen-on-broadwaywalter-kerr-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

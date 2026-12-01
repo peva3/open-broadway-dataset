@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323408"
 title: "Dogg's Hamlet, Cahoot's Macbeth"
 slug: "dogg-s-hamlet-cahoot-s-macbeth-1979"
@@ -269,6 +269,10 @@ wikipedia:
   summary: "Dogg's Hamlet, Cahoot's Macbeth are two plays by Tom Stoppard, written to be performed together. This was not the first time that Stoppard had made use of Shakespearean texts in his own plays or even the first time he had used Hamlet although the context is far different from that of his earlier Rosencrantz and Guildenstern Are Dead. Stoppard would return to the theme of artistic dissent against the Communist Party of Czechoslovakia in Rock 'n' Roll.\nIt was performed on Broadway for 28 performances and 2 previews at the 22 Steps opening October 3, 1979 and closing October 28, 1979."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

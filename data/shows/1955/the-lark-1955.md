@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322917"
 title: "The Lark"
 slug: "the-lark-1955"
@@ -423,6 +423,10 @@ wikipedia:
   summary: "The Lark (French: L'Alouette) is a 1952 play about Joan of Arc by the French playwright Jean Anouilh. It was first presented at the Théâtre Montparnasse, Paris in October 1953. Translated into English by Christopher Fry in 1955, it was then adapted by Lillian Hellman for the Broadway production in the same year.\nThe play premiered in Boston at the Plymouth Theater  on October 28, 1955 and opened on Broadway at the Longacre Theatre on November 17, 1955, where it ran for 229 performances,  closing on June 2, 1956. Starring Julie Harris as Joan and Boris Karloff as Pierre Cauchon, the cast included; Christopher Plummer as Warwick and Paul Roebling as the Dauphin. It was directed by Joseph Anthony and produced by Kermit Bloomgarden. Leonard Bernstein composed incidental music. The opening night cast remained throughout the entire run, with the sole exception of Christopher Plummer whose character Warwick was taken up by Leo Ciceri.\nThe two stars of the play reprised their roles in a 1957 television production of the play, as part of the anthology series Hallmark Hall of Fame.  In November 1956, the BBC screened their version, with Hazel Penwarden as Joan, and a supporting cast …"
   plot: "Essentially a play within a play, Joan reenacts key moments of her life throughout a trial. The play presents the trial, condemnation, and execution of Joan, but has an unusual ending. Remembering the important events in her life throughout her  questioning, Joan is subsequently condemned to death. However, Cauchon realizes, just as Joan is burning at the stake, that in her judges' hurry to condemn her, they have not allowed her to re-live the coronation of Charles VII of France. The fire is therefore extinguished, and Joan is given a reprieve. The actual end of the \"story\" is left in question, but Cauchon proclaims it a victory for Joan."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actor-play-02"
     award: "tony"

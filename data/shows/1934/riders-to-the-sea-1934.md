@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314570"
 title: "Riders to the Sea"
 slug: "riders-to-the-sea-1934"
@@ -67,6 +67,10 @@ wikipedia:
   summary: "Riders to the Sea is a play written by Irish and Literary Renaissance playwright John Millington Synge. It was first performed on 25 February 1904 at the Molesworth Hall, Dublin, by the Irish National Theater Society with Helen Laird playing Maurya. A one-act tragedy, the play is set at Inishmaan in the Aran Islands, and like all of Synge's plays it is noted for capturing the poetic dialogue of rural Ireland. The plot is based not on the traditional conflict of human wills but on the hopeless struggle of a people against the impersonal but relentless cruelty of the sea."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

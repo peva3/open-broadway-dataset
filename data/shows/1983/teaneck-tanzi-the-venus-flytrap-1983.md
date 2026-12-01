@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323659"
 title: "Teaneck Tanzi: The Venus Flytrap"
 slug: "teaneck-tanzi-the-venus-flytrap-1983"
@@ -279,6 +279,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330024"
 title: "The Road to Mecca"
 slug: "the-road-to-mecca-2012"
@@ -296,6 +296,10 @@ wikipedia:
   summary: "The Road to Mecca is a play by South African playwright Athol Fugard. It was inspired by the story of Helen Martins, who lived in Nieu-Bethesda, Eastern Cape, South Africa and created The Owl House, which is now a National heritage site."
   plot: "Miss Helen, a senior South African widow, has been working on an overgrown sculpture garden, which is a dream trip to \"Mecca\". Pastor Marius urges Helen to move to a senior home. However, Elsa, a Cape Town schoolteacher, arrives unexpectadly to encourage Helen in her art."
   awards_text: null
+synopsis:
+  text: "In a desolate stretch of the Karoo Desert in South Africa, an elderly woman has turned her home into a highly personal work of art. The townspeople are threatened by her eccentricity and want to send her to an old age home, but a younger woman, a kindred spirit, wants to save the woman and her home."
+  source: "playbill"
+  url: "https://playbill.com/productions/the-road-to-mecca-american-airlines-theatre-vault-0000013756"
 awards:
   - id: "tony-2012-lighting-design-play-01"
     award: "tony"
@@ -540,6 +544,7 @@ Miss Helen, a senior South African widow, has been working on an overgrown sculp
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Road to Mecca (play)](https://en.wikipedia.org/wiki/The_Road_to_Mecca_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/the-road-to-mecca-american-airlines-theatre-vault-0000013756): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

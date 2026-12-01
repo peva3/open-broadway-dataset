@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314075"
 title: "Idiot's Delight"
 slug: "idiot-s-delight-1936"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwright Robert E. Sherwood and presented by the Theatre Guild.  The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France, the United States and Britain. Directed by Bretaigne Windust, the cast starred Alfred Lunt (Harry Van) and Lynn Fontanne (Irene), with Sydney Greenstreet as Dr. Waldersee and Francis Compton as Achille Weber. The play was the runner-up for the 1936 New York Drama Critics' Circle Award for Best American Play."
   plot: "The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France and the United States, including a  British couple on their honeymoon."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-314075-1936-best-american-play-00"
     award: "Best American Play"

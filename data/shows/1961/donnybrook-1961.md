@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2620"
 title: "Donnybrook!"
 slug: "donnybrook-1961"
@@ -590,6 +590,10 @@ wikipedia:
   summary: "Donnybrook! is a musical, with music and lyrics by Johnny Burke and book by Robert E. McEnroe. It is based on the 1952 film The Quiet Man."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

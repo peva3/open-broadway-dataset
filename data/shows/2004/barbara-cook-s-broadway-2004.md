@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9581"
 title: "Barbara Cook's Broadway!"
 slug: "barbara-cook-s-broadway-2004"
@@ -150,6 +150,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-9581-2004-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

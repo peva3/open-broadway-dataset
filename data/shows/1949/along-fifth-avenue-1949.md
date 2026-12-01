@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3156"
 title: "Along Fifth Avenue"
 slug: "along-fifth-avenue-1949"
@@ -709,6 +709,10 @@ wikipedia:
   summary: "Along Fifth Avenue is a revue in two acts with sketches by Charles Sherman and Nat Hiken; music by Gordon Jenkins, Richard Stutz, Milton Pascal and Hiken; and lyrics by Tom Adair, Stutz, Pascal and Hiken. It was produced on Broadway in 1949."
   plot: "The revue's theme was the city of New York. The sketches and songs were set mostly in recognizable city backdrops like a restaurant, a hospital, chic shops on Fifth Avenue, an upper East Side mansion, a midtown skyscraper, outside on Fifth Avenue and at iconic New York landmarks like Rockefeller Center, Washington Square Park, and Harlem."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

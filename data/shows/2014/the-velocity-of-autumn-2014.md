@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330572"
 title: "The Velocity of Autumn"
 slug: "the-velocity-of-autumn-2014"
@@ -267,6 +267,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actress-play-04"
     award: "tony"

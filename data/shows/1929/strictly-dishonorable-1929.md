@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318369"
 title: "Strictly Dishonorable"
 slug: "strictly-dishonorable-1929"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "Strictly Dishonorable is a romantic comedy play written by Preston Sturges and first produced on Broadway in 1929.  It was adapted for the screen twice, first in 1931, then again in 1951. The play was Sturges' second Broadway production, and the first of his plays to be made into a film. The Attic Theater Company revived the show at The Flea Theater in the summer of 2014."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

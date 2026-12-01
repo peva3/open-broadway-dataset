@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322874"
 title: "King of Hearts"
 slug: "king-of-hearts-1954"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "The king of hearts is a playing card in the standard 52-card deck.\nKing of Hearts may also \nrefer to:"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

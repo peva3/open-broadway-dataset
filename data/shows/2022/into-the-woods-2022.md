@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-intothewoods-2022-07-03"
 title: "Into the Woods"
 slug: "into-the-woods-2022"
@@ -762,6 +762,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Little Red has strayed far from the path, Jack’s found a second beanstalk, Prince Charming’s eyes are wandering, and there’s a Witch living next door. Stephen Sondheim’s most popular musical turns the world of fairy tales topsy-turvy, reminding us that granted wishes often bring complications. Filled with exquisite music and brilliant lyrics, this innovative new production is sure to enchant as it ventures beyond “happily ever after.”"
+  source: "playbill"
+  url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
 awards:
   - id: "tony-2023-best-revival-of-a-musical-01"
     award: "tony"
@@ -898,7 +902,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
-  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-featured-performance-in-a-musical-00"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-featured-performance-in-a-musical-01"
     award: "Outstanding Featured Performance in a Musical"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
@@ -973,7 +977,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
-  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2023
     category: "Outstanding Revival of a Musical"
@@ -1003,7 +1007,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
-  - id: "playbill-pb-intothewoods-2022-07-03-2023-distinguished-performance-00"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -1048,7 +1052,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
-  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-02"
     award: "Outstanding Revival of a Musical"
     year: 2023
     category: "Outstanding Revival of a Musical"
@@ -1073,7 +1077,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1337,12 +1340,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Little Red has strayed far from the path, Jack’s found a second beanstalk, Prince Charming’s eyes are wandering, and there’s a Witch living next door. Stephen Sondheim’s most popular musical turns the world of fairy tales topsy-turvy, reminding us that granted wishes often bring complications. Filled with exquisite music and brilliant lyrics, this innovative new production is sure to enchant as it ventures beyond “happily ever after.”
+
+*Synopsis from [Playbill](https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1353,6 +1357,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330412"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-1996"
@@ -67,6 +67,10 @@ wikipedia:
   summary: "A Christmas Carol is a musical with music by Alan Menken, lyrics by Lynn Ahrens, and book by Mike Ockrent and Lynn Ahrens. The musical is based on Charles Dickens' 1843 novella of the same name. The show was presented annually at New York City's Theater at Madison Square Garden from December 1, 1994, to December 27, 2003."
   plot: "The opening numbers are \"The Years Are Passing By\" and \"Jolly, Rich, and Fat\". In later productions the two numbers are combined as \"Jolly Good Time.\" Scrooge first encounters the three ghosts of Christmas in their real-world guises as a lamplighter (Past), a charity show barker (Present), and a blind beggar woman (Future) (\"Nothing to Do With Me\"). Scrooge's long-suffering employee Bob Cratchit, and Bob's son Tiny Tim, purchase a Christmas chicken (\"You Mean More to Me\").\nThe visit of the ghost of Jacob Marley (\"Link By Link\"), features a half-dozen singing, dancing spirits presented with various levels of makeup and special effects. One of these ghosts in this version is known to be an old colleague of Scrooge and Marley's, Mr. Haynes, who was said to be \"mean to the bone\", resulting in his charred skeleton. Other puns include a spirit with a safe embedded in his chest, who \"never had a heart\".\nThe Ghost of Christmas Past reinforces the character's signature theme of illuminating Scrooge's worldview (\"The Lights of Long Ago\"). One notable departure from Dickens' novella in this portion of the film is its depiction of Ebenezer Scrooge's father, identified as John William Scrooge, being sentenced to debtors' prison while his horrified family looks on; this scene was inspired by an actual occurrence from Dickens' own childhood.\nThe Ghost of Christmas Present (\"Abundance and Charity\" and \"Christmas Together\"), makes his point that Christmas is a time for celebration, generosity, and fellowship. The former takes place at a fantastical version of the charity show he was seen promoting on Christmas Eve, and the latter whisks Scrooge on a tour of London that includes the homes of his nephew Fred, his clerk Bob Cratchit, and Mr. Smythe, a recently widowed client of Scrooge's lending house.\nThe entire Christmas Future (\"Dancing On Your Grave\", \"You Mean More to Me (Reprise)\", and \"Yesterday, Tomorrow, and Today\"), culminates in Scrooge's awakening in his bedroom on Christmas morning.\n\"What a Day, What a Sky\" bookends \"Nothing to Do With Me\", dramatizing Scrooge's new outlook as he races through the streets of London making amends. The show concludes with a reprise of \"Christmas Together\" featuring the entire cast."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

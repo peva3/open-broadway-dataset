@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323239"
 title: "And Miss Reardon Drinks a Little"
 slug: "and-miss-reardon-drinks-a-little-1971"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "And Miss Reardon Drinks a Little is an American play written by Paul Zindel. The story involves three sisters: Catherine, an alcoholic; Anna, a hypochondriac; and Ceil, an attention-starved socialite."
   plot: "Paul Zindel's dark comedy explores the relationship among three very different sisters after the death of their mother in the early 1960s. Having been abandoned by their father in early childhood, Catherine, Ceil, and Anna Reardon were raised in a small apartment by their mother. The three ladies are educated and become members of their local school community. Anna Reardon becomes a chemistry teacher, Catherine Reardon the assistant principal, and Ceil (Reardon) Adams is the superintendent of schools.\nThe scene of the play is in the Reardon family apartment sisters Catherine and Anna are living following the death of their mother. Several months of caring for her sick mother only to see her pass has left Anna suffering a severe nervous breakdown. She has become a complete hypochondriac, obsessed with animals and rabies. She is also on an extended break from school for allegedly molesting a male student. Catherine's reaction to both her mother's death and her sister's ailment has been to drink \"a little\". She is consistently drunk throughout the show. Ceil did not have any sort of contact with the family while her mother was suffering, but rather ran off to marry her sister Catherine's boyfriend, Edward Adams (who never appears on stage).\nCeil has come to the Reardon home to coax Catherine into having Anna committed. Neither Anna nor Catherine is interested in anything their sister has to say. Halfway through dinner, which consists of zucchini and kiwi, Fleur Stein invades the family conversation. Fleur works in guidance at Anna and Catherine's school, and wishes to butter up Mrs. Adams in attempt to gain a better salary. She is very colorful and somewhat obnoxious, which her husband, Bob, makes perfectly clear once he arrives.\nAfter a humorous, but often bitter evening, Ceil demands that Anna be locked up. Catherine refuses this demand, and Ceil essentially abandons the two women to take care of each other."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-actress-play-01"
     award: "tony"

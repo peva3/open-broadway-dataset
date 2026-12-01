@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7716"
 title: "Very Good Eddie"
 slug: "very-good-eddie-1975"
@@ -382,6 +382,10 @@ wikipedia:
   summary: "Very Good Eddie is a musical with a book by Guy Bolton and Philip Bartholomae, music by Jerome Kern, and lyrics by Schuyler Greene, with additional lyrics by Elsie Janis, Herbert Reynolds, Harry B. Smith, John E. Hazzard, Ring Lardner and Jerome Kern, and additional music by Henry Kailimai. The story was based on the farce Over Night by Bartholomae. The farcical plot concerns three couples and a sex-crazed voice teacher who board a Hudson River Day Line boat in Poughkeepsie, New York. Chaos ensues when two of the couples cross paths and accidentally trade partners. The vaudeville-style adventure continues at a hotel, where guests pop in and out of rooms while an inebriated desk clerk tries to sort through the madness.\nThe show was the second of the series of \"Princess Theatre musicals\" and was a hit for Bolton and Kern, running for 341 performances and leading to revivals and further successful collaborations."
   plot: "Note: This is a synopsis of the original 1915 Libretto. Alterations were made and many songs were added for the 1975 revival version."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1976-actor-featured-role-musical-02"
     award: "tony"
@@ -503,7 +507,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
-  - id: "playbill-7716-1976-theatre-world-award-00"
+  - id: "playbill-7716-1976-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1976
     category: "Theatre World Award"

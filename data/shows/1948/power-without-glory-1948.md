@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321020"
 title: "Power Without Glory"
 slug: "power-without-glory-1948"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Power Without Glory is a 1947 crime play by the British writer Michael Clayton Hutton. It first appeared at the New Lindsey Theatre in Notting Hill before transferring to the Fortune Theatre in London's West End where it ran for 73 performances between 5 April and 7 June 1947. The West End cast included Dirk Bogarde, Kenneth More, Maureen Pryor, Beatrice Varley and Dandy Nichols. It was filmed by the BBC the same year with the original cast. His appearance in the play brought Bogarde to the attention of filmmakers. Both he and More would go on to become stars of the Rank Organisation. It was staged at the Booth Theatre on Broadway in early 1948 with a different cast, lasting for 31 performances."
   plot: "In the East End Cliff, the younger son of a shopkeeper, murders his pregnant girlfriend. His family members attempt to shield him from the law for varying reasons."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332977"
 title: "Dream Big: Rudy Ruettiger Live on Broadway"
 slug: "dream-big-rudy-ruettiger-live-on-broadway-2019"
@@ -72,6 +72,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

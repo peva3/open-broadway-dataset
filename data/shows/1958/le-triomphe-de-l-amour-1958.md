@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321331"
 title: "Le Triomphe de l'Amour"
 slug: "le-triomphe-de-l-amour-1958"
@@ -183,6 +183,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321331-1959-theatre-world-award-00"
     award: "Theatre World Award"

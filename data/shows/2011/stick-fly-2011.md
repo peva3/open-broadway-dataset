@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329988"
 title: "Stick Fly"
 slug: "stick-fly-2011"
@@ -367,6 +367,10 @@ wikipedia:
   summary: "Stick Fly is a 2006 play written by Lydia R. Diamond."
   plot: "The show takes place at the LeVay Home, in Edgartown, as it is a point of contention where the family resides. The family was the first black family on the island, and the show deals with race, class, and gender politics."
   awards_text: null
+synopsis:
+  text: "An affluent African-American family confronts issues of race, class, sibling rivalry and parental expectations when their youngest son's fiancee visits them on Martha's Vineyard."
+  source: "playbill"
+  url: "https://playbill.com/production/stick-fly-cort-theatre-vault-0000013745"
 awards:
   - id: "tony-2012-actress-featured-role-play-04"
     award: "tony"
@@ -611,6 +615,7 @@ The show takes place at the LeVay Home, in Edgartown, as it is a point of conten
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stick Fly](https://en.wikipedia.org/wiki/Stick_Fly) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/stick-fly-cort-theatre-vault-0000013745): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

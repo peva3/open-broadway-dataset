@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323974"
 title: "I Hate Hamlet"
 slug: "i-hate-hamlet-1991"
@@ -286,6 +286,10 @@ wikipedia:
   summary: "I Hate Hamlet is a comedy-drama written in 1991 by Paul Rudnick."
   plot: "Set in John Barrymore's old apartment in New York City – at the time, the author's real-life home – the play follows successful television actor Andrew Rally as he struggles with taking on the dream role of Hamlet, dealing with a girlfriend who is keeping a firm grip on her chastity, and playing host to the ghost of John Barrymore, who, clothed as Hamlet, has come back to earth for the sole purpose of convincing Rally to play the part. Real estate agent Felicia Dantine convinces Rally to stay in the apartment and hold a seance.\nBarrymore proves to be very convincing (challenging Andrew to a sword fight in the middle of the New York loft), and Andrew decides to play Hamlet.  But when a Hollywood friend shows up offering Andrew a new role in a television pilot, with a potentially large salary and fame, Andrew is forced to choose between Shakespeare, whom his girlfriend loves, or television, where he is loved by millions."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actor-featured-role-play-01"
     award: "tony"
@@ -362,7 +366,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
-  - id: "playbill-323974-1991-theatre-world-award-00"
+  - id: "playbill-323974-1991-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1991
     category: "Theatre World Award"

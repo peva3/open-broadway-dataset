@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323960"
 title: "Lettice and Lovage"
 slug: "lettice-and-lovage-1990"
@@ -481,6 +481,10 @@ wikipedia:
   summary: "Lettice and Lovage is a comical and satirical play by Peter Shaffer. It is centered on a flamboyant tour guide who loves to embellish the history behind an English country house and who butts heads with a fact-conscious official at the house. The play was written specifically for Dame Maggie Smith, who originated the title role of Lettice Douffet in both the English and American runs of the production.  The role of Lotte Schoen was played by Margaret Tyzack.\nFollowing a tour of provincial theatres, the play was produced in London in 1987.  Its two-year run of 768 performances at the Globe Theatre counts as one of the longer runs in London theatrical history. After a year in the West End play, Smith and Tyzack were replaced by Geraldine McEwan and Sara Kestelman.\nThe play was revised by Shaffer in 1988. The first American production opened on 13 March 1990, with a preview performance of the revised play at the Ethel Barrymore Theatre in New York City. The Broadway version ran from 25 March 1990, to 23 December 1990, with a total of 286 performances. Lighting design by Ken Billington."
   plot: "Lettice and Lovage is set in England.  The action takes place in three primary locations:  the Grand Hall of Fustian House, Wiltshire, England; Miss Schoen's office at the Preservation Trust, Architrave Place, London; and Miss Douffet's basement apartment, Earls Court, London.  This synopsis delineates the action of the production seen by American audiences in 1990."
   awards_text: "1990 Tony Award Best Play (nominated)\n1990 Tony Award Best Actress in a Play: Dame Maggie Smith - winner\n1990 Tony Award Best Featured Actress in a Play: Margaret Tyzack - winner\n1990 Tony Award Best Direction of a Play (nominated)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1990-actress-play-00"
     award: "tony"
@@ -587,7 +591,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
-  - id: "playbill-323960-1990-outstanding-actress-in-a-play-00"
+  - id: "playbill-323960-1990-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1990
     category: "Outstanding Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6600"
 title: "Peter Pan"
 slug: "peter-pan-1998"
@@ -846,6 +846,10 @@ wikipedia:
   summary: "Peter Pan commonly refers to:\n\nPeter Pan (character), a fictional boy who refuses to grow up, created by Scottish author J. M. Barrie\nPeter Pan (play and novel) (1904), the play that first popularised the character\nPeter Pan may also refer to:"
   plot: null
   awards_text: null
+synopsis:
+  text: "The boy who would not grow up visits the Darling children and takes them on a magical adventure to Never-Never Land in this beloved musical version of the classic J.M. Barrie play."
+  source: "playbill"
+  url: "https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186"
 awards:
   - id: "playbill-6600-1999-outstanding-revival-of-a-musical-00"
     award: "Outstanding Revival of a Musical"
@@ -869,7 +873,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1184,11 +1187,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The boy who would not grow up visits the Darling children and takes them on a magical adventure to Never-Never Land in this beloved musical version of the classic J.M. Barrie play.
+
+*Synopsis from [Playbill](https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1196,5 +1200,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

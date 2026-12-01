@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323217"
 title: "Paris Is Out!"
 slug: "paris-is-out-1970"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "Paris Is Out! is a 1970 Broadway comedy by Richard Seff that starred Sam Levene and Molly Picon as Daniel and Hortense Brand, a married couple planning a vacation. The Broadway production ran for 96 performances after 16 previews at the Brooks Atkinson Theatre between February 2 and April 18, 1970; it was directed by Paul Aaron and produced by David Black in association with businessman and future U.S. President Donald Trump."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

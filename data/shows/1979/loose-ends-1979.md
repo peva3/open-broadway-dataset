@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323405"
 title: "Loose Ends"
 slug: "loose-ends-1979"
@@ -263,6 +263,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323405-1980-outstanding-director-of-a-play-00"
     award: "Outstanding Director of a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329738"
 title: "Everyday Rapture"
 slug: "everyday-rapture-2010"
@@ -463,6 +463,10 @@ wikipedia:
   summary: "Everyday Rapture is a musical with a book written by Sherie Rene Scott and Dick Scanlan and music by various composers. It ran Off-Broadway in 2009 and opened on Broadway in 2010. The musical is a loose autobiography of Scott herself, showing her travels from her half-Mennonite Kansas childhood to a life in show business."
   plot: null
   awards_text: null
+synopsis:
+  text: "In Everyday Rapture, Sherie Rene Scott recounts her life as a young woman on a psycho-sexual-spiritual journey from her Mennonite upbringing to a career in show business."
+  source: "playbill"
+  url: "https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365"
 awards:
   - id: "tony-2010-actress-musical-04"
     award: "tony"
@@ -622,7 +626,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -883,12 +886,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In Everyday Rapture, Sherie Rene Scott recounts her life as a young woman on a psycho-sexual-spiritual journey from her Mennonite upbringing to a career in show business.
+
+*Synopsis from [Playbill](https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -896,6 +900,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Everyday Rapture](https://en.wikipedia.org/wiki/Everyday_Rapture) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

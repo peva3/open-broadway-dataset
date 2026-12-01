@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332166"
 title: "Tootsie"
 slug: "tootsie-2019"
@@ -932,6 +932,10 @@ wikipedia:
   summary: "Tootsie is a musical comedy with music and lyrics by David Yazbek and a book by Robert Horn. The musical is based on the 1982 American comedy film of the same name written by Larry Gelbart, Murray Schisgal, and Don McGuire. The musical made its world premiere try-out at the Cadillac Palace Theatre in Chicago in September 2018. Like the film, the musical tells the story of a talented but volatile actor whose reputation for being difficult forces him to adopt a new identity as a woman in order to land a job. The original movie revolved around a daytime soap opera, while the show involves a Broadway musical."
   plot: "Michael Dorsey, a struggling actor, is fired after causing a scene during rehearsals in a show directed by Ron Carlisle. Due to his demeanor, he is unable to get any other parts (\"Opening Number\"). While closing up the steakhouse they work at, Michael complains to his roommate, Jeff Slater, that nobody wants to hire him. Since it's Michael's 40th birthday, Jeff decides to read him the bucket list he made when he was 19, reading off everything Michael swore to accomplish in 20 years. Michael, angered by this, thinks about how little he's accomplished (\"Whaddya Do\"). Sandy Lester, Michael's neurotic ex-girlfriend, arrives at their apartment for his birthday and immediately starts bickering about how terrible her life is. Michael, expecting a party, arrives and is surprised by Sandy and Jeff. After thanking them, Sandy gets Michael to help her with her audition for the musical Juliet's Curse. She panics about all the things she knows will happen at her audition (\"What's Gonna Happen\").\nMichael goes to his agent, Stan Fields, that afternoon and demands to know why he didn't get called back. They argue and Stan tells him that he is incredibly hard to work and get along with and that he will never work again. Michael storms out, desperate for a job. But while looking through Sandy's script, he gets an idea (\"Whaddya Do Reprise 1\"). At the auditions, women are auditioning for the role of the Nurse but are all getting turned down. When it's finally Sandy's turn she refuses to stop singing the moment she gets turned down but eventually gives up and leaves. Dorothy Michaels, Michael's made up female alter ego, enters and humbles the producer Rita Marshall. She sings the audition song and is hired by Ron and Rita (\"I Won't Let You Down\"). Dorothy meets Jeff at the steakhouse and reveals himself to be Michael, to Jeff's dismay. Jeff tells him that what he is doing is stupid and incredibly harmful to any kind of woman and asks what he will tell Sandy, since he took her role. Michael says they won't tell her and talks about his plans with Dorothy. The next day at rehearsals, Dorothy witnesses the mess of a show that is Juliet's Curse. She meets the dimwit reality star winner of Race to Bachelor Island, Max Van Horn, who was cast as Romeo's brother named Craig. She also meets the actress starring as Juliet, Julie Nichols. They perform the song of Juliet celebrating her survival, choreographed by Ron Carlisle (\"I'm Alive\").\nAfter the show, Julie and Dorothy have lunch together. Julie tells Dorothy about her dreams and about how she chose them over a relationship, and she'd do it again (\"There Was John\"). Dorothy and Julie agree on a way to make the show better. After a few days at rehearsal, Dorothy improvises getting Craig to fall in love with the Nurse instead of Juliet. Ron is infuriated with this, but everyone in the team sides with Dorothy, including Rita. She lets Dorothy lead the show. Everyone is extremely happy with the changes and having Dorothy as their new leader. Rita changes the show's name to Juliet's Nurse (\"I Like What She's Doing\"). After the show, Dorothy and Julie head back to Julie's apartment. While Julie talks about herself and Dorothy listens, Michael is realizing that he is in love with her (\"Who Are You\").\nMichael heads back home to tell Jeff about his day with Julie, which is interrupted by Sandy at the door. She asks Michael where he's been and tells him she's been devastated about not getting the part. After a small tangent of how horrible her life is, Michael promises to have dinner with her to make it up to her. She agrees to it, but panics knowing that something will go wrong and Michael will probably stand her up (\"What's Gonna Happen Reprise\"). She leaves. Jeff tells Michael that what Michael's doing is ridiculous, and he won't be able to get away with it without hurting people, which he is already doing. Michael is too blind to understand this; he disagrees and says Dorothy will be successful and around …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2019-best-musical-04"
     award: "tony"
@@ -1338,7 +1342,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
-  - id: "playbill-332166-2019-outstanding-book-of-a-musical-00"
+  - id: "playbill-332166-2019-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2019
     category: "Outstanding Book of a Musical"
@@ -1368,7 +1372,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
-  - id: "playbill-332166-2019-outstanding-director-of-a-musical-00"
+  - id: "playbill-332166-2019-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2019
     category: "Outstanding Director of a Musical"
@@ -1413,7 +1417,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
-  - id: "playbill-332166-2019-outstanding-actor-in-a-musical-00"
+  - id: "playbill-332166-2019-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2019
     category: "Outstanding Actor in a Musical"
@@ -1428,7 +1432,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
-  - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2019
     category: "Outstanding Featured Actress in a Musical"
@@ -1473,7 +1477,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
-  - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-walkingwithghosts-2022-10-23"
 title: "Walking with Ghosts"
 slug: "walking-with-ghosts-2022"
@@ -229,6 +229,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "As a young boy growing up on the outskirts of Dublin, Gabriel Byrne sought refuge in a world of imagination among the fields and hills near his home, at the edge of a rapidly encroaching city. Moving between sensual recollection of childhood in a now almost vanished Ireland and a commentary on stardom in Hollywood, he returns to Broadway to reflect on a life’s journey. Gabriel Byrne on stage. In his own words."
+  source: "playbill"
+  url: "https://playbill.com/production/walking-with-ghosts-broadway-music-box-theatre-2022"
 awards: []
 source_material:
   work: null
@@ -242,7 +246,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -397,13 +400,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+As a young boy growing up on the outskirts of Dublin, Gabriel Byrne sought refuge in a world of imagination among the fields and hills near his home, at the edge of a rapidly encroaching city. Moving between sensual recollection of childhood in a now almost vanished Ireland and a commentary on stardom in Hollywood, he returns to Broadway to reflect on a life’s journey. Gabriel Byrne on stage. In his own words.
+
+*Synopsis from [Playbill](https://playbill.com/production/walking-with-ghosts-broadway-music-box-theatre-2022).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -415,4 +419,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/walking-with-ghosts-broadway-music-box-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

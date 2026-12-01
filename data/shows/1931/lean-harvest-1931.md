@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314620"
 title: "Lean Harvest"
 slug: "lean-harvest-1931"
@@ -239,6 +239,10 @@ wikipedia:
   summary: "Lean Harvest is a 1931 play by the British writer Ronald Jeans. It portrays a married couple in the years after the First World War, with the New Statesman review concluding that the moral of the play was \"too much money and too little money are equally dangerous to married happiness\".\nIts original run at St Martin's Theatre in London's West End ran for 123 performances between 7 June and 21 August 1931. It starred Leslie Banks, who also directed, as well as Diana Wynyard, Nigel Bruce, Douglas Jefferies, E. Vivian Reynolds, Joan Swinstead and Allan Wade. It was produced by Raymond Massey. It then transferred to the Forrest Theatre on Broadway, where it ran for 31 performances from 13 October 1931 with Banks and Bruce reprising their roles."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

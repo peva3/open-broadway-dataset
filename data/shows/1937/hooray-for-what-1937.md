@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5128"
 title: "Hooray For What!"
 slug: "hooray-for-what-1937"
@@ -756,6 +756,10 @@ wikipedia:
   summary: "Hooray for What! is an anti-war musical with music by Harold Arlen, lyrics by  E. Y. Harburg and a book by Howard Lindsay and Russel Crouse. It introduced the song \"Down With Love\"."
   plot: "In Sprinkle, Indiana, Chuckles, a chemist, accidentally discovers a poisonous gas that could dominate the world. Breezy Cunningham is a weapons manufacturer, and tries to get the formula; when Chuckles refuses, Breezy hires the famous and alluring spy Stephanie Stephanovich to tempt it from Chuckles. Chuckles does not give in to Stephanie's wiles but goes to the League of Nations Peace Conference in Geneva to try to sell his discovery, which has somehow turned into a \"love\" potion. Meanwhile, Breezy, Stephanie, and their cohorts try to obtain the formula for the poisonous gas."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

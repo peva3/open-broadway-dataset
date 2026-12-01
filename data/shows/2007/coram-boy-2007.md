@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11366"
 title: "Coram Boy"
 slug: "coram-boy-2007"
@@ -769,6 +769,10 @@ wikipedia:
   summary: "Coram Boy is a play written by Helen Edmundson with music composed by Adrian Sutton, based on the 2000 children's novel of the same name by Jamila Gavin, an epic adventure that concerns the theme of child cruelty.  The play is called a \"play with music\", rather than a musical."
   plot: "The action takes place in the eighteenth century.  \nThe benevolent Thomas Coram has recently opened a Foundling Hospital in London called the \"Coram Hospital for Deserted Children\".  Unscrupulous men, known as \"Coram men\", take advantage of the situation by promising desperate mothers to take their unwanted children to the hospital for a fee.  The story follows a range of characters, focusing on two orphans: Toby, saved from an African slave ship; and Aaron, the deserted son of the heir to an estate, as their lives become closely involved with this true and tragic episode of British social history."
   awards_text: "Tony Award nominations (no wins):\n\nBest Featured Actress in a Play\nXanthe Elbrick\nJan Maxwell\nBest Direction of a Play\nBest Scenic Design of a Play\nBest Costume Design of a Play\nBest Lighting Design of a Play\n2007 Theatre World Award - Xanthe Elbrick (winner)\nDrama Desk Award nominations for Outstanding Featured Actress in a Play:\n\nXanthe Elbrick\nJan Maxwell\nOuter Critics Circle Award nominations (no wins):\n\nOutstanding New Broadway Play\nOutstanding Director of a Play (Lucille Lortel Award)\nOutstanding Set Design (Ti Green & Melly Still)\nOutstanding Lighting Design (Paule Constable)\nOlivier Award Nominations (no wins) \nBest new play (Helen Edmundson)\nBest performance in a supporting role (Paul Ritter)\nBest Director (Melly Still)\nBest Sound (Christopher Shutt)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2007-actress-featured-role-play-01"
     award: "tony"
@@ -875,7 +879,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/coram-boy-imperial-theatre-vault-0000006029"
-  - id: "playbill-11366-2007-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11366-2007-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2007
     category: "Outstanding Featured Actress in a Play"

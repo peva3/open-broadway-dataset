@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311671"
 title: "A Man For All Seasons"
 slug: "a-man-for-all-seasons-2008"
@@ -471,6 +471,10 @@ wikipedia:
   summary: "A Man for All Seasons is a play by Robert Bolt based on the life of Sir Thomas More. An early form of the play had been written for BBC Radio in 1954, and a one-hour live television version starring Bernard Hepton was produced in 1957 by the BBC, but after Bolt's success with The Flowering Cherry, he reworked it for the stage.\nIt was first performed in London opening at the Globe Theatre (now Gielgud Theatre) on 1 July 1960. It later found its way to Broadway, enjoying a critically and commercially successful run of over a year. It has had several revivals, and was subsequently made into a multi-Academy Award-winning 1966 feature film and a 1988 television movie.\nThe plot is based on the historical events leading up to the execution of More, the 16th-century Lord Chancellor of England, who refused to endorse Henry VIII's wish to divorce his wife Catherine of Aragon, who did not bear him a surviving son, so that he could marry Anne Boleyn.\nThe play portrays More as a man of principle, envied by rivals such as Thomas Cromwell, but loved by the common people and by his family."
   plot: null
   awards_text: null
+synopsis:
+  text: "Robert Bolt's historical drama follows Sir Thomas More, the 16th-century Chancellor of England, as he clashes with Henry VIII for refusing to support his divorce and faces persecution for honoring his conscience."
+  source: "playbill"
+  url: "https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370"
 awards:
   - id: "playbill-311671-2009-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"
@@ -495,7 +499,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -711,12 +714,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Robert Bolt's historical drama follows Sir Thomas More, the 16th-century Chancellor of England, as he clashes with Henry VIII for refusing to support his divorce and faces persecution for honoring his conscience.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -724,5 +728,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

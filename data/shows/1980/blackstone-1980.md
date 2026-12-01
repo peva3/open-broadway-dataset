@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2853"
 title: "Blackstone!"
 slug: "blackstone-1980"
@@ -272,6 +272,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2853-1981-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

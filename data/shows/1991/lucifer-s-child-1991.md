@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323970"
 title: "Lucifer's Child"
 slug: "lucifer-s-child-1991"
@@ -159,6 +159,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actress-play-02"
     award: "tony"

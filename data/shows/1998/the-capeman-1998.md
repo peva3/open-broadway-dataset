@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3839"
 title: "The Capeman"
 slug: "the-capeman-1998"
@@ -1108,6 +1108,10 @@ wikipedia:
   summary: "The Capeman is a musical play with music by Paul Simon and book and lyrics by Simon and Derek Walcott based on the life of convicted murderer Salvador Agrón. The play opened at the Marquis Theatre in 1998 to poor reviews and ran for 68 performances.\nA blend of doo-wop, gospel, and Latin music, it received Tony Award nominations for Best Original Score, Best Orchestrations and Best Scenic Design.  Renoly Santiago received a Drama Desk nomination for Outstanding Featured Performer in a Musical.  Ednita Nazario won the Theater World Award for her performance.\nIn 2008, Simon and the Spanish Harlem Orchestra performed The Capeman at the Brooklyn Academy of Music with some of the original cast and other well-known artists. Simon also devoted a section of his two-night performances at the Beacon Theatre to The Capeman. The NY Public Theater presented a concert production of the musical in the Summer of 2010 at Central Park's Delacorte Theater, directed by Diane Paulus."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1998-orchestrations-03"
     award: "tony"

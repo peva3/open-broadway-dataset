@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6008"
 title: "Mexican Hayride"
 slug: "mexican-hayride-1944"
@@ -1025,6 +1025,10 @@ wikipedia:
   summary: "Mexican Hayride is a musical with a book by Herbert Fields and Dorothy Fields and music and lyrics by Cole Porter. The show opened  on Broadway in 1944."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

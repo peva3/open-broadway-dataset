@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315554"
 title: "Diamond Lil"
 slug: "diamond-lil-1928"
@@ -362,6 +362,10 @@ wikipedia:
   summary: "Diamond Lil is a 1928 play by American actress and playwright Mae West. Prior to Diamond Lil, she had written a number of plays that were closed down due to either poor ticket sales or censorship issues with the establishments of the time, despite the fact that many high-ranking officials attended these plays.  Diamond Lil, about a racy woman in the 1890s, was her first major Broadway success, and was the basis for her character Lady Lou in her 1933 film She Done Him Wrong.\nBoth West and the play were the final performers at the Nixon Theater in Pittsburgh, Pennsylvania before the theater was closed for a skyscraper development on April 29, 1950."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

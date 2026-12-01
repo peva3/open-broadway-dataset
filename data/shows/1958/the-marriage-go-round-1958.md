@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322970"
 title: "The Marriage-Go-Round"
 slug: "the-marriage-go-round-1958"
@@ -130,6 +130,10 @@ wikipedia:
   summary: "The Marriage-Go-Round is a 1958 play written by Leslie Stevens. The 1961 film adaptation of the same name, written and produced by Stevens, stars Susan Hayward, James Mason and Julie Newmar, who reprised her role from the play. The play follows a happily married academic couple whose life is upended when a bold young Swedish visitor tries to persuade the husband to father her child.\nThe play was inspired by a suggestion that dancer Isadora Duncan supposedly made to playwright George Bernard Shaw: The two of them should have a child because \"with your mind and my body, think what a person it would be!\"  The play, a sex comedy, was a Broadway theatre success with a run of over 700 performances; it did poorly at the film box office ."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actress-play-01"
     award: "tony"

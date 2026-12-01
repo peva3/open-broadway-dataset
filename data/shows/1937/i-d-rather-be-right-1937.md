@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5188"
 title: "I'd Rather Be Right"
 slug: "i-d-rather-be-right-1937"
@@ -786,6 +786,10 @@ wikipedia:
   summary: "I'd Rather Be Right is a 1937 musical with a book by Moss Hart and George S. Kaufman, lyrics by Lorenz Hart, and music by Richard Rodgers.  The story is a Depression-era political satire set in New York City about Washington politics and political figures such as President Franklin D. Roosevelt. The plot centers on Peggy Jones (Joy Hodges) and her boyfriend Phil (Austin Marshall), who needs a raise in order for them to get married. The President steps in and solves their dilemma."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

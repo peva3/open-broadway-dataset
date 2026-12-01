@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3167"
 title: "America's Sweetheart"
 slug: "america-s-sweetheart-1931"
@@ -315,6 +315,10 @@ wikipedia:
   summary: "America's Sweetheart is a musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart and book by Herbert Fields."
   plot: "The show is a Hollywood satire, and is mainly set in Los Angeles but with some scenes in Agua Caliente, Tijuana in Mexico and in the state of Tennessee. Two young lovers hitchhike to Hollywood to make their fortune. The girl hits it big and loses interest in her boyfriend, who hasn't fared as well. Later, the introduction of talking pictures reverses their fortunes, and the boyfriend's career eclipses the girlfriend's, but they make up."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323321"
 title: "California Suite"
 slug: "california-suite-1976"
@@ -290,6 +290,10 @@ wikipedia:
   summary: "California Suite is a 1976 play by Neil Simon. Similar in structure to his earlier Plaza Suite, the comedy is composed of four playlets set in Suite 203-04, which consists of a living room and an adjoining bedroom with an ensuite bath, in The Beverly Hills Hotel."
   plot: "In \"Visitor from New York\", Hannah Warren is a Manhattan workaholic who flies to Los Angeles to retrieve her teenage daughter Jenny after she leaves home to live with her successful screenwriter father William. The bickering, divorced couple is forced to decide what living arrangements are best for the girl.\nConservative, middle-aged businessman Marvin Michaels is the \"Visitor from Philadelphia\", who awakens to discover a prostitute named Bunny unconscious in his bed after consuming a bottle of vodka. With his wife Millie on her way up to the suite, he must find a way to conceal all traces of his uncharacteristic indiscretion.\nThe \"Visitors from London\" are British actress Diana Nichols, a first-time nominee for the Academy Award for Best Actress, and her husband Sidney, a once-closeted antique dealer who increasingly has become indiscreet about his sexual orientation. The Oscar is an honor that could revive her faltering career, but Diana knows she doesn't have a chance of winning. She is in deep denial about the true nature of her marriage of convenience, and as she prepares for her moment in the spotlight, her mood fluctuates from hope to panic to despair.\nThe \"Visitors from Chicago\" are two affluent couples who are best friends. Stu Franklyn and his wife Gert and Mort Hollender and his wife Beth are taking a much-needed vacation together. Things begin to unravel quickly when Beth is hurt during a tennis match, and Mort accuses Stu of causing her injury."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

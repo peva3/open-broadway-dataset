@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323368"
 title: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds"
 slug: "the-effect-of-gamma-rays-on-man-in-the-moon-marigolds-1978"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds is a play written by Paul Zindel, a playwright and science teacher. Zindel received the 1971 Pulitzer Prize for Drama and a New York Drama Critics' Circle Award for the work.\nThe play centers on a project for a science fair and the family life of the protagonist. It was performed throughout the 20th century and made into a film."
   plot: "The play revolves around a dysfunctional family consisting of single mother Beatrice and her two daughters, Ruth and Tillie, who try to cope with their abysmal status in life. The play is a lyrical drama, reminiscent of Tennessee Williams' style.\nShy Matilda Hunsdorfer, nicknamed Tillie, prepares an experiment involving marigolds raised from seeds exposed to radioactivity for her science fair. She is, however, constantly thwarted by her self-centered and abusive mother, Beatrice, and by her extroverted yet unstable sister Ruth, who submits to her mother's will. Over the course of the play, Beatrice constantly tries to stamp out any opportunities Tillie has of succeeding, due to Beatrice's own lack of success in life. As the play progresses, the paths of the three characters diverge: Ruth has a nervous collapse while attempting to stand up to Beatrice, who, driven to the verge of insanity by her deep-seated enmity, impulsively kills the girls' pet rabbit, and wallows in her own perceived insignificance. Tillie meanwhile (much like her project's deformed yet beautiful, hardy marigolds) wins the science fair through sheer perseverance."
   awards_text: "The play won the Pulitzer Prize for Drama for 1971.\n\nWinners\n1970 New York Drama Critics' Circle Award, Best American Play, Paul Zindel\n1970 Clarence Derwent Award, Pamela Payton-Wright\n1970 Obie Award\nDistinguished Direction, Melvin Bernhardt\nDistinguished Performance, Pamela Payton-Wright\nBest American Play, Paul Zindel\nBest Performance, Sada Thompson"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323368-1978-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

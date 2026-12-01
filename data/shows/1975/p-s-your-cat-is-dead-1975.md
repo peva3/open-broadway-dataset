@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323292"
 title: "P. S. Your Cat Is Dead!"
 slug: "p-s-your-cat-is-dead-1975"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "P.S. Your Cat Is Dead is a novel by James Kirkwood Jr., originally published in 1972, adapted from his play. The book and play later were adapted to film in 2002."
   plot: "Abandoned by his girlfriend on New Year's Eve, and still unaware that his beloved cat Bobby Seale has died in an animal clinic, hopeless New York actor Jimmy Zoole is feeling depressed and unstable when he happens across a cat burglar named Vito in his apartment. Furious, he beats the stranger unconscious and ties him to his kitchen sink. Jimmy begins to torment his terrified captive; however, the unlikely pair soon establish a bond. Vito once had a wife whom he left when she refused to sleep with him after becoming a strict Catholic. Jimmy questions his own sexual orientation as his relationship with Vito takes on an erotic dimension, and they part amicably.Vito returns having decided to exact revenge on a rich dealer who promised yet never delivered a tombstone for his employee/Vito’s best friend, Jitters. In the end, Jimmy and Vito, now working as a team, sell a stash of the dealer’s stolen drugs and run away together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323292-1975-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316417"
 title: "Three-Cornered Moon"
 slug: "three-cornered-moon-1933"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "Three Cornered Moon is a 1933 American pre-Code comedy film directed by Elliott Nugent, written by Ray Harris and S.K. Lauren, and starring Claudette Colbert, Richard Arlen, Mary Boland, and Wallace Ford. Based on a 1933 play by Gertrude Tonkonogy Friedberg, the film reached No. 9 in the National Board of Review Awards top-10 films in 1933. Film critic Leonard Maltin identifies it as one of the \"25 Vintage Movies You Really Shouldn't Miss\". This film is often mentioned as one of the earliest examples of screwball comedy."
   plot: "Difficulties overtake a well-to-do family in New York when, due to margin calls, they lose all their money in the Great Depression, but all their problems are resolved magically in the end."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

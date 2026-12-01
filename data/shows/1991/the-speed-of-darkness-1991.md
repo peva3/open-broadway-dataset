@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323966"
 title: "The Speed of Darkness"
 slug: "the-speed-of-darkness-1991"
@@ -275,6 +275,10 @@ wikipedia:
   summary: "The Speed of Darkness is a 1989 play written by Steve Tesich. The play is about two Vietnam War veterans who meet again after eighteen years. One man, Joe. is a success, while the other, Lou, is a failure. A long hidden secret threatens to destroy both men.\nThe play opened in Chicago at the Goodman Theatre in 1989 and debuted on Broadway in 1991 at the Belasco Theatre. The 1991 production received two Tony Award nominations for best actor and actress in a play,"
   plot: "Joe is a successful businessman and a popular member of his community. He is a Vietnam War veteran. A hero to his neighbors. A construction contractor who has achieved phenomenal commercial success after the war. He is a family man. He has been named South Dakota's Man of the Year.\nEverything is going perfectly until he meets a fellow Vietnam War vet, Lou. Lou, by contrast, is a total failure, a homeless man who has been shattered by the war. During this unexpected encounter, Lou reveals secrets that threaten to undermine Joe's perfect world. Joe discovers that his daughter is not his own. But what brings their world crashing down is the long-held secret that Lou reveals on how Joe began his rise to success.\nJoe's fortune was based on a crime. Both Joe and Lou were complicit. They had illegally dumped barrels of toxic waste on the bluffs overlooking the area. The toxins polluted and poisoned the water supply in the region. Lou commits suicide. Joe must come to terms with their illegal act."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actor-featured-role-play-03"
     award: "tony"
@@ -336,7 +340,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-speed-of-darkness-belasco-theatre-vault-0000010774"
-  - id: "playbill-323966-1991-outstanding-actor-in-a-play-00"
+  - id: "playbill-323966-1991-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1991
     category: "Outstanding Actor in a Play"

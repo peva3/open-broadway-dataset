@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314082"
 title: "Mother"
 slug: "mother-1935"
@@ -269,6 +269,10 @@ wikipedia:
   summary: "Mother is a 1910 play which was the first successful play by Jules Eckert Goodman.\nThe play was first performed on March 7, 1910 in Plainfield, New Jersey.  Produced by William A. Brady, it debuted on Broadway on September 7, 1910 at the Hackett Theatre.  It played at the Hackett through December 3, 1910, and then moved to the Circle(?) Theatre, where it opened on December 5 and ran through December 31, for a total run of 133 performances.\nThe play was adapted to the screen in a 1914 silent film of the same name."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

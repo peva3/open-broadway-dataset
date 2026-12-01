@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330400"
 title: "Motown the Musical"
 slug: "motown-the-musical-2013"
@@ -1476,6 +1476,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Motown The Musical charts Motown Founder Berry Gordy's journey from featherweight boxer to the heavyweight music mogul who launched the careers of Diana Ross, Michael Jackson, Stevie Wonder, Smokey Robinson, Marvin Gaye and many more."
+  source: "playbill"
+  url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
 awards:
   - id: "tony-2013-actress-musical-03"
     award: "tony"
@@ -1650,7 +1654,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2054,11 +2057,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Motown The Musical charts Motown Founder Berry Gordy's journey from featherweight boxer to the heavyweight music mogul who launched the careers of Diana Ross, Michael Jackson, Stevie Wonder, Smokey Robinson, Marvin Gaye and many more.
+
+*Synopsis from [Playbill](https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -2067,6 +2071,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

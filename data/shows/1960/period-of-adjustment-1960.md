@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323028"
 title: "Period of Adjustment"
 slug: "period-of-adjustment-1960"
@@ -227,6 +227,10 @@ wikipedia:
   summary: "Period of Adjustment (subtitled High Point is Built Over a Cavern) is a 1960 play by Tennessee Williams that was adapted in the film version of 1962.\nBoth the stage and film versions are set on Christmas Eve and tell the gentle, light-hearted story of two couples, one newlywed and the other married for five years, both experiencing pains and difficulties in their relationships. The two male characters are veterans of the Korean War. The younger of the two experiences post traumatic stress (shellshock, battle fatigue, combat stress reaction), and the older man suffers from feelings of inadequacy towards his wife, the daughter of his boss. However, the observance of each other’s troubles brings both couples to realize what they have and to reconcile their own relationships.\nWilliams wrote the first draft of the play in November 1958 \"in a rush of activity partly induced by drugs.\" It was workshopped for a week in December 1958 and officially premiered at the Helen Hayes Theatre on Broadway on November 10, 1960. It was presented  directed by George Roy Hill, the stage settings and lighting were by Jo Mielziner, the costumes were by Patricia Zipprodt, General Manager Joseph Harris, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actress-play-02"
     award: "tony"

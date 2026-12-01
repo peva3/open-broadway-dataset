@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thesharkisbroken-2023-07-30"
 title: "The Shark is Broken"
 slug: "the-shark-is-broken-2023"
@@ -338,6 +338,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "FADE IN: The open ocean, 1974. Production on JAWS is delayed…again. The film’s lead actors—theatre veteran Robert Shaw and young Hollywood hotshots, Richard Dreyfuss and Roy Scheider—are crammed into a too-small boat, entirely at the mercy of foul weather and a faulty mechanical co-star. Alcohol flows, egos collide, and tempers flare on a chaotic voyage that just might lead to cinematic magic…if it doesn’t sink them all."
+  source: "playbill"
+  url: "https://playbill.com/production/the-shark-is-broken-broadway-john-golden-theatre-2023"
 awards:
   - id: "playbill-pb-thesharkisbroken-2023-07-30-2024-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"
@@ -379,7 +383,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -558,12 +561,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+FADE IN: The open ocean, 1974. Production on JAWS is delayed…again. The film’s lead actors—theatre veteran Robert Shaw and young Hollywood hotshots, Richard Dreyfuss and Roy Scheider—are crammed into a too-small boat, entirely at the mercy of foul weather and a faulty mechanical co-star. Alcohol flows, egos collide, and tempers flare on a chaotic voyage that just might lead to cinematic magic…if it doesn’t sink them all.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-shark-is-broken-broadway-john-golden-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -574,5 +578,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-shark-is-broken-broadway-john-golden-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

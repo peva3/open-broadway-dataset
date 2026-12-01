@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312458"
 title: "Middle of the Night"
 slug: "middle-of-the-night-1956"
@@ -203,6 +203,10 @@ wikipedia:
   summary: "Middle of the Night may refer to:\n\nMiddle of the Night (novel), a 2024 novel by Riley Sager\nMiddle of the Night, a 1954 play by Paddy Chayefsky\nMiddle of the Night (film), a 1959 film based on the play\n\"Middle of the Night\" (The Vamps and Martin Jensen song), 2017\n\"Middle of the Night\" (Elley Duhé song), 2020\n\"Middle of the Night\", a song by Amy Shark from the 2018 album Love Monster\n\"Middle of the Night\", a song by Brotherhood of Man from the 1978 album Higher Than High\n\"Middle of the Night\", a song by Monsta X from the 2020 album All About Luv\n\"Middle of the Night\", a 1952 B-side to \"One Mint Julep\", by the Clovers"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actor-play-04"
     award: "tony"

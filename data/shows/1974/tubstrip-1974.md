@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321771"
 title: "Tubstrip"
 slug: "tubstrip-1974"
@@ -171,6 +171,10 @@ wikipedia:
   summary: "Tubstrip is a risqué comedy set in a gay bathhouse written by Jerry Douglas. The original production, also directed by Douglas, premiered off-Broadway in 1973, played in eight other cities, and then opened on Broadway in 1974 with adult film star Casey Donovan in the lead role."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

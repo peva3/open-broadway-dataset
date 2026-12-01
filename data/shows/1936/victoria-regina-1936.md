@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315992"
 title: "Victoria Regina"
 slug: "victoria-regina-1936"
@@ -591,6 +591,10 @@ wikipedia:
   summary: "Victoria Regina is a 1934 play by Laurence Housman about Queen Victoria, staged privately in London in 1935, produced on Broadway in 1935, and given its British public premiere in 1937."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

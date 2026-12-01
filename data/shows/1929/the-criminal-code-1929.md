@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317471"
 title: "The Criminal Code"
 slug: "the-criminal-code-1929"
@@ -233,6 +233,10 @@ wikipedia:
   summary: "The Criminal Code is a 1931 American pre-Code romantic crime drama film directed by Howard Hawks and starring Walter Huston and Phillips Holmes. The screenplay, based on a 1929 play of the same name by Martin Flavin, was written by Fred Niblo Jr. and Seton I. Miller, who were nominated for Best Adaptation at the 4th Academy Awards. The film is the first of three film adaptations of the play released by Columbia Pictures. It was followed by Penitentiary (1938) and Convicted (1950)."
   plot: "In the film, Robert Graham, convicted of manslaughter after a drunken brawl, underwent 6 years of hard labor in the prison jute mill, which changed Graham from a polite man into a hardened convict. Mark Brady, the former district attorney who had prosecuted Graham and many of the men in the prison, becomes the warden and the prisoners stage a loud but nonviolent protest. Brady desires to become the state's governor following his term as warden.\nThe penitentiary's doctor recommends that Graham be offered a change of duties before psychological damage becomes irreversible. Brady assigns Graham to become his valet. Graham enjoys the change, especially the company of the warden's pretty young daughter Mary.\nOne of Graham's cellmates tries to escape with two others, but one of them is a stool pigeon who inadvertently discloses the plan to prison authorities, and the escape is a fiasco in which a guard kills a prisoner. Ned Galloway, Graham's other cellmate, finds the informer in the prison office and murders him. Although Graham is discovered in the office when Brady discovers the crime, Brady believes that Graham is not the culprit but knows the murderer's identity. Promising Graham parole, Brady and the cruel guard Captain Gleason aggressively demand the name of the killer, but Graham remains loyal to the prisoners' code of silence and will not betray Galloway. Brady sends him to \"the hole\", hoping that solitary confinement will convince Graham to change his mind.\nMary returns from a trip and is shocked to learn that Graham has been punished. She proclaims her love for him and urges Brady to release him. Brady's love for his daughter causes him to pledge that he will try to secure Graham's release. Galloway, grateful that Graham has not betrayed him, intentionally causes himself to be sent to the hole in order to protect Graham by killing Gleason, against whom he had a longstanding grudge."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

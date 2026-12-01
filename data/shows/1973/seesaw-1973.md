@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2768"
 title: "Seesaw"
 slug: "seesaw-1973"
@@ -704,6 +704,10 @@ wikipedia:
   summary: "Seesaw is a 1973 American musical with a book by Michael Bennett, music by Cy Coleman, and lyrics by Dorothy Fields.\nBased on the William Gibson play Two for the Seesaw, the plot focuses on a brief affair between Jerry Ryan, a young lawyer from Nebraska, and Gittel Mosca, a kooky, streetwise dancer from the Bronx. The musical numbers evoke colorful aspects of New York City life but have relatively little to do with the story. The most notable feature of the score's original orchestrations by Larry Fallon was their wide use of brass instruments."
   plot: null
   awards_text: null
+synopsis:
+  text: "A straight-laced lawyer has a love affair with an uninhibited dancer in New York, in Cy Coleman, Dorothy Fields and Michael Bennett's musical adaptation of William Gibson's play Two for the Seesaw."
+  source: "playbill"
+  url: "https://playbill.com/production/seesaw-uris-theatre-vault-0000011092"
 awards:
   - id: "tony-1974-actress-musical-02"
     award: "tony"
@@ -896,7 +900,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1178,14 +1181,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A straight-laced lawyer has a love affair with an uninhibited dancer in New York, in Cy Coleman, Dorothy Fields and Michael Bennett's musical adaptation of William Gibson's play Two for the Seesaw.
+
+*Synopsis from [Playbill](https://playbill.com/production/seesaw-uris-theatre-vault-0000011092).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1195,5 +1199,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seesaw (musical)](https://en.wikipedia.org/wiki/Seesaw_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/seesaw-uris-theatre-vault-0000011092): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2847"
 title: "Strider"
 slug: "strider-1979"
@@ -345,6 +345,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-actor-play-02"
     award: "tony"
@@ -436,7 +440,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/strider-helen-hayes-theatre-vault-0000004467"
-  - id: "playbill-2847-1980-outstanding-director-of-a-play-00"
+  - id: "playbill-2847-1980-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1980
     category: "Outstanding Director of a Play"

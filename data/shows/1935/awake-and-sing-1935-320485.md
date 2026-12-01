@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320485"
 title: "Awake and Sing!"
 slug: "awake-and-sing-1935"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amidst the poverty and shattered promises of the Great Depression. And three generations of the Berger family, trapped inside their cramped tenement, struggle to hold different visions of an American dream and the Jewish experience."
+  source: "playbill"
+  url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000013286"
 awards: []
 source_material:
   work: null
@@ -182,7 +186,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -311,7 +314,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amidst the poverty and shattered promises of the Great Depression. And three generations of the Berger family, trapped inside their cramped tenement, struggle to hold different visions of an American dream and the Jewish experience.
+
+*Synopsis from [Playbill](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000013286).*
 
 ## Data Gaps
 
@@ -320,7 +325,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -331,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000013286): production synopsis.

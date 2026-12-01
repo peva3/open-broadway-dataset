@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315099"
 title: "Kultur"
 slug: "kultur-1933"
@@ -161,6 +161,10 @@ wikipedia:
   summary: "Kultur Video is a film company that specializes in the distribution and production of performing arts, history, literature, theater, and other genres on DVD, Blu-ray, and Streaming Video.  The company has issued famous television programs by such artists as Leonard Bernstein, Luciano Pavarotti, Placido Domingo, Rudolf Nureyev, Margot Fonteyn, and Mikhail Baryshnikov.\nAmong their releases are Baryshnikov's production of The Nutcracker, Leonard Bernstein's Young People's Concerts, Mathew Bourne's Swan Lake, Hal Holbrook's Mark Twain Tonight, La Boheme featuring Luciano Pavarotti, The Life & Times of Nelson Mandela, the Birmingham Royal Ballet production of Cinderella, and The Best of Riverdance.\nKultur Video has also been responsible for the Broadway Theatre Archive, a large selection on DVD of telecasts ranging from 1959 to 1990 of classic and modern plays, shown mostly on PBS.\nThe company distributes some of the most premiere names in opera and ballet including Warner Classics, Arthaus Music, ITV, The Australian Broadcasting Company, & many more. It has been operating for over 30 years.\nThe company was founded by Dennis Hedlund who currently serves as its chairman.  Kultur is …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

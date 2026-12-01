@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311802"
 title: "45 Seconds From Broadway"
 slug: "45-seconds-from-broadway-2001"
@@ -448,6 +448,10 @@ wikipedia:
   summary: "45 Seconds from Broadway is a comedy play by Neil Simon, his thirty-third. The play premiered on Broadway in 2001."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

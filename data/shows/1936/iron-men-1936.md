@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314553"
 title: "Iron Men"
 slug: "iron-men-1936"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "Iron Men is a gridiron football term referring to a group of players who play the entire duration of a game on both offense and defense without substitution. \nAs a popular nickname for famous squads it may refer to:\n\n1899 Sewanee Tigers football team\n1926 Brown Bears football team\n1933 Oregon State Beavers football team"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

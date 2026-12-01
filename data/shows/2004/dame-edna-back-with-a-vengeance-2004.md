@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11460"
 title: "Dame Edna: Back with a Vengeance"
 slug: "dame-edna-back-with-a-vengeance-2004"
@@ -367,6 +367,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11460-2005-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

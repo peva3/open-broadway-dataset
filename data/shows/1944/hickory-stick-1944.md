@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320837"
 title: "Hickory Stick"
 slug: "hickory-stick-1944"
@@ -261,6 +261,10 @@ wikipedia:
   summary: "The Hickory Stick is a college football rivalry between NCAA Division II teams Northwest Missouri State University and Truman State University.\nIt is the oldest traveling trophy in Division II football. No games have been played since 2011, Truman having jumped to the Great Lakes Valley Conference in 2012.\nThe teams, which are founding members of the Mid-America Intercollegiate Athletics Association have been playing each other since 1908. With the expansion of the MIAA in 2012, teams in the league will play in divisions and the two schools are in different MIAA divisions. Consequently, starting in 2012 they would have played each other every other year."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

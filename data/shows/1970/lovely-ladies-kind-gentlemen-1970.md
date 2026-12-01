@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5751"
 title: "Lovely Ladies, Kind Gentlemen"
 slug: "lovely-ladies-kind-gentlemen-1970"
@@ -678,6 +678,10 @@ wikipedia:
   summary: "Lovely Ladies, Kind Gentlemen is a musical with a book by John Patrick and music and lyrics by Stan Freeman and Franklin Underwood."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-costume-designer-03"
     award: "tony"

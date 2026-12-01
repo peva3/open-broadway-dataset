@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321600"
 title: "Everything in the Garden"
 slug: "everything-in-the-garden-1967"
@@ -234,6 +234,10 @@ wikipedia:
   summary: "Everything in the Garden is a play by Giles Cooper, first produced by The Royal Shakespeare Company in 1962 in London."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

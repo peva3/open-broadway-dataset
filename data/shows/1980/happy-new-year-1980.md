@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5012"
 title: "Happy New Year"
 slug: "happy-new-year-1980"
@@ -426,6 +426,10 @@ wikipedia:
   summary: "Happy New Year is a musical with a book by Burt Shevelove and music and lyrics by Cole Porter.\nBased on Philip Barry's comic 1928 play Holiday and its subsequent 1930 film adaptation and better known 1938 remake, it focuses on hedonistic young Wall Street attorney Johnny Case who, driven by his passion to live life as a holiday, contemplates abandoning his career for a carefree existence by marrying wealthy upper class Julia Seton."
   plot: "The Narrator introduces the Seton family, who in December 1933 live in a five-story townhouse on Fifth Avenue in New York City. He relates their story.\nSuccessful Wall Street lawyer Johnny Case has become engaged to Julia Seton. Julia and her sister Linda celebrate the engagement (\"At Long Last Love\").  However, Johnny has decided to abandon his well-paid career and instead live a life of pleasure, using Julia's money. Julia's banker father Edward is very upset and her willful sister Linda is fascinated. Johnny begins to realize that he loves the unconventional Linda, and they become a couple, disregarding the \"old money and values\" of others for a life together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-costume-designer-01"
     award: "tony"

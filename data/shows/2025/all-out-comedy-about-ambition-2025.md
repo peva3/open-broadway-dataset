@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-alloutcomedyaboutambition-2025-12-14"
 title: "All Out: Comedy About Ambition"
 slug: "all-out-comedy-about-ambition-2025"
@@ -542,6 +542,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

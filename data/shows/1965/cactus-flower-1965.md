@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323146"
 title: "Cactus Flower"
 slug: "cactus-flower-1965"
@@ -376,6 +376,10 @@ wikipedia:
   summary: "Cactus Flower is a farcical play by Abe Burrows. It played for years on Broadway before being adapted by I.A.L. Diamond into a 1969 feature film directed by Gene Saks.\nBased on the play Fleur de cactus by Pierre Barillet and Jean-Pierre Gredy, the comedy focuses on the relationship between young, wild Toni and her older, married lover Julian, a dentist. Convinced the two have no future together, Toni attempts suicide, and a guilt-ridden Julian rashly proposes he leave his wife so the couple can be together.  However, Julian has never revealed to Toni that his \"marriage\" is actually an elaborate lie concocted to keep Toni at arm's length. Toni refuses to break up his household without first meeting and talking with Julian's soon-to-be-ex, so Julian enlists the aid of his shy spinster assistant Stephanie to pose as his non-existent wife. Complications arise when Toni decides the two must find her a new beau so everyone concerned can live happily ever after.\nAfter two previews, the Broadway production, directed by Burrows, opened on December 8, 1965, at the Royale Theatre. There it ran for two years and nine months before transferring to the Longacre, for a total run of 1,234 …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A man's young girlfriend demands to meet the wife who is keeping them from getting married — a wife that the man invented to keep the girlfriend from getting too close. He asks his spinsterish assistant to pretend to be the wife, which leads to complications, in Abe Burrows' comedy."
+  source: "playbill"
+  url: "https://playbill.com/productions/cactus-flower-royale-theatre-vault-0000010224"
 awards:
   - id: "tony-1966-actor-featured-role-play-01"
     award: "tony"
@@ -417,7 +421,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -618,13 +621,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A man's young girlfriend demands to meet the wife who is keeping them from getting married — a wife that the man invented to keep the girlfriend from getting too close. He asks his spinsterish assistant to pretend to be the wife, which leads to complications, in Abe Burrows' comedy.
+
+*Synopsis from [Playbill](https://playbill.com/productions/cactus-flower-royale-theatre-vault-0000010224).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -634,4 +638,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cactus Flower (play)](https://en.wikipedia.org/wiki/Cactus_Flower_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/cactus-flower-royale-theatre-vault-0000010224): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

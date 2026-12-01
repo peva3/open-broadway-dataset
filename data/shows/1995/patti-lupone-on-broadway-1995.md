@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6551"
 title: "Patti LuPone on Broadway"
 slug: "patti-lupone-on-broadway-1995"
@@ -216,6 +216,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6551-1996-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

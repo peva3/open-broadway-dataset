@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318401"
 title: "The High Road"
 slug: "the-high-road-1928"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "The High Road is a comedy play by the British writer Frederick Lonsdale which was first staged in 1927. It opened in the  West End at the Shaftesbury Theatre, and ran for 234 performances. The following year, it opened on Broadway at the Fulton Theatre, where ran for 144 performances,  with Alfred Drayton and Frederick Kerr from the London cast.\nIn 1930 it was adapted into the American film The Lady of Scandal directed by Sidney Franklin and starring Ruth Chatterton and Basil Rathbone."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

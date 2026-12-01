@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331567"
 title: "Oh, Hello on Broadway"
 slug: "oh-hello-on-broadway-2016"
@@ -295,6 +295,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Fresh off the success of their hit prank show Too Much Tuna, these two Alan Alda-obsessed Upper West Side bachelors are returning to their roots in New York theatre. Having wowed audiences with past theatrical works like True Upper West and the Annie Get Your Gun -inspired Bernie Goetz You Gun: A Non Musical Drama, Faizon and St. Geegland are back for a total victory lap and to premiere their new play We're Us, You're You, Let's Talk."
+  source: "playbill"
+  url: "https://playbill.com/production/oh-hello-on-broadway-lyceum-theatre-2016-2017"
 awards: []
 source_material:
   work: null
@@ -307,7 +311,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -470,13 +473,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Fresh off the success of their hit prank show Too Much Tuna, these two Alan Alda-obsessed Upper West Side bachelors are returning to their roots in New York theatre. Having wowed audiences with past theatrical works like True Upper West and the Annie Get Your Gun -inspired Bernie Goetz You Gun: A Non Musical Drama, Faizon and St. Geegland are back for a total victory lap and to premiere their new play We're Us, You're You, Let's Talk.
+
+*Synopsis from [Playbill](https://playbill.com/production/oh-hello-on-broadway-lyceum-theatre-2016-2017).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -486,4 +490,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/oh-hello-on-broadway-lyceum-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

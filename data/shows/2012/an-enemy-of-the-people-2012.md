@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330377"
 title: "An Enemy of the People"
 slug: "an-enemy-of-the-people-2012"
@@ -414,6 +414,10 @@ wikipedia:
   summary: "An Enemy of the People (Norwegian: En folkefiende) is an 1882 play by Norwegian playwright Henrik Ibsen that explores the conflict between personal integrity and societal norms. The play centers on Dr. Thomas Stockmann, who discovers a serious contamination issue in his town's new spas, endangering public health. His courageous decision to expose this truth brings severe backlash from local leaders, including his brother Peter Stockmann, who is a powerful political figure in the town.\nSet against the backdrop of a community grappling with economic and environmental concerns, the play highlights the often harsh consequences faced by those who challenge established systems. Ibsen’s depiction of this struggle emphasizes the tension between truth and expediency. The character of Peter Stockmann is based on Ibsen’s own uncle, Christian Cornelius Paus, whose political influence and authoritative role in Ibsen's hometown of Skien parallel those of Peter in the play. Ibsen himself was uncertain about the play's classification, noting in a letter to his publisher that it contained both comedic and serious elements, reflecting his complex view of the protagonist's moral stance. This …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A small-town doctor considers himself a proud, upstanding member of his close-knit community. When he discovers a catastrophe that risks the lives of everyone in town, he raises the alarm. But he is shaken to his core when those in power not only try to silence him—they try to destroy him."
+  source: "playbill"
+  url: "https://playbill.com/production/an-enemy-of-the-people-samuel-j-friedman-theatre-vault-0000013958"
 awards: []
 source_material:
   work: null
@@ -423,7 +427,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -628,12 +631,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A small-town doctor considers himself a proud, upstanding member of his close-knit community. When he discovers a catastrophe that risks the lives of everyone in town, he raises the alarm. But he is shaken to his core when those in power not only try to silence him—they try to destroy him.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-enemy-of-the-people-samuel-j-friedman-theatre-vault-0000013958).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -642,4 +646,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-samuel-j-friedman-theatre-vault-0000013958): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

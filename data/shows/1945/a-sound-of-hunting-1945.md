@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320923"
 title: "A Sound of Hunting"
 slug: "a-sound-of-hunting-1945"
@@ -174,6 +174,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320923-1946-theatre-world-award-00"
     award: "Theatre World Award"

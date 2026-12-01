@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323995"
 title: "Dancing at Lughnasa"
 slug: "dancing-at-lughnasa-1991"
@@ -589,6 +589,10 @@ wikipedia:
   summary: "Dancing at Lughnasa  is a 1990 play by dramatist Brian Friel set in County Donegal, Ireland in August 1936 in the fictional town of Ballybeg. It is a memory play told from the point of view of the adult Michael Evans, the narrator. He recounts the summer in his aunts' cottage when he was seven years old."
   plot: "The five Mundy sisters (Kate, Maggie, Agnes, Rosie, and Christina), all unmarried, live in a cottage outside of Ballybeg. The oldest, Kate, is a school teacher, the only one with a well-paid job. Agnes and Rose knit gloves to be sold in town, thereby earning a little extra money for the household.  They also help Maggie to keep house. Maggie and Christina (Michael's mother) have no income at all. Michael is seven years old and plays in and around the cottage.\nAll the drama takes place in the sisters' cottage or in the yard just outside, with events from town and beyond being reported either as they happen or as reminiscence.\nRecently returned home after 25 years is their brother Jack, a priest who has lived as a missionary in a leper colony in a remote village called Ryanga in Uganda.  He is suffering from malaria and has trouble remembering many things, including the sisters' names and his English vocabulary. It becomes clear that he has \"gone native\" and abandoned much of his Catholicism during his time there. This may be the real reason he has been sent home.\nGerry, Michael's father, is Welsh. He is a charming yet unreliable man, always clowning.  He is a travelling salesman who sells gramophones. He visits rarely and always unannounced. A radio nicknamed \"Marconi\", which works only intermittently, brings 1930s dance and traditional Irish folk music into the home at rather random moments and then, equally randomly, ceases to play. This leads the women into sudden outbursts of wild dancing.\nThe poverty and financial insecurity of the sisters is a constant theme. So are their unfulfilled lives: none of the sisters has married, although it is clear that they have had suitors whom they fondly remember.\nThere is a tension between the strict and proper behaviour demanded by the Catholic Church, voiced most stridently by the upright Kate, and the unbridled emotional paganism of the local people in the \"back hills\" of Donegal and in the tribal people of Uganda.\nThere is a possibility that Gerry is serious this time about his marriage proposal to Christina. On this visit, he says he is going to join the International brigade to fight in the Spanish Civil War, not from any ideological commitment but because he wants adventure. There is a similar tension here between the \"godless\" forces he wants to join and the forces of Franco against which he will be fighting, which are supported by the Catholic Church.\nThe opening of a knitwear factory in the village has killed off the hand-knitted glove cottage industry that has been the livelihood of Agnes and Rose. The village priest has told Kate that there are insufficient pupils at the school for her to continue in her post in the coming school year in September. She suspects that the real reason is her brother Jack, whose heretical views have become known to the Church and have tainted her by association.\nThere is a sense that the close home life the women have known since childhood is about to be torn apart. The narrator, the adult Michael, tells us this is indeed what happens."
   awards_text: "Awards\n1991 Olivier Award for Best Play of the Year (BBC Award)\n1992 Tony Award for Best Play\n1992 Tony Award for Best Featured Actress in a Play – Brid Brennan as Agnes\n1992 Tony Award for Best Direction of a Play – Patrick Mason\n1992 Drama Desk Award for Outstanding Director of a Play – Patrick Mason\n1992 Drama Desk Award for Outstanding Ensemble Performance\n1991 Evening Standard Award for Best Play\n1992 New York Drama Critics' Circle Best Play\nNominations\n1991 Olivier Award for Best Director of a Play – Patrick Mason\n1991 Olivier Award for Best Theatre Choreography – Terry John Bates\n1991 Olivier Award for Best Supporting Actress in a Play – Anita Reeves as Maggie\n1992 Drama Desk Award for Outstanding New Play - Brian Friel\n1992 Drama Desk Award for Outstanding Lighting Design – Trevor Dawson\n1992 Drama Desk Award for Outstanding Set Design – Joe Vanek\n1992 Tony Award for Best Featured Actress in a Play – Rosaleen Linehan as Kate\n1992 Tony Award for Best Featured Actress in a Play – Dearbhla Molloy as Maggie\n1992 Tony Award for Best Choreography – Christopher Chadman\n1992 Tony Award for Best Scenic Design – Joe Vanek\n1992 Tony Award for Best Costume Design – Joe Vanek"
+synopsis:
+  text: "Harvest time in County Donegal, 1936. Outside the village of Ballybeg, the five Mundy sisters battle poverty to raise seven-year-old Michael and care for their Uncle Jack. During the Festival of Lughnasa, Pagan and Christian meet and collide. The sisters fight each other, love each other, dance, yearn and survive."
+  source: "playbill"
+  url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
 awards:
   - id: "tony-1992-actress-featured-role-play-00"
     award: "tony"
@@ -815,7 +819,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
-  - id: "playbill-323995-1992-outstanding-set-design-00"
+  - id: "playbill-323995-1992-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1992
     category: "Outstanding Set Design"
@@ -845,7 +849,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
-  - id: "playbill-323995-1992-outstanding-lighting-design-00"
+  - id: "playbill-323995-1992-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1992
     category: "Outstanding Lighting Design"
@@ -1141,6 +1145,7 @@ There is a sense that the close home life the women have known since childhood i
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancing at Lughnasa](https://en.wikipedia.org/wiki/Dancing_at_Lughnasa) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

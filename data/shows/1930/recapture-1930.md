@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317953"
 title: "Recapture"
 slug: "recapture-1930"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "Recapture is a 1930 drama in three acts by Preston Sturges, his third play to appear on Broadway.\nThe Broadway production was directed by Don Mullally and produced by A. H. Woods. It opened on January 29, 1930, at the Eltinge 42nd Street Theatre, and ran for 24 performances, closing in February of that year.  According to Sturges, the play received \"the most violently destructive notices [he] had seen in years.\"\nAppearing in the cast were Melvyn Douglas and Glenda Farrell."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

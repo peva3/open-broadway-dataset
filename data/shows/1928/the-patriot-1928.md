@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318446"
 title: "The Patriot"
 slug: "the-patriot-1928"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "The Patriot, or, The Italian Conspiracy is a 1702 tragedy by the English writer Charles Gildon. Based on the life of Cosimo de' Medici but also inspired by Nathaniel Lee's 1680 work Lucius Junius Brutus set during the Roman Republic.\nThe original Drury Lane cast included John Mills as Cosimo De Medici, Benjamin Husband as Lorenzo, Thomas Simpson as Uberto, Thomas Kent as Donato, Philip Griffin as Rimini, Jane Rogers as Teraminta and Mary Kent as Honoria. The prologue was by John Dennis and the epilogue by George Farquhar. Incidental music was composed by Daniel Purcell."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

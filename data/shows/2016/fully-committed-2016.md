@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331467"
 title: "Fully Committed"
 slug: "fully-committed-2016"
@@ -255,6 +255,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Sam works the red-hot reservation line at one of New York’s trendiest restaurants, where the best food inspires the worst behavior. Coercion, petty threats, bribes, histrionics—a cast of desperate callers, all brought to life by Ferguson, will stop at nothing to land a prime reservation, or the right table."
+  source: "playbill"
+  url: "https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150"
 awards:
   - id: "playbill-331467-2016-outstanding-set-design-for-a-play-00"
     award: "Outstanding Set Design for a Play"
@@ -297,7 +301,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -460,13 +463,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Sam works the red-hot reservation line at one of New York’s trendiest restaurants, where the best food inspires the worst behavior. Coercion, petty threats, bribes, histrionics—a cast of desperate callers, all brought to life by Ferguson, will stop at nothing to land a prime reservation, or the right table.
+
+*Synopsis from [Playbill](https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -475,5 +479,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331509"
 title: "A View from the Bridge"
 slug: "a-view-from-the-bridge-1955"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
   plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-costume-designer-03"
     award: "tony"

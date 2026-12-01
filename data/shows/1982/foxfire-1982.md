@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8454"
 title: "Foxfire"
 slug: "foxfire-1982"
@@ -234,6 +234,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actress-play-00"
     award: "tony"
@@ -325,7 +329,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/foxfire-ethel-barrymore-theatre-vault-0000004317"
-  - id: "playbill-8454-1983-outstanding-actress-in-a-play-00"
+  - id: "playbill-8454-1983-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1983
     category: "Outstanding Actress in a Play"

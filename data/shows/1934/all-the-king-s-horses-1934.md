@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3140"
 title: "All the King's Horses"
 slug: "all-the-king-s-horses-1934"
@@ -357,6 +357,10 @@ wikipedia:
   summary: "All the Kings Horses is a 1935 American comedy musical film adapted from the 1934 Broadway musical of the same name by Frederick Herendeen (musical book and lyricist) and Edward A. Horan (music composer) which was in turn based on the play Carlo Rocco by Lawrence Clarke and Max Giersberg. The film was directed by Frank Tuttle and starring Carl Brisson and Mary Ellis. The film tells the story of a film actor who changes places with a Ruritanian prince. The screenplay is based on a play by Lawrence Clark, Max Giersberg, Frederik Herendeen and Edward Horan.\nThe film was nominated by the Academy of Motion Picture Arts and Sciences for Best Dance Direction."
   plot: "King Rudolf XIV of Langenstein battles with his wife Elaine, Queen of Langenstein over his beard; she hates it, he feels pressured to keep it by his cohorts who desire it, feeling it makes the young King appear more mature. She leaves him.\nRenown singer Carlo Rocco, a former resident of Langenstein and his manager Con return to his home country. The King invites the pair for a special audience where they sing together. When the King sheds his beard, they discover that Carlo is his identical twin.\nCarlo agrees to impersonate His Majesty whilst he has a secret holiday in another nation. The situation deteriorates when the King's friend Count Josef von Schlapstaat wishes the incognito King to stay with him for his own financial benefit using Miss Mimi to seduce him and the Queen returns to the palace."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

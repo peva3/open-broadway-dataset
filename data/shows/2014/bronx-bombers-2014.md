@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330814"
 title: "Bronx Bombers"
 slug: "bronx-bombers-2014"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "Bronx Bombers is a play written by Eric Simonson, and produced by Fran Kirmser and Tony Ponturo, in conjunction with the New York Yankees and Major League Baseball. The play focuses on former Yankee Yogi Berra and his wife, Carmen, as they interact with other Yankees from different eras. It made its Broadway debut on February 6, 2014, and closed on March 2, 2014."
   plot: null
   awards_text: null
+synopsis:
+  text: "Ruth. Berra. Mantle. DiMaggio. Gehrig. Jeter. The New York Yankees have never had a shortage of star playersâ€¦ or controversy. Bronx Bombers follows beloved icon Yogi Berra and his wife Carmen through a century of the team's trials and triumphs, bringing generations of Yankee greats together on one stage."
+  source: "playbill"
+  url: "https://playbill.com/production/bronx-bombers-circle-in-the-square-theatre-vault-0000014042"
 awards: []
 source_material:
   work: null
@@ -340,7 +344,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -535,12 +538,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Ruth. Berra. Mantle. DiMaggio. Gehrig. Jeter. The New York Yankees have never had a shortage of star playersâ€¦ or controversy. Bronx Bombers follows beloved icon Yogi Berra and his wife Carmen through a century of the team's trials and triumphs, bringing generations of Yankee greats together on one stage.
+
+*Synopsis from [Playbill](https://playbill.com/production/bronx-bombers-circle-in-the-square-theatre-vault-0000014042).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -549,4 +553,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bronx Bombers (play)](https://en.wikipedia.org/wiki/Bronx_Bombers_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/bronx-bombers-circle-in-the-square-theatre-vault-0000014042): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

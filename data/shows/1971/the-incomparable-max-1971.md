@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323245"
 title: "The Incomparable Max"
 slug: "the-incomparable-max-1971"
@@ -359,6 +359,10 @@ wikipedia:
   summary: "The Incomparable Max is a play by Jerome Lawrence and Robert E. Lee. It is based on the stories \"Enoch Soames\" and \"A.V. Laider\" in Seven Men by Max Beerbohm.\nEnoch Soames is a minor poet who makes a pact with the devil to spend a few hours in the library of the British Museum one hundred years in the future to learn how history will regard him. There he finds the only mention of his name is in a short story written by Max Beerbohm. A.V. Laider is a palmist who foretells the death of four people riding on a train - or does he?\nThe play had its premiere at the Barter Theatre in Abingdon, Virginia in 1969. The Broadway production, directed by Gerald Freedman, began the first of ten previews on October 9, 1971 at the Royale Theatre. It opened on October 19 and closed on November 6 after 23 performances.\nThe cast included Richard Kiley in the dual roles of Soames and Laider and Clive Revill as Beerbohm. Constance Carpenter and Fionnula Flanagan appeared in supporting roles.\nThe creative team included costume designer Theoni V. Aldredge and lighting designer Martin Aronstein.\nT.E. Kalem of Time observed, \"The work is a glue job rather than an organic entity. The authors . . . awkwardly …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

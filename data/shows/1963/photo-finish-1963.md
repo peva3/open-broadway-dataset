@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312382"
 title: "Photo Finish"
 slug: "photo-finish-1963"
@@ -226,6 +226,10 @@ wikipedia:
   summary: "A photo finish is a photo or video taken at the finish line of a sporting race when multiple competitors cross the finishing line at nearly the same time.\nPhoto finish may also refer to:\n\nPhoto-Finish, the seventh studio album by Irish musician Rory Gallagher\nPhoto Finish (novel), a detective novel by Ngaio Marsh\nPhoto Finish (Wednesday Theatre), a 1965 Australian play\nPhoto Finish Records, an independent record label located in New York City, United States\n\"Photo Finish\" (The Apprentice), a 2008 reality television episode\n\"Photo Finish\" (Dexter's Laboratory), a 1997 animated television episode\n\"Photo Finish\" (Press Gang), a 1989 children's television episode\n\"Photo Finish\" (Prison Break episode), a 2007 drama television episode\n\"Photo Finish\", an episode of the Indian web series Picasso\nPhoto Finish (play), a play by Peter Ustinov\nPhoto finishing, the chemical means by which photographic film and paper are treated after photographic exposure to produce a negative or positive image"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actor-featured-role-play-02"
     award: "tony"

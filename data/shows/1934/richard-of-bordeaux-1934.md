@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317794"
 title: "Richard of Bordeaux"
 slug: "richard-of-bordeaux-1934"
@@ -258,6 +258,10 @@ wikipedia:
   summary: "Richard of Bordeaux (1932) is a play by \"Gordon Daviot\", a pseudonym for Elizabeth MacKintosh, best known by another of her pen names, Josephine Tey.\nThe play tells the story of Richard II of England in a romantic fashion, emphasizing the relationship between Richard and his first wife, Queen Anne of Bohemia. The play was a major hit in 1933, playing a significant role in turning its director and leading man John Gielgud into a major star. Audiences found its portrayal of medieval characters speaking like modern people refreshing."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317404"
 title: "Page Miss Glory"
 slug: "page-miss-glory-1934"
@@ -324,6 +324,10 @@ wikipedia:
   summary: "Page Miss Glory may refer to:\n\nPage Miss Glory (play), a 1934 Broadway play written by Joseph Schrank and Philip Dunning\nPage Miss Glory (1935 film), a romantic comedy based on the play\nPage Miss Glory (1936 film), a Merrie Melodies cartoon"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

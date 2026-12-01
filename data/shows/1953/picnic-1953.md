@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322844"
 title: "Picnic"
 slug: "picnic-1953"
@@ -214,6 +214,10 @@ wikipedia:
   summary: "Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.\nThe original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.\nPicnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role."
   plot: null
   awards_text: null
+synopsis:
+  text: "A sexy drifter shakes up a Kansas town, particularly its female inhabitants, including a beautiful young girl who yearns for a more exciting life, her plain and bookish sister, and a moralistic but sexually frustrated schoolteacher."
+  source: "playbill"
+  url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
 awards:
   - id: "tony-1953-director-play-or-musical-00"
     award: "tony"
@@ -275,7 +279,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
-  - id: "playbill-322844-1953-theatre-world-award-00"
+  - id: "playbill-322844-1953-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1953
     category: "Theatre World Award"
@@ -303,7 +307,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -476,7 +479,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A sexy drifter shakes up a Kansas town, particularly its female inhabitants, including a beautiful young girl who yearns for a more exciting life, her plain and bookish sister, and a moralistic but sexually frustrated schoolteacher.
+
+*Synopsis from [Playbill](https://playbill.com/production/picnic-music-box-theatre-vault-0000002643).*
 
 ## Data Gaps
 
@@ -484,7 +489,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -494,5 +498,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/picnic-music-box-theatre-vault-0000002643): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

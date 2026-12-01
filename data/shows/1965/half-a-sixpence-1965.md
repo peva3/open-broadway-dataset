@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4983"
 title: "Half a Sixpence"
 slug: "half-a-sixpence-1965"
@@ -768,6 +768,10 @@ wikipedia:
   summary: "Half a Sixpence is a 1963 musical comedy based on the 1905 novel Kipps by H. G. Wells, with music and lyrics by David Heneker and a book by Beverley Cross. It was written as a vehicle for British pop star Tommy Steele."
   plot: "The musical tells the tale of the changing fortunes of Arthur Kipps, an orphan and draper's assistant at Shalford's Bazaar in Folkestone, Kent at the turn of the twentieth century. Kipps is an easy-going working class lad, who is happiest with his banjo. He falls in love with Ann Pornick, who gives him the titular gift of half a sixpence as a token of their love. However, when he unexpectedly inherits a fortune from an estranged grandfather, he is suddenly propelled into high society. He catches the eye of Helen Walsingham and her money-grabbing family, who are desperate to restore their family fortune. When he loses his money (thanks to the fraudulent behavior of Helen's brother, James), Kipps is reminded of his roots and returns to marry Ann."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actor-musical-03"
     award: "tony"

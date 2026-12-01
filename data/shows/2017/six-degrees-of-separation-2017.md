@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331686"
 title: "Six Degrees of Separation"
 slug: "six-degrees-of-separation-2017"
@@ -477,6 +477,10 @@ wikipedia:
   summary: "Six Degrees of Separation is a play written by American playwright John Guare that premiered in 1990. The play was nominated for the Pulitzer Prize for Drama and the Tony Award for Best Play. The play explores the existential premise that everyone in the world is connected to everyone else in the world by a chain of no more than six acquaintances, thus, \"six degrees of separation\". It was adapted into a film of the same name in 1993."
   plot: "A young black man named Paul shows up at the home of art dealer Flan Kittredge and his wife Louisa, known simply as \"Ouisa\", who live overlooking Central Park in New York City. Paul has a minor stab wound from an attempted mugging, and says he is a friend of their children at Harvard University. The Kittredges are trying to get the money to buy a painting by Paul Cézanne, and now have this wounded stranger in their home. Paul claims he is in New York to meet his father, Sidney Poitier, who is directing a film version of the Broadway musical Cats. Paul continues to charm them with his story, though in reality, it is all a lie: Paul is no Harvard student and obtained details on the Kittredges from a male student he had seduced. Eventually Paul uses their home for an encounter with a hustler, but is caught red-handed. The police are called, but Paul escapes.\nSoon after, Paul starts up another con against a sensitive young man named Rick and his live-in girlfriend, Elizabeth. The naive young couple are new to the big city having just moved to New York from Utah and, based on Paul's con, invite him to live with them until he gets everything sorted out with his wealthy father—who Paul tells them is Flan Kittredge. The trio become good friends, with Paul spinning a tale of being estranged from his racist father, but still, the girlfriend tells Rick not to lend Paul any money. One night Paul takes Rick out on the town and seduces him in order to get the money. Later that night, Rick tells Elizabeth that Paul is gone, that he has all their money, and that he and Paul had sex. In a fit of fury, she cruelly suggests that Rick's father had always questioned his son's sexuality. Soon afterwards Rick commits suicide.\nIn desperation, Paul calls the Kittredges for assistance. Partly due to strained relations with her children, Ouisa finds herself feeling emotionally attached to Paul, hoping to be able to help him in some way despite the fact that he has victimized them. Over a protracted and laborious phone call, he agrees to give himself up to the police; however, during the arrest, he and the couple are separated. Despite their efforts—Ouisa's more than Flan's—his fate is unresolved, except for a possibly tragic end. Towards the end of the play, in a climactic moment of reflection, she delivers the play's most famous monologue:\n\nI read somewhere that everybody on this planet is separated by only six other people. Six degrees of separation. Between us and everybody else on this planet. The president of the United States. A gondolier in Venice. Fill in the names. I find that A) tremendously comforting that we're so close and B) like Chinese water torture that we're so close. Because you have to find the right six people to make the connection. It's not just big names. It's anyone. A native in a rain forest. A Tierra del Fuegan. An Eskimo. I am bound to everyone on this planet by a trail of six people. It's a profound thought. How Paul found us. How to find the man whose son he pretends to be. Or perhaps is his son, although I doubt it. How every person is a new door, opening up into other worlds. Six degrees of separation between me and everyone else on this planet. But to find the right six people."
   awards_text: null
+synopsis:
+  text: "Inspired by a true story, a group of wealthy New Yorkers are taken in by a conman who claims to be the son of actor-director Sidney Poitier. His victims turn detective and try to piece together the connections that gave him access to their lives. Meanwhile, the conman's lies are beginning to catch up with him, leading unexpectedly into darker territory."
+  source: "playbill"
+  url: "https://playbill.com/production/six-degrees-of-separation-ethel-barrymore-theatre-2016-2017"
 awards:
   - id: "tony-2017-actor-play-03"
     award: "tony"
@@ -538,7 +542,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/six-degrees-of-separation-ethel-barrymore-theatre-2016-2017"
-  - id: "playbill-331686-2017-distinguished-performance-00"
+  - id: "playbill-331686-2017-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2017
     category: "Distinguished Performance"
@@ -813,6 +817,7 @@ I read somewhere that everybody on this planet is separated by only six other pe
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Degrees of Separation (play)](https://en.wikipedia.org/wiki/Six_Degrees_of_Separation_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-ethel-barrymore-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

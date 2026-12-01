@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321211"
 title: "The Girl on the Via Flaminia"
 slug: "the-girl-on-the-via-flaminia-1954"
@@ -182,6 +182,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321211-1954-theatre-world-award-00"
     award: "Theatre World Award"

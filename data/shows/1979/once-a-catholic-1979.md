@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323410"
 title: "Once a Catholic"
 slug: "once-a-catholic-1979"
@@ -295,6 +295,10 @@ wikipedia:
   summary: "Once a Catholic is a play by Mary O'Malley.\nOnce a Catholic is a comedy first performed at The Royal Court Theatre in London in 1977, directed by Mike Ockrent. It concerns a retrospective view of the values of 1950s Catholic convent schools and the female adolescent response to those values.\nThe play won awards from the Evening Standard newspaper and Plays & Players magazine. Mary O'Malley went on to be the Royal Court's resident dramatist for 1977. The production transferred to Wyndham's Theatre in the West End where it ran for over two years.\nIn 2009, it was revived by the LOST Theatre Company, Upstairs at the Gatehouse, London."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323410-1980-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

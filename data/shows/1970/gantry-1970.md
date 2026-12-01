@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4716"
 title: "Gantry"
 slug: "gantry-1970"
@@ -428,6 +428,10 @@ wikipedia:
   summary: "Gantry is a musical with a book by Peter Bellwood, lyrics by Fred Tobias, and music by Stanley Lebowsky.\nBased on the 1927 novel Elmer Gantry by Sinclair Lewis, it tells the story of a womanizing, self-righteous, self-proclaimed preacher who joins forces with a female evangelist to sell religion to small-town Americans.\nAfter 31 previews, the Broadway production, directed and choreographed by Onna White, opened on February 14, 1970 at the George Abbott Theatre, where it closed after one performance. The cast included Robert Shaw, Rita Moreno, Ted Thurston, and Beth Fowler."
   plot: null
   awards_text: null
+synopsis:
+  text: "A preacher who works from revival tents in the 1920s gets mixed up with a female evangelist in this musical adaptation of Sinclair Lewis' novel Elmer Gantry."
+  source: "playbill"
+  url: "https://playbill.com/production/gantry-george-abbott-theatre-vault-0000003712"
 awards: []
 source_material:
   work: null
@@ -442,7 +446,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -631,7 +634,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A preacher who works from revival tents in the 1920s gets mixed up with a female evangelist in this musical adaptation of Sinclair Lewis' novel Elmer Gantry.
+
+*Synopsis from [Playbill](https://playbill.com/production/gantry-george-abbott-theatre-vault-0000003712).*
 
 ## Data Gaps
 
@@ -639,7 +644,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -650,3 +654,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gantry (musical)](https://en.wikipedia.org/wiki/Gantry_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/gantry-george-abbott-theatre-vault-0000003712): production synopsis.

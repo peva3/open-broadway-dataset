@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8350"
 title: "The Pirate"
 slug: "the-pirate"
@@ -65,6 +65,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2025-best-revival-of-a-musical-03"
     award: "tony"

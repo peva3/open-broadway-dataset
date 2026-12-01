@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-therockyhorrorshow-2026-03-29"
 title: "The Rocky Horror Show"
 slug: "the-rocky-horror-show-2026"
@@ -674,6 +674,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-choreography-in-a-broadway-show-00"
     award: "Outstanding Choreography in a Broadway Show"
@@ -795,7 +799,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
-  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2026
     category: "Outstanding Revival of a Musical"
@@ -825,7 +829,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
-  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-00"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"

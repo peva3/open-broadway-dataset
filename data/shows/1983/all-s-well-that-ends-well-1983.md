@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311808"
 title: "All's Well that Ends Well"
 slug: "all-s-well-that-ends-well-1983"
@@ -494,6 +494,10 @@ wikipedia:
   summary: "All's Well That Ends Well is a play by William Shakespeare, published in the First Folio in 1623, where it is listed among his comedies. There is a debate about the date of its composition, with possible dates ranging from 1598 to 1608.\nThe play is considered one of Shakespeare's \"problem plays\", those that pose ethical dilemmas that require more than typically simple solutions."
   plot: "Helena, the low-born ward of a French-Spanish countess and daughter of a recently deceased physician, is in love with the countess's son, Bertram, who is indifferent to her. Bertram goes to Paris to replace his late father as attendant to the ailing King of France. Helena follows Bertram, ostensibly to offer the King her services as a healer. The King is sceptical. She guarantees the cure with her life: if he dies, she will be put to death, but if he lives, she may choose a husband from the court.\nThe King is cured and Helena chooses Bertram, who rejects her, owing to her poverty and low status. The King forces him to marry her, but after the ceremony Bertram immediately goes to war in Italy without so much as a goodbye kiss. He says he will marry her only after she has carried his child and got his family ring from him. Helena returns home to the countess, who is horrified at what her son has done, and claims Helena as her child in Bertram's place.\nIn Italy, Bertram is a successful warrior and becomes infatuated with Diana, the virgin daughter of an impoverished local noblewoman. Helena follows Bertram to Italy, befriends Diana, and arranges to take Diana's place in bed with him. Diana obtains Bertram's ring in exchange for one of Helena's. In this way Helena, without Bertram's knowledge, consummates their marriage and is given his ring.\nHelena fakes her own death. Bertram, thinking he is free of her, comes home. He tries to marry a French lord's daughter with whom he had previously fallen in love, but Diana turns up and causes the engagement to be broken off. Helena appears and explains the ring swap, announcing that she has fulfilled Bertram's challenge; Bertram, impressed by all she has done to win him, swears his love to her. Thus all ends well."
   awards_text: null
+synopsis:
+  text: "“Love all, trust a few, do wrong to none.” No challenge can match the power of a determined woman—and her pursuit of love. Besotted with a man who does not return her love, the intelligent, resourceful young Helena navigates the complexities of unrequited romance, courtly drama, and the meddling of elders—only to discover the reality that happy endings are never quite as simple as they seem in fairy tales."
+  source: "playbill"
+  url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
 awards:
   - id: "tony-1983-actor-featured-role-play-03"
     award: "tony"
@@ -919,5 +923,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All's Well That Ends Well](https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

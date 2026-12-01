@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318386"
 title: "Ladies of the Jury"
 slug: "ladies-of-the-jury-1929"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Ladies of the Jury is a 1932 American pre-Code comedy film directed by Lowell Sherman and written by Marion Dix, Edward Salisbury Field and Eddie Welch based on the 1929 play of the same name by John Frederick Ballard. The film stars Edna May Oliver, Jill Esmond, Ken Murray, Roscoe Ates and Kitty Kelly. It was released on February 5, 1932 by RKO Pictures."
   plot: "Middle-aged Mrs. Livingston Baldwin Crane is selected to serve on a jury for the murder trial of French ex-showgirl Yvette Gordon, who is accused of killing her rich, much older husband. The prosecutor calls only two witnesses, a doctor and Mrs. Gordon's maid, Evelyn Snow. Snow testifies that after she found Mrs. Gordon kneeling beside the body of her husband holding the gun, her employer offered to pay her to attest that Mr. Gordon committed suicide. Mrs. Gordon claims that Snow had demanded money to tell the police that story. On the witness stand, Mrs. Gordon claims that she had gone away for a week but returned to her angry, suspicious husband who threatened her with a gun. She states that they struggled and the gun fired accidentally. During the testimony, Mrs. Crane asks several questions of the witnesses, which annoys judge Henry Fish. She discovers that Snow was recommended to Mrs. Gordon by Chauncey Gordon, Mr. Crane's nephew, sole relative and heir.\nWhen the jury retires to consider a verdict, Mrs. Crane casts the sole not guilty vote. When asked why, she replies, \"Woman's intuition.\" After much deliberation, the count is ten to two in favor of acquittal. During the deliberations, Mrs. Crane illegally passes a note to her maid Suzanne instructing her to hire a detective agency to investigate further.\nWhen Mrs. Crane overhears jurors debating whether to switch their votes back to guilty, she recommends that they reenact the death scene. In the Gordon mansion, Chauncey Gordon refuses to pay Snow any more money until after Mrs. Gordon is found guilty. When they see the jury approaching, Snow hides Chauncey in a secret compartment. However, the jurors find him in the secret compartment by chance. A telegram arrives stating that the detective agency has discovered that Chauncey paid Snow $10,000. As a result, the jury finds Mrs. Gordon not guilty."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

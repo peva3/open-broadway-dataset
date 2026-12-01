@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317877"
 title: "Merrily We Roll Along"
 slug: "merrily-we-roll-along-1934"
@@ -749,6 +749,10 @@ wikipedia:
   summary: "Merrily We Roll Along is a play by George S. Kaufman and Moss Hart.  It concerns a man who has lost the idealistic values of his youth.  Its innovative structure presents the story in reverse order, with the character regressing from a mournful adult to a young man whose future is filled with promise.\nThe 1934 Broadway production received mostly good notices but was a financial failure and has not been revived on Broadway. The play later received a musical adaptation in 1981."
   plot: "The play has three acts of three scenes each. Every scene is set earlier than the previous one."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

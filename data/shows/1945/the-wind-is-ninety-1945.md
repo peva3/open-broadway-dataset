@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320906"
 title: "The Wind Is Ninety"
 slug: "the-wind-is-ninety-1945"
@@ -230,6 +230,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320906-1946-theatre-world-award-00"
     award: "Theatre World Award"

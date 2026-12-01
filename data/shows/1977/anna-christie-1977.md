@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323585"
 title: "Anna Christie"
 slug: "anna-christie-1977"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
   plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
   awards_text: null
+synopsis:
+  text: "A weary former prostitute seeks out her estranged sea captain father, hoping to find forgiveness from him, while hiding her past from a stoker she loves in Eugene O'Neill's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/anna-christie-imperial-theatre-vault-0000006042"
 awards:
   - id: "tony-1977-actress-play-02"
     award: "tony"
@@ -526,5 +530,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/anna-christie-imperial-theatre-vault-0000006042): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316041"
 title: "In the Best of Families"
 slug: "in-the-best-of-families-1931"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "In the Best of Families may refer to:\n\n\"In the Best of Families\", 1982 episode of CHiPs\n\"In the Best of Families\", 1991 episode of The Commish\nIn the Best of Families (miniseries), 1994 American television miniseries\nIn the Best of Families (play), 1931 Broadway play that ran at the Forrest Theatre"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8095"
 title: "Mamba's Daughters"
 slug: "mamba-s-daughters-1939"
@@ -375,6 +375,10 @@ wikipedia:
   summary: "Mamba's Daughters (ISBN 1570030421) is a 1929 novel written by DuBose Heyward and published by the University of South Carolina Press. It was later adapted by Heward and his wife Dorothy Heyward for the stage; the play premiered on Broadway in 1939."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

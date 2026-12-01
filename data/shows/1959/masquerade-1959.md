@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321352"
 title: "Masquerade"
 slug: "masquerade-1959"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "Masquerade (Russian: Маскарад) is a verse play written in 1835 by the Russian Romantic writer Mikhail Lermontov. The four-act play, set in 1830s St. Petersburg aristocratic society, highlights the rebellious spirit and noble mind of the protagonist, Yevgeny Arbenin.  It is often compared with Shakespeare's Othello in its essential story line. The play was banned for generations due to its perceived moral offense."
   plot: "The hero of the drama, Arbenin, is a wealthy middle-aged man endowed with a rebellious spirit and a strong will. Born into high society, he strives in vain to gain independence and freedom. He lives by the laws of his society, and, in trying to defend his honor while blinded by jealousy and pride, ends up murdering his wife."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

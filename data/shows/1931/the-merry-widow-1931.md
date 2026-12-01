@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5996"
 title: "The Merry Widow"
 slug: "the-merry-widow-1931"
@@ -493,6 +493,10 @@ wikipedia:
   summary: "The Merry Widow (German: Die lustige Witwe [diː ˈlʊstɪɡə ˈvɪtvə]) is an operetta by the Austro-Hungarian composer Franz Lehár. The librettists, Viktor Léon and Leo Stein, based the story – concerning a rich widow, and her countrymen's attempt to keep her money in the principality by finding her the right husband – on an 1861 comedy play, L'attaché d'ambassade (The Embassy Attaché) by Henri Meilhac.\nThe operetta has enjoyed extraordinary international success since its 1905 premiere in Vienna and continues to be frequently revived and recorded. Film and other adaptations have also been made. Famous standards from the score include the \"Vilja Song\", \"Da geh' ich zu Maxim\" (\"You'll Find Me at Maxim's\"), and the \"Merry Widow Waltz\" (lyricized as \"Lippen schweigen\", or \"Lips are silent\")."
   plot: "The operetta originally had no overture. Lehár wrote one for the 400th performance, and though the Vienna Philharmonic performed it at his 70th birthday concert in April 1940, it is rarely used in productions of the operetta, as the original short introduction is preferred by most musical directors. Lehár made changes for a Berlin production in the 1920s, but the definitive version of the score is generally that of the original production."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

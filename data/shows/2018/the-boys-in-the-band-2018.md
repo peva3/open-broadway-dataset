@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332229"
 title: "The Boys in the Band"
 slug: "the-boys-in-the-band-2018"
@@ -307,6 +307,10 @@ wikipedia:
   summary: "The Boys in the Band is a 1968 American play by Mart Crowley. The play premiered Off-Broadway, and was revived on Broadway for its 50th anniversary in 2018. The play revolves around a group of gay men who gather for a birthday party in New York City, and was groundbreaking for its portrayal of gay life. It was adapted into two feature films in 1970 and 2020.\nA sequel, The Men from the Boys, premiered in 2002."
   plot: "The play is set in an apartment on the Upper East Side of Manhattan, \"a smartly appointed duplex apartment in the East Fifties\", and the backgrounds of characters are revealed in the course of a birthday party.\n\nHarold celebrates his birthday. In the character's own words an \"ugly, pock-marked Jew fairy\", he becomes increasingly morose about losing his youthful looks and claims that he no longer can attract cute young men. In the dramatis personae, he is described as being \"dark\" with an \"unusual Semitic face\".\n\"Cowboy\", an attractive blond hustler who is \"not too bright\" and \"too pretty\", is one of Harold's birthday presents.\nAlan McCarthy, Michael's married college friend and roommate, is an unexpected party guest. He is visiting New York and anxious to tell Michael something, but hesitant to do so in front of the others. It is suggested that he once had homosexual affairs while in college, but his sexual orientation is never explicitly stated, leaving it to audience interpretation. The dramatis personae describes him as \"aristocratic\" and \"Anglo-Saxon\".\nThe party is given by Harold's six closest friends:\n\nMichael is Harold's \"smartly groomed\" \"frenemy\", the host, and a lapsed Catholic as well as an alcoholic. He is the catalyst for most of the drama of the play.\nDonald is Michael's ex-boyfriend, current friend (though the exact nature of their relationship is ambiguous) who has moved from the city to the Hamptons to spurn the homosexual \"lifestyle\", and is undergoing psychoanalysis. He has \"wholesome American good looks\".\nBernard is an African-American librarian who still pines for the wealthy white boy in whose house his mother worked as a maid. In the dramatis personae, he is \"Twenty-eight, Negro, nice-looking\".\nEmory is a flamboyant and effeminate interior decorator. He is often campy in his sense of humor, which serves to irritate others.\nLarry is a commercial artist who prefers multiple sex partners and is \"extremely handsome\".\nHank is Larry's live-in boyfriend who has been married to a woman from whom he is separated and is divorcing. He \"passes\" as straight and disagrees with Larry on the issue of monogamy. Physically, he is described as \"solid, athletic, attractive\".\nDuring the party, the humor takes a nasty turn, as the nine men become increasingly inebriated. The party culminates in a \"game\", where each man must call someone whom he has loved and tell them about it. Michael, believing that Alan has finally \"outed\" himself when he makes his call, grabs the phone from him and discovers Alan has called his wife. The audience never learns what Alan intended to discuss with Michael in the end."
   awards_text: null
+synopsis:
+  text: "A group of gay men gather in an NYC apartment for a friend’s birthday party. After the drinks are poured and the music turned up, the evening slowly exposes the fault-lines beneath their friendships and the self-inflicted heartache that threatens their solidarity."
+  source: "playbill"
+  url: "https://playbill.com/production/the-boys-in-the-band-booth-theatre-2017-2018"
 awards:
   - id: "tony-2019-best-revival-of-a-play-00"
     award: "tony"
@@ -552,5 +556,6 @@ During the party, the humor takes a nasty turn, as the nine men become increasin
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boys in the Band (play)](https://en.wikipedia.org/wiki/The_Boys_in_the_Band_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-boys-in-the-band-booth-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316043"
 title: "The Silent Witness"
 slug: "the-silent-witness-1931"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "The Silent Witness is a 1917 American silent independent drama film directed by Harry Lambart and starring Gertrude McCoy, Frank O'Connor and Jack Sherrill. It was based on the 1916 Broadway play The Silent Witness by Otto Hauerbach."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

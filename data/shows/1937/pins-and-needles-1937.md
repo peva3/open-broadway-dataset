@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6647"
 title: "Pins and Needles"
 slug: "pins-and-needles-1937"
@@ -655,6 +655,10 @@ wikipedia:
   summary: "Pins and Needles is a musical revue of songs by Harold Rome, with a book by Arthur Arent, Marc Blitzstein, Emmanuel Eisenberg, Charles Friedman, David Gregory, Joseph Schrank, Arnold B. Horwitt, John Latouche, and Rome. The title Pins and Needles was created by Max Danish, long-time editor of the International Ladies Garment Workers Union (ILGWU) newspaper Justice. \nThe revue first ran on Broadway from 1937 to 1940, with a special White House performance in 1938 for President Franklin D. Roosevelt and his wife Eleanor.\nAn Off-Broadway revival was staged in 1978. A London production in 2010 received positive reviews. The show ran at the Provincetown Playhouse in 2016, produced by the Steinhardt School at New York University."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

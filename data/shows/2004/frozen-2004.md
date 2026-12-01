@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11478"
 title: "Frozen"
 slug: "frozen-2004"
@@ -426,6 +426,10 @@ wikipedia:
   summary: "Frozen is a play by British playwright Bryony Lavery that presents the disappearance of a 10-year-old girl, Rhona Shirley, and the aftermath of her death. The play follows Rhona's mother and the killer over the years that follow. They are linked by a doctor who is studying what causes men to commit such crimes. The themes of the play include emotional paralysis and forgiveness.\nIn 2022, The Independent included Frozen on its list of the 40 best plays ever written."
   plot: null
   awards_text: null
+synopsis:
+  text: "An Englishwoman confronts the man who kidnapped, abused and murdered her child, while an American psychologist studies the crime."
+  source: "playbill"
+  url: "https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220"
 awards:
   - id: "tony-2004-actress-play-04"
     award: "tony"
@@ -517,7 +521,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220"
-  - id: "playbill-11478-2004-outstanding-actor-in-a-play-00"
+  - id: "playbill-11478-2004-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2004
     category: "Outstanding Actor in a Play"
@@ -540,7 +544,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -760,12 +763,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An Englishwoman confronts the man who kidnapped, abused and murdered her child, while an American psychologist studies the crime.
+
+*Synopsis from [Playbill](https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -773,6 +777,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frozen (play)](https://en.wikipedia.org/wiki/Frozen_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

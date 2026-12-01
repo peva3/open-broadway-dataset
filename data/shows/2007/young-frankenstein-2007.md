@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7969"
 title: "Young Frankenstein"
 slug: "young-frankenstein-2007"
@@ -1251,6 +1251,10 @@ wikipedia:
   summary: "Young Frankenstein (promoted as The New Mel Brooks Musical: Young Frankenstein) is a musical with a book by Mel Brooks and Thomas Meehan, and music and lyrics by Brooks. It is based on the 1974 comedy film of the same name written by Gene Wilder and Brooks who also directed and has described it as his best film. It is a parody of the horror film genre, especially the 1931 Universal Pictures adaptation of Mary Shelley's Frankenstein and its 1935 and 1939 sequels, Bride of Frankenstein and Son of Frankenstein.\nAfter tryouts in Seattle and four weeks of previews, the musical opened on Broadway on November 8, 2007 to mixed reviews. The Broadway production closed on January 4, 2009, after 29 previews and 485 performances. A U.S. tour started on September 29, 2009, in Providence, Rhode Island.\nA revised version of the show opened in London's West End at the Garrick Theatre on October 10, 2017 (after a tryout at the Theatre Royal, Newcastle) to positive reviews."
   plot: null
   awards_text: null
+synopsis:
+  text: "Dr. Frankenstein aims to fulfill his grandfather's legacy by bringing a corpse back to life. With help and hindrance from servant Igor, buxom assistant Inga and needy fiancée Elizabeth, his experiment yields success and unexpected consequences."
+  source: "playbill"
+  url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
 awards:
   - id: "tony-2008-actor-featured-role-musical-04"
     award: "tony"
@@ -1357,7 +1361,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
-  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
@@ -1432,7 +1436,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
-  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
@@ -1492,7 +1496,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
-  - id: "playbill-7969-2008-outstanding-costume-design-00"
+  - id: "playbill-7969-2008-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2008
     category: "Outstanding Costume Design"
@@ -1537,7 +1541,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
-  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-03"
     award: "Outstanding Featured Actor in a Musical"
     year: 2008
     category: "Outstanding Featured Actor in a Musical"
@@ -1590,7 +1594,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1966,12 +1969,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Dr. Frankenstein aims to fulfill his grandfather's legacy by bringing a corpse back to life. With help and hindrance from servant Igor, buxom assistant Inga and needy fiancée Elizabeth, his experiment yields success and unexpected consequences.
+
+*Synopsis from [Playbill](https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1979,6 +1983,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Young Frankenstein (musical)](https://en.wikipedia.org/wiki/Young_Frankenstein_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

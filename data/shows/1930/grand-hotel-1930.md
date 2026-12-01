@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314135"
 title: "Grand Hotel"
 slug: "grand-hotel-1930"
@@ -259,6 +259,10 @@ wikipedia:
   summary: "Grand Hotel is a 1931 play by the British-American writer Edward Knoblock. A drama, it is based on the 1929 German novel Grand Hotel by Vicki Baum about guests staying at a Grand Hotel in Berlin.\nIt ran for 147 performances at the Adelphi Theatre in London's West End between September 1931 and January 1932. The cast included Hugh Williams, Ursula Jeans, Elena Miramova, Lyn Harding, George Merritt and Everley Gregg. Its release was pushed back several times. Much of the play's appeal revolved around its large cast and special effects.\nA separate American stage version was written by William A. Drake and ran on Broadway from November 1930 to December 1931. It was elements of this play that were used for the 1932 Metro-Goldwyn-Mayer film adaptation."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

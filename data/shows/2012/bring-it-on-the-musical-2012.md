@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330357"
 title: "Bring It On: The Musical"
 slug: "bring-it-on-the-musical-2012"
@@ -755,6 +755,10 @@ wikipedia:
   summary: "Bring It On: The Musical is a musical with music by Tom Kitt and Lin-Manuel Miranda, lyrics by Amanda Green and Miranda, and book by Jeff Whitty. The musical, loosely based on the 2000 film of the same name written by Jessica Bendinger, focuses on the competitive world of cheerleading and over-the-top team rivalries.\nThe musical premiered at the Alliance Theatre in Atlanta, Georgia in January 2011. The cast included Amanda Lea LaVergne as Campbell, Adrienne Warren as Danielle, Nick Blaemire as Randall, Ryann Redmond as Bridget, and \"award-winning competitive cheerleaders from across the country\". A national tour of the musical played in major U.S. cities from November 2011 to June 2012.\nThe touring stage production began previews on Broadway in July 2012 at the St. James Theatre, before opening for a limited engagement on August 1, 2012, to December 30, 2012."
   plot: null
   awards_text: null
+synopsis:
+  text: "Two squads, one mission: claim the title at the National Cheerleading Championships. Bring It On: The Musical tells the story of the challenges and unexpected bonds formed through the thrill of extreme competition."
+  source: "playbill"
+  url: "https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953"
 awards:
   - id: "tony-2013-choreographer-01"
     award: "tony"
@@ -914,7 +918,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1216,12 +1219,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Two squads, one mission: claim the title at the National Cheerleading Championships. Bring It On: The Musical tells the story of the challenges and unexpected bonds formed through the thrill of extreme competition.
+
+*Synopsis from [Playbill](https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1229,6 +1233,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring It On: The Musical](https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

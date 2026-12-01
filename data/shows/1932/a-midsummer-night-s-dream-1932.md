@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314134"
 title: "A Midsummer Night's Dream"
 slug: "a-midsummer-night-s-dream-1932"
@@ -289,6 +289,10 @@ wikipedia:
   summary: "A Midsummer Night's Dream is a comedy play written by William Shakespeare between the years 1594 to 1596. The play is set in Athens, and consists of several subplots that revolve around the marriage of Theseus and Hippolyta. One subplot involves a conflict among four Athenian lovers. Another follows a group of six amateur actors rehearsing the play which they are to perform before the wedding. Both groups find themselves in a forest inhabited by fairies who manipulate the humans. The fairies themselves are also in conflict, as the King and Queen of Fairies argue over an Indian changeling boy. A Midsummer Night's Dream is one of Shakespeare's most popular and widely performed plays."
   plot: "A Midsummer Night's Dream consists of several interconnecting plots, connected by a celebration of the wedding of Duke Theseus of Athens and the Amazon queen Hippolyta.\nMost of the action occurs in the woodland realm of Fairyland, under the light of the moon."
   awards_text: null
+synopsis:
+  text: "Kings, queens, fairies, lovers, and sprites all collide in an enchanted forest one midsummer night proving that “the course of true love never did run smooth.” One of Shakespeare’s most popular comedies takes us on a beguiling odyssey full of mistaken identities, misguided passions, love potions, and magic spells. Fall in love all over again — but watch your step!"
+  source: "playbill"
+  url: "https://playbill.com/production/a-midsummer-nights-dream-shakespeare-theatre-vault-0000006222"
 awards: []
 source_material:
   work: null
@@ -472,3 +476,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-midsummer-nights-dream-shakespeare-theatre-vault-0000006222): production synopsis.

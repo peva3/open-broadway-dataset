@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333434"
 title: "Lempicka"
 slug: "lempicka-2024"
@@ -612,6 +612,10 @@ wikipedia:
   summary: "Lempicka is a stage musical based on the life of Polish painter Tamara de Lempicka (1898–1980). In the musical, Lempicka must establish a new life for herself and her family in Paris after escaping the 1917 Russian Revolution. The musical features music by Matt Gould, lyrics by Carson Kreitzer, with a book by Gould and Kreitzer from an original concept by Kreitzer.\nThe show opened on Broadway at the Longacre Theatre on April 14, 2024 and closed on May 19, 2024 following 41 performances."
   plot: "Lempicka opens with an older version of Tamara de Lempicka muttering to herself while painting in 1970s California. She describes her woes of loving two people at once and reminisces on her life, asking \"How did I wind up here?\" The screen behind Tamara opens up and she changes to become a younger version of herself (Poland, 1918) (\"Unseen\"). Tamara is in a wedding dress, painting, as we are introduced to her mother and then Tadeusz Lempicki, a Polish aristocrat and the man she will be marrying. Tadeusz’s father mentions his distaste for Tamara, whose late father was Jewish.\nAfter the wedding, Tadeusz is arrested for plotting with the Tsar as the Russian Revolution is underway. Tamara is able to convince two guards to let her through to her husband by paying them with expensive jewelry, but the third guard is not moved and insists that Tamara give him her body to use for the night. Tamara gives in and frees Tadeusz (\"Our Time\"). Now, Tamara and Tadeusz are on a train to Paris, Tamara hopes that their daughter, Kizette, will never have to experience their hardships, as Tadeusz ponders how his wife got him out (\"Starting Over\").\nWhen they arrive, Tamara comments that Paris is the \"ugliest beautiful city\" she's ever seen. Tadeusz continues asking how she got him out, but Tamara does not tell him. Tamara encourages her husband to get a job, because they have no remaining money, jewels, or political influence to help them survive in Paris, but Tadeusz is insulted by her suggestion that he take a bank job or, worse, that she look for work herself. Eventually, Tamara sees a painter selling his work and decides that she could make a living by painting. She attempts to create a still life painting of \"Three Madeleines\" before eating them all and deciding she should stick to human subjects. Tamara attempts to sell art to the Baron and the Baroness, the former of who recommends she goes to see Filippo Tommaso Marinetti to teach her art. Marinetti asks Tamara to show him something he hasn't seen before. Then, the scene switches to Tamara painting in her home, with Kizette, now a child, and Tadeusz dancing, the Baron shows up and she sells two paintings. Armistice is declared and Tamara sees her chance with painting in Paris (\"Paris\").\nTamara is with Marinetti in his studio as he reprimands her paintings of nude women. Tamara argues that it is her job as a painter to capture life as it is, with all its imperfections, while Marinetti argues that \"a painting is not a woman... a painting is a flat surface, covered with paint,\" and that she, as the painter, should endeavor to paint perfection to way it cannot exist in the real world - “we do not control the world, we control one flat rectangle of canvas at a time” (\"Plan and Design\"). Outside, a car drives in with Rafaela, the “songbird of the streets,” on top. She sings about how love is like roulette and not worth it, and Tamara wonders who she is, before Rafaela and her friend Suzy Solidor run away when the police arrive (\"Don't Bet Your Heart\"). Tamara is inspired, and sets out to paint Rafaela, saying that she \"won't rest 'til [she has] her.. portrait\" (\"I Will Paint Her\").\nTamara is exhibiting at her first group show, to much criticism. where Marinetti is once again annoyed of all the repetitive art that Tamara and the other artists have created. He sings about Futurism and a distaste for humanity, claiming that only machines can acquire perfection (\"Perfection\"). Tamara then asks if she can paint Rafaela, promising her immortality as an image. Then, Tadeusz walks in before applying for his first job, reflecting on his new life and everything he's lost. He isn't sure how to be strong enough for his wife (\"Wake Up\").\nTamara returns several times to the Dead Rat Cafe in search of Rafaela. Then, she is at home painting as Kizette tries to get her mother to pay attention to her instead of her easel for once (\"Mama Look at Me\"). Tamara asks Kizette to call her \"Chérie\" instead of \"Mama.\" The …"
   awards_text: null
+synopsis:
+  text: "Fleeing the Russian revolution and leaving behind a world of opulence and wealth, aristocrat Tamara de Lempicka and her beloved husband Tadeusz are forced to make a new life. In the rising tide of fascism, Tamara takes to painting to survive, and when she meets the free-spirited Rafaela, a prostitute on the fringes of Parisian society, she’s torn between the life she cherishes with her husband and the passion, ambition, and possibility awoken in her by her new muse. Inspired by the life of the artist who transformed herself from penniless refugee to star of the art world when the world itself teetered on chaos, Lempicka looks at the beauty and danger of one painter pursuing it all."
+  source: "playbill"
+  url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
 awards:
   - id: "tony-2024-best-performance-by-an-actress-in-a-leading-role-in-a-musical-01"
     award: "tony"
@@ -703,7 +707,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
-  - id: "playbill-333434-2024-distinguished-performance-00"
+  - id: "playbill-333434-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -999,6 +1003,7 @@ Tamara returns several times to the Dead Rat Cafe in search of Rafaela. Then, sh
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lempicka (musical)](https://en.wikipedia.org/wiki/Lempicka_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lempicka-broadway-longacre-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

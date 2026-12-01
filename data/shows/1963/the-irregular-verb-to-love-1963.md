@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321457"
 title: "The Irregular Verb to Love"
 slug: "the-irregular-verb-to-love-1963"
@@ -164,6 +164,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "An eccentric British family, including a mother who blows up a fur store to protest cruelty to animals and children who make unusual career choices, is held together by a patient father."
+  source: "playbill"
+  url: "https://playbill.com/production/the-irregular-verb-to-love-ethel-barrymore-theatre-vault-0000004366"
 awards: []
 source_material:
   work: null
@@ -178,7 +182,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -307,14 +310,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An eccentric British family, including a mother who blows up a fur store to protest cruelty to animals and children who make unusual career choices, is held together by a patient father.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-irregular-verb-to-love-ethel-barrymore-theatre-vault-0000004366).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -324,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-irregular-verb-to-love-ethel-barrymore-theatre-vault-0000004366): production synopsis.

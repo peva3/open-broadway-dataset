@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313086"
 title: "Cuando Los Hijos de Eva no son Lo Hijos de Adan"
 slug: "cuando-los-hijos-de-eva-no-son-lo-hijos-de-adan-1937"
@@ -70,6 +70,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

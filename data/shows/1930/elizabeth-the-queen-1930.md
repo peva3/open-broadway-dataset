@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317468"
 title: "Elizabeth the Queen"
 slug: "elizabeth-the-queen-1930"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "Elizabeth the Queen was a 1930 Broadway three-act play written in blank verse by Maxwell Anderson, produced by the Theatre Guild, directed by Philip Moeller and with scenic and costume design by Lee Simonson. It ran for 147 performances from November 3, 1930, to March 1931 at the Guild Theatre. The starring roles were played by Lynn Fontanne as Elizabeth and Alfred Lunt as Lord Essex.\nIt was adapted into a film The Private Lives of Elizabeth and Essex (1939) directed by Michael Curtiz and starring Bette Davis, Errol Flynn and Olivia de Havilland and a television movie, Elizabeth the Queen (1968) directed by George Schaefer and starring Judith Anderson and Charlton Heston.\nOn radio, it has been adapted four times: for NBC's \"Great Plays\" program on WJZ (May 7, 1939), with Mady Christians and Wesley Addy; on Matinee Theater (December 17, 1944) with Judith Evelyn and Victor Jory; on The Theatre Guild on the Air (December 2, 1945) with Lynn Fontanne and Alfred Lunt and on Best Plays (November 9, 1952) with Eva Le Gallienne."
   plot: "The play revolves around the turbulent love affair between the aging Queen Elizabeth I of England and her much younger suitor Robert Devereux, 2nd Earl of Essex, who is ambitious for the throne."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

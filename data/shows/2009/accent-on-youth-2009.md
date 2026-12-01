@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311667"
 title: "Accent On Youth"
 slug: "accent-on-youth-2009"
@@ -452,6 +452,10 @@ wikipedia:
   summary: "Accent on Youth may refer to:\n\nAccent on Youth (play), a 1934 Broadway play written by Samson Raphaelson\nAccent on Youth (film), a 1935 American comedy film, based on the play\nAccent on Youth (TV series), an Australian music variety television series"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

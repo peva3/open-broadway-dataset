@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332818"
 title: "Network"
 slug: "network-2018"
@@ -671,6 +671,10 @@ wikipedia:
   summary: "Network is a play by Lee Hall, adapted from the 1976 film of the same name which had an Academy Award–winning screenplay by Paddy Chayefsky and was directed by Sidney Lumet."
   plot: "The plot closely follows that of the 1976 film but uses stage devices and audio visual technology to immerse the audience as participants. The audience becomes part of the play both as diners and a studio audience. The distance between fact and fiction is reduced, mimicking the blurring of truth and fiction in contemporary news media. The play's most significant diversion from the film is a final monologue delivered by Howard Beale. Freed in death from his derangement, Beale warns about the destructive nature of absolute beliefs, urging the audience to instead exercise compassion and connection."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2019-best-performance-by-an-actor-in-a-leading-role-in-a-play-00"
     award: "tony"

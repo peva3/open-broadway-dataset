@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313053"
 title: "Wings Over Europe"
 slug: "wings-over-europe-1928"
@@ -208,6 +208,10 @@ wikipedia:
   summary: "Wings Over Europe was a 1928 Broadway three-act play written by Robert Nichols and Maurice Browne, produced by the Theatre Guild and directed by Rouben Mamoulian. It opened on December 10, 1928 at the \nMartin Beck Theatre and then moved to the Alvin Theatre on February 6, 1929, running for 90 total performances.\nYoung British genius Francis Lightfoot has discovered how to make terrible bombs using the atom. He's soon dismayed by the greed and militarism of the British cabinet members."
   plot: null
   awards_text: "Wings Over Europe was included in Burns Mantle's The Best Plays of 1928–29."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

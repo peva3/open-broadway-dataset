@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323263"
 title: "The Changing Room"
 slug: "the-changing-room-1973"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "The Changing Room is a 1971 play by David Storey, set in a men's changing room before, during and after a rugby league football game. It premiered at the Royal Court Theatre on 9 November 1971, directed by Lindsay Anderson. The 1973 Broadway production, directed by Michael Rudman, won several awards including the New York Drama Critics' Circle award for Best Play and the Tony Award for Best Featured Actor for John Lithgow. The technical director for the play was the former Great Britain Rugby League captain Bev Risman."
   plot: "At the play's core is a semi-pro Northern England rugby league team. During the week, its members are peaceable men toiling away at mindless, working class jobs. On Saturday, they prepare for gory combat on the playing field. The changing room is where they perform their pre-game initiation rites, strip down, loosen muscles, and get into their uniforms. After the match they return, often broken, muddy, and bloody, regretting their loss or giddy with victory in the communal shower. There is little in the way of plot, but Storey engages his audience with his ability to dissect his characters' hurts, hopes, desires, and fighting instincts."
   awards_text: "Tony Award for Best Play (nominee)\nTony Award for Best Featured Actor in a Play (Lithgow, winner)\nTony Award for Best Scenic Design (nominee)\nTony Award for Best Direction of a Play (nominee)\nDrama Desk Award for Outstanding Performance (Lithgow, winner)\nDrama Desk Award for Most Promising Performer (Atkins, winner)\nDrama Desk Award for Outstanding Director (winner)\nDrama Desk Award for Outstanding Set Design (winner)\nNew York Drama Critics' Circle Award for Best Play (winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actor-featured-role-play-00"
     award: "tony"

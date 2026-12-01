@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323769"
 title: "Children of a Lesser God"
 slug: "children-of-a-lesser-god-1980"
@@ -316,6 +316,10 @@ wikipedia:
   summary: "Children of a Lesser God is a play by Mark Medoff, focusing on the conflicted professional and romantic relationship between Sarah Norman, a deaf student, and her former teacher, James Leeds. It premiered at the Mark Taper Forum in 1979, and was produced on Broadway in 1980 and in the West End in 1981. It won the 1980 Tony Award for Best Play."
   plot: null
   awards_text: "Awards\n1980 Tony Award for Best Actor in a Play- John Rubinstein\n1980 Tony Award for Best Play\n1980 Drama Desk Award Outstanding Actor- John Rubinstein\n1980 Drama Desk Award Outstanding New Play\n1981 Laurence Olivier Award for Best New Play"
+synopsis:
+  text: "A unconventional speech therapist who works at a school for the deaf attempts to teach the school's deaf cleaning woman to speak and read lips. As their relationship heats up, so does their need for control, igniting a thrilling exploration of passion, intimacy, and connection."
+  source: "playbill"
+  url: "https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882"
 awards:
   - id: "tony-1980-actor-play-00"
     award: "tony"
@@ -492,7 +496,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -694,13 +697,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A unconventional speech therapist who works at a school for the deaf attempts to teach the school's deaf cleaning woman to speak and read lips. As their relationship heats up, so does their need for control, igniting a thrilling exploration of passion, intimacy, and connection.
+
+*Synopsis from [Playbill](https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -710,5 +714,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Children of a Lesser God (play)](https://en.wikipedia.org/wiki/Children_of_a_Lesser_God_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

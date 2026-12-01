@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5258"
 title: "It Ain't Nothin' But the Blues"
 slug: "it-ain-t-nothin-but-the-blues-1999"
@@ -526,6 +526,10 @@ wikipedia:
   summary: "It Ain't Nothin' But the Blues is a musical written by Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor, and Dan Wheetman. It was originally produced at The Denver Center for the Performing Arts and later presented by the Crossroads Theatre, in association with San Diego Repertory Theatre and Alabama Shakespeare Festival in New York City at the New Victory Theatre, Lincoln Center, and Broadway's Ambassador Theatre, where it garnered five Tony Award nominations, including Best Musical.\nThe musical traces the history of \"blues\" music with more than three dozen songs. Ron Taylor acted as singing narrator. It was directed by Randal Myler with movement by Donald McKayle.\nIt Ain't Nothin' But the Blues started as a Denver Center Theater Company school touring show in circa 1994. The Denver Center production played at the Arena Stage (Washington, D.C.), in November 1996. It subsequently opened in New York City at the New Victory Theater in March 1999 for a limited run, and then transferred to Broadway. It opened at the Vivian Beaumont Theater on April 26, 1999, transferred to the Ambassador Theatre on 9/7/1999, and ran until January 9, 2000, with 284 performances. It was nominated …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Traces the sounds and the stories of the blues, from African chants and spirituals through \"Let the Good Times Roll\" with stops along the way for Delta and Chicago blues, \"Strange Fruit,\" and many others."
+  source: "playbill"
+  url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
 awards:
   - id: "tony-1999-actor-featured-role-musical-02"
     award: "tony"
@@ -632,7 +636,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
-  - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
@@ -669,7 +673,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -901,11 +904,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Traces the sounds and the stories of the blues, from African chants and spirituals through "Let the Good Times Roll" with stops along the way for Delta and Chicago blues, "Strange Fruit," and many others.
+
+*Synopsis from [Playbill](https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -913,6 +917,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Ain't Nothin' but the Blues](https://en.wikipedia.org/wiki/It_Ain%27t_Nothin%27_but_the_Blues) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

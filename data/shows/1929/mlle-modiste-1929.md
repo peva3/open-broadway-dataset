@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5805"
 title: "Mlle. Modiste"
 slug: "mlle-modiste-1929"
@@ -661,6 +661,10 @@ wikipedia:
   summary: "Mlle. Modiste is an operetta in two acts composed by Victor Herbert with a libretto by Henry Blossom. It concerns hat shop girl Fifi, who longs to be an opera singer, but who is such a good hat seller that her employer, Mme. Cecil, discourages her in her ambitions and exploits her commercial talents.  Also, Fifi loves Etienne de Bouvray, who returns her love, but his uncle, Count Henri, opposes their union.  The operetta features the song \"Kiss Me Again\".\nAfter tryouts in Trenton, New Jersey and Washington, D.C., in October 1905, and a two-month tour, the operetta premiered on Broadway on December 25, 1905, at the Knickerbocker Theatre, where it ran for 202 performances. John Lund was the music director. It was revived the next season, followed by extensive touring when it was replaced at the theatre by Herbert's next piece, The Red Mill.  It was frequently revived early in the 20th century."
   plot: "Act I\nFifi is a shop girl, selling hats in Mme. Cécile's shop in the Rue de la Paix in Paris.  She is the shop's best saleswoman, so Mme. Cécile plots to keep her there for free by marrying her off to her artist son, Gaston.  But Fifi dreams of a career on the stage.  In addition, Fifi and French army Captain Etienne de Bouvray, Viscount de St. Mar, are in love.  But his uncle, the old aristocratic Count de St. Mar, is scandalized that Etienne would marry a shop girl.  He threatens to cut off Etienne's allowance and to disinherit him.  Fifi hopes that a stage career would allow Etienne to marry her because no one need be ashamed of such an alliance.\nOne day, when she is alone in the shop, a rich and eccentric American theatre promoter, Hiram Bent, bumbles in.  Fifi tells him of her lifelong ambition, singing a wonderful number for him that serves as a kind of \"audition\" piece, because she shows him exactly how she would play three very different kinds of roles, if given the opportunity (the last of these is \"Kiss Me Again\").  He loans her $1000 to help her achieve this goal and win over her sweetheart's crotchety uncle, Count Henri.  She leaves for Vienna to develop her talent.\n\nAct II\nA year later, Etienne is still pining for Fifi, who has not written him during that time, but who has, meanwhile, become a great success throughout Europe.  Etienne and his sister, Marie Louise, are hosting a charity ball at the Chateau de St. Mar.  Unknown to Etienne, Hiram Bent has arranged for Fifi to sing at the ball.  The Count, learning of this, is enraged and forbids Fifi to sing.  However, Hiram arranges for Etienne to \"discover\" Fifi's presence.  The two stage a \"performance\" for the Count in which Fifi defends the Count and Etienne calls him a \"stupid old idiot\".  The Count, impressed by Fifi's sincerity and her new position, as well as by Etienne's behavior, allows Fifi to sing, and ultimately to marry Etienne."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

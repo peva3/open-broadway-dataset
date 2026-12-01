@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318301"
 title: "The First Legion"
 slug: "the-first-legion-1934"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "The First Legion is a 1951 American drama film directed by Douglas Sirk, written by Emmet Lavery and starring Charles Boyer, William Demarest, Lyle Bettger, Walter Hampden, Barbara Rush, Wesley Addy, H. B. Warner and Leo G. Carroll. The film was released on April 27, 1951 by United Artists.\nThe First Legion is based on Lavery's play of the same name, which opened on Broadway at the 46th Street Theatre in October 1934. The play, which had no female characters, moved to the Biltmore Theatre, where it closed in January 1935."
   plot: "Fr. John Fulton, a Jesuit instructor in a seminary school, feels that he has lost his vocation and talks with his friend Fr. Marc Arnoux. On the night when he plans to leave the seminary, his crippled former teacher Fr. Jose Sierra miraculously rises and walks to implore Fr. Fulton to remain. The young, wheelchair-using neighbor Terry Gilmartin regains hope that a similar miracle might allow her to walk. Her physician, Dr. Peter Morrell, who had attended Fr. Sierra, is in love with Terry. He confesses to Fr. Arnoux that he had engineered Sierra's miraculous recovery but refuses Fr. Arnoux's advice to tell the truth. The seminary rector orders Fr. Arnoux to testify as to the validity of the miracle at the Vatican in Rome. When his highly respected subordinate refuses, the rector dies of a heart attack. Dr. Morrell admits his deception, but Terry miraculously arises from her wheelchair and prays for Dr. Morrell."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

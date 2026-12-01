@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3240"
 title: "Anything Goes"
 slug: "anything-goes-1987"
@@ -1315,6 +1315,10 @@ wikipedia:
   summary: "Anything Goes is a musical with music and lyrics by Cole Porter. The original book was a collaborative effort by Guy Bolton and P. G. Wodehouse, revised considerably by the team of Howard Lindsay and Russel Crouse. The story concerns madcap antics aboard an ocean liner bound from New York to London. Billy Crocker is a stowaway in love with heiress Hope Harcourt, who is engaged to Lord Evelyn Oakleigh. Nightclub singer Reno Sweeney and Public Enemy Number 13, \"Moonface\" Martin, aid Billy in his quest to win Hope. Songs introduced that later became pop and jazz standards are \"Anything Goes\", \"You're the Top\", \"All Through the Night\", and \"I Get a Kick Out of You\".\nSince its November 21, 1934 debut at the Alvin Theatre (now known as the Neil Simon Theatre) on Broadway, the musical has been revived several times in the United States and Britain. It has been adapted for film three times (in 1936, 1956 and a filmed version of a stage production in 2021), and adapted for television also three times (in 1950, 1954 and 1962). The musical has long been a popular choice for school and community productions."
   plot: "Five versions of the libretto of Anything Goes exist: the original 1934 libretto, the 1962 off-Broadway revival libretto, the 1987 revival libretto, the 2011 revival libretto, and the 2022 revised libretto. The story has been revised, though all involve similar romantic complications aboard the SS American and feature the same major characters. The score has been altered, with some songs cut and others reassigned to different scenes and characters, and augmented with various Porter songs from other shows."
   awards_text: null
+synopsis:
+  text: "A toe-tapping evergreen classic with music and lyrics by Cole Porter, this voyage of the S.S. American between New York and England is filled with a madcap group of passengers, witty repartee, exceptional singing and brilliant dancing. Including familiar classics from the Great American Songbook \"Anything Goes,” \"You're the Top\" and \"I Get a Kick Out of You,\" this musical will have rooting for true love to win out in the end."
+  source: "playbill"
+  url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
 awards:
   - id: "tony-1988-actor-musical-03"
     award: "tony"
@@ -1601,7 +1605,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
-  - id: "playbill-3240-1988-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-3240-1988-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1988
     category: "Outstanding Featured Actor in a Musical"
@@ -1646,7 +1650,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044"
-  - id: "playbill-3240-1988-outstanding-revival-00"
+  - id: "playbill-3240-1988-outstanding-revival-01"
     award: "Outstanding Revival"
     year: 1988
     category: "Outstanding Revival"
@@ -2012,6 +2016,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

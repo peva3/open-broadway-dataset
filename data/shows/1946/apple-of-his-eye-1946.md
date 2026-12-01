@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322698"
 title: "Apple of His Eye"
 slug: "apple-of-his-eye-1946"
@@ -208,6 +208,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322698-1946-theatre-world-award-00"
     award: "Theatre World Award"

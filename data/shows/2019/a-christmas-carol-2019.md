@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333302"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-2019"
@@ -562,6 +562,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Transporting audiences to a bitterly chilly Christmas Eve night, a hard-hearted miser is visited by four ghosts, who take him on a journey to worlds past, present and future. But will Scrooge save himself from the results of a lifetime of fear and selfishness, now that he can see the ramifications of his lonely existence?"
+  source: "playbill"
+  url: "https://playbill.com/production/a-christmas-carollyceum-theatre-2019-2020"
 awards:
   - id: "tony-2020-best-original-score-music-and-or-lyrics-written-for-the-theatre-00"
     award: "tony"
@@ -661,7 +665,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -888,11 +891,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Transporting audiences to a bitterly chilly Christmas Eve night, a hard-hearted miser is visited by four ghosts, who take him on a journey to worlds past, present and future. But will Scrooge save himself from the results of a lifetime of fear and selfishness, now that he can see the ramifications of his lonely existence?
+
+*Synopsis from [Playbill](https://playbill.com/production/a-christmas-carollyceum-theatre-2019-2020).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -901,6 +905,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carollyceum-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

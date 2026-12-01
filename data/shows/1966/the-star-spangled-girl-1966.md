@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323163"
 title: "The Star-Spangled Girl"
 slug: "the-star-spangled-girl-1966"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "The Star-Spangled Girl is a comedy written by Neil Simon. The play is set in San Francisco, California, in the 1960s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323163-1967-theatre-world-award-00"
     award: "Theatre World Award"
@@ -195,7 +199,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-star-spangled-girl-plymouth-theatre-vault-0000009598"
-  - id: "playbill-323163-1967-theatre-world-award-00"
+  - id: "playbill-323163-1967-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1967
     category: "Theatre World Award"

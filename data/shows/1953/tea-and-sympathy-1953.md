@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322852"
 title: "Tea and Sympathy"
 slug: "tea-and-sympathy-1953"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "Tea and Sympathy is a 1953 stage play in three acts by Robert Anderson about a male private school student, Tom Lee, who faces accusations of homosexuality. A woman, Laura, who is married to an instructor, opposes the students' shaming of Lee and romantically pursues him so he can prove that he has a masculine character. The title refers to what someone in Laura's position was supposed to offer a boy such as Tom.\nWriting in 2013, Everett Evans of the Houston Chronicle called it \"one of the first plays to tackle the then-taboo topic of sexual orientation and related prejudice.\" Evans stated that the play's final line, \"Years from now, when you speak of this, and you will, be kind\", is \"one of the most quoted curtain lines in stage history\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1954-actor-featured-role-play-00"
     award: "tony"
@@ -238,7 +242,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tea-and-sympathy-ethel-barrymore-theatre-vault-0000004389"
-  - id: "playbill-322852-1955-theatre-world-award-00"
+  - id: "playbill-322852-1955-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1955
     category: "Theatre World Award"

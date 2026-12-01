@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6986"
 title: "Rumple"
 slug: "rumple-1957"
@@ -452,6 +452,10 @@ wikipedia:
   summary: "Rumple is a comedy-musical with a book by Irving Phillips, music by Ernest G. Schweikert, and lyrics by Frank Reardon. The story, based on Phillips' 1955 play The Funnyman, concerns a comic strip creator and his character, Rumple, who resists the discontinuation of the strip.\nIt was produced on Broadway in 1957."
   plot: "Nelson Crandal, a cartoonist, has been traumatized by an accident and is unable to draw. He decides to discontinue his newspaper feature called Mr. Rumple, but the Rumple character comes to life and objects to being canceled and condemned to Oblivia (the land of forgotten cartoon characters). Rumple has 48 hours to persuade his creator to continue his existence and uses magical tricks on the humans. Anna is another character in the comic strip, Rumple's dumb-blonde girlfriend, who is trying to avoid Oblivia. The humans other than Nelson cannot see Rumple or Anna (so that when Nelson is talking to them, he appears insane), but the comic strip characters can see and hear the humans. Judy is Nelson's fiancé; Kate is a man-hunting gag writer who pens the stories for Crandal's strip. Dr. Winslow is an understanding psychiatrist. When Rumple is forced by the police to draw a picture of his girl for the missing-person investigation, the two comic strip characters are saved from Oblivia."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actor-musical-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9111"
 title: "Tonight at 8:30"
 slug: "tonight-at-8-30-1967"
@@ -86,6 +86,10 @@ wikipedia:
   summary: "Tonight at 8.30 is a cycle of ten one-act plays by Noël Coward, presented in London in 1936 and in New York in 1936–1937, with the author and Gertrude Lawrence in the leading roles. The plays are mostly comedies, but three, The Astonished Heart, Shadow Play and Still Life, are serious. Four of the comedies include songs, with words and music by Coward.\nOne play, Star Chamber, was dropped after a single performance. The other nine plays were presented in three programmes of three plays each. There have been numerous revivals of many of the individual plays, but revivals of the complete cycle have been much less frequent. Several of the plays have been adapted for the cinema and television.\nTonight at 8.30 was first presented in 1935 in Manchester and then on tour in six other British cities, before opening in London and New York the following year."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

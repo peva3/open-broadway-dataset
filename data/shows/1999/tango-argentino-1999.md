@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7476"
 title: "Tango Argentino"
 slug: "tango-argentino-1999"
@@ -472,6 +472,10 @@ wikipedia:
   summary: "Tango Argentino is a musical stage production about the history and many varieties of Argentine tango.  It was created and directed by Hector Orezzoli and Claudio Segovia, and premiered at the Festival d'Automne in Paris in 1983 and on Broadway in New York in 1985. The Mel Howard production became a world-wide success with numerous tours culminating with a Broadway revival in 1999–2000.  It set off a world-wide resurgence of tango, both as a social dance and as a musical genre.  Tango Argentino recreates on stage the history of tango from its beginnings in 19th-century Buenos Aires through the tango's golden age of the 1940s and 50s up to Piazzolla's tangos.  Most of the dancers in the show did their own choreography.\n\nTango Argentino was a totally unexpected hit.  It violated all the rules— It was low budget, used a single set, and showcased slim, athletic professional dancers, such as Nelson Avila, along with middle-aged dancers, such as Verulazo and Elvira Santamaría, all on the same stage. The average age of the cast was 42 years.All this glamour attends a show that even Argentines wouldn't invest in at the outset, a show that made it to Broadway largely by accident, a show …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A century of the tango is celebrated in an evening of music and dance performed by 30 of Argentina's finest."
+  source: "playbill"
+  url: "https://playbill.com/production/tango-argentino-george-gershwin-theatre-vault-0000011025"
 awards:
   - id: "tony-2000-revival-musical-03"
     award: "tony"
@@ -497,7 +501,6 @@ flags:
   - "no-understudies"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -706,12 +709,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A century of the tango is celebrated in an evening of music and dance performed by 30 of Argentina's finest.
+
+*Synopsis from [Playbill](https://playbill.com/production/tango-argentino-george-gershwin-theatre-vault-0000011025).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -721,5 +725,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/tango-argentino-george-gershwin-theatre-vault-0000011025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

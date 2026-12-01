@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316389"
 title: "Elizabeth Sleeps Out"
 slug: "elizabeth-sleeps-out-1936"
@@ -139,6 +139,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

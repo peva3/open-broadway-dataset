@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2110"
 title: "Paris"
 slug: "paris-1928"
@@ -141,6 +141,10 @@ wikipedia:
   summary: "Paris is a musical with the book by Martin Brown, and music and lyrics by Cole Porter, as well as Walter Kollo and Louis Alter (music) and E. Ray Goetz and Roy Turk (lyrics). The musical, which premiered on Broadway in 1928, was Porter's first Broadway hit. The musical introduced the song \"Let's Do It, Let's Fall in Love\" sung by the show's star, Irene Bordoni. The story involves a young man from a very proper family in Newton, Massachusetts whose mother is horrified by his intention to wed a French actress."
   plot: "Mrs. Cora Sabot is a domineering and haughty society matriarch who lives in Massachusetts. Her son Andrew plans on marrying the famous French stage actress Vivienne Rolland. Mrs. Sabot goes to Paris and decides that the actress is not of the caliber she wishes for her son, and therefore intends to stop the marriage. There she feigns drunkenness and fakes falling under the romantic influence of Guy Pennel, Vivienne's stage partner. However, she actually does become drunk and is comically transformed into a passionate woman. Mrs. Sabot's scheme works, and Vivienne realizes that she and Guy are meant to be romantic partners in life as well as on the stage. Andrew meanwhile understands that Brenda Kaley, as slow and obtuse as she is, will make the perfect wife."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

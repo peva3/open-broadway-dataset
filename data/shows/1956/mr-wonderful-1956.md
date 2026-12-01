@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2580"
 title: "Mr. Wonderful"
 slug: "mr-wonderful-1956"
@@ -674,6 +674,10 @@ wikipedia:
   summary: "Mr. Wonderful is a musical with a book by Joseph Stein and Will Glickman, and music and lyrics by Jerry Bock, Larry Holofcener, and George David Weiss.\nWritten specifically to showcase the talents of Sammy Davis Jr., the thin plot, focusing on entertainer Charlie Welch's show business struggles, primarily served as a springboard for an extended version of Davis's Las Vegas nightclub act.\nThe Broadway production, staged by Jack Donohue, opened on March 22, 1956, at The Broadway Theatre, following a tryout in Philadelphia on February 20, 1956. In addition to Davis, the cast included his father Sammy Sr. and uncle Will (who together with Davis had performed as the Will Mastin Trio), Olga James, Jack Carter, Chita Rivera, Malcolm Lee Beggs, Marilyn Cooper and Patricia Marshall. \nThe Broadway production was panned by critics but surprised everyone, including the producers, to go on to be a commercial success, recouping its $225,000 investment. Davis had initially signed a contract for one year but, with the poor critical reception, made other commitments for the following year and, as he was considered irreplaceable, the play closed on February 23, 1957, after 383 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

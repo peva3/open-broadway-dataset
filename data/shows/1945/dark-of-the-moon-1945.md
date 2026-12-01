@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320889"
 title: "Dark of the Moon"
 slug: "dark-of-the-moon-1945"
@@ -295,6 +295,10 @@ wikipedia:
   summary: "Dark of the Moon is a dramatic stage play by Howard Richardson and William Berney. The play was produced on  Broadway in 1945 and was the maiden production of the now acclaimed New York Circle in the Square Theatre in 1951.\nThis was followed by a national tour and eventually numerous college and high-school productions. It is also revived professionally, e.g. by Pittsburgh's Quantum Theatre in 2005. The original London production (1948–1949), at the Lyric Hammersmith Theatre and Ambassadors Theatre, was an early much admired production by the distinguished director Peter Brook.\nSet in the Appalachian Mountains and written in an Appalachian dialect, the play centers on the character of John, a witch boy who seeks to become human after falling in love with a human girl, Barbara Allen. Originally written by Howard Richardson in 1939 as a dramatization of the centuries-old European folk song \"The Ballad of Barbara Allen\", it was first performed at the University of Iowa in 1942 under the title Barbara Allen.\nAfter a rewrite by Richardson's cousin, William Berney, it was presented at the Brattle Playhouse in Cambridge, Massachusetts. The Shuberts saw it and transferred it (along with …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

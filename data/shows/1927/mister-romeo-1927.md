@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315568"
 title: "Mister Romeo"
 slug: "mister-romeo-1927"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Mister Romeo is a 1927 stage comedy play by Harry Wagstaff Gribble and Wallace Manheimer, directed by Henry Lehrman or Edward Nelson, produced by Murray Phillips and featuring J. C. Nugent. It ran at Wallack's Theatre.\nIt is a story about a brow-beaten wife who take vengeance on her filandering husband.\nIt was made into a Fox Film movie Chicken A La King."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

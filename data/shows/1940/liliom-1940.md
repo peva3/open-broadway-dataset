@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323426"
 title: "Liliom"
 slug: "liliom-1940"
@@ -464,6 +464,10 @@ wikipedia:
   summary: "Liliom is a 1909 play by the Hungarian playwright Ferenc Molnár. It was well known in its own right during the early to mid-20th century, but is best known today as the basis for the Rodgers and Hammerstein 1945 musical Carousel."
   plot: "The play takes place partly in Budapest, Hungary, and partly in a waiting area just outside Heaven. The story concerns Liliom, a tough, cocky carousel barker who falls in love with Julie, a young woman who works as a maid. When both lose their jobs, Liliom begins mistreating Julie out of bitterness—even slapping her once—although he loves her. When she discovers she is pregnant, he is deliriously happy, but, unbeknownst to Julie, he agrees to participate with his friend Ficsur, a criminal, in a holdup to obtain money to provide for the child. Liliom is unwilling to leave Julie and return to his jealous former employer, the carousel owner Mrs. Muskat, and feels the robbery is his only way to obtain financial security. The holdup is a disaster, but Ficsur escapes, and Liliom kills himself to avoid capture. He is sent to a fiery place, presumably Purgatory. Sixteen years later, he is allowed to return to Earth for one day to do a good deed for his now teenage daughter, Louise, whom he has never met. If he succeeds, he will be allowed to enter Heaven. He fails in the attempt, and is presumably sent to Hell. The ending, though, focuses on Julie, who remembers Liliom fondly.\nA contrasting subplot involves Julie's friend, Marie, and Wolf Beifeld, a rather pompous hotel porter who marries Marie and finally becomes the wealthy owner of the hotel at which he once worked. The two eventually have seven children, who do not appear onstage. A carpenter is also in unrequited love with Julie, and, unlike Liliom, has a stable job."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

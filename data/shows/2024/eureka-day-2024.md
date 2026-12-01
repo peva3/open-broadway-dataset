@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-eurekaday-2024-12-01"
 title: "Eureka Day"
 slug: "eureka-day-2024"
@@ -301,6 +301,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Eureka Day is a private California elementary school with a Board of Directors that values inclusion above all else – that is, until an outbreak of the mumps forces everyone in the community to reconsider the school’s liberal vaccine policy. As cases rise, the board realizes with horror that they’ve got to do what they swore they never would: make a choice that won’t please absolutely everybody."
+  source: "playbill"
+  url: "https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024"
 awards:
   - id: "tony-2025-best-revival-of-a-play-00"
     award: "tony"
@@ -347,7 +351,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024"
-  - id: "playbill-pb-eurekaday-2024-12-01-2025-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-eurekaday-2024-12-01-2025-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2025
     category: "Outstanding Revival of a Play"
@@ -403,7 +407,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -592,13 +595,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Eureka Day is a private California elementary school with a Board of Directors that values inclusion above all else – that is, until an outbreak of the mumps forces everyone in the community to reconsider the school’s liberal vaccine policy. As cases rise, the board realizes with horror that they’ve got to do what they swore they never would: make a choice that won’t please absolutely everybody.
+
+*Synopsis from [Playbill](https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -609,6 +613,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

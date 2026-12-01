@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322772"
 title: "The Happy Time"
 slug: "the-happy-time-1950"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "The Happy Time is a 1952 American comedy film directed by Richard Fleischer and starring Charles Boyer and Louis Jourdan.\nThe script is based on the 1945 novel of the same name by Robert Fontaine that Samuel A. Taylor had adapted for the stage. In 1967, the play was adapted as a Broadway musical by composer John Kander, lyricist Fred Ebb and librettist N. Richard Nash, with Robert Goulet as the star."
   plot: "Young Robert \"Bibi\" Bonnard is raised in Ottawa, Ontario with his parents, Jacques and Susan, and his grandfather, Grandpère. Across the street is his uncle, amiable drunkard Louis, who ignores the complaints of his hard-working dressmaker wife Felice and her worries about the future of their daughter Yvonne. Louis is anxious about meeting his prospective son-in-law, Alfred Grattin, a teetotaler bank clerk. Next-door neighbor and schoolmate Peggy O'Hare has a crush on Bibi, but he is too young to understand.\nOn his birthday, Bibi is taken to see the vaudeville acts at the theater where his violinist-conductor father works. During the magic act, the Great Gaspari tries to steal a kiss from his assistant Mignonette Chappuis, but she storms offstage and quits. Jacques offers her a job as a maid, which she gladly accepts. Bibi is intrigued but a bit confused about having her as a maid. Uncle Desmonde, a traveling salesman and notorious ladies' man, has been summoned to take the place of a recently deceased sales manager.\nDesmonde begins courting Mignonette, but although she is attracted to him, she tells him that she is tired of life on the road. He shows her the picture of a lovely house that he expects to inherit, weakening her resistance.\nPeggy becomes jealous of Bibi's attentions to Mignonette. When the school principal Mr. Frye finds a dirty picture, Peggy falsely claims that she saw Bibi draw it. Bibi denies her allegation, angering Frye. He whacks Bibi on the hand three times and tells him that it will be repeated every day until he confesses. The Bonnards are upset and confront Frye, convincing him to relent.\nDesmonde discovers that Mignonette has quit after learning that he had lied about the house. She had assumed that it was he who had been sneaking into her bedroom and stealing kisses while she was asleep. Bibi confesses that he is the guilty party. Desmonde realizes that Mignonette is not like all of his other women, and he finds her and they become engaged.\nThe adults explain Peggy's behavior to Bibi. To Peggy's delight, Bibi forgives her and makes her his girl, but then his voice breaks."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

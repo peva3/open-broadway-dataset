@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320958"
 title: "Present Laughter"
 slug: "present-laughter-1946"
@@ -165,6 +165,10 @@ wikipedia:
   summary: "Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem (\"present mirth hath present laughter\"). The play has been frequently revived in Britain, the US and beyond.\nThe plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.\nCoward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …"
   plot: "All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2712"
 title: "Golden Rainbow"
 slug: "golden-rainbow-1968"
@@ -624,6 +624,10 @@ wikipedia:
   summary: "Golden Rainbow is a musical in two acts with music and lyrics by Walter Marks and a book by Ernest Kinoy. The musical was based on the film adaptation (by screenwriter Arnold Schulman) of the play A Hole in the Head. It opened on Broadway in 1968. It starred Steve Lawrence and Eydie Gormé until it closed in early 1969.\nThe stars of Golden Rainbow, Steve Lawrence and Eydie Gormé, were well-known from their extensive work in music, film, and television during the 1950s and 1960s. The musical featured the song \"I've Gotta Be Me\", released as a single in the late 1960s by both Lawrence and Sammy Davis Jr. The Osmond Brothers sang the title song \"Golden Rainbow\" on an episode of The Magical World of Disney.\nAuthor William Goldman had a chapter about Golden Rainbow in his book The Season: A Candid Look at Broadway, which was written while the show was preparing for Broadway. The chapter, titled \"Washing Garbage,\" stated that the material suffered from attempts to bring it to expected levels."
   plot: "The show concerns Larry Davis, a man living in Las Vegas and raising his young son alone. His late wife's sister arrives and tries to bring stability to the boy's life, but unintentionally falls in love with her brother-in-law."
   awards_text: "Although the musical did not win any Tony Awards, child actor Scott Jacoby was nominated for Best Featured Actor in a Musical, and Robert Randolph was nominated for Best Scenic Design.\nOn September 23 to October 1, 2023, the York Theater produced a limited run Off-Broadway revival of the musical. It starred Max Von Essen as Larry, Benjamin Pajak as Ally and Mara Davi as Judy. The composer and lyricist, Walter Marks, was directly involved in this production."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actor-featured-role-musical-01"
     award: "tony"

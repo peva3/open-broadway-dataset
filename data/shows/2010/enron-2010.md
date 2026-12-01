@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329645"
 title: "Enron"
 slug: "enron-2010"
@@ -572,6 +572,10 @@ wikipedia:
   summary: "Enron (stylised as ENRON) is a 2009 play by the British playwright Lucy Prebble, based on the Enron scandal."
   plot: "The play concerns the financial scandal and collapse of Enron, the American energy corporation, based in Texas. Enron executive Jeffrey Skilling and his boss Kenneth Lay are shown, as well as Skilling's protégé Andy Fastow, who rises to become the chief financial officer."
   awards_text: "Enron won the 2009 Theatrical Management Association award for Best New Play and was also nominated for Best Performance in a Play (Samuel West). In the 2009 Evening Standard Theatre Awards, it won Best Director and was nominated for Best Actor (for West) and Best Play (for Prebble).\nThe play received Tony Award nominations for the 2010 Best Original Score (Music and/or Lyrics) Written for the Theatre, 2010 Best Featured Actor in a Play (Kunken), 2010 Best Lighting Design of a Play (Mark Henderson), and 2010 Best Sound Design of a Play (Adam Cork)."
+synopsis:
+  text: "Enron examines the collapse of the infamous Texas energy company in the 1990s in this theatrical interpretation of economic corruption."
+  source: "playbill"
+  url: "https://playbill.com/production/enron-broadhurst-theatre-vault-0000001986"
 awards:
   - id: "tony-2010-actor-featured-role-play-04"
     award: "tony"
@@ -920,6 +924,7 @@ The play concerns the financial scandal and collapse of Enron, the American ener
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enron (play)](https://en.wikipedia.org/wiki/Enron_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/enron-broadhurst-theatre-vault-0000001986): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

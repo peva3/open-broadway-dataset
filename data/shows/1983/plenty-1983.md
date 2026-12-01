@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323799"
 title: "Plenty"
 slug: "plenty-1983"
@@ -326,6 +326,10 @@ wikipedia:
   summary: "Plenty is a play by David Hare, first performed in 1978, about British post-war disillusion. The inspiration for Plenty came from the fact that 75 per cent of the women engaged in wartime SOE operations divorced in the immediate post-war years; the title is derived from the idea that the post-war era would be a time of \"plenty\", which proved untrue for most of England."
   plot: null
   awards_text: "Sources: Playbill; Lortel \n\n1983 Tony Award for Best Play (nominee)\n1983 Tony Award for Best Actor in a Play (Herrmann, nominee)\n1983 Tony Award for Best Actress in a Play (Nelligan, nominee)\n1983 Tony Award for Best Featured Actor in a Play (Martin, nominee)\n1983 New York Drama Critics' Circle Award for Best Foreign Play of the 1982–83 Season (winner)\n1983 Drama League Awards\nDistinguished Performance, Edward Herrmann (winner)\nDistinguished Performance, Kate Nelligan (winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actor-play-02"
     award: "tony"

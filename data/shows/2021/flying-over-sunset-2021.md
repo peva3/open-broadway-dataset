@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333320"
 title: "Flying Over Sunset"
 slug: "flying-over-sunset-2021"
@@ -522,6 +522,10 @@ wikipedia:
   summary: "Flying Over Sunset is a musical with music by Tom Kitt, lyrics by Michael Korie, and a book by James Lapine. The musical is a fictional account of a meeting between Aldous Huxley, Clare Boothe Luce and Cary Grant, who all used the drug LSD."
   plot: "Huxley, Grant, and Luce separately obtained LSD. Each is dealing with a problem: Huxley is grieving his wife's death, Grant his ineptitude with women, and Luce her guilt over the deaths of her mother and daughter. Huxley takes LSD at the drugstore where he obtained it and imagines the figures from the painting “Judith With the Head of Holofernes” coming to life around him (\"Bella Donna Di Agonia\"). Grant's first trip is when he meets his younger self and his violent father (\"I Have It All\"/\"Funny Money\").\nThe three ultimately meet at the Brown Derby restaurant in Hollywood.\n\nHuxley, Grant, and Luce gather at Luce's estate in Malibu, where they embark on LSD trips with Gerald Heard as their guide."
   awards_text: "^Flying Over Sunset tied with MJ the Musical for the Drama Desk Award for Outstanding Lighting Design for a Musical."
+synopsis:
+  text: "Set in the 1950’s, Flying Over Sunset is a work of fiction inspired by the lives of three extraordinary and accomplished people—writer Aldous Huxley; playwright, diplomat, and congresswoman, Clare Booth Luce; and film legend Cary Grant—each of whom in real life experimented with the drug LSD. At a crossroads in their lives the three come together, and under the influence of the drug, take a trip and confront the mysteries of their lives and their world."
+  source: "playbill"
+  url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
 awards:
   - id: "tony-2022-best-original-score-music-and-or-lyrics-written-for-the-theatre-01"
     award: "tony"
@@ -1009,6 +1013,7 @@ Flags: `return-engagement`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flying Over Sunset](https://en.wikipedia.org/wiki/Flying_Over_Sunset) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

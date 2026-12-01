@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3137"
 title: "All Shook Up"
 slug: "all-shook-up-2005"
@@ -1043,6 +1043,10 @@ wikipedia:
   summary: "All Shook Up is an American jukebox musical with music from the Elvis Presley songbook and with a book by Joe DiPietro.\nThe show concerns the repressed residents of an unnamed American town in the Midwest during the summer of 1955 who experience an awakening when a leather-clad guitar-strumming roustabout rolls into town. The story takes inspiration from the comedies of William Shakespeare, particularly Twelfth Night, As You Like It, A Midsummer Night's Dream, and Much Ado About Nothing. It explores themes such as authoritarianism, segregation, and homosexuality.\nThe musical premiered on Broadway in 2005."
   plot: "This synopsis is based on the current licensed version"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-3137-2005-outstanding-set-design-for-a-musical-00"
     award: "Outstanding Set Design for a Musical"

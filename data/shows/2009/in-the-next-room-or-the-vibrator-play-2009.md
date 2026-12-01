@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324692"
 title: "In the Next Room (or the vibrator play)"
 slug: "in-the-next-room-or-the-vibrator-play-2009"
@@ -197,6 +197,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2010-actress-featured-role-play-01"
     award: "tony"

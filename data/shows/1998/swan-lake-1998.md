@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7398"
 title: "Swan Lake"
 slug: "swan-lake-1998"
@@ -896,6 +896,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Director and choreographer Matthew Bourne creates a radical contemporary reinterpretation of the classic Tchaikovsky ballet."
+  source: "playbill"
+  url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
 awards:
   - id: "tony-1999-actor-musical-02"
     award: "tony"
@@ -1062,7 +1066,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
-  - id: "playbill-7398-1999-outstanding-director-of-a-musical-00"
+  - id: "playbill-7398-1999-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1999
     category: "Outstanding Director of a Musical"
@@ -1077,7 +1081,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
-  - id: "playbill-7398-1999-outstanding-costume-design-00"
+  - id: "playbill-7398-1999-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1999
     category: "Outstanding Costume Design"
@@ -1092,7 +1096,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850"
-  - id: "playbill-7398-1999-outstanding-choreography-00"
+  - id: "playbill-7398-1999-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1999
     category: "Outstanding Choreography"
@@ -1132,7 +1136,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1428,12 +1431,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Director and choreographer Matthew Bourne creates a radical contemporary reinterpretation of the classic Tchaikovsky ballet.
+
+*Synopsis from [Playbill](https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1442,6 +1446,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

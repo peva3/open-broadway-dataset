@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313898"
 title: "A Successful Calamity"
 slug: "a-successful-calamity-1934"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "A Successful Calamity is a 1932 American pre-Code comedy film starring George Arliss, supported by Mary Astor and Evalyn Knapp, and directed by John G. Adolfi. Based on the 1917 play A Successful Calamity by Clare Kummer, the film is about an elderly millionaire who must deal with his selfish, young second wife and a pair of spoiled, grown children."
   plot: "Henry Wilton is a successful financier who is returning to America after a year away in Europe, where he helped to arrange war debt repayments. He looks forward to being reunited with his family, including his much-younger second wife Emmy, his daughter Peggy and his son Eddie. However, when he arrives in his hometown on the train, the only one there to greet him is his butler, Connors, much to Henry's dismay. The butler informs him that he is home a day earlier than expected, and that Peggy is an aspiring actress and Eddie is a polo player. They visit Eddie at the polo field, then arrive home, where they find that Emmy is having guests over at a music recital by composer Pietro Rafaelo. Henry further finds that in his absence Emmy has redecorated his bedroom in the Art Nouveau style, and removed his comfortable chair, which Connors has taken for safekeeping. While in Connors' room, Henry is visited by George Struthers, Peggy's fortune-hunting fiancé who she plans to marry for his money. Henry tries to buy a stock from Partington, his business rival, who refuses to honour an agreement they had to sell it at a certain price, claiming that the agreement is not in writing.\nMeanwhile, the Wilton family is rarely spending much time together, and Henry becomes tired of his family's hectic social schedule. When Connors tells him that the poor can't go out too often, Henry decides to feign poverty to test his family's mettle. Accordingly, Henry tells his wife and children that he is ruined, and they rally to his side. They decide to give up their plans and stay home for dinner, leading to a frantic effort by the servants to come up with food. Furthermore, Emmy regrets her extravagance, Peggy gives up her engagement to George for Larry Rivers, who she is really in love with, and Eddie decides to get a job as a pilot, and goes to Partington for a letter of introduction. Partington is delighted to hear that Henry is ruined, and assumes that the stock he holds will lose its value and wants to get rid of it as soon as possible. Henry then buys Partington's stock by acting through a third party, at a price lower than that they had agreed upon, and that Partington had paid for it in the first place. Meanwhile, Emmy says she is going out for a walk, and goes off in a car with Pietro. Avenged of his rival, Henry comes home and tells his children that he is not ruined after all, but they tell him that Emmy has gone out and seems to have deserted him. However, Emmy comes back and tells them that she had gone out to pawn her jewelry in order to help him, and that she was happiest when they were poor and could not go out, and thus able to spend time as a family."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

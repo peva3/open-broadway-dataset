@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5243"
 title: "Irene"
 slug: "irene-1973"
@@ -753,6 +753,10 @@ wikipedia:
   summary: "Irene is a musical with a book by James Montgomery, lyrics by Joseph McCarthy, and music by Harry Tierney.  Based on Montgomery's play Irene O'Dare, it is set in New York City's Upper West Side and focuses on immigrant shop assistant Irene O'Dare, who is introduced to Long Island's high society when she is hired to tune a piano for a society gentleman.\nThe musical opened on Broadway in 1919 and ran for 675 performances, at the time the record for the longest-running musical in Broadway history, which it maintained for nearly two decades. It starred Edith Day in the title role, who repeated the role in the London production. It was revived on Broadway in 1923, filmed twice, and had a major Broadway revival in 1973, starring Debbie Reynolds, that ran for 594 performances, followed by a 1976 London run that lasted 974 performances."
   plot: null
   awards_text: "1973 Broadway revival\nTony Award for Best Performance by a Leading Actress in a Musical (Reynolds, nominee)\nTony Award for Best Performance by a Featured Actor in a Musical (Irving, winner)\nTony Award for Best Performance by a Featured Actress in a Musical (Kelly, nominee)\nTony Award for Best Choreography (nominee)\nTheatre World Award (Markham, winner)\nOuter Critics Circle Award for Outstanding Performance (Reynolds, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-musical-02"
     award: "tony"

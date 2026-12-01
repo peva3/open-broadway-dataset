@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4501"
 title: "The Fig Leaves Are Falling"
 slug: "the-fig-leaves-are-falling-1969"
@@ -509,6 +509,10 @@ wikipedia:
   summary: "The Fig Leaves Are Falling is a musical with a book and lyrics by Allan Sherman and music by Albert Hague. It was inspired by Sherman's 1966 divorce following 21 years of marriage. The original Broadway production featured Barry Nelson, Dorothy Loudon and Jenny O'Hara; David Cassidy made his professional acting debut in a small role.\nThe production was a flop, with only four performances and negative critical reviews."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actress-musical-02"
     award: "tony"

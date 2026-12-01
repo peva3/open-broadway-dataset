@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322060"
 title: "The Shadow of a Gunman"
 slug: "the-shadow-of-a-gunman-1958"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "The Shadow of a Gunman is a 1923 tragicomedy play by Seán O'Casey set during the Irish War of Independence. It centres on the mistaken identity of a building tenant who is thought to be an IRA assassin.\nIt is the first in O'Casey's \"Dublin Trilogy\" - the other two being Juno and the Paycock (1924) and The Plough and the Stars (1926)."
   plot: "Donal Davoren is a poet who has come to room with Seumus Shields in a poor, Dublin tenement slum.  Many of the residents of the tenement mistake Donal for an IRA gunman on the run.  Donal does not refute this notoriety, especially when it wins him the affection of Minnie Powell, an attractive young woman in the tenement.  Meanwhile, Seumus' business partner, Mr Maguire drops a bag off at Seumus' apartment before participating in an ambush in which he is killed. Seumus thinks the bag contains household items for re-sale. The city is put under curfew as a result of the ambush. The Black and Tans raid the tenement and, at that point, Donal and Seumus discover the bag is full of Mills bombs.  Minnie Powell takes the bag and hides it in her own room.  The Black and Tans find nothing of note in Seumus' room, but arrest Minnie Powell, who is later shot and killed when the Black and Tans lorry she is taken away in is ambushed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11407"
 title: "Kiki & Herb: Alive on Broadway"
 slug: "kiki-herb-alive-on-broadway-2006"
@@ -196,6 +196,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11407-2007-distinguished-production-of-a-musical-00"
     award: "Distinguished Production of a Musical"

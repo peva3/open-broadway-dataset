@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323887"
 title: "Social Security"
 slug: "social-security-1986"
@@ -530,6 +530,10 @@ wikipedia:
   summary: "Social Security is a play by Andrew Bergman.\nThe lives of trendy Manhattan art gallery owners Barbara and David Kahn are upended when her Mineola housewife sister Trudy deposits their eccentric mother Sophie on the couple's doorstep while she and her husband Martin head to Buffalo to rescue their sexually precocious college student daughter from a menage a trois with two men. Barbara and David introduce Sophie to suave nonagenarian artist Maurice Koenig, who offers to paint her portrait and soon begins to brighten her life in ways she never expected in her twilight years.\nAfter twenty-six previews, the Broadway production, directed by Mike Nichols, opened on April 17, 1986, at the Ethel Barrymore Theatre, where it ran for 388 performances. The cast included Marlo Thomas as Barbara, Ron Silver as David, Joanna Gleason as Trudy, Olympia Dukakis as Sophie, Stefan Schnabel as Maurice, and Kenneth Welsh as Martin. Later in the run, Marilu Henner and Cliff Gorman assumed the roles of Barbara and David. Valerie Harper was originally hired to replace Marlo Thomas, but Harper quit during rehearsals and was replaced by Henner.\nDrama Desk Awards went to Gleason for Outstanding Featured …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323887-1986-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

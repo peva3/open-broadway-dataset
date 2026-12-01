@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322858"
 title: "Kind Sir"
 slug: "kind-sir-1953"
@@ -157,6 +157,10 @@ wikipedia:
   summary: "Kind Sir is a 1953 play written by Norman Krasna and directed by Joshua Logan. It was the inspiration for the 1958 film Indiscreet."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

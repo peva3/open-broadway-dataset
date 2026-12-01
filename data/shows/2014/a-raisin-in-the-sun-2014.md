@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330770"
 title: "A Raisin in the Sun"
 slug: "a-raisin-in-the-sun-2014"
@@ -408,6 +408,10 @@ wikipedia:
   summary: "A Raisin in the Sun is a play by Lorraine Hansberry that debuted on Broadway in 1959. The title comes from the poem \"Harlem\" (also known as \"A Dream Deferred\") by Langston Hughes. The story tells of a black family's experiences on the south side of Chicago, as they attempt to improve their financial circumstances with an insurance payout following the death of their patriarch, and deals with matters of housing discrimination, racism, and assimilation. The New York Drama Critics' Circle named it the best play of 1959, and in the 21st century publications such as The Independent and Time Out have listed it among the best plays ever written."
   plot: "Walter and Ruth Younger, and their son Travis, along with Walter's mother Lena (Mama) and younger sister Beneatha, live in poverty in a run-down two-bedroom apartment on Chicago's South Side. Walter is barely making a living as a limousine driver. Though Ruth is content with their lot, Walter desperately wishes for more. He hopes to invest in a liquor store in partnership with Willy and Bobo, his street-smart acquaintances.\nAt the beginning of the play, Walter Lee and Beneatha's father has recently died, and Mama (Lena) is waiting for a life insurance check for $10,000. Walter has a sense of entitlement to the money, but Mama has religious objections to alcohol, and Beneatha has to remind him it is Mama's call how to spend it. Eventually, Mama puts some of the money down on a new house, choosing an all-white neighborhood over a black one for the practical reason that it is much cheaper. Later she relents and gives the remaining $6,500 to Walter to invest, with the provision that he reserve $3,000 for Beneatha's education. Walter gives all of the money to Willy, who takes it and flees, depriving Walter and Beneatha of their dreams, though not the Youngers of their new home. Bobo reports the bad news about the money.\nMeanwhile, Karl Lindner, a white representative of the neighborhood they plan to move to, makes an offer to buy them out. Vaguely threatening, he says he wishes to avoid tensions over the introduction of Black people into the neighborhood. Although they reject the offer at first, Walter prepares to accept it after he discovers that Willy fled with his investment, much to the horror of his family. Lena says that while money was something they try to work for, they should never take it if it was a person's way of telling them they were not fit to walk the same earth as them.\nMeanwhile, Beneatha's character and direction in life are influenced by two different men who are potentially love interests: her wealthy and educated boyfriend George Murchison, and Joseph Asagai. Neither man is actively involved in the Youngers' financial ups and downs. George represents the \"fully assimilated black man\" who denies his African heritage with a \"smarter than thou\" attitude, which Beneatha finds disgusting, while dismissively mocking Walter's situation. Joseph, a Yoruba student from Nigeria, patiently teaches Beneatha about her African heritage; he gives her thoughtfully practical gifts from Africa while pointing out she is unwittingly assimilating herself into white ways. She straightens her hair, for example, which he characterizes as \"mutilation\".\nWhen Beneatha becomes distraught at the loss of the money, she is scolded by Joseph for her materialism. She eventually accepts his point of view that things will get better with effort, along with agreeing to consider his proposal of marriage and invitation to move with him to Nigeria to practice medicine.\nWalter is oblivious to the stark contrast between George and Joseph: his pursuit of wealth can be attained only by liberating himself from Joseph's culture, to which he attributes his poverty, and by rising to George's level, wherein he sees his salvation. Walter redeems himself and black pride at the end by changing his mind and not accepting the buyout offer, stating that the family is proud of who they are and will try to be good neighbors. The play closes with the family leaving for their new home but uncertain future."
   awards_text: null
+synopsis:
+  text: "1950s Chicago. The five members of the Younger family are each looking for ways to improve their lot through education, business, real estate, and sheer self-determination. The arrival of a long-awaited life insurance check promises life changing opportunities. But how to spend it best? Lorraine Hansberry’s masterpiece, A Raisin in the Sun, one of the greatest plays ever written in the English language, fearlessly interrogates the American dream in the face of racial and economic challenge."
+  source: "playbill"
+  url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
 awards:
   - id: "tony-2014-actress-play-02"
     award: "tony"
@@ -529,7 +533,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
-  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
@@ -544,7 +548,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
-  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-02"
     award: "Outstanding Featured Actress in a Play"
     year: 2014
     category: "Outstanding Featured Actress in a Play"
@@ -810,6 +814,7 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

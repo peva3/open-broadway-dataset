@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7597"
 title: "Too Many Girls"
 slug: "too-many-girls-1939"
@@ -594,6 +594,10 @@ wikipedia:
   summary: "Too Many Girls is a Broadway musical comedy which was adapted for a 1940 film version starring Lucille Ball. The original Broadway production is noteworthy for advancing the career of musician Desi Arnaz. The music was composed by Richard Rodgers, the lyrics by Lorenz Hart, and the book was by George Marion, Jr."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

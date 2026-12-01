@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312521"
 title: "Martha Graham and her Dance Company"
 slug: "martha-graham-and-her-dance-company-1960"
@@ -395,6 +395,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

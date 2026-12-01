@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3359"
 title: "Baker Street"
 slug: "baker-street-1965"
@@ -679,6 +679,10 @@ wikipedia:
   summary: "Baker Street is a 1965 musical with a book by Jerome Coopersmith and music and lyrics by Marian Grudeff and Raymond Jessel, based on the tales of Sherlock Holmes."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actress-musical-03"
     award: "tony"

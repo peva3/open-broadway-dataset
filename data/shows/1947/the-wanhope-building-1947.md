@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320983"
 title: "The Wanhope Building"
 slug: "the-wanhope-building-1947"
@@ -342,6 +342,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320983-1947-theatre-world-award-00"
     award: "Theatre World Award"

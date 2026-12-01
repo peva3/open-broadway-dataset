@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333033"
 title: "Jagged Little Pill"
 slug: "jagged-little-pill-2019"
@@ -965,6 +965,10 @@ wikipedia:
   summary: "Jagged Little Pill is a jukebox musical with music by Alanis Morissette and Glen Ballard, lyrics by Morissette, and book by Diablo Cody, with additional music by Michael Farrell and Guy Sigsworth. The musical is inspired by the 1995 album of the same name by Morissette and deals with pain, healing, and empowerment. It premiered at the American Repertory Theater in Cambridge, Massachusetts, on May 5, 2018, directed by Diane Paulus.\nThe show began previews on Broadway in November 2019, but closed due to the COVID-19 pandemic. It reopened on October 21, 2021, and closed on December 17, 2021. For the 74th Tony Awards, Jagged Little Pill won two awards on 15 nominations, the most nominations of any show of the 2019–20 season. It also won the Grammy Award for Best Musical Theater Album."
   plot: "Setting: Connecticut"
   awards_text: null
+synopsis:
+  text: "Joy, rage, love, heartache, strength, wisdom, catharsis, LIFE: everything we’ve been waiting to see on stage is back, in this exhilarating, fearless new musical based on Alanis Morissette’s world-changing music."
+  source: "playbill"
+  url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
 awards:
   - id: "tony-2020-best-musical-01"
     award: "tony"
@@ -1600,6 +1604,7 @@ Setting: Connecticut
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jagged Little Pill (musical)](https://en.wikipedia.org/wiki/Jagged_Little_Pill_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

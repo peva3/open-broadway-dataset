@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323275"
 title: "My Fat Friend"
 slug: "my-fat-friend-1974"
@@ -198,6 +198,10 @@ wikipedia:
   summary: "My Fat Friend is a play by Charles Laurence."
   plot: "The comedy is an ugly duckling tale about an overweight young woman who attracts the attention of a potential suitor. With the help of her friends/roommates, she undergoes a diet and exercise regime to burn the extra pounds she assumes she needs to lose in order to hold the man's attention."
   awards_text: null
+synopsis:
+  text: "A fat woman's two friends encourage her to lose weight to attract a man, who turns out not to like thin women."
+  source: "playbill"
+  url: "https://playbill.com/production/my-fat-friend-brooks-atkinson-theatre-vault-0000008035"
 awards:
   - id: "tony-1975-actor-featured-role-play-04"
     award: "tony"
@@ -444,5 +448,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fat Friend](https://en.wikipedia.org/wiki/My_Fat_Friend) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/my-fat-friend-brooks-atkinson-theatre-vault-0000008035): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7443"
 title: "Sweethearts"
 slug: "sweethearts-1929"
@@ -662,6 +662,10 @@ wikipedia:
   summary: "Sweethearts is an operetta or musical play in two acts with music by Victor Herbert, lyrics by Robert B. Smith and book by Harry B. Smith and Fred de Gresac."
   plot: "Mikel Mikeloviz, disguised as a monk, transports Princess Jeanne, the infant daughter of King René of the little kingdom of Zilinia, to Bruges to wait in safety during the war.  Dame Paula runs the Laundry of the White Geese and is known as Mother Goose.  Mikel gives the princess to Paula in secret to raise as her own daughter under the name of Sylvia.  Paula later has six daughters of her own who help her run the laundry.  Their father has been at war for ten years.\n22 years later, the people are demanding the restoration of a monarchy.  Mikel is conspiring to restore Princess Jeanne to the throne, which is about to be offered to Prince Franz, the heir presumptive.  Franz, while travelling in disguise, has fallen in love with Sylvia.  But Sylvia, who does not know that she is really a princess, is bethrothed to Lieutenant Karl, a military lothario.  A sleazy politician, disguised as Paula's battle-scarred husband, tries to ensnare one of the two apparently adopted daughters as the bride for Prince Franz, but he does not know whether the real adopted daughter is the scheming Liane or the sweet Sylvia.  Mikel's plans are hindered by the schemes of three villains.  Mikel also mistakes Liane, a milliner who has sought temporary employment in the Laundry of the White Geese, for the lost princess.  After all the complications are combed out, Franz and Sylvia marry, vowing to rule together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

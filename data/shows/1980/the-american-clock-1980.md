@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312450"
 title: "The American Clock"
 slug: "the-american-clock-1980"
@@ -373,6 +373,10 @@ wikipedia:
   summary: "The American Clock is a play by Arthur Miller. The play is about 1930s America during The Great Depression. It is based in part on Studs Terkel's Hard Times: An Oral History of the Great Depression."
   plot: "The Baum family—father Moe, mother Rose and son Lee are trying to cope during the Great Depression of the 1930s. They were wealthy but lost their money during the Depression. They are forced to move from their home in Manhattan to live with relatives in Brooklyn. Lee wants to be a writer (and narrates the play)."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-312450-1981-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

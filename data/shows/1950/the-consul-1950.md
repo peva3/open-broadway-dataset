@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4107"
 title: "The Consul"
 slug: "the-consul-1950"
@@ -360,6 +360,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1951-conductor-and-musical-director-00"
     award: "tony"

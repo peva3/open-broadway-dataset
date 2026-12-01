@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321093"
 title: "Design for a Stained Glass Window"
 slug: "design-for-a-stained-glass-window-1950"
@@ -226,6 +226,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321093-1950-theatre-world-award-00"
     award: "Theatre World Award"
@@ -242,7 +246,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/design-for-a-stained-glass-window-mansfield-theatre-vault-0000008075"
-  - id: "playbill-321093-1950-theatre-world-award-00"
+  - id: "playbill-321093-1950-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1950
     category: "Theatre World Award"

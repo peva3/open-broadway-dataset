@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330197"
 title: "It Shoulda Been You"
 slug: "it-shoulda-been-you-2015"
@@ -588,6 +588,10 @@ wikipedia:
   summary: "It Shoulda Been You is a musical with music by Barbara Anselmi and book and lyrics by Brian Hargrove. The musical ran on Broadway from March 17, 2015 (previews) to August 9, 2015. The musical involves a wedding which brings together the families who are quite, and comically, different."
   plot: "At the St. George Hotel, it is the morning of Rebecca Steinberg and Brian Howard's wedding. Jenny, Rebecca's sister, talks of her nerves before the wedding and how glad she is that she isn't the one having to have all the problems of a bride (\"I Never Wanted This\"). Judy and Murray are Jenny and Rebecca's parents. Judy, an overbearing, talkative Jewish mother, barks commands at Jenny to make sure things are organized. While trying to keep things together, Jenny accidentally calls Rebecca's ex, Marty, and lets it slip the wedding is taking place that day. Marty is convinced that it is a sign that he needs to stop the wedding and talk Rebecca out of it. He rushes to the hotel.\nThe bride and groom share their mutual excitement and fears (\"This Day (Opening)\"). Things go well with a few comedic missteps, including the visible impact of the wedding on the groom's mother, Georgette, who doesn't want to lose her son to another woman. When things seem to settle, the best man, Greg, comes in and announces that Rebecca wants to stop the wedding. Jenny rushes to her side, and Rebecca says that there's a smudge on her wedding dress—it must be a sign.\nAnnie, the co-maid of honor, tries to talk to her along with Brian and Greg, until Brian insinuates that Annie has been too controlling over the wedding. That triggers something in Annie, and she runs off with Greg and Brian immediately rushing after her to apologize. Jenny once again smoothes over the situation by getting the stain out of the dress. Rebecca and Jenny sing about how much they admire each other, both seeing qualities in the other that they respect (\"Perfect\"). On the other side of the hotel, Marty arrives and is instantly spotted by Murray, who expresses his joy over seeing him before. Murray admits that he wishes it were Marty marrying Rebecca instead of Brian. He is joined by Judy, the drunken Uncle Morty, and flirtatious Aunt Sheila, who all echo this sentiment (\"It Shoulda Been You\").\nWhen Jenny sees Marty, she tries to get him to leave. However, Marty appeals to their longtime friendship and all the times that he has been there for her. Jenny reminisces with him, and it's revealed they did get together, but for some reason Marty stopped calling her and she never knew why (\"Who\"). She reluctantly agrees to give him only a few short minutes with Rebecca. Meanwhile, Brian is having a few moments with George, his father. George says that now that Brian is getting married, he wants to try to have a closer relationship with him—something he and his own father never had (\"Back in the Day\"). He also gives Brian a pre-nuptial agreement and tells him to consider signing it before the wedding, completely unaware that Marty is hiding behind a plant and has heard their conversation.\nThe bridal party gets their hair and makeup done, and tensions between Georgette and Judy are running high. Rebecca and Jenny beg Judy to be polite. After Georgette, assuming a cheerful tone, takes a few back-handed jabs at her, Judy emulates her demeanor to hurl shots back at her, including pointing out Georgette's latest face lift (\"Nice\").\nMarty arrives and throws everything into disarray when he announces the plans for the pre-nuptial agreement. Rebecca is shocked and runs off. Everyone goes to find her. Jenny starts panicking that the wedding will be over before it has begun. She is reassured by Albert, the wedding planner, that all will be well. He shares stories of all the weddings he's been involved in, pointing out that nothing has ever shocked him or prevented the ceremony from taking place, including that a wedding day pre-nuptial agreement is not legally binding (\"Albert's Turn\").\nBrian tries to confide in Georgette and tells her that he owes everything he has achieved in life to her. As he leaves, Georgette laments losing her son to another woman and wishes he had turned out gay, or at least waited until after she died to find someone (\"Where Did I Go Wrong?\"). Everyone is still searching for …"
   awards_text: null
+synopsis:
+  text: "The bride is Jewish. The groom is Catholic. Her mother is a force of nature, his mother is a tempest in a cocktail shaker. And when the bride’s ex-boyfriend shows up, the perfect wedding starts to unravel faster than you can whistle “Here Comes the Bride! Plots are hatched, pacts are made, secrets exposed – and the sister of the bride is left to turn a tangled mess into happily ever after!"
+  source: "playbill"
+  url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
 awards:
   - id: "playbill-330197-2015-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"
@@ -664,7 +668,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
-  - id: "playbill-330197-2015-distinguished-performance-00"
+  - id: "playbill-330197-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -709,7 +713,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
-  - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2015
     category: "Outstanding Featured Actor in a Musical"
@@ -724,7 +728,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
-  - id: "playbill-330197-2015-outstanding-actress-in-a-musical-00"
+  - id: "playbill-330197-2015-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2015
     category: "Outstanding Actress in a Musical"
@@ -1044,5 +1048,6 @@ Brian tries to confide in Georgette and tells her that he owes everything he has
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Shoulda Been You](https://en.wikipedia.org/wiki/It_Shoulda_Been_You) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

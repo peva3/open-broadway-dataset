@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312148"
 title: "The Relapse"
 slug: "the-relapse-1950"
@@ -304,6 +304,10 @@ wikipedia:
   summary: "The Relapse, or, Virtue in Danger is a Restoration comedy from 1696 written by John Vanbrugh. The play is a sequel to Colley Cibber's Love's Last Shift, or, The Fool in Fashion.\nIn Cibber's Love's Last Shift, a free-living Restoration rake is brought to repentance and reform by the ruses of his wife, while in The Relapse, the rake succumbs again to temptation and has a new love affair. His virtuous wife is also subjected to a determined seduction attempt, and resists with difficulty.\nVanbrugh planned The Relapse around particular actors at Drury Lane, writing their stage habits, public reputations, and personal relationships into the text. One such actor was Colley Cibber himself, who played the luxuriant fop Lord Foppington in both Love's Last Shift and The Relapse. However, Vanbrugh's artistic plans were threatened by a cutthroat struggle between London's two theatre companies, each of which was \"seducing\" actors from the other. The Relapse came close to being not produced at all, but the successful performance that was eventually achieved in November 1696 vindicated Vanbrugh's intentions, and saved the company from bankruptcy as well.\nUnlike Love's Last Shift, which never again …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

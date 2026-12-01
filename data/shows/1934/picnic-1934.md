@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316407"
 title: "Picnic"
 slug: "picnic-1934"
@@ -160,6 +160,10 @@ wikipedia:
   summary: "Picnic is a 1953 play by William Inge. The play premiered at the Music Box Theatre, Broadway, on 19 February 1953 in a Theatre Guild production, directed by Joshua Logan, which ran for 477 performances.\nThe original cast featured Ralph Meeker, Eileen Heckart, Arthur O'Connell, Janice Rule, Reta Shaw, Kim Stanley and Paul Newman. Inge won the 1953 Pulitzer Prize for Drama for the work, and Logan received a Tony Award for Best Director. The play also won the New York Drama Critics' Circle Award for Best Play of the season.\nPicnic was Paul Newman's Broadway debut. An unknown at the time, Newman campaigned heavily for the leading role of Hal, but director Joshua Logan did not think Newman was physically large enough to convey the lead character's athletic attributes. As a result, Ralph Meeker was given the role of Hal opposite Janice Rule as Madge. Newman played Hal's former college roommate Alan Seymour while understudying the role of Hal. Newman eventually took over the lead role."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

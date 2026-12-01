@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2713"
 title: "The Grand Music Hall of Israel"
 slug: "the-grand-music-hall-of-israel-1968"
@@ -112,6 +112,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-featured-role-musical-01"
     award: "tony"

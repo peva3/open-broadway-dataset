@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322937"
 title: "A Visit to a Small Planet"
 slug: "a-visit-to-a-small-planet-1957"
@@ -252,6 +252,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-actor-play-05"
     award: "tony"

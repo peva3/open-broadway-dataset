@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316920"
 title: "The Postman Always Rings Twice"
 slug: "the-postman-always-rings-twice-1936"
@@ -174,6 +174,10 @@ wikipedia:
   summary: "The Postman Always Rings Twice may mean:\n\nThe Postman Always Rings Twice (novel), a 1934 crime novel by James M. Cain\nThe Postman Always Rings Twice (play), his play (1936) based on the novel\nThe Postman Always Rings Twice (1946 film), a drama-film noir based on the novel\nThe Postman Always Rings Twice (1981 film), a drama based on the novel\nThe Postman Always Rings Twice (opera), a 1982 opera based on the novel"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322575"
 title: "Dead End"
 slug: "dead-end-1935"
@@ -686,6 +686,10 @@ wikipedia:
   summary: "Dead End is a stage play written by playwright Sidney Kingsley. It premiered on Broadway in October 1935 and ran for two years. It is notable for being the first project to feature the Dead End Kids, who would go on to star, under various names, in 89 films and three serials. These names include Dead End Kids, Little Tough Guys, the East Side Kids and the Bowery Boys. The original play and the 1937 film adaptation were grim dramas set in a poverty-stricken riverside neighborhood in New York City, where the boys (known as the 63rd Street Gang) look on reform school as a learning opportunity. They played similar characters in several films; their later pictures are comedies."
   plot: "Dead End concerns a group of adolescent children growing up on the streets of New York City during the Great Depression. Bonnie Stephanoff, author of a book on homelessness during the Depression, wrote that it \"graphically depicted the lives and longings of a group of boys who swam in a polluted river, cooked food over outdoor fires, smoked cigarettes, gambled, swore, fought, carried weapons and became entangled in [crime] on Manhattan's Lower East Side.\"\nThe long opening stage directions for Act One vividly evoke the grim setting, and the action carries on.  “A gang of boys are swimming in the sewerage at the foot of the wharf, splashing about and enjoying it immensely. Some of them wear torn bathing trunks, others are nude. Their speech is a rhythmic, shocking jargon that would put a truck-driver to blush.” The boys' horseplay includes tossing feces and offal at each other.\nGimpty is a would-be architect who struggles with unemployment. As his nickname suggests, one leg is deformed, because he suffered from rickets as a child. A gang member in his youth, he managed to turn his life around, finish high school and go on to college. He dreams of rebuilding the neighborhood with clean housing units, but poverty and hardships have forced him to search for work wherever possible. He yearns for Kay, a young woman who lives in the elegant apartment house on the other side of the street. Drina is a working-class girl who has been struggling to keep her younger brother Tommy off the streets ever since their parents died. Meanwhile, local gangster Baby-Face Martin returns to his old neighborhood to visit his mother and to find his old love, Francey. At the end of the play, Martin is dead and Tommy is headed to reform school, his future uncertain.\nVariety's review of the film pinpointed some key elements in the play that fell prey to the censors. The girl Gimpty yearns for is being kept in her elegant apartment by a rich man. Martin's former girlfriend, Francey, now a prostitute, is riddled with disease. The play is full of profane language, including ethnic slurs that were common at the time."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

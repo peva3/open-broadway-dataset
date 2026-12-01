@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321850"
 title: "Captain Jinks of the Horse Marines"
 slug: "captain-jinks-of-the-horse-marines-1938"
@@ -322,6 +322,10 @@ wikipedia:
   summary: "Captain Jinks of the Horse Marines is an opera in three acts by Jack Beeson written in 1975 to a libretto by Sheldon Harnick after the 1901 play of the same name by Clyde Fitch. The play had previously been adapted for a 1916 silent film.\nThe world premiere was September 20, 1975, at the Lyric Theater, Kansas City, Missouri directed and choreographed by Jack Eddleman and conducted by Russell Patterson. It was produced by the Lyric Opera of Kansas City. A recording of the original cast was published in 2010 by Albany Records."
   plot: "Jonathan Jinks and his friends Salty Sam and Charlie go to welcome opera star Aurelia Trentoni. Charlie, jealous of Jinks's success with women, provokes him into betting he can seduce Aurelia. They are immediately attracted to one another. Ashamed of the bet, Jinks tries to cancel it. Unsuccessful, he gives Charlie an IOU. In an attempt to speed Aurelia's luggage through Customs, Jinks offers money to an inspector. He is surprised as he is arrested for bribing a U.S. official. \nJinks, out on bail, becomes secretly engaged to Aurelia. \"Papa\" Belliarti, Aurelia's uncle and teacher, enters with Charlie. Charlie, presenting the IOU, claims Jinks is a fortune hunter who has wagered he would marry Aurelia. Belliarti forbids Jinks to see Aurelia again.  \nAurelia returns from her triumphant debut in La traviata too distressed to attend the party given in her honor. Jinks appears, explains what has happened, and begs forgiveness. A policeman arrives looking for Jinks, who has missed his trial. Aurelia, playing the dying Violetta for the second time that evening, explains that Jinks was helping her to survive a recurrence of an old lung complaint. All the principals enter, bringing the party to Aurelia, and all ends happily."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

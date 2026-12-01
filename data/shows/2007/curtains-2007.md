@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11185"
 title: "Curtains"
 slug: "curtains-2007"
@@ -1200,6 +1200,10 @@ wikipedia:
   summary: "Curtains is a musical mystery comedy with a book by Rupert Holmes, lyrics by Fred Ebb, and music by John Kander, with additional lyrics by Kander and Holmes.\nBased on the original book and concept of the same name by Peter Stone, the musical is a send-up of backstage murder mystery plots. Set in 1959 Boston, Massachusetts, it follows the fallout when Jessica Cranshaw, the supremely untalented star of Robbin' Hood of the Old West is murdered during her opening night curtain call.  It is up to Lt. Frank Cioffi, a police detective who moonlights as a musical theatre fan, to save the show, solve the case, and maybe even find love before the show reopens, without getting killed himself. Cioffi also dreams of being in musical theatre. The show opened on Broadway to mixed reviews, though several critics praised the libretto and the character of Lieutenant Cioffi, who critic Ben Brantley called \"the best damn musical theatre character since Mama Rose in Gypsy, and the best role of David Hyde Pierce's career.\""
   plot: "In 1959, a new musical called \"Robbin' Hood!\", a western version of Robin Hood, is in the midst of its preview performances at the Colonial Theatre in Boston, Massachusetts. During the closing number of one of the performances, Madame Marian, played by faded film star diva Jessica Cranshaw, looks on as Rob Hood, played by Bobby Pepper, wins a sharp-shooting contest and proposes to Miss Nancy, a schoolmarm, played by Niki Harris. The cast then sings the finale of the show, during which it is clear that Jessica can neither sing, dance, nor act (\"Wide Open Spaces\"). She takes her bow and, after receiving two bouquets, collapses behind the curtain.\nLater that night, Carmen Bernstein, the show's hard-bitten co-producer, divorced songwriting team Aaron Fox and Georgia Hendricks, and the show's financial backer, Oscar Shapiro, read the reviews, most of which are terrible, especially the Boston Globe's, which is the review they needed to make it to Broadway. The group wonders how anyone could be so heartless to become a critic (\"What Kind of Man?\"). The show's flamboyant English director, Christopher Belling, arrives, and says that he had an epiphany about how to fix the show after walking into a church. Just then, stage manager Johnny Harmon tells Carmen that there is a phone call for her. Carmen suspects that it's her philandering husband, Sidney Bernstein, the show's theatrical promoter. Meanwhile, Aaron argues with Georgia about the reason she joined the show, as he believes that she only wanted to rekindle a romance with the show's leading man, Bobby. Belling asks Georgia to sing Madame Marian's opening number. Everyone is pessimistic, but she does so spectacularly, and it is clear that she is thinking about her failed marriage with Aaron. Aaron begins to sing with her, but Bobby cuts him off and they finish the number together (\"Thinking of Him\").\nBelling then announces his plan: they are going to replace Jessica. Niki, the actress who plays Miss Nancy, steps forward and says she would feel terrible taking over, but Belling goes on to say that he is actually casting Georgia as Madame Marian. Bambi Bernét, the show's featured dancer, steps forward and says that Niki should get the role, but Belling sees right through her: Bambi is Niki's understudy, meaning if Niki got the lead, she'd get to play Miss Nancy. Georgia is cast, in spite of Aaron's disapproval. Carmen then enters and tells everyone that it was the hospital that had called and confirms that Jessica has died. The cast performs a brief ceremony, and it is clear that no one is sorry to see their leading lady die (\"The Woman's Dead\").\nLieutenant Frank Cioffi of the Boston Police Department then arrives to announce that he is there to investigate foul play in Jessica's death, as he reveals her death was caused by cyanide poisoning. Cioffi tells Belling to finish up his cast meeting before Cioffi begins questioning. The ensemble tries to leave, saying that they want to quit the show, but Carmen tries to convince them that the show must go on, though various members of the cast stand up to her, including Bambi, who is actually named Elaine and is in fact Carmen's daughter. Cioffi, an amateur performer himself, enthusiastically convinces them to do the show, and helps them realize how lucky they are to be actors and actresses (\"Show People\"). Thanks to the newfound energy and commitment, Carmen decides to treat everyone to a drink at the local bar. However, since Jessica was poisoned in the last ten minutes of the show and never left the stage thereafter, Cioffi believes that she must have been murdered by a member of the company, and he enforces a lockdown on the building and will not let anyone leave. Sidney, Carmen's husband, then arrives after flying in from New York, and Cioffi begins to suspect him, although Sidney claims to have been with a certain woman whose name he refuses to give.\nCioffi is left alone with the winsome Niki, who is now the understudy for Georgia. …"
   awards_text: null
+synopsis:
+  text: "An unlikable leading lady is murdered during her opening-night curtain call. Frank Cioffi, a police detective and musical theatre fan, must solve the mystery and save the show."
+  source: "playbill"
+  url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
 awards:
   - id: "tony-2007-actor-musical-00"
     award: "tony"
@@ -1411,7 +1415,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
-  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
@@ -1546,7 +1550,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
-  - id: "playbill-11185-2007-outstanding-actor-in-a-musical-00"
+  - id: "playbill-11185-2007-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2007
     category: "Outstanding Actor in a Musical"
@@ -1576,7 +1580,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
-  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2007
     category: "Outstanding Featured Actress in a Musical"
@@ -2051,6 +2055,7 @@ Cioffi is left alone with the winsome Niki, who is now the understudy for Georgi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Curtains (musical)](https://en.wikipedia.org/wiki/Curtains_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

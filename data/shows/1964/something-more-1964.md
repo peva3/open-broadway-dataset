@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7236"
 title: "Something More!"
 slug: "something-more-1964"
@@ -520,6 +520,10 @@ wikipedia:
   summary: "Something More! is a musical with music by Sammy Fain and lyrics by Marilyn Bergman and Alan Bergman. The book by Nate Monaster is based on the 1962 novel Portofino P.T.A. by Gerald Green. Composer Robert Prince contributed some music to a few dance numbers."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

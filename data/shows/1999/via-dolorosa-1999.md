@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311874"
 title: "Via Dolorosa"
 slug: "via-dolorosa-1999"
@@ -241,6 +241,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311874-1999-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -272,7 +276,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/via-dolorosa-booth-theatre-vault-0000001669"
-  - id: "playbill-311874-1999-outstanding-solo-performance-00"
+  - id: "playbill-311874-1999-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 1999
     category: "Outstanding Solo Performance"

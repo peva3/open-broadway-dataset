@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320330"
 title: "Trifles"
 slug: "trifles-1928"
@@ -113,6 +113,10 @@ wikipedia:
   summary: "Trifles is a one-act play by Susan Glaspell. It was first performed by the Provincetown Players at the Wharf Theatre in Provincetown, Massachusetts, on August 8, 1916. In the original performance, Glaspell played the role of Mrs. Hale. The play is frequently anthologized in American literature textbooks. Written during the first wave feminist movement, the play contrasts how women act in public and in private as well as how they perform in front of other women versus how they perform in front of men."
   plot: "George Henderson: The county attorney (originally played by Michael Hulgan)\nHenry Peters: Local sheriff and husband of Mrs. Peters (originally played by Robert Conville).\nLewis Hale: Neighbor of the Wrights and husband to Mrs. Hale (originally played by George Cram Cook).\nMrs. Peters: Wife of the sheriff (originally played by Alice Hall).\nMrs. Hale: Neighbor of the Wrights and wife of Lewis Hale (originally played by Susan Glaspell, and later by Kim Base).\nJohn Wright: The murder victim and owner of the house.\nMrs. Minnie Wright: John Wright's wife and his suspected murderer.\n\nThe play begins \"in the now-abandoned farmhouse of John and Minnie Wright\". On command from the county attorney, Mr. Hale recounts his visit to the house the previous day. He found Mrs. Wright behaving strangely and her husband upstairs dead, with a rope around his neck. Mr. Hale notes that when he questioned her, Mrs. Wright claimed that she was asleep when someone strangled her husband. \nWhile the three men are searching the house for evidence, \"the women begin to explore the domestic space on their own. As they interact with the stage environment, the two women discover clues to the couple's personalities as well as potential evidence in the case\". \nAlthough Minnie and John Wright are not physically present they \"become vivid figures for us via the dialogue and actions of Mrs. Hale and Mrs. Peters\". Through evidence, the wives soon realize that Mr. Wright killed his wife's pet bird, and that led to Mrs. Wright killing her husband. Although the men find no evidence upstairs in the Wright house that would prove Mrs. Wright guilty, the wives piece together that Mrs. Wright acted in anger. They understand how it feels to be oppressed by men. \nAfter the women discover the truth, they hide the dead bird, knowing that it would otherwise be used to make the case against Mrs. Wright. Whether Mrs. Wright is convicted is neither confirmed nor denied at the end of the play."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

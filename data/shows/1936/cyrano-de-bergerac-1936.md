@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316003"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1936"
@@ -577,6 +577,10 @@ wikipedia:
   summary: "Cyrano de Bergerac ( SIRR-ə-noh də BUR-zhə-rak, – BAIR-, French: [siʁano d(ə) bɛʁʒəʁak]) is a French play written in 1897 by Edmond Rostand. The play  includes elements of the life of the 17th-century novelist and playwright Cyrano de Bergerac, along with elements of invention and myth. Cyrano's large nose is based on reality (see the accompanying portrait)  but in performance of the play is usually exaggerated.\nThe entire play is written in verse, in rhyming couplets of twelve syllables per line, very close to the classical alexandrine form, but the verses sometimes lack a caesura. It is also meticulously researched, down to the names of the members of the Académie française and the dames précieuses glimpsed before the performance in the first scene.\nThe play has been translated and performed many times, and it is responsible for introducing the word panache into the English language. The character of Cyrano himself makes reference to \"my panache\" in the play. The most famous English translations are those by Brian Hooker, Anthony Burgess, and Louis Untermeyer."
   plot: "Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) in the French Army, is a brash, strong-willed man of many talents. In addition to being a remarkable duelist, he is a gifted, joyful poet who also plays music. However, he has an obnoxiously large nose, which causes him to doubt himself. This doubt prevents him from expressing his love for his distant cousin, the beautiful and intellectual Roxane, as he believes that his ugliness would bar him from the \"dream of being loved by even an ugly woman.\"  Roxane loves the fair Christian de Neuvillette, who is too tongue-tied to romance her.  Cyrano famously writes love letters to Roxane, pretending to be Christian."
   awards_text: null
+synopsis:
+  text: "Cyrano is a poet, philosopher and swordsman of incredible wit, but his sizable nose renders him too shy to pursue the beautiful Roxane. Instead, he provides the poetry and eloquence to woo her vicariously through his inarticulate friend Christian."
+  source: "playbill"
+  url: "https://playbill.com/production/cyrano-de-bergerac-new-amsterdam-theatre-vault-0000008733"
 awards: []
 source_material:
   work: null
@@ -801,3 +805,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-new-amsterdam-theatre-vault-0000008733): production synopsis.

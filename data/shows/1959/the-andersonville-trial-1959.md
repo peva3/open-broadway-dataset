@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323007"
 title: "The Andersonville Trial"
 slug: "the-andersonville-trial-1959"
@@ -411,6 +411,10 @@ wikipedia:
   summary: "The Andersonville Trial is a 1959 hit Broadway play by Saul Levitt. It was later adapted into a television production and presented as part of the PBS anthology series Hollywood Television Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actor-play-04"
     award: "tony"

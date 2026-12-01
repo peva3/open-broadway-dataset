@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322659"
 title: "The Voice of the Turtle"
 slug: "the-voice-of-the-turtle-1943"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "The Voice of the Turtle is a Broadway comedy by John William Van Druten dealing with the challenges of the single life in New York City during World War II. Controversial in its time, The Voice of the Turtle explores the sexual struggles of Sally Middleton, a young woman attempting to reconcile her childhood teachings on the importance of chastity with her newfound affection for Bill Page. The play derives its name from a verse in the Song of Solomon in the Bible, which reads \"The voice of the turtle [as in turtle dove] is heard in our land.\" (2:10–13) On December 8, 1943, the show opened at the Morosco Theatre and ran for 1,557 performances, making it the 51st longest-running show and the 9th longest-running play in Broadway history. In 1947, the stage play was adapted into a film of the same name starring Ronald Reagan, Eleanor Parker, Eve Arden, and Wayne Morris."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

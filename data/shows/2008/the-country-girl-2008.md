@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11396"
 title: "The Country Girl"
 slug: "the-country-girl-2008"
@@ -390,6 +390,10 @@ wikipedia:
   summary: "The Country Girl may refer to:\n\nThe Country Girl (1766 play), a play by David Garrick\nThe Country Girl (1915 film), a 1915 silent film, based on the Garrick play\nThe Country Girl (1950 play), a play by Clifford Odets\nThe Country Girl (1954 film), a 1954 film based on the Odets play, starring Bing Crosby and Grace Kelly\nThe Country Girl (Hallmark), a 1974 presentation in the Hallmark Hall of Fame based on the Odets play\nThe Country Girls,   Edna O'Brien's first novel  1960"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11396-2008-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

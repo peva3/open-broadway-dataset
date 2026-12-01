@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324610"
 title: "Irena's Vow"
 slug: "irena-s-vow-2009"
@@ -433,6 +433,10 @@ wikipedia:
   summary: "Irena's Vow is a Broadway play recounting the story of Irena Gut, a Polish nurse who, at the risk of her life, saved twelve Jews during World War II in German-occupied Poland.\nBased on the book In My Hands by Irene Gut Opdyke published in 1999."
   plot: "After Poland was invaded by Germany and the Soviet Union in September 1939, Irena Gut, a 19 year old Polish Catholic nurse at the outbreak of World War II, was captured by the Soviet Army. After escaping, she was caught in a German roundup to be used as a slave laborer.\nEventually she became the housekeeper to a German army major. After she witnessed the gruesome fate of Jews in German-occupied Poland, Gut resolved at the risk of her life to conceal a dozen Jews threatened by the German Holocaust extermination program. The penalty that the Germans imposed on any Pole found to be harboring or otherwise aiding Jews was death.\nOne day Gut's employer discovered that she was concealing Jews in his house. Gut begged him to spare them; he agreed to, and never betrayed them or her. Gut became the German officer's mistress. Before the Red Army arrived, she fled with the people that she was protecting into the forest. After the war, suspected falsely by some of having collaborated with the Germans, she emigrated to the United States."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-324610-2009-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"

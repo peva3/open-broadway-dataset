@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333392"
 title: "Kristin Chenoweth: For the Girls"
 slug: "kristin-chenoweth-for-the-girls-2019"
@@ -189,6 +189,10 @@ wikipedia:
   summary: "Kristin Chenoweth: For the Girls is the second musical revue-style concert written for and starring American singer and actress Kristin Chenoweth. The show was intended to promote Chenoweth's sixth studio album, For the Girls, which celebrates the music of some iconic female entertainers. The show was directed by Richard Jay-Alexander, with musical direction by Mary Mitchell Campbell, and produced by James L. Nederlander following the success of her first Broadway residency concert, My Love Letter to Broadway. The show was a limited engagement of 8 performances at Broadway's Nederlander Theatre from November 8 through 17, 2019."
   plot: null
   awards_text: null
+synopsis:
+  text: "Kristin Chenoweth will bring her powerhouse voice and her emotionally charged interpretations as she performs a series of classic hits from her new album, For The Girls, wowing the audience with songs such as “The Way We Were,” “When I Fall in Love,” and “The Man That Got Away” from the beloved artists Barbra Streisand, Dolly Parton and Judy Garland."
+  source: "playbill"
+  url: "https://playbill.com/production/kristin-chenoweth-for-the-girlsnederlander-theatre-2019-2020"
 awards: []
 source_material:
   work: null
@@ -200,7 +204,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -352,13 +355,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Kristin Chenoweth will bring her powerhouse voice and her emotionally charged interpretations as she performs a series of classic hits from her new album, For The Girls, wowing the audience with songs such as “The Way We Were,” “When I Fall in Love,” and “The Man That Got Away” from the beloved artists Barbra Streisand, Dolly Parton and Judy Garland.
+
+*Synopsis from [Playbill](https://playbill.com/production/kristin-chenoweth-for-the-girlsnederlander-theatre-2019-2020).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -369,4 +373,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kristin Chenoweth: For the Girls](https://en.wikipedia.org/wiki/Kristin_Chenoweth%3A_For_the_Girls) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/kristin-chenoweth-for-the-girlsnederlander-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

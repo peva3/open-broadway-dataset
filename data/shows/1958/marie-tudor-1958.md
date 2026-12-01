@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321332"
 title: "Marie Tudor"
 slug: "marie-tudor-1958"
@@ -246,6 +246,10 @@ wikipedia:
   summary: "Marie Tudor is an 1833 play by the French writer Victor Hugo. It is a historical work portraying the rise, fall and execution of Fabiano Fabiani, a fictional favourite of Mary I of England (1516–1558). Mary has Fabiani thrown in the Tower of London and despite later wishing to spare his life, is unable to do so. This was an influence on Oscar Wilde's later The Duchess of Padua."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

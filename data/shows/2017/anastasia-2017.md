@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331572"
 title: "Anastasia"
 slug: "anastasia-2017"
@@ -1490,6 +1490,10 @@ wikipedia:
   summary: "Anastasia is a stage musical with music and lyrics by Stephen Flaherty and Lynn Ahrens, and a book by Terrence McNally. Based on the 20th Century Fox Animation 1997 film of the same name directed by Don Bluth and Gary Goldman, the musical adapts the legend of the Grand Duchess Anastasia Nikolaevna of Russia, who was rumored to have escaped and survived the execution of the Russian Imperial family. Many years later, an amnesiac young woman named Anya hopes to find some trace of her past by siding with two con men, who wish to take advantage of her resemblance to Anastasia.\nAfter completing a pre-Broadway run in Hartford, Connecticut in 2016, the show premiered on Broadway at the Broadhurst Theatre in April 2017, and since then its success has spawned multiple productions worldwide."
   plot: "In 1906, Saint Petersburg, Russia, Dowager Empress Maria Feodorovna comforts her youngest granddaughter, five-year-old Grand Duchess Anastasia, who is saddened that her grandmother is moving to Paris, France. Before departing, the Dowager Empress gives Anastasia a music box as a parting gift (\"Prologue: Once Upon a December\"). Twelve years later, on her \"name day\" (17th birthday), Anastasia is attending a ball with her family when the Bolsheviks invade the palace. As they attempt to escape, Anastasia tries to retrieve her music box, only to be captured along with the rest of her family (\"The Last Dance of the Romanovs\"). The Dowager Empress later receives word in Paris that the entire family has been executed.\n\nIn 1927, Gleb Vaganov, a general for the Bolsheviks, who now control Russia, announces to the gloomy Russians that the now-poor Saint Petersburg has been renamed Leningrad, and he promises a bright and peaceful future. The Russians protest this change, but are then uplifted by a rumor that Anastasia may have survived and escaped the royal family's execution. Two wanted con men, the handsome young Dmitry and an ex-member of the Imperial Court, Vlad Popov, hear the rumors and brainstorm \"the biggest con in history\": they will groom a naïve girl to become Anastasia in order to extract money from the Dowager Empress (\"A Rumor in St. Petersburg\").\nDmitry and Vlad hold unsuccessful auditions for the scheme at the theater in the abandoned Yusupov Palace. Just as they are about to give up hope of finding a suitable impostor, a street sweeper named Anya walks in to ask Dmitry about paperwork to get tickets for Paris. Dmitry and Vlad become fascinated as Anya explains that she doesn't remember who she is due to her amnesia and has very few memories of her past (\"In My Dreams\"). Realizing that she bears a strong resemblance to Anastasia, they select Anya as their impostor.\nAt the capital, government workers sort through rumors and reports for any that require further action. Three bitter actresses report Anya, Dmitry, and Vlad's plot to Gleb; he dismisses them and decides to have Anya put under surveillance (\"The Rumors Never End\"). Back at the palace, Vlad and Dmitry groom a feisty Anya to become Anastasia through history, dining, and dancing lessons (\"Learn to Do It\").\nGleb orders Anya's arrest, and she is brought to his office in the Nevsky Prospect. The general interrogates the girl and warns her about the consequences of pretending to be Anastasia. He tries to convince her that Anastasia is really dead by revealing that his father was one of the soldiers who shot the Romanovs and, as a boy, Gleb heard the gunshots and the family's screams. However, Gleb notices that Anya has the \"Romanov eyes\" and realizes that Anya could indeed be Anastasia. As he harbors feelings for her, he lets her off with a warning (\"The Neva Flows\").\nAnya reunites with Dmitry and they are teased and attacked by his old drunk con partners, whom they must fight off (\"The Neva Flows Reprise\"). Impressed by Anya's fighting skills, Dmitry opens up to her for the first time and tells her about his childhood in the streets of St. Petersburg and how he had to take care of himself as an orphan (\"My Petersburg\"). Dmitry begins to trust her enough to show her a music box that he's failed to open, unaware that it is the memento which had been given to Anastasia by the Dowager Empress. Anya easily winds and opens the box and begins to vaguely remember her past, including an imperial ball many years earlier (\"Once Upon a December\"). After this episode, Anya is more resolute than ever in her desire to get to Paris, but Dmitry lacks the money for tickets. Anya then gives him her only possession: a diamond that was found sewn into her dress in the hospital years earlier (\"A Secret She Kept\").\nAt the train station, Count Ipolitov recognizes Anya as Anastasia and kisses her hand. As they board the train to Paris, the count leads his fellow exiles in a prayer of farewell …"
   awards_text: null
+synopsis:
+  text: "Inspired by the beloved films, Anastasia transports audiences from the twilight of the Russian Empire to the euphoria of Paris in the 1920s, as a brave young woman sets out to discover the mystery of her past. Pursued by a ruthless Soviet officer determined to silence her, Anya enlists the aid of a dashing conman and a lovable ex-aristocrat. Together, they embark on an epic adventure to help her find home, love, and family."
+  source: "playbill"
+  url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
 awards:
   - id: "tony-2017-actress-featured-role-musical-04"
     award: "tony"
@@ -1671,7 +1675,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-musical-00"
+  - id: "playbill-331572-2017-outstanding-musical-01"
     award: "Outstanding Musical"
     year: 2017
     category: "Outstanding Musical"
@@ -1716,7 +1720,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
@@ -1731,7 +1735,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2017
     category: "Outstanding Featured Actress in a Musical"
@@ -1761,7 +1765,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-actress-in-a-musical-00"
+  - id: "playbill-331572-2017-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2017
     category: "Outstanding Actress in a Musical"
@@ -1776,7 +1780,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-orchestrations-00"
+  - id: "playbill-331572-2017-outstanding-orchestrations-01"
     award: "Outstanding Orchestrations"
     year: 2017
     category: "Outstanding Orchestrations"
@@ -1791,7 +1795,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-projection-design-00"
+  - id: "playbill-331572-2017-outstanding-projection-design-01"
     award: "Outstanding Projection Design"
     year: 2017
     category: "Outstanding Projection Design"
@@ -1896,7 +1900,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
-  - id: "playbill-331572-2017-outstanding-book-of-a-musical-00"
+  - id: "playbill-331572-2017-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2017
     category: "Outstanding Book of a Musical"
@@ -2316,6 +2320,7 @@ At the train station, Count Ipolitov recognizes Anya as Anastasia and kisses her
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anastasia (musical)](https://en.wikipedia.org/wiki/Anastasia_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

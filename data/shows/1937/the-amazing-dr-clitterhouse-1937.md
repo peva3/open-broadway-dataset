@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316381"
 title: "The Amazing Dr. Clitterhouse"
 slug: "the-amazing-dr-clitterhouse-1937"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "The Amazing Dr. Clitterhouse is a 1938 American crime film directed by Anatole Litvak and starring Edward G. Robinson, Claire Trevor and Humphrey Bogart. It was distributed by Warner Bros. Pictures and written by John Wexley and John Huston, based on the 1936 play The Amazing Dr. Clitterhouse, the first play written by short-story writer Barré Lyndon, which ran for three months on Broadway with Cedric Hardwicke after playing in London."
   plot: "Dr. Clitterhouse is a wealthy society physician in New York City who decides to research the medical aspects of the behavior of criminals directly by becoming one. He begins a series of daring jewel robberies, measuring his own blood pressure, temperature and pulse before, during and afterwards, but yearns for a larger sample for his study.\nFrom one of his patients, Police Inspector Lewis Lane, he learns the name of the biggest fence in the city, Joe Keller. He goes to meet Keller to sell what he has stolen, only to find out that \"Joe\" is actually \"Jo\". The doctor impresses Jo and a gang of thieves headed by 'Rocks' Valentine with his exploits, so Jo invites him to join them, and he accepts.\nDr. Clitterhouse pretends to take a six-week vacation in Europe. As \"The Professor\", he proceeds to wrest leadership of the gang (and the admiration of Jo) away from Rocks, making him extremely resentful. When they rob a fur warehouse, Rocks locks his rival in a cold-storage vault, but Clitterhouse is freed by Butch, a gang member that Jo had assigned to keep watch on him. Afterwards, Clitterhouse announces he is quitting; he has enough data from studying the gang during their robberies, and his \"vacation\" time is up. He returns the gang to Rocks's control.\nRocks learns Dr. Clitterhouse's real identity and shows up at his Park Avenue office. Rocks tries to blackmail the doctor into using his office as a safehouse as they rob the doctor's own wealthy friends. Clitterhouse learns that Rocks will not let him publish his incriminating research, and also realizes that he has not studied the ultimate crime – murder – which will be the final chapter to his book. So, he gives a poisoned drink to Rocks, and he studies his symptoms as he dies. Jo helps dispose of the body in the river, but it is recovered and the poison is detected by the police.\nThe doctor is ultimately caught by his friend, Inspector Lane, and placed on trial. He insists that he did everything for purely scientific reasons and claims that his book is a \"sane book\" and that it is \"impossible for an insane man to write a sane book\". His determination to show that he is sane, and therefore willing to face the death penalty, convinces the jury to find him not guilty by reason of insanity."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322737"
 title: "Howdy, Mr. Ice"
 slug: "howdy-mr-ice-1948"
@@ -1209,6 +1209,10 @@ wikipedia:
   summary: "Howdy Mr. Ice was one of a series of ice shows at the Center Theatre in Rockefeller Center, New York City, that was produced by Sonja Henie and Arthur M. Wirtz in the 1940s.\nOther shows in the series include, It Happens on Ice, Stars on Ice, Hats Off to Ice, Icetime and Icetime of 1948. Howdy Mr. Ice boasted \"the greatest collection of comedians and skaters\" featuring the famed, \"icettes\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

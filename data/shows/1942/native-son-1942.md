@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323433"
 title: "Native Son"
 slug: "native-son-1942"
@@ -253,6 +253,10 @@ wikipedia:
   summary: "Native Son is a 1941 Broadway drama written by Paul Green and Richard Wright based on Wright's novel Native Son. It was produced by Orson Welles and John Houseman, with Bern Bernard as associate producer, and directed by Welles with scenic design by John Morcom. It ran for 114 performances from March 24, 1941 to June 28, 1941 at the St. James Theatre.\nThis is the last time Welles and Houseman, co-founders of the Mercury Theatre, ever worked together."
   plot: "In Chicago's South Side during the 1930's, 20-year-old Bigger Thomas struggles to realize his dreams in a world that has shut him out. After taking a job in a wealthy white man's house, Bigger unwittingly unleashes a series of events that violently seal his fate."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

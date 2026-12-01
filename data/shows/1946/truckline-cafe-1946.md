@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320937"
 title: "Truckline Cafe"
 slug: "truckline-cafe-1946"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "Truckline Cafe was the title of a 1946 Broadway play written by Maxwell Anderson, directed by Harold Clurman, produced by Elia Kazan, and starring Marlon Brando and Karl Malden. The short-lived play ran only 13 performances  and is best remembered today for the fact that each night Brando would run up and down a flight of stairs prior to an entrance to induce an effectively frenzied demeanor for one of the scenes. The cast also included David Manners, to whom Brando has attributed much of his subsequent success, and Kevin McCarthy. The play is noted for Brando's first major appearance on Broadway, during which he garnered attention for an unusually intense performance which presaged his later work on A Streetcar Named Desire. Truckline Cafe is also notable for being the first collaboration between Brando and Kazan, who later made A Streetcar Named Desire, Viva Zapata, and On the Waterfront together. The play also remains notable for being the first time Brando and Malden worked together, prior to co-starring in A Streetcar Named Desire, On the Waterfront, and One Eyed Jacks.\nFrom the May 1, 2007 issue of Slate Magazine, Troy Patterson notes in a review of a Turner Classic Movies …"
   plot: "The play is set in a beachfront grill, shortly after World War II. It explores the emotional damage on the postwar home front. The main plot revolves around two couples."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-320937-1946-theatre-world-award-00"
     award: "Theatre World Award"

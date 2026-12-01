@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314083"
 title: "Abide With Me"
 slug: "abide-with-me-1935"
@@ -141,6 +141,10 @@ wikipedia:
   summary: "Abide with Me is a 1935 play by American playwright Clare Boothe Luce. Other main production staff include stager John Hayden and scenic designer P. Dodd Ackerman. The play ran a total of 36 times, from 21 November to December of that same year."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

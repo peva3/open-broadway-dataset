@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311557"
 title: "Hollywood Arms"
 slug: "hollywood-arms-2002"
@@ -416,6 +416,10 @@ wikipedia:
   summary: "Hollywood Arms is a play by Carrie Hamilton and Carol Burnett. It ran at the Goodman Theatre and on Broadway in 2002. The play is adapted from Carol Burnett's memoir One More Time."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2003-actress-featured-role-play-00"
     award: "tony"

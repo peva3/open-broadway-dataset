@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5415"
 title: "Kelly"
 slug: "kelly-1965"
@@ -625,6 +625,10 @@ wikipedia:
   summary: "Kelly is a musical with a book and lyrics by Eddie Lawrence and music by Moose Charlap. It was inspired by Steve Brodie, who in 1886 claimed to have jumped off the Brooklyn Bridge and survived. The story centers around Hop Kelly, a daredevil busboy. Some Bowery gamblers try to prevent him from surviving a jump from the Brooklyn Bridge.\nThe 1965 musical is notable for having closed after its opening night performance on Broadway, becoming one of the biggest flops in Broadway history."
   plot: "In turn of the century 1880s New York an Irish immigrant, teenage busboy named Hop Kelly is a sentimental daredevil who wants to make a successful jump from the Brooklyn Bridge and become a hero. He has chickened out of three attempts already. A group of Bowery gamblers are betting against him surviving the jump, and they don't like the suspense. They decide to throw a dummy off the bridge in his place, but Hop really wants to make the jump, and eventually he successfully does so."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

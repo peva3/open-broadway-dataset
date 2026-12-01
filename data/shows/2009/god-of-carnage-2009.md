@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324621"
 title: "God of Carnage"
 slug: "god-of-carnage-2009"
@@ -608,6 +608,10 @@ wikipedia:
   summary: "God of Carnage (originally in French Le Dieu du carnage) is a play by Yasmina Reza that was first published in 2008. It is about two sets of parents; the son of one couple has hurt the son of the other couple at a public park. The parents meet to discuss the matter in a civilized manner. However, as the evening goes on, the parents become increasingly childish and the meeting devolves into chaos. Originally written in French, the play was translated into English by translator Christopher Hampton, and has enjoyed acclaim in productions in the West End and on Broadway."
   plot: "Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Vallon (Benjamin and Henry in the Broadway production), get involved in an argument because Bruno refuses to let Ferdinand join his 'gang'. Ferdinand knocks out two of Bruno's teeth with a stick. That night, the parents of both children meet to discuss the matter. Ferdinand's father, Alain (Alan in the Broadway production), is a lawyer who is never off his mobile phone. Ferdinand's mother, Annette is in \"wealth management\" (her husband's wealth, to be precise), and consistently wears good shoes. Bruno's father, Michel (Michael in the Broadway production), is a self-made wholesaler with an unwell mother. Michel's wife, Véronique (Veronica in the Broadway production), is writing a book about Darfur. As the evening goes on, the meeting degenerates into the four getting into irrational arguments, and their discussion falls into the loaded topics of sexism, racial prejudice and homophobia. One of the central dramatic moments of the play occurs when Annette vomits on stage, all over the coffee table and books."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2009-actor-play-01"
     award: "tony"
@@ -744,7 +748,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
-  - id: "playbill-324621-2009-outstanding-actress-in-a-play-00"
+  - id: "playbill-324621-2009-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2009
     category: "Outstanding Actress in a Play"
@@ -759,7 +763,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
-  - id: "playbill-324621-2009-outstanding-new-broadway-play-00"
+  - id: "playbill-324621-2009-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2009
     category: "Outstanding New Broadway Play"

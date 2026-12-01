@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316067"
 title: "The Tavern"
 slug: "the-tavern-1930"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "The Tavern may refer to:\n\nThe Tavern (accessory), a 1983 role-playing game supplement\nThe Tavern (Eufaula, Alabama), listed on the NRHP in Alabama\nThe Tavern (Little Rock, Arkansas), listed on the NRHP in Arkansas\nThe Tavern (film), a 2025 New Zealand comedy"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

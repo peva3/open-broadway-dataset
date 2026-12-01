@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321703"
 title: "The Love Suicide at Schofield Barracks"
 slug: "the-love-suicide-at-schofield-barracks-1972"
@@ -312,6 +312,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actress-featured-role-play-02"
     award: "tony"

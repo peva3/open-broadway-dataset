@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5221"
 title: "Into the Light"
 slug: "into-the-light-1986"
@@ -437,6 +437,10 @@ wikipedia:
   summary: "Into the Light is a short-lived musical about a physicist who attempts to determine the truth behind the Shroud of Turin. His quest for the truth eventually takes a toll on his relationships with his wife and son."
   plot: "A physicist from Los Alamos, James Prescott is attempting to prove (or disprove) the truth about the Shroud of Turin. James' obsession with this task strains his relationship with his wife (Kate) and his young son (Matthew). To compensate for his absent father, Matthew instead begins to trust his imaginary friend."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

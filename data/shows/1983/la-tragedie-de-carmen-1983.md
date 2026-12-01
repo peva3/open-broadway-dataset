@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2899"
 title: "La Tragédie de Carmen"
 slug: "la-tragedie-de-carmen-1983"
@@ -455,6 +455,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2899-1984-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7998"
 title: "Ziegfeld Follies of 1957"
 slug: "ziegfeld-follies-of-1957-1957"
@@ -913,6 +913,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actress-musical-03"
     award: "tony"

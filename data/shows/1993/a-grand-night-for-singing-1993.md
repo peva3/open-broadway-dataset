@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4895"
 title: "A Grand Night for Singing"
 slug: "a-grand-night-for-singing-1993"
@@ -372,6 +372,10 @@ wikipedia:
   summary: "A Grand Night for Singing is a musical revue showcasing the music of Richard Rodgers and the lyrics of Oscar Hammerstein II.   The show had an original cabaret production and a subsequent Broadway engagement where it was nominated for two Tony® Awards.\nFeaturing songs from Carousel, Oklahoma!, The King and I, South Pacific, Cinderella, The Sound of Music, Allegro, Me and Juliet, State Fair, Pipe Dream and Flower Drum Song, it originally was presented at Rainbow & Stars, the cabaret venue at The Rainbow Room restaurant atop Rockefeller Center.\nThe original production titled, \"A Grand Night For Singing!  The Rodgers & Hammerstein Revue Celebrating the 50th Anniversary of their Historic Collaboration,\" (www.AGrandNightForSinging.com) ran for 1 preview plus 60 performances from March 2, 1993 to April 10, 1993 at Rainbow & Stars where The New York Times called the show a \"radiant new revue\" and a \"musical masterstroke.\"  This original production starred Victoria Clark, Jason Graae, Martin Vidnovic, Lynne Wintersteller, and Karen Ziemba with musical direction by Fred Wells and direction by Walter Bobbie.  It was part of a ten year series of musical revues conceived and produced by …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1994-book-musical-01"
     award: "tony"

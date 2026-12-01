@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4214"
 title: "Debbie"
 slug: "debbie-1976"
@@ -198,6 +198,10 @@ wikipedia:
   summary: "Mary Frances \"Debbie\" Reynolds (April 1, 1932 – December 28, 2016) was an American actress, singer and dancer. She was nominated for a Golden Globe Award for Most Promising Newcomer with her portrayal of Helen Kane in the 1950 film Three Little Words. Her breakout role was her first leading role, as Kathy Selden in Singin' in the Rain (1952). \nHer other successes include The Affairs of Dobie Gillis (1953), Susan Slept Here (1954), Bundle of Joy (1956 Golden Globe nomination), The Catered Affair (1956 National Board of Review Best Supporting Actress Winner), and Tammy and the Bachelor (1957), in which she performed the song \"Tammy\", which topped the Billboard music charts. In 1959, she starred in The Mating Game with Tony Randall, and released Debbie, her first pop music album. She starred in Singin' in the Rain (1952) with Gene Kelly, How the West Was Won (1962), and The Unsinkable Molly Brown (1964), where her performance as the boisterous Titanic passenger Margaret \"Molly\" Brown earned Reynolds an Academy Award nomination for Best Actress. \nHer other films include The Singing Nun (1966), Divorce American Style (1967), What's the Matter with Helen? (1971), Mother (1996; Golden …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Debbie Reynolds headlines a nightclub-style revue of musical highlights from her career."
+  source: "playbill"
+  url: "https://playbill.com/production/debbie-minskoff-theatre-vault-0000002366"
 awards: []
 source_material:
   work: null
@@ -212,7 +216,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -365,7 +368,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Debbie Reynolds headlines a nightclub-style revue of musical highlights from her career.
+
+*Synopsis from [Playbill](https://playbill.com/production/debbie-minskoff-theatre-vault-0000002366).*
 
 ## Data Gaps
 
@@ -373,7 +378,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -384,3 +388,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Debbie Reynolds](https://en.wikipedia.org/wiki/Debbie_Reynolds) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/debbie-minskoff-theatre-vault-0000002366): production synopsis.

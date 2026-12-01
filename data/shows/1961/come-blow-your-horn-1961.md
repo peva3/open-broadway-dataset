@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323038"
 title: "Come Blow Your Horn"
 slug: "come-blow-your-horn-1961"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Come Blow Your Horn is Neil Simon's first play, which premiered on Broadway in 1961 and had a London production in 1962 at the Prince of Wales Theatre. Simon rewrote the script more than two dozen times over several years, resulting in a hit premiere that allowed Simon to leave his full-time television writing career to write stage and film scripts."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7035"
 title: "Say When"
 slug: "say-when-1934"
@@ -498,6 +498,10 @@ wikipedia:
   summary: "Say When is an American musical with music by Ray Henderson, lyrics by Ted Koehler, and a musical book by Jack McGowan. Directed by Bertram Harrison, the production opened on Broadway at the Imperial Theatre where it ran from November 8, 1934, through January 12, 1935 for a total of 76 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5568"
 title: "Let's Face It!"
 slug: "let-s-face-it-1941"
@@ -904,6 +904,10 @@ wikipedia:
   summary: "Let's Face It! is a musical with music and lyrics by Cole Porter. The book by Herbert and Dorothy Fields is based on the 1925 play The Cradle Snatchers by Russell Medcraft and Norma Mitchell.\nThe 1941 Broadway and 1942 West End productions were successful, and a film version was released in 1943."
   plot: "Three suspicious wives, Maggie Watson, Nancy Collister and Cornelia Pigeon, invite three Army inductees to Maggie's summer house in Southampton on Long Island in order to make their husbands jealous. Jerry Walker is engaged to Winnie Potter, and, because he needs the money, agrees to the plot. The wives' philandering husbands leave on yet another camping trip.  Winnie, hearing of Jerry's involvement, brings in two friends (who are actually girlfriends of the other two soldiers) to pretend to be interested in the older men. The husbands actually do go fishing.  Winnie and her friends crash Maggie's party and the husbands unexpectedly return home."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

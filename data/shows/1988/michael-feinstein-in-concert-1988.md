@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2937"
 title: "Michael Feinstein in Concert"
 slug: "michael-feinstein-in-concert-1988"
@@ -235,6 +235,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

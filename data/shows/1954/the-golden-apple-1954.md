@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4840"
 title: "The Golden Apple"
 slug: "the-golden-apple-1954"
@@ -600,6 +600,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-4840-1954-best-musical-00"
     award: "Best Musical"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7054"
 title: "The Secret Garden"
 slug: "the-secret-garden-1991"
@@ -1339,6 +1339,10 @@ wikipedia:
   summary: "The Secret Garden is a musical based on the 1911 novel of the same name by Frances Hodgson Burnett. The musical's script and lyrics are by Marsha Norman, with music by Lucy Simon. It premiered on Broadway in 1991 and ran for 709 performances.\nThe story is set in the early years of the 20th century. Mary Lennox, an English girl born and raised in the British Raj, is orphaned by a cholera outbreak when she is ten years old. She is sent away from India to the moors of Yorkshire, England, to live in the manor of a brooding uncle she has never met. There, her personality blossoms among the other residents of the manor as they bring new life to a long-neglected garden.\nAn entirely different musical version of the novel, book and music written by the team of Jay Turvey and Paul Sportelli, premiered at Canada's Shaw Festival in 2024."
   plot: "This synopsis describes the original Broadway production; the reworked London production altered this sequence by moving or omitting several scenes and songs."
   awards_text: null
+synopsis:
+  text: "A spoiled orphan girl is sent to live with her uncle on the Yorkshire moors and discovers renewed life, for herself and her sickly cousin, in bringing her dead aunt's secret garden back to life."
+  source: "playbill"
+  url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
 awards:
   - id: "tony-1991-actress-featured-role-musical-00"
     award: "tony"
@@ -1595,7 +1599,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
-  - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1991
     category: "Outstanding Featured Actress in a Musical"
@@ -1685,7 +1689,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
-  - id: "playbill-7054-1991-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7054-1991-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1991
     category: "Outstanding Actor in a Musical"
@@ -1700,7 +1704,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
-  - id: "playbill-7054-1991-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7054-1991-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1991
     category: "Outstanding Actress in a Musical"
@@ -1745,7 +1749,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
-  - id: "playbill-7054-1991-outstanding-lighting-design-00"
+  - id: "playbill-7054-1991-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1991
     category: "Outstanding Lighting Design"
@@ -1760,7 +1764,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
-  - id: "playbill-7054-1991-outstanding-set-design-00"
+  - id: "playbill-7054-1991-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1991
     category: "Outstanding Set Design"
@@ -2132,6 +2136,7 @@ This synopsis describes the original Broadway production; the reworked London pr
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Secret Garden (musical)](https://en.wikipedia.org/wiki/The_Secret_Garden_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5407"
 title: "Katherine Dunham and Her Company"
 slug: "katherine-dunham-and-her-company-1955"
@@ -272,6 +272,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

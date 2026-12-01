@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321456"
 title: "Oh Dad, Poor Dad, Mama's Hung You in the Closet and I'm Feeling so Sad"
 slug: "oh-dad-poor-dad-mama-s-hung-you-in-the-closet-and-i-m-feeling-so-sad-1963"
@@ -195,6 +195,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

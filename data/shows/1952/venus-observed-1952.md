@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322820"
 title: "Venus Observed"
 slug: "venus-observed-1952"
@@ -191,6 +191,10 @@ wikipedia:
   summary: "Venus Observed is a play in blank verse by the English dramatist and poet Christopher Fry. The play concerns a Duke who decides to remarry for a third time. He gets his son Edgar to pick the bride. The Duke likes Perpetua but Edgar wants her for himself."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322820-1952-best-foreign-play-00"
     award: "Best Foreign Play"

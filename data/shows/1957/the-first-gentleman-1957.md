@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321290"
 title: "The First Gentleman"
 slug: "the-first-gentleman-1957"
@@ -363,6 +363,10 @@ wikipedia:
   summary: "The First Gentleman is a 1945 historical play by the British writer Norman Ginsbury. It portrays the relationship between the future George IV, his daughter Princess Charlotte of Wales and her husband Leopold. It is set during the Regency era and features many other prominent figures of the time. It takes place between 1814 and 1819, set primarily at Carlton House and Brighton Pavilion.\nIts West End run lasted for 553 performances between 18 July 1945 and 16 November 1946, originally at the New Theatre before transferring to the Savoy. The cast included Robert Morley as Prince George, Wendy Hiller as Charlotte, Philip Friend as Leopold, Amy Frank as Caroline of Brunswick and Robert Beaumont as William, Prince of Orange. The music was by Herbert Griffiths."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-costume-designer-00"
     award: "tony"
@@ -432,7 +436,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-first-gentleman-belasco-theatre-vault-0000010821"
-  - id: "playbill-321290-1957-theatre-world-award-00"
+  - id: "playbill-321290-1957-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1957
     category: "Theatre World Award"

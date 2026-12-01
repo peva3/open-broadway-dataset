@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320630"
 title: "Return Engagement"
 slug: "return-engagement-1940"
@@ -195,6 +195,10 @@ wikipedia:
   summary: "Return Engagement may refer to:\n\nReturn Engagement, a 1978 episode  of the Hallmark Hall of Fame\nReturn Engagement (1983 film), a documentary film featuring Timothy Leary and G. Gordon Liddy\nReturn Engagement (1990 film), a Hong Kong action film\nReturn Engagement (play), a 1940 play by Lawrence Riley\nReturn Engagement (album), a 1988 album by The Country Gentlemen\n\"Return Engagement\" - a jazz composition on Stanley Turrentine's debut album, Look Out!\nSettling Accounts: Return Engagement, a novel by Harry Turtledove"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

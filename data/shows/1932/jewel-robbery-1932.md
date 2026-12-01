@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317925"
 title: "Jewel Robbery"
 slug: "jewel-robbery-1932"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "Jewel Robbery is a 1932 American pre-Code romantic comedy heist film, directed by William Dieterle and starring William Powell and Kay Francis. It is based on the 1931 Hungarian play Ékszerrablás a Váci-utcában by Ladislas Fodor and its subsequent English adaptation, Jewel Robbery by Bertram Bloch."
   plot: "Viennese Baroness Teri von Horhenfels relieves the boredom of her marriage to her rich but dull older husband with love affairs. One day, she meets both her husband and a current lover, Paul, at an exclusive jewel shop, where the baron is to buy her an extravagant, 28-carat (5.6 g) diamond ring. While the shop owner and he retire to haggle over price, her tedium is lifted by the arrival of a suave jewel thief and his gang. In turn, he is entranced by her beauty and uninhibited, even cheeky, personality. He locks her husband and Paul, a young cabinet minister of whom she has already tired, in the vault and forces shop owner Hollander to smoke a marijuana-laced cigarette that soon makes him forget his troubles. She persuades the thief to leave her free, though, but not before he takes her ring.\nAfter misdirecting the police, Teri returns home, envied of her adventure by her equally bored but less reckless friend Marianne. A vase of flowers appears in the house, but the housekeeper says no delivery was made. Teri surmises that the jewel thief has visited. Marianne and she go upstairs to discover her safe has been cracked. Initially outraged, they discover that nothing has been taken and Teri's ring has been returned. Marianne departs hastily, anxious to avoid becoming entangled in a potential scandal. The thief then enters through the window and informs Teri that the diamonds taken from the jewel shop are hidden in the safe. He explains it is the safest place to hide them, but a flustered Teri tries to make him take the ring, since she would be considered an accomplice if it were returned to her. When he refuses to take it back, she accuses him of using her to hide out from the police. Police detective Fritz arrives, flushes out the robber, and takes the two into custody.\nThe arrest, though, is staged; Fritz is a member of the gang. The thief had used the fake arrest to transport Teri to his house without protest for a night of romance. She is intrigued. Instead of plunging into sex, she insists on being wooed. He shows her safe upon safe of jewels from previous heists. Aware Vienna has become too hot for him, he asks her to meet him in Nice, but she hesitates. Just then, the real police arrive and storm the place. He ties Teri up to divert suspicion from her, then flees. Pretending to be terrified, she calls for help. After being untied and giving a false description of the thief, she announces that she needs a vacation to recover from all the excitement and will take the first train to Nice. She winks at the camera."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

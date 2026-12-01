@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4549"
 title: "Five Guys Named Moe"
 slug: "five-guys-named-moe-1992"
@@ -582,6 +582,10 @@ wikipedia:
   summary: "Five Guys Named Moe is a musical with a book by Clarke Peters and lyrics and music by Louis Jordan and others. The musical is based on an earlier musical short of the same name by Louis Jordan from 1943. It had its UK debut at the Cottesloe Theatre at the National Theatre followed by a short run at the Theatre Royal Stratford East, before moving to the West End for over four years in, and finally premiering on Broadway in 1992. It was revived in 2010 at Edinburgh Festival, starring Peters himself, and returned later in 2010 to the theatre in which it originally premiered. The musical won the Laurence Olivier Award for Best Entertainment."
   plot: "Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Four-Eyed Moe, Eat Moe, No Moe, and Little Moe emerging from his 1930s-style radio to comfort him. They sing the hit songs of songwriter and saxophonist Louis Jordan, whose new slant on jazz paved the way for rock and roll in the 1950s."
   awards_text: null
+synopsis:
+  text: "A jazzy, sexy tribute straight from the jukebox of rhythm and blues pioneer, Louis Jordan, Five Guys Named Moe has become an international sensation. Nomax’s world has been turned upside down. He's broke and heartbroken after his lovely Lorraine left him, and while listening to the radio alone at 5:00am, out of nowhere five guys named Moe appear from the radio. Set to Jordan’s iconic rhythm and blues/jazz score, the Moes encourage Nomax to turn his life around and tell Lorraine that he loves her. An international sensation, this musical fantasy brings sheer joy and exuberant entertainment!"
+  source: "playbill"
+  url: "https://playbill.com/production/five-guys-named-moe-eugene-oneill-theatre-vault-0000004700"
 awards:
   - id: "tony-1992-book-musical-02"
     award: "tony"
@@ -924,6 +928,7 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Guys Named Moe](https://en.wikipedia.org/wiki/Five_Guys_Named_Moe) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/five-guys-named-moe-eugene-oneill-theatre-vault-0000004700): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

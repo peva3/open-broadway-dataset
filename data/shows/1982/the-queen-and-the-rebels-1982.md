@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323786"
 title: "The Queen and the Rebels"
 slug: "the-queen-and-the-rebels-1982"
@@ -250,6 +250,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323786-1983-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

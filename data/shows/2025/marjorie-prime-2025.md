@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-marjorieprime-2025-11-23"
 title: "Marjorie Prime"
 slug: "marjorie-prime-2025"
@@ -281,6 +281,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s the age of artificial intelligence, and 86-year-old Marjorie — a jumble of disparate, fading memories — has a handsome new companion who’s programmed to feed the story of her life back to her. What would we remember, and what would we forget, if given the chance?"
+  source: "playbill"
+  url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
 awards:
   - id: "tony-2026-best-performance-by-an-actor-in-a-featured-role-in-a-play-02"
     award: "tony"
@@ -413,7 +417,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -594,13 +597,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s the age of artificial intelligence, and 86-year-old Marjorie — a jumble of disparate, fading memories — has a handsome new companion who’s programmed to feed the story of her life back to her. What would we remember, and what would we forget, if given the chance?
+
+*Synopsis from [Playbill](https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -611,6 +615,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

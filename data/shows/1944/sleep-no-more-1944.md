@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320849"
 title: "Sleep No More"
 slug: "sleep-no-more-1944"
@@ -195,6 +195,10 @@ wikipedia:
   summary: "Sleep No More may refer to:\n\nSleep No More (1944 play), co-written by Lee Loeb\nSleep No More (2011 play), performed since 2011 in New York City\nSleep No More (2009 play)\nSleep No More (film), upcoming fantasy horror film by Edwin\nSleep No More (novel), a 2002 novel by Greg Iles\nSleep No More (anthology), a 1944 anthology edited by August Derleth\nSleep No More (The Comsat Angels album), 1981\nSleep No More (DJ Signify album), 2004\nSleep No More (Jack Savoretti album), 2016\n\"Sleep No More\" (Doctor Who), an episode of the ninth series of Doctor Who\nSleep No More (Shameless), an episode of the American TV series Shameless\n\"Sleep No More,\" an episode from the fifth season of Arthur\nSleep No More, a 1948 collection of supernatural horror stories by L. T. C. Rolt\nSleep No More, a 1966 book by George Sims as Paul Cain (pen name)\n\"Sleep no more!\", a quotation from Act II, Scene 2, of Macbeth"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

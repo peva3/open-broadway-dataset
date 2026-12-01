@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321355"
 title: "Kataki"
 slug: "kataki-1959"
@@ -152,6 +152,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321355-1959-theatre-world-award-00"
     award: "Theatre World Award"

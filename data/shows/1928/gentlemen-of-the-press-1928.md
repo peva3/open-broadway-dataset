@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314181"
 title: "Gentlemen of the Press"
 slug: "gentlemen-of-the-press-1928"
@@ -302,6 +302,10 @@ wikipedia:
   summary: "Gentlemen of the Press is a three-act play written by Ward Morehouse. Producers Thomas E. Jackson and H. S. Kraft opened it on Broadway at Henry Miller's Theatre on August 27, 1928. George Abbott directed the production, which ran for 128 performances.\nThe play is a comedy about Wick Snell, a journalist who decides to take a job as a publicist for a real estate firm. After a dispute with his new boss, Snell goes back to journalism.\nMorehouse was a journalist who had worked for several different newspapers. The main character in Gentlemen of the Press was inspired by one of his co-workers who frequently complained about the difficulties of working in journalism."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

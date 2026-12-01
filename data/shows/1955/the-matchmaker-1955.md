@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322920"
 title: "The Matchmaker"
 slug: "the-matchmaker-1955"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "The Matchmaker is a 1954 Broadway play by Thornton Wilder, a rewritten version of his 1938 play The Merchant of Yonkers."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actress-play-03"
     award: "tony"

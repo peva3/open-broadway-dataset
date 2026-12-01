@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3012"
 title: "Dame Edna: The Royal Tour"
 slug: "dame-edna-the-royal-tour-1999"
@@ -433,6 +433,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-3012-2000-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

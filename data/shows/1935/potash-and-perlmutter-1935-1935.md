@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316934"
 title: "Potash and Perlmutter [1935]"
 slug: "potash-and-perlmutter-1935-1935"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Potash and Perlmutter is a three-act play written by Montague Glass and Charles Klein, based on earlier short stories written by Glass. Producer Albert H. Woods staged it on Broadway, where it opened at the George M. Cohan Theatre on August 16, 1913. The play is a comedy featuring the characters Abe Potash and Mawruss Perlmutter, who are business partners in the garment industry.\nThe play was a hit and ran for 441 performances on Broadway. A production in London's West End opened on April 14, 1914, at the Queen's Theatre starring Augustus Yorke and Robert Leonard. By the fall of 1914, Woods had eight road companies presenting the show on tour.\nAccording to George S. Kaufman, the success of the play was due to the largely-uncredited staging by Hugh Ford. Kaufman, then a drama critic for the New-York Tribune said of Ford: \"He did more than stage it; he built it. So valuable were his services, in fact, that he is said to have been paid a royalty upon the play\".\nThe play was adapted as a 1923 movie, also called Potash and Perlmutter. Woods produced several theatrical sequels, including Abe and Mawruss (1915), Business Before Pleasure (1917), His Honor: Abe Potash (1919), Partners …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

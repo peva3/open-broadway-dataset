@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311775"
 title: "Artist Descending a Staircase"
 slug: "artist-descending-a-staircase-1989"
@@ -274,6 +274,10 @@ wikipedia:
   summary: "Artist Descending a Staircase is a radio play by Tom Stoppard, first broadcast by the BBC in 1972, and later adapted for live theatre. The play centres on a murder mystery involving an artist who dies from falling down a set of stairs. The play is a humorous exploration of the meaning and purpose of art. The title alludes to Marcel Duchamp's 1912 painting Nude Descending a Staircase, No. 2."
   plot: "The play opens with the sound of the artist, Donner, falling down the stairs. The other two roommates, Martello and Beauchamp, enter and find him at the bottom of the staircase. Beauchamp, an artist whose focus is on the sounds of daily life, examines a recording of the sounds of Donner's fall. The pair decides that a murderer must have awakened Donner from his sleep and then pushed him down the stairs to his death. Martello and Beauchamp accuse each other of the crime. The following scenes flash back to  several different years at least 50 years in the past. This part of the play follows the three artists and their interactions with a blind woman named Sophie. The end of the play returns to the present. Martello and Beauchamp are unable to solve the mystery."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311775-1990-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"

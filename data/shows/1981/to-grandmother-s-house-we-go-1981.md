@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323728"
 title: "To Grandmother's House We Go"
 slug: "to-grandmother-s-house-we-go-1981"
@@ -252,6 +252,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-actress-play-02"
     award: "tony"
@@ -290,7 +294,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32623"
+    person_id: "32624"
     productions:
       - "To Grandmother's House We Go"
     production_ids:

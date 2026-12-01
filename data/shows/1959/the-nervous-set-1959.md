@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6205"
 title: "The Nervous Set"
 slug: "the-nervous-set-1959"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "The Nervous Set is a 1959 Broadway musical, written by Jay Landesman and Theodore J. Flicker, which centers on the Beat Generation.  It tells the story of a wealthy publisher and his wife from a Connecticut suburb exploring the Greenwich Village of New York City as they navigate their dysfunctional marriage."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Greenwich Village beatnik generation is satirized and contrasted with the \"squares\" in this musical."
+  source: "playbill"
+  url: "https://playbill.com/production/the-nervous-set-henry-millers-theatre-vault-0000013463"
 awards: []
 source_material:
   work: null
@@ -265,7 +269,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -424,7 +427,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Greenwich Village beatnik generation is satirized and contrasted with the "squares" in this musical.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-nervous-set-henry-millers-theatre-vault-0000013463).*
 
 ## Data Gaps
 
@@ -432,7 +437,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -443,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Nervous Set](https://en.wikipedia.org/wiki/The_Nervous_Set) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-nervous-set-henry-millers-theatre-vault-0000013463): production synopsis.

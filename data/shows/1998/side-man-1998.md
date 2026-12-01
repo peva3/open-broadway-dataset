@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311884"
 title: "Side Man"
 slug: "side-man-1998"
@@ -727,6 +727,10 @@ wikipedia:
   summary: "Side Man is a memory play by Warren Leight. His inspiration was his father Donald, who worked as a sideman, in jazz parlance a musician for hire who can blend in with the band or star as a solo performer, according to what is required by the gig."
   plot: "The play starts in the 1950s and follows the family through the next 35 years. The play's narrator is Clifford Glimmer, the only son of Gene, a talented but self-absorbed jazz trumpeter, and his alcoholic wife Terry, who describes the tumultuous relationship his parents shared and the haphazard career journey Gene followed over the course of three decades. Dedicated more to his music than his family, he refuses to accept a regular job to support them, and their home life gradually unravels. Clifford eventually assumes the role of breadwinner his father has forsaken and offers his mother the emotional support Gene cannot. Scenes alternate between the family's Spartan New York City apartment and the smoke-filled nightclubs and cabarets of another era."
   awards_text: "2000 Helen Hayes Award, Outstanding Lead Actress (Angelica Torn, winner)\n1999 Pulitzer Prize for Drama (finalist)\n1999 Tony Award for Best Play (winner)\n1999 Tony Award, Featured Actor in a Play (Frank Wood, winner)\n1999 Drama League, Distinguished Production of a Play (nominee)\n1999 Friends of New York Theater Award, Best Play (winner)\n1999 Friends of New York Theater Award, Outstanding Supporting Actress in a Play (Angelica Torn, winner)\n1998 Drama Desk Award for Outstanding New Play (nominee)\n1998 Drama Desk Award, Outstanding Actress in a Play (Edie Falco, nominee)\n1998 Outer Critics Circle Award for Outstanding New Play (nominee)"
+synopsis:
+  text: "Originally produced by New York Stage and Film Company and The Powerhouse Theatre at Vassar College in association with RJK Productions, July 19, 1996."
+  source: "playbill"
+  url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
 awards:
   - id: "tony-1999-actor-featured-role-play-00"
     award: "tony"
@@ -1070,6 +1074,7 @@ The play starts in the 1950s and follows the family through the next 35 years. T
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Man](https://en.wikipedia.org/wiki/Side_Man) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321591"
 title: "A Minor Adjustment"
 slug: "a-minor-adjustment-1967"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "A Minor Adjustment is a 1967 play. It was written by Eric Nicol, a Canadian humorist. The play was originally titled Like Father, Like Fun and realised to audiences in 1966 in Vancouver.\nThe title was then changed in 1967.\nThe original production cost $72,000 and closed after 13 performances. It received a poor review in The New York Times.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

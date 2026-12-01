@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4515"
 title: "Fine and Dandy"
 slug: "fine-and-dandy-1930"
@@ -1130,6 +1130,10 @@ wikipedia:
   summary: "Fine and Dandy is a musical comedy in two acts with a book by Donald Ogden Stewart, music by Kay Swift and lyrics by Paul James. It was produced on Broadway in 1930."
   plot: "Setting: The Fordyce Drop Forge and Tool Factory; a country club; a golf course; the Fordyce Night School; the employees' picnic grounds; a bank; and Mrs. Fordyce's garden.\n\"Joe Squibb, proud to be a working man if he does not have to work much, becomes general manager of the Fordyce Drop Forge and Tool factory when the widow who owns it falls captive to his brash charms.\" \"Squibb ... is engaged to lovely Nancy Ellis, and ultimately reveals himself to be married and the father of four children. Also as Joe Squibb he lights a bearded man's whiskers, impersonates four German acrobats, plays the saxophone and ukulele, turns handsprings, plays golf with a shovel, eats lunch from a lunchbox the size of an automobile crate, examines the insurance doctor come to examine him, creates a gadget that can puncture balloons while cracking nuts and another for inflating paper bags so that when punctured they can make a resounding noise.\"\nIn a review, Edwin C. Stein said, \"Donald Ogden Stewart's book is woefully weak. I can't tell you just what the book is about because I didn't pay it a great deal of attention. And neither will you.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

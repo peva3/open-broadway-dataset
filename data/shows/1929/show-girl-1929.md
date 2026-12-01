@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2154"
 title: "Show Girl"
 slug: "show-girl-1929"
@@ -827,6 +827,10 @@ wikipedia:
   summary: "Show Girl is a musical with music by George Gershwin, lyrics by Ira Gershwin and Gus Kahn, and a book William Anthony McGuire. It ran at Broadway's Ziegfeld Theatre from Jul 2, 1929  to Oct 5, 1929. A backstage musical, much of the action of the musical's story takes place at the Ziegfeld Theatre in New York City. Other scenes take place in Trenton, New Jersey; Brooklyn; and at a Penthouse apartment in New York City. The show tells the story of aspiring showgirl Dixie Dugan (played by Ruby Keeler) as she is pursued by four suitors (played by Eddie Foy, Jr., Joseph Macauley, Austin Fairman, and Frank McHugh). \nThe character of Dixie Dugan was created by J. P. McEvoy and was first introduced in Liberty before McEvoy published his 1928 novel Show Girl (on which the musical was loosely based).\nThe Broadway production was produced by Florenz Ziegfeld, directed by McGuire, and choreographed by Bobby Connolly, with ballet sequences—including one set to An American in Paris—by Albertina Rasch. Duke Ellington conducted the orchestra. The show opened on July 2, 1929 at the Ziegfeld Theatre and ran for 111 performances. The cast included Ruby Keeler as Dixie (replaced by Dorothy Stone a few …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

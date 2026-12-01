@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4285"
 title: "A Doll's Life"
 slug: "a-doll-s-life-1982"
@@ -549,6 +549,10 @@ wikipedia:
   summary: "A Doll's Life was a 1982 musical with music by Larry Grossman, and a book and lyrics by Betty Comden and Adolph Green. A sequel to the 1879 Henrik Ibsen play A Doll's House, it told the story of what happened to the lead character, Nora Helmer, after she left her husband and her old life behind to face the world on her own; in doing so, it examined several aspects of feminism and the ways in which women are treated. \nA Doll's Life opened on Broadway at the Mark Hellinger Theatre on September 23, 1982, in a production directed by Hal Prince and starring Betsy Joslyn, George Hearn and Peter Gallagher. It closed three days later, after a run of 18 previews and 5 performances."
   plot: "Set within the framework of a contemporary rehearsal of Henrik Ibsen's classic play A Doll's House, it addresses the question of what might have transpired after Nora slammed the door and abandoned her tyrannical husband Torvald. Borrowing the fare from a young violinist, Otto, she takes the train to Christiania, where she accepts work in a cafe and soon becomes involved not only with Otto, but Eric Didrickson, the wealthy owner of shipping lines and fish canneries, and Johan Blecker, a lawyer, as well. Throughout the show, scenes in her new life mingle with intermittent flashbacks to the one she left behind."
   awards_text: null
+synopsis:
+  text: "This hauntingly beautiful musical explores the life of Nora, Ibsen's heroine from A Doll's House, as she attempts to make her way in a male-dominated society after slamming the door on her former life."
+  source: "playbill"
+  url: "https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781"
 awards:
   - id: "tony-1983-actor-musical-02"
     award: "tony"
@@ -882,5 +886,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's Life](https://en.wikipedia.org/wiki/A_Doll%27s_Life) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

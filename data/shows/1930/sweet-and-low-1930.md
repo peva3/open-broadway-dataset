@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2190"
 title: "Sweet and Low"
 slug: "sweet-and-low-1930"
@@ -460,6 +460,10 @@ wikipedia:
   summary: "Sweet and Low may refer to:\n\n\"Sweet and Low\" (poem), a poem by Alfred, Lord Tennyson, set as a part-song in 1863 by Sir Joseph Barnby\nSweet and Low (1914 film), a 1914 American silent short film\nSweet and Low (1947 film), a 1947 American musical short film\nSweet and Low (musical), a 1930 musical composed by Dana Suesse\nSweet and Low (TV series), a 1959 Australian television series\n\"Sweet and Low\" (Augustana song), a 2008 song from Augustana's album Can't Love, Can't Hurt\n\"Sweet and Low\" (Deborah Harry song), a 1990 song from Deborah Harry's solo album Def, Dumb and Blonde"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

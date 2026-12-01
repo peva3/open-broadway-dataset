@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322070"
 title: "Berenice"
 slug: "berenice-1963"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Berenice (French: Bérénice) is a five-act tragedy by the French 17th-century playwright Jean Racine. Berenice was not played often between the 17th and the 20th centuries.\nIt was premiered on 21 November 1670 by the Comédiens du Roi at the Hôtel de Bourgogne. Racine seems to have chosen the subject in competition with Pierre Corneille, who was working on his drama Tite et Bérénice at the same time. The subject was taken from the Roman historian Suetonius, who recounts the story of the Roman emperor Titus and Berenice of Cilicia, the sister of Agrippa II. Suetonius wrote a single sentence on the affair: \"Titus reginam Berenicen, cui etiam nuptias pollicitus ferebatur, statim ab Urbe dimisit invitus invitam.\" In his preface, Racine translates this as \"Titus, who passionately loved Berenice and who was widely thought to have promised to marry her, sent her from Rome, in spite of himself and in spite of herself, in the early days of his empire.\""
   plot: "Because Titus' father, Vespasian, has died, everyone assumes that Titus will now be free to marry his beloved Bérénice, the queen of Judaea. Madly in love with Bérénice, Antiochus plans to flee Rome rather than face her marriage with his friend Titus. However, Titus has been listening to public opinion about the prospects of his marriage with a foreign queen, and the Romans find this match undesirable. Titus chooses his duty to Rome over his love for Bérénice and sends Antiochus to tell Bérénice the news. Knowing that Antiochus is Titus' rival, Bérénice refuses to believe Antiochus. However, Titus confirms that he will not marry her. Titus begs her to stay but she refuses both Antiochus and Titus. She and Antiochus leave Rome separately, and Titus remains behind to rule his empire."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

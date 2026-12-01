@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323804"
 title: "Whodunnit"
 slug: "whodunnit-1982"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "Whodunnit? is a play written by Anthony Shaffer in 1977, originally called The Case of the Oily Levantine."
   plot: "Whodunnit? is a comedy / mystery play.  The first act follows the traditional conventions of a country house mystery with an assortment of suspects, but in the second act it becomes apparent that nobody is truly what they seem."
   awards_text: null
+synopsis:
+  text: "Six strangers gather for a black-tie dinner at an English estate on a stormy night, with all of them having a reason to kill a particularly unctuous member of the party, in Anthony Shaffer's spoof of Agatha Christie mystery novels."
+  source: "playbill"
+  url: "https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531"
 awards:
   - id: "playbill-323804-1983-outstanding-set-design-00"
     award: "Outstanding Set Design"
@@ -537,4 +541,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whodunnit (play)](https://en.wikipedia.org/wiki/Whodunnit_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

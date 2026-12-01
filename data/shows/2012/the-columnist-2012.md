@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329978"
 title: "The Columnist"
 slug: "the-columnist-2012"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "The Columnist is a play by American playwright David Auburn. It opened on Broadway's Samuel J. Friedman Theatre, under the direction of Daniel J. Sullivan. The play opened on April 25, 2012, and closed July 8, 2012, with John Lithgow starring as Joseph Alsop. The cast also included Margaret Colin, Boyd Gaines, Grace Gummer, Stephen Kunken, Marc Bonan and Brian J. Smith."
   plot: "Set between 1954 and 1968, American journalist Joseph Alsop finds his relevance fading as attention shifts from the Cold War to the Vietnam War."
   awards_text: "2012 Tony Award for Best Actor in a Play nominee for John Lithgow"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2012-actor-play-04"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323079"
 title: "Lord Pengo"
 slug: "lord-pengo-1962"
@@ -207,6 +207,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actor-play-01"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316353"
 title: "The Red Robe"
 slug: "the-red-robe-1928"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "The Red Robe sometimes translated as The Red Dress (French: La robe rouge) is a 1933 French drama film directed by Jean de Marguenat and starring Constant Remy, Suzanne Rissler and Marcelle Praince. It is based on a 1900 play by Eugène Brieux. The film's sets were designed by the art director Aimé Bazin."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

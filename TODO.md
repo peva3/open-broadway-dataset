@@ -68,6 +68,7 @@ compiled dataset does not have.
 - [x] Record per-field provenance (`wikipedia` source entry)
 - [x] Full run over 7,178 productions: 3,561 articles matched, 2,314 with a plot section
 - [x] Retry unmatched productions with accent folding, case fixes, colon stems and alias titles
+- [x] Playbill production synopsis as a plot fallback (schema v4 `synopsis` field, 1,693 pages)
 - [ ] Optional: import production-history prose and dated facts (pauses, transfers)
 
 ## Phase 5 — Box office and attendance 🔄
@@ -123,7 +124,7 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,603 people, 341,625 credits, 6,104 awards, 52,874 weeks, 223 venues | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,603 people, 341,625 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
 | M2 Entity resolution | 8 | ⬜ Canonical people with seed/`pbp-`/`pbd-`/`bww-` ids merged, aliases and redirects | Duplicate-person detector reports no known duplicates; merged ids resolve |
 | M3 Read API and search | 8 | 🔄 List/detail/search endpoints and embedded relations tested; FTS/trigram and generated client pending | Contract tests pass; pagination, filters and 404 behaviour covered |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |

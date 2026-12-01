@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330460"
 title: "The Assembled Parties"
 slug: "the-assembled-parties-2013"
@@ -416,6 +416,10 @@ wikipedia:
   summary: "The Assembled Parties is a play written by Richard Greenberg. It relates the story of a Jewish family living on the Upper West Side of New York City over a twenty-year period, from 1980 to 2000. The play, which premiered on Broadway in 2013, received three Tony Award nominations, including for Best Play."
   plot: "In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish, but do not observe their religion. They gather at the large and luxurious Upper West Side (New York) apartment of Julie, a former teen movie star, and her wealthy husband Ben. Also present are their sons Scotty, recently graduated from college and young Timmy, sick with the flu. Ben's sister Faye, her husband Mort and their daughter, Shelley, arrive. Jeff, a school friend of Scotty, is a visitor.\n20 years later, in 2000, the family meets again at Christmas at Julie's apartment. However, now Ben, Mort, and Scotty are dead, and Shelley is estranged. Those present are Julie, who has a fatal illness; Faye, now no longer taking medications; and Jeff, returned from a successful law job in Chicago. Tim (no longer Timmy) comes and goes; he has been forced to leave college and works at a restaurant."
   awards_text: "The production was recognized with Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and with two Distinguished Performance Award nominations but did not win. The production received one Outer Critics Circle Award nomination. The play earned four 58th Drama Desk Award nominations and one win for Judith Light as Outstanding Featured Actress in a Play. The play received three Tony Awards nominations for the 67th Tony Awards, again winning Featured Actress in a Play."
+synopsis:
+  text: "The Assembled Parties is about the Bascovs, an Upper West Side Jewish family in 1980. Former movie star Julie Bascov and her sister-in-law Faye bring their families together for their traditional holiday dinner, where a house guest insinuates himself into the family drama. Twenty years later, as 2001 approaches, the Bascovs' seemingly picture-perfect life may be about to crumble."
+  source: "playbill"
+  url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
 awards:
   - id: "tony-2013-actress-featured-role-play-00"
     award: "tony"
@@ -537,7 +541,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
-  - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2013
     category: "Outstanding Featured Actress in a Play"
@@ -783,6 +787,7 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Assembled Parties](https://en.wikipedia.org/wiki/The_Assembled_Parties) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

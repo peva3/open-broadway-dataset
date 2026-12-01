@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324670"
 title: "Broadway Bound"
 slug: "broadway-bound-2009"
@@ -289,6 +289,10 @@ wikipedia:
   summary: "Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last chapter in his Eugene trilogy, following Brighton Beach Memoirs and Biloxi Blues."
   plot: null
   awards_text: null
+synopsis:
+  text: "In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome (based on Simon) and his brother deal with their parents' crumbling marriage as they start careers as comedy writers. Broadway Bound was scheduled to run in repertory with Brighton Beach Memoirs, but producers cancelled the production. It was to begin previews on November 18, 2009, with an opening date of December 10, 2009."
+  source: "playbill"
+  url: "https://playbill.com/production/broadway-bound-broadway-nederlander-theatre"
 awards: []
 source_material:
   work: null
@@ -301,7 +305,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -469,14 +472,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome (based on Simon) and his brother deal with their parents' crumbling marriage as they start careers as comedy writers. Broadway Bound was scheduled to run in repertory with Brighton Beach Memoirs, but producers cancelled the production. It was to begin previews on November 18, 2009, with an opening date of December 10, 2009.
+
+*Synopsis from [Playbill](https://playbill.com/production/broadway-bound-broadway-nederlander-theatre).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -487,3 +491,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/broadway-bound-broadway-nederlander-theatre): production synopsis.

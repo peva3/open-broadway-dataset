@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2591"
 title: "Maria Golovin"
 slug: "maria-golovin-1958"
@@ -178,6 +178,10 @@ wikipedia:
   summary: "Maria Golovin is an English language opera in three acts by Gian Carlo Menotti. It is through-composed and centers on a romantic encounter between a blind recluse named Donato and the title character, a married woman living in a European country a few years after a war. The work was commissioned by Peter Herman Adler of the NBC Opera Theatre.\nIts first performance was at the International Exposition Pavilion Theater at Expo '58 in Brussels on 20 August 1958. Later that year, David Merrick and the NBC Opera mounted a Broadway production billed as a \"musical drama.\" It was staged by Menotti and ran for five performances at the Martin Beck Theatre. The cast included Patricia Neway, Ruth Kobart, Norman Kelley, William Chapman, and Richard Cross, who won the 1959 Theatre World Award for his performance. Maria Golovin is not part of the usual operatic repertory and rarely is performed today, although The Paley Center for Media (Museum of Television & Radio) in New York  scheduled a screening of the 1959 NBC Opera production of the work, starring Franca Duval, Richard Cross, and Patricia Neway, for May 21, 2011 at 2 p.m. followed by a discussion with Richard Cross."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2591-1959-theatre-world-award-00"
     award: "Theatre World Award"

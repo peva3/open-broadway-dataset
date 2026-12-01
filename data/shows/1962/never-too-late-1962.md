@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323080"
 title: "Never Too Late"
 slug: "never-too-late-1962"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Never Too Late is a 1962 Broadway play by Sumner Arthur Long.\nNever Too Late starred Paul Ford and Maureen O'Sullivan as Harry and Edith Lambert, a middle-aged couple about to become parents once again. Starring as the couple's adult daughter Kate and her husband Charlie Clinton were Fran Sharon and Orson Bean, as well as Leona Maricle and House Jameson as Grace and James Kimbrough."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actor-play-02"
     award: "tony"

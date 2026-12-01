@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4691"
 title: "Funny Face"
 slug: "funny-face-1927"
@@ -873,6 +873,10 @@ wikipedia:
   summary: "Funny Face is a 1927 musical composed by George Gershwin, with lyrics by Ira Gershwin, and book by Fred Thompson and Paul Gerard Smith. When it opened on Broadway on November 22, 1927, as the first show performed in the newly built Alvin Theatre, it starred Fred Astaire and his sister Adele Astaire. It was in this show that Astaire first danced in evening clothes and a top hat.\nOriginally called Smarty, it first opened in Philadelphia on October 11, 1927, to poor reviews. This led to major rewrites and caused critic-humorist Robert Benchley, who had contributed to the script, to walk out. The rewrites and changes continued as the musical moved from Philadelphia to Washington, D.C. (October 31); to Atlantic City (November 7); to Wilmington (November 14); before reaching Broadway and the Alvin Theatre on November 22, now renamed Funny Face. It became a major Broadway hit, and after 244 performances, the whole company transferred it to London, where Fred and Adele Astaire had had a successful run of Lady, Be Good! just before starting the rehearsals of Smarty in Philadelphia.\nThe London production opened at Princes Theatre on November 8, 1928, and ran there until January 29, 1929. …"
   plot: "Setting: The house of Jimmy Reeve; the house of Peter Thurston; Lake Wapatog, New Jersey and Atlantic City, New Jersey\nJimmy Reeve is the legal guardian of three pretty sisters, Dora, June and Frankie, whose prize belongings he keeps in his safe. June's pearl necklace is locked in there, and so is Frankie's diary, after having been confiscated by Jimmy. However, the diary contains very incriminating things, so Frankie convinces the aviator Peter Thurston to steal it from the safe.  But somehow he manages to steal the pearls instead, setting off a merry chase that takes the cast to the Atlantic City pier.  And to make matters even more complicated, two bumbling burglars, Herbert and Dugsie, also try to break into the safe and are swept along in the chase. At one point, they have a falling out, but Herbert is unable to shoot Dugsie as he has forgotten to get a shooting license."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

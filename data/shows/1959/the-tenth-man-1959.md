@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322998"
 title: "The Tenth Man"
 slug: "the-tenth-man-1959"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "The Tenth Man may refer to:\n\nThe Tenth Man (1936 film), a British drama film based on a play by Somerset Maugham\nThe Tenth Man (Chayefsky play), a 1959 play by Paddy Chayefsky\nThe Tenth Man (novel), a 1985 novel by Graham Greene\nThe Tenth Man (1988 film), a television film based on Greene's novel\nThe Tenth Man (2016 film), an Argentine drama film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-director-play-02"
     award: "tony"

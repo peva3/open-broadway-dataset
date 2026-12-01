@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-theoutsiders-2024-03-17"
 title: "The Outsiders"
 slug: "the-outsiders-2024"
@@ -1631,6 +1631,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In Tulsa, Oklahoma, 1967, the hardened hearts and aching souls of Ponyboy Curtis, Johnny Cade and their chosen family of \"outsiders\" are in a fight for survival and a quest for purpose in a world that may never accept them. A story of the bonds that brothers share and the hopes we all hold on to, this gripping new musical reinvigorates the timeless tale of \"haves and have nots\", of protecting what’s yours and fighting for what could be. SCHEDULE: December 1 –20: Tuesday @7pm, Wednesday @2pm, Thursday @1pm and 7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 22 –27: Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 28 –January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
 awards:
   - id: "tony-2024-best-musical-00"
     award: "tony"
@@ -2142,7 +2146,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
-  - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-00"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -2172,7 +2176,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
-  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-00"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-02"
     award: "Outstanding Choreography"
     year: 2024
     category: "Outstanding Choreography"
@@ -2187,7 +2191,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
-  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-01"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-03"
     award: "Outstanding Choreography"
     year: 2024
     category: "Outstanding Choreography"
@@ -2243,7 +2247,6 @@ flags:
 gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -2580,13 +2583,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In Tulsa, Oklahoma, 1967, the hardened hearts and aching souls of Ponyboy Curtis, Johnny Cade and their chosen family of "outsiders" are in a fight for survival and a quest for purpose in a world that may never accept them. A story of the bonds that brothers share and the hopes we all hold on to, this gripping new musical reinvigorates the timeless tale of "haves and have nots", of protecting what’s yours and fighting for what could be. SCHEDULE: December 1 –20: Tuesday @7pm, Wednesday @2pm, Thursday @1pm and 7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 22 –27: Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @2pm and 7:30pm December 28 –January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -2596,6 +2600,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

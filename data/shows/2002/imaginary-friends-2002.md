@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311690"
 title: "Imaginary Friends"
 slug: "imaginary-friends-2002"
@@ -505,6 +505,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311690-2003-outstanding-lyrics-00"
     award: "Outstanding Lyrics"

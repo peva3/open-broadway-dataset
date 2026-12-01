@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11529"
 title: "Metamorphoses"
 slug: "metamorphoses-2002"
@@ -663,6 +663,10 @@ wikipedia:
   summary: "Metamorphoses is a play by the American playwright and director Mary Zimmerman, adapted from the classic Ovid poem Metamorphoses. The play premiered in 1996 as Six Myths at Northwestern University and later the Lookingglass Theatre Company in Chicago. The play opened off-Broadway in October 2001 at the Second Stage Theatre. It transferred to Broadway on 21 February 2002 at the Circle in the Square Theatre produced by Roy Gabay and Robyn Goodman. It won several Tony Awards that same year.\nIt was revived at the Lookingglass Theatre Company in Chicago on 19 September 2012 and was produced in Washington, DC at the Arena Stage in 2013."
   plot: null
   awards_text: "Awards\n2002 Drama Desk Award for Outstanding Play\n2002 Drama Desk Award for Outstanding Music in a Play\n2002 Drama League Award for Best Play\n2002 Lucille Lortel Award for Outstanding Play\n2002 Tony Award for Best Direction of a Play (Mary Zimmerman)\nNominations\n2002 Tony Award for Best Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-director-play-00"
     award: "tony"
@@ -799,7 +803,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
-  - id: "playbill-11529-2002-outstanding-new-broadway-play-00"
+  - id: "playbill-11529-2002-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2002
     category: "Outstanding New Broadway Play"
@@ -814,7 +818,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/metamorphoses-circle-in-the-square-theatre-vault-0000003222"
-  - id: "playbill-11529-2002-outstanding-director-of-a-play-00"
+  - id: "playbill-11529-2002-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2002
     category: "Outstanding Director of a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-floydcollins-2025-03-30"
 title: "Floyd Collins"
 slug: "floyd-collins-2025"
@@ -474,6 +474,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Floyd Collins is based on the true story of a cave explorer in Kentucky, 1925. While chasing a dream of fame and fortune by turning Sand Cave into a tourist attraction, Floyd Collins himself becomes the attraction when he gets trapped 200 feet underground. Alone but for sporadic contact with the outside world, including his brother Homer, Floyd fights for his sanity – and, ultimately, his life – as the rescue effort above explodes into the first genuine media circus. Reporters and gawkers from across the country descend on the property, fueling the hysteria and manipulating the nation into holding its collective breath. Floyd Collins, featuring a haunting exploration of the American dream by Tina Landau and a glorious folk and bluegrass-inspired score by Adam Guettel, tells the transcendent tale of a true American dreamer."
+  source: "playbill"
+  url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
 awards:
   - id: "tony-2025-best-revival-of-a-musical-01"
     award: "tony"
@@ -655,7 +659,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2025
     category: "Outstanding Revival of a Musical"
@@ -670,7 +674,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
-  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-02"
     award: "Outstanding Revival of a Musical"
     year: 2025
     category: "Outstanding Revival of a Musical"
@@ -710,7 +714,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -948,12 +951,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Floyd Collins is based on the true story of a cave explorer in Kentucky, 1925. While chasing a dream of fame and fortune by turning Sand Cave into a tourist attraction, Floyd Collins himself becomes the attraction when he gets trapped 200 feet underground. Alone but for sporadic contact with the outside world, including his brother Homer, Floyd fights for his sanity – and, ultimately, his life – as the rescue effort above explodes into the first genuine media circus. Reporters and gawkers from across the country descend on the property, fueling the hysteria and manipulating the nation into holding its collective breath. Floyd Collins, featuring a haunting exploration of the American dream by Tina Landau and a glorious folk and bluegrass-inspired score by Adam Guettel, tells the transcendent tale of a true American dreamer.
+
+*Synopsis from [Playbill](https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -964,6 +968,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

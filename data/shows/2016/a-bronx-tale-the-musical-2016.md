@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331547"
 title: "A Bronx Tale: The Musical"
 slug: "a-bronx-tale-the-musical-2016"
@@ -1126,6 +1126,10 @@ wikipedia:
   summary: "A Bronx Tale is a musical based on the play by the same name with a book by Chazz Palminteri, music by Alan Menken, and lyrics by Glenn Slater. After a ten-year development process, the original one-man show was adapted into a new musical and premiered at the Paper Mill Playhouse, in Millburn, New Jersey on February 4, 2016. It opened on Broadway December 1 later that year.\nThe original Broadway production was co-directed by Robert De Niro, who had directed the original film, and Jerry Zaks, who had directed the one-man show on Broadway in 2007. The show also features choreography by Sergio Trujillo. Tommy Mottola serves as the production's leading producer."
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on the one-man show that inspired the now classic film, this streetwise musical will take you to the stoops of the Bronx in the 1960s—where a young man is caught between the father he loves and the mob boss he’d love to be."
+  source: "playbill"
+  url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
 awards:
   - id: "playbill-331547-2017-outstanding-choreography-in-a-broadway-show-00"
     award: "Outstanding Choreography in a Broadway Show"
@@ -1232,7 +1236,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
-  - id: "playbill-331547-2017-outstanding-actor-in-a-musical-00"
+  - id: "playbill-331547-2017-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2017
     category: "Outstanding Actor in a Musical"
@@ -1255,7 +1259,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1574,12 +1577,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on the one-man show that inspired the now classic film, this streetwise musical will take you to the stoops of the Bronx in the 1960s—where a young man is caught between the father he loves and the mob boss he’d love to be.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1587,5 +1591,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (musical)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

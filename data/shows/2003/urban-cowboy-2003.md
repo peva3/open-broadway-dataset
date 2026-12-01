@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7685"
 title: "Urban Cowboy"
 slug: "urban-cowboy-2003"
@@ -670,6 +670,10 @@ wikipedia:
   summary: "Urban Cowboy is a musical with a book by Aaron Latham and Phillip Oesterman and a score by Broadway composer-lyricists Jeff Blumenkrantz and Jason Robert Brown and a variety of country music tunesmiths, including Clint Black and Charlie Daniels."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2003-choreographer-03"
     award: "tony"

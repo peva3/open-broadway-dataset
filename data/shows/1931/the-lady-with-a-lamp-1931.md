@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314634"
 title: "The Lady with a Lamp"
 slug: "the-lady-with-a-lamp-1931"
@@ -421,6 +421,10 @@ wikipedia:
   summary: "The Lady with a Lamp is a 1951 British historical drama film directed by Herbert Wilcox and starring Anna Neagle, Michael Wilding and Felix Aylmer. It was written by Warren Chetham Strode based on the 1929 play The Lady with a Lamp by Reginald Berkeley. The film depicts the life of Florence Nightingale and her work with wounded British soldiers during the Crimean War."
   plot: "Illustrating the political complexities the hard-headed nurse had to battle in order to achieve sanitary medical conditions during the Crimean War. Opposed in the uppermost circles of British government because she is \"merely\" a woman, Florence Nightingale is championed by the Hon. Sidney Herbert, minister of war. Herbert pulls strings to allow Nightingale and her nursing staff access to battlefield hospitals, and in so doing changes the course of medical history."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -38,7 +38,7 @@ carries one open licence.
   `explaintext=1`). Cached per page id under `data/cache/wikipedia/`.
 - **Licence:** CC BY-SA 4.0 for article text. Each generated file links the
   article it used and records `wikipedia` as a source.
-- **Use here:** 3,561 of 7,178 productions resolved, 2,314 with a plot section,
+- **Use here:** 3,561 of 7,360 productions resolved, 2,314 with a plot section,
   using title-qualified candidates and a
   conservative score threshold. A production with no safe match is left
   unmatched (`no-wikipedia-match`) rather than attached to a wrong article.
@@ -112,6 +112,22 @@ carries one open licence.
   unmatched (294 of 7,360 rendered productions). A few pages have
   no person list. Notes are
   human-written, so replacement dates are not normalised yet.
+
+### Playbill Vault — synopsis
+
+- **What:** the short production synopsis Playbill prints in a `bsp-bio-text`
+  block on its production pages, verbatim.
+- **Where:** the cached production pages already used for credits; parsed rows
+  are one gzip JSON file per production under
+  `data/cache/playbill_synopsis/<show_id>.json.gz` (misses are cached too).
+- **Use here:** a plot fallback for productions with no Wikipedia article or no
+  plot section in the matched article. 1,693 pages printed a synopsis; after
+  the Wikipedia precedence rule, **652 productions gained plot text**, taking
+  plot coverage from 2,314 to **2,966**. It is stored in the top-level
+  `synopsis` field (schema v4) rather than merged into `wikipedia.plot`, and
+  the renderer labels it `*Synopsis from Playbill.*`
+- **Limits:** present on under a quarter of pages and skewed to modern and
+  musical productions; pre-1950 pages usually have none.
 
 ### Playbill Vault — awards
 
@@ -194,10 +210,12 @@ carries one open licence.
 | Internet Archive full-text search | The FTS endpoint works and can be scoped by collection, but a title query matches novels, biographies and lyrics before theatre records. The only theatre trade serial with structured "Cast of Characters" blocks is the *Dramatic Mirror* collection (`pub_new-york-dramatic-mirror`, 1898–1922) — the one decade with almost no gaps left (7 missing casts). A sampled 1936 *Billboard* issue contains no cast blocks. |
 | Google Books API | Returns HTTP 429 `Quota exceeded for quota metric 'Queries' ... per day` without an API key. No key is configured and none will be created; search snippets would not reconstruct cast lists anyway. |
 | HathiTrust full-text search | `babel.hathitrust.org/cgi/ls` returns 403 to full-text queries. Only pre-1929 volumes are full-view, again the decade with almost no gaps. |
-| Playbill synopsis as a plot source | Every Playbill production page has a `SYNOPSIS:` slot, but it is empty on most shows: 3 of 30 sampled pre-1960 gap shows and 10 of 24 sampled post-1990 gap shows carry text (~250 pages corpus-wide), and most of those are concert or solo shows. Too small for a new schema field. |
 | BroadwayWorld show pages as a plot source | Show pages resolve to ticket/info shells (e.g. `/shows/The-Coast-of-Utopia-329656.html`) with no synopsis block; only the cast page carries data, and that is already ingested. |
 | Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
 | OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,888 / 813 / 2,421), so no hidden credits remain unimported. |
+| NYPL Digital Collections and Repo API | `digitalcollections.nypl.org/api/v2/...` returns an Incapsula bot-challenge page and `api.repo.nypl.org/api/v2/items/search` returns **401** without an application token. Credential-blocked; no content was read. |
+| Chronicling America (Library of Congress) | The old `chroniclingamerica.loc.gov/search/pages/results/?format=json` endpoint is **404**; the working route is `loc.gov/collections/chronicling-america/?q=...&fo=json` plus the page's `text/plain` `fulltext_service`. The corpus holds no Broadway cast lists: `"cast of characters" "Broadway"` for 1930–1945 returns 203 hits, all small-town reprints, and the New York titles are ethnic and left-wing papers, not the theatre dailies. |
+| Variety on the Internet Archive | `pub_variety` holds 3,114 issues (1905–1961) and reviews do print credit blocks and role/actor pairs, but OCR is multi-column and garbled. Only 6 of 25 sampled gap shows had a plausible same-year review, and a 12-show validation against Playbill found 1 review, 0 true-positive rows and 3 false positives. Not ingested. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
 
@@ -215,7 +233,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. |
 | people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
-| plot | 2,314 | 5,046 | Bounded by the Wikipedia misses above; Playbill's synopsis slot is empty on most pages (about 250 usable corpus-wide). |
+| plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
 | weekly box office | 1,425 | 5,935 | Playbill weekly grosses begin in 1985. 1,636 productions opened in 1985 or later; pre-1985 grosses exist only in paywalled trade press and print. |
 
 `scripts`-free reproduction: the audit that produced this table walks every

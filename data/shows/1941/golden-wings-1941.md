@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320694"
 title: "Golden Wings"
 slug: "golden-wings-1941"
@@ -199,6 +199,10 @@ wikipedia:
   summary: "Golden Wings is the debut extended play by German singer Zoe Wees. It was released on 21 May 2021."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

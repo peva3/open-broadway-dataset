@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321390"
 title: "Julia, Jake and Uncle Joe"
 slug: "julia-jake-and-uncle-joe-1961"
@@ -267,6 +267,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

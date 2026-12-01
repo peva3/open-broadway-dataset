@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321385"
 title: "The Rape of the Belt"
 slug: "the-rape-of-the-belt-1960"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "The Rape of the Belt is a 1964 Australian television film based on the play by Benn Levy."
   plot: "Heracles and Theseus, two celebrated heroes, arrive at Themiscyra, the Amazons' capital, to accomplish the ninth of the Labours of Heracles, stealing Hippolyte's belt. They are confronted by Antiope and Hippolyte."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actor-featured-role-play-01"
     award: "tony"

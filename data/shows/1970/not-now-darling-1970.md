@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321674"
 title: "Not Now, Darling"
 slug: "not-now-darling-1970"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "Not Now, Darling is a 1967 farce written by English playwrights John Chapman and Ray Cooney, first staged at the Richmond Theatre, in Richmond, England prior to a long West End run. In 1970, it ran for a short time on Broadway at the Brooks Atkinson Theatre."
   plot: "Not Now, Darling is a romantic comedy featuring a cast size of six women and five men. It is 120 minutes long in two acts.The farce takes place in a London fur salon. A man attempts to win a married woman's favor, but his scheme spirals out of control."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

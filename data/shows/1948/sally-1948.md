@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7004"
 title: "Sally"
 slug: "sally-1948"
@@ -494,6 +494,10 @@ wikipedia:
   summary: "Sally is a musical comedy with music by Jerome Kern, lyrics by Clifford Grey and book by Guy Bolton (inspired by the 19th century show, Sally in our Alley), with additional lyrics by Buddy De Sylva, Anne Caldwell and P. G. Wodehouse. The plot hinges on a mistaken identity: Sally, a waif, is a dishwasher at the Alley Inn in New York City.  She poses as a famous foreign ballerina and rises to fame (and finds love) through joining the Ziegfeld Follies.  There is a rags to riches story, a ballet as a centrepiece, and a wedding as a finale. \"Look for the Silver Lining\" continues to be one of Kern's most familiar songs.  The song is lampooned by another song, \"Look for a Sky of Blue,\" in Rick Besoyan's satirical 1959 musical Little Mary Sunshine.\nThe piece was first produced in 1920 on Broadway by Florenz Ziegfeld, and ran for 570 performances, one of the longest runs on Broadway up to that time. The show was designed as a debut star vehicle for Marilyn Miller. It had a successful London run and was revived several times on Broadway and in the West End, although it has had few productions since the 1950s. The musical was adapted into a 1925 silent film and a 1929 musical film."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

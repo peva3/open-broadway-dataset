@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6723"
 title: "Portofino"
 slug: "portofino-1958"
@@ -383,6 +383,10 @@ wikipedia:
   summary: "Portofino is a musical with a book by Richard Ney (who also served as producer), lyrics by Ney and Sheldon Harnick, and music by Louis Bellson and Will Irwin.\nIn his book on Broadway, The Season, William Goldman described its growing pains similarly to Buttrio Square and Breakfast at Tiffany's.\nSet in a piazza in the Italian resort town of Portofino, the plot involves auto-racing duke Nicky; his Texan rival Kitty; his granddaughter Angela, a practicing witch; the local padre; and his look-alike Guido, an emissary from the devil.\nWhen critics crucified the show during its Philadelphia tryout, Ney, the producer, left it to the cast to decide if they should continue to New York City, they voted to continue.\nThe Broadway production, directed by Karl Genus and choreographed by Charles Weidman and Ray Harrison with lighting by Lee Watson, opened on February 21, 1958, at the Adelphi Theatre, where it ran for three performances. The cast included Georges Guétary as Nicky, Helen Gallagher as Kitty, Jan Chaney as Angela, and Robert Strauss as both the padre and Guido. Its overall reception was poor."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-justintime-2025-04-06"
 title: "Just in Time"
 slug: "just-in-time-2025"
@@ -1078,6 +1078,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-musical-03"
     award: "tony"
@@ -1424,7 +1428,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
-  - id: "playbill-pb-justintime-2025-04-06-2025-distinguished-performance-00"
+  - id: "playbill-pb-justintime-2025-04-06-2025-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2025
     category: "Distinguished Performance"
@@ -1439,7 +1443,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
-  - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2025
     category: "Outstanding Direction of a Musical"
@@ -1469,7 +1473,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/just-in-time-broadway-circle-in-the-square-theatre-2025"
-  - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-orchestrations-00"
+  - id: "playbill-pb-justintime-2025-04-06-2025-outstanding-orchestrations-02"
     award: "Outstanding Orchestrations"
     year: 2025
     category: "Outstanding Orchestrations"

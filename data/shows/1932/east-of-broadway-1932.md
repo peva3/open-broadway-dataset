@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317928"
 title: "East of Broadway"
 slug: "east-of-broadway-1932"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "East of Broadway is a 1924 American silent comedy film directed by William K. Howard and starring Owen Moore, Marguerite De La Motte, and Mary Carr."
   plot: "As described in a review in a film magazine, Peter Mullaney, a typical boy of the poor section of New York’s East Side, longs to become a policeman. He goes to the training school but is turned down because he is not up to the standard of height, until he demonstrates his prowess by knocking down a big bully. The Commissioner who has high ideas of the necessary mental equipment to improve the force, gives him a chance if he rates high in the written examination. The question that stumps him is “Where is the Tropic of Capricorn.” He answers, in the Bronx. Turned, down, he begs permission to wear the uniform one night, in order not to disappoint his sweetheart Judy. His chance comes when burglars invade a house and shoot his friend Officer Gaffney. Peter knocks both out but lands in a hospital himself. When he recovers, the Commissioner pins a policeman’s shield on him and he declares his love for Judy."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2248"
 title: "Walk a Little Faster"
 slug: "walk-a-little-faster-1932"
@@ -621,6 +621,10 @@ wikipedia:
   summary: "Walk a Little Faster is a musical revue with sketches by S. J. Perelman and Robert MacGunigle, music by Vernon Duke, and lyrics by E. Y. Harburg."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

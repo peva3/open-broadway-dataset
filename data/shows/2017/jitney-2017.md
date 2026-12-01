@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331693"
 title: "Jitney"
 slug: "jitney-2017"
@@ -396,6 +396,10 @@ wikipedia:
   summary: "Jitney is a play by American playwright August Wilson. The eighth in his \"Pittsburgh Cycle\", this play is set in a worn-down illegal taxi operation station in Pittsburgh, Pennsylvania, in early autumn 1977. The play premiered in a Broadway theatre in 2017."
   plot: "Regular taxi cabs will not travel to the Pittsburgh Hill District of the 1970s, and so the residents turn to jitneys—unofficial, unlicensed taxi cabs—that operate in the community.  This play portrays the lives of the jitney drivers at the station owned by Jim Becker.\nWe are rapidly introduced to the drivers at the station: solid, easy-going Korean War veteran Doub,  gossipy hothead Turnbo, alcoholic Fielding, and Darnell (called Youngblood by the other drivers), an army veteran recently returned from Vietnam who is attempting to build a new life for his family. Flamboyant numbers runner Shealy is not a driver, but uses the station's phone as his base of operations. Conflict arises when Turnbo insinuates himself into Youngblood's love life, telling Youngblood's girlfriend Rena that he has been seen around town with her sister when he should have been at home with their young son. Despite his protestations of innocence, she accuses Youngblood, who has been acting secretively and has taken money needed for groceries to pay a vague \"debt\", of cheating on her, which he has done in the past. Youngblood attacks Turnbo for causing trouble and Turnbo pulls a gun on him, threatening to shoot him, but station boss Becker intervenes and defuses the situation.\nBecker's son, Clarence (nicknamed Booster) is released early from prison after serving 20 years for the murder of his college girlfriend, a white woman who had falsely accused him of rape. Becker has not visited him in prison once during that span, furious that he made sacrifices to provide for Booster's future only for him to throw it away on needless revenge. Booster comes to the station anxious to reconcile with his father, but Becker refuses to listen to him, furiously blaming him for his mother's death; she died of grief after Booster was sentenced to death. Angry recriminations are thrown on either side and Becker disowns his son. When Booster returns later to apologize, Becker pointedly ignores him.\nNews arrives that the building housing the station is to be condemned and torn down by the city. The drivers contemplate renting new space elsewhere, or disbanding the jitney company, but later that evening Becker encourages them to resolve to fight the eviction. Youngblood admits to Rena that his secretive behavior has been because he has been saving up to buy a house as a surprise for her; her sister was helping him look at houses. Rena admonishes him for buying a house without consulting her, but acknowledges his intentions, and they reconcile.\nTragedy strikes unexpectedly when Becker, who has taken a second job at the steel mill where he used to work before retiring, is killed in an industrial accident. Booster breaks down in agony on hearing his father is dead, but at the end of the play appears ready to take his place as the head of the jitney station."
   awards_text: "Awards\n2001: Lucille Lortel Award, Outstanding Scenic Design, David Gallo\n2000: Drama Desk Award\nOutstanding Scenic Design of a Play, David Gallo\nSpecial Award, Outstanding Ensemble Performance\n1999–2000: OBIE Award\nPerformance, Ensemble\nDirection, Marion McClinton\n2000–2001: Outer Critics Circle Award, Outstanding Off-Broadway Play\n2000: Drama Critics' Circle Award, Best Play, August Wilson\n2000: Henry Hewes Design Award, Scenic Design, David Gallo\n2002: Laurence Olivier Award for Best New Play"
+synopsis:
+  text: "Set in the early 1970s, this richly textured piece follows a group of men trying to eke out a living by driving unlicensed cabs, or jitneys. When the city threatens to board up the business and the boss’ son returns from prison, tempers flare, potent secrets are revealed and the fragile threads binding these people together may come undone at last."
+  source: "playbill"
+  url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
 awards:
   - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
     award: "Outstanding Revival of a Play"
@@ -487,7 +491,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
+  - id: "playbill-331693-2017-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2017
     category: "Outstanding Revival of a Play"
@@ -667,7 +671,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
+  - id: "playbill-331693-2017-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2017
     category: "Outstanding Revival of a Play"
@@ -933,5 +937,6 @@ Tragedy strikes unexpectedly when Becker, who has taken a second job at the stee
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jitney (play)](https://en.wikipedia.org/wiki/Jitney_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

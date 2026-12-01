@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316000"
 title: "The County Chairman"
 slug: "the-county-chairman-1936"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "The County Chairman is a 1903 comedy play by George Ade, which was one of his greatest successes.  Produced by Henry W. Savage, it played for 222 performances on Broadway at Wallack's Theatre. It was also adapted to film in 1914 and 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

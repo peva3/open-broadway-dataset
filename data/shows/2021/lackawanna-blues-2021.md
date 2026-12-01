@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-lackawannablues-2021-09-19"
 title: "Lackawanna Blues"
 slug: "lackawanna-blues-2021"
@@ -228,6 +228,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Time: 1956. Place: Lackawanna, NY. Would-be philosophers, petty hustlers, lost souls, and abandoned lovers all find refuge, comfort and nourishment at 32 Wasson Avenue, a boarding house where the landlady, Miss Rachel - \"Nanny\" - rules with the embracing spirit of both earth mother and drill sergeant."
+  source: "playbill"
+  url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-performance-by-an-actor-in-a-leading-role-in-a-play-05"
     award: "tony"
@@ -344,7 +348,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -519,12 +522,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Time: 1956. Place: Lackawanna, NY. Would-be philosophers, petty hustlers, lost souls, and abandoned lovers all find refuge, comfort and nourishment at 32 Wasson Avenue, a boarding house where the landlady, Miss Rachel - "Nanny" - rules with the embracing spirit of both earth mother and drill sergeant.
+
+*Synopsis from [Playbill](https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -535,6 +539,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

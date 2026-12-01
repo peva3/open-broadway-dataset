@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321073"
 title: "Mrs. Gibbons' Boys"
 slug: "mrs-gibbons-boys-1949"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "Mrs. Gibbons' Boys is a play by Joseph Stein and Will Glickman. The comedy centers on the mother of three delinquent boys.\nProduced and directed by George Abbott, the Broadway production opened at the Music Box Theatre on May 4, 1949 and closed after five performances. The cast included Ray Walston.\nThe Bucks County Playhouse in New Hope, Pennsylvania staged the play with Walter Matthau and William Windom as part of its Summer 1955 season."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

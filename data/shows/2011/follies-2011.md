@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329975"
 title: "Follies"
 slug: "follies-2011"
@@ -978,6 +978,10 @@ wikipedia:
   summary: "Follies is a musical with music and lyrics by Stephen Sondheim and a book by James Goldman.\nThe plot centers on a crumbling Broadway theater, now scheduled for demolition, previously home to a musical revue (based on the Ziegfeld Follies). The evening follows a reunion of the Weismann Girls who performed during the interwar period. Several of the former showgirls perform their old numbers, often accompanied by the ghosts of their younger selves. The score offers a pastiche of 1920s and 1930s musical styles, evoking a nostalgic tone.\nThe original Broadway production, directed by Harold Prince and Michael Bennett, with choreography by Bennett, opened April 4, 1971. The musical was nominated for 11 Tony Awards and won seven at the 26th Tony Awards. The original production, among the most costly on Broadway, ran for over 500 performances but ultimately lost its entire investment. The musical has had a number of major revivals, and several of its songs have become standards, including \"Broadway Baby\", \"I'm Still Here\", \"Too Many Mornings\", \"Could I Leave You?\", and \"Losing My Mind\"."
   plot: "In 1971, on the soon-to-be-demolished stage of the Weismann Theatre, a reunion is being held to honor the Weismann's Follies shows past and the chorus girls who performed there every year between the two world wars. The once resplendent theater is now little but planks and scaffolding (\"Prologue\"/\"Overture\"). As the ghosts of the young showgirls slowly drift through the theater, a majordomo enters with his entourage of waiters and waitresses. They pass through the spectral showgirls without seeing them.\nSally Durant Plummer, \"blond, petite, sweet-faced\" and at 49 \"still remarkably like the girl she was thirty years ago\", a former Weismann girl, is the first guest to arrive, and her ghostly youthful counterpart moves towards her. Phyllis Rogers Stone, a stylish and elegant woman, arrives with her husband Ben, a renowned philanthropist and politician. As their younger counterparts approach them, Phyllis comments to Ben about their past. He feigns a lack of interest; there is an underlying tension in their relationship. As more guests arrive, Sally's husband, Buddy, enters. He is a salesman, in his early 50s, appealing and lively, whose smiles cover inner disappointment.\nFinally, Weismann enters to greet his guests. Roscoe, the old master of ceremonies, introduces the former showgirls (\"Beautiful Girls\"). Former Weismann performers at the reunion include Max and Stella Deems, who lost their radio jobs and became store owners in Miami; Solange La Fitte, a coquette, who is vibrant and flirtatious even at 66; Hattie Walker, who has outlived five younger husbands; Vincent and Vanessa, former dancers who now own an Arthur Murray franchise; Heidi Schiller, for whom Franz Lehár once wrote a waltz (\"or was it Oscar Straus?\" Facts never interest her; what matters is the song!); and Carlotta Campion, a film star who has embraced life and benefited from every experience.\nAs the guests reminisce, the stories of Ben, Phyllis, Buddy, and Sally unfold. Phyllis and Sally were roommates while in the Follies, and Ben and Buddy were best friends at school in New York. When Sally sees Ben, her former lover, she greets him self-consciously (\"Don't Look at Me\"). Buddy and Phyllis join their spouses and the foursome reminisces about the old days of their courtship and the theater, their memories vividly coming to life in the apparitions of their young counterparts (\"Waiting For The Girls Upstairs\"). Each of the four is shaken at the realization of how life has changed them. Elsewhere, Willy Wheeler (portly, in his sixties) cartwheels for a photographer. Emily and Theodore Whitman, ex-vaudevillians in their seventies, perform an old routine (\"The Rain on the Roof\"). Solange proves she is still fashionable at what she claims is 66 (\"Ah, Paris!\"), and Hattie Walker performs her old showstopping number (\"Broadway Baby\").\nBuddy warns Phyllis that Sally is still in love with Ben, and she is shaken by how the past threatens to repeat itself. Sally is awed by Ben's apparently glamorous life, but Ben wonders if he made the right choices and considers how things might have been (\"The Road You Didn't Take\"). Sally tells Ben how her days have been spent with Buddy, trying to convince him (and herself) that she is happily married. (\"In Buddy's Eyes\"). However, it is clear that Sally is still in love with Ben – even though their affair ended badly when Ben decided to marry Phyllis. She shakes loose from the memory and begins to dance with Ben, who is touched by the memory of the Sally he once cast aside.\nPhyllis interrupts this tender moment and has a biting encounter with Sally. Before she has a chance to really let loose, they are both called on to participate in another performance – Stella Deems gets Sally, Phyllis, Emily, Hattie, and some others to perform an old number (\"Who's That Woman?\"), as they are mirrored by their younger selves. Afterward, Phyllis and Ben angrily discuss their lives and relationship, which has become numb and emotionless. Sally is …"
   awards_text: null
+synopsis:
+  text: "The Weismann Follies showgirls reunite before their old theatre is torn down, singing and dancing their old numbers and confronting past regrets and misplaced hopes, in Stephen Sondheim and James Goldman's look at the decay of American show business and the dangers of living in the past."
+  source: "playbill"
+  url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
 awards:
   - id: "tony-2012-actor-musical-01"
     award: "tony"
@@ -1264,7 +1268,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
+  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2012
     category: "Outstanding Actress in a Musical"
@@ -1294,7 +1298,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-revival-of-a-musical-00"
+  - id: "playbill-329975-2012-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2012
     category: "Outstanding Revival of a Musical"
@@ -1309,7 +1313,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
+  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-02"
     award: "Outstanding Actress in a Musical"
     year: 2012
     category: "Outstanding Actress in a Musical"
@@ -1324,7 +1328,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
@@ -1339,7 +1343,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-costume-design-00"
+  - id: "playbill-329975-2012-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2012
     category: "Outstanding Costume Design"
@@ -1354,7 +1358,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
-  - id: "playbill-329975-2012-outstanding-actor-in-a-musical-00"
+  - id: "playbill-329975-2012-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2012
     category: "Outstanding Actor in a Musical"
@@ -1712,6 +1716,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/follies-marquis-theatre-vault-0000013739): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

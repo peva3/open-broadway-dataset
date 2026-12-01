@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329868"
 title: "Long Story Short"
 slug: "long-story-short-2010"
@@ -188,6 +188,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-329868-2011-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

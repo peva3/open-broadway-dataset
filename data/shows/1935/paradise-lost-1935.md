@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317861"
 title: "Paradise Lost"
 slug: "paradise-lost-1935"
@@ -258,6 +258,10 @@ wikipedia:
   summary: "Paradise Lost is a drama by Clifford Odets that takes place during the Depression. The play was originally produced on Broadway by the Group Theatre in 1935. It was also filmed for television broadcast in 1971."
   plot: "The play takes place in an unnamed American city during the Depression: act one on Armistice Day in 1932, act two in March 1934, and act three in April 1935. The head of the family, Leo, and his wife Clara are middle-class and prosperous. However, over the course of the play Leo and his partner Sam lose their handbag business and the family must come to terms with this. The other characters in the play include a friend, Gus, and his daughter, Libby, a frivolous and self-centered young woman who is newly married to Leo's son Ben; Mr. Pike, a boarder, and an assortment of other characters.\nOdets said of Paradise Lost that he'd hoped that after people see it, \"they're going to be glad they're alive.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

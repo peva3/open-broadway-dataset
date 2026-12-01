@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317493"
 title: "Marco Millions"
 slug: "marco-millions-1930"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "Marco Millions is a play by Eugene O'Neill about Marco Polo."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314080"
 title: "There's Wisdom in Women"
 slug: "there-s-wisdom-in-women-1935"
@@ -160,6 +160,10 @@ wikipedia:
   summary: "There's Wisdom in Women is a play written by Joseph Kesselring. Producer D. A. Doran staged it on Broadway in 1935. Walter Pidgeon played Leon Nordoff, a famous pianist who has cheated on his wife, Margalo (Ruth Weston). She must decide whether to stay with him, and seeks advice from her friend, Tony Cooke (Glenn Anders).\nIn his review for The New York Times, Brooks Atkinson said the play was \"old hat\" produced by \"routine playwrighting\". Robert Benchley was similarly dismissive in The New Yorker, saying the play need not have been produced at all. The production closed in less than a month, after 46 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

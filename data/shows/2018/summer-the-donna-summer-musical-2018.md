@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332139"
 title: "Summer: The Donna Summer Musical"
 slug: "summer-the-donna-summer-musical-2018"
@@ -765,6 +765,10 @@ wikipedia:
   summary: "Summer: The Donna Summer Musical is a jukebox musical with book by Colman Domingo, Robert Cary, and Des McAnuff and music and lyrics Donna Summer, Giorgio Moroder, Pete Bellotte, Paul Jabara, and others, based on the life of Summer.\nThe musical made its premiere at the La Jolla Playhouse in November 2017 and opened on Broadway in April 2018."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2018-actress-musical-03"
     award: "tony"
@@ -931,7 +935,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
-  - id: "playbill-332139-2018-distinguished-performance-00"
+  - id: "playbill-332139-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"

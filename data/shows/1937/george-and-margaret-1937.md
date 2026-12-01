@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314051"
 title: "George and Margaret"
 slug: "george-and-margaret-1937"
@@ -138,6 +138,10 @@ wikipedia:
   summary: "George and Margaret is a comedy play, by British writer Gerald Savory, which was first staged in 1937. It had a very successful run in the West End, beginning at Wyndham's Theatre before transferring to the Piccadilly Theatre, lasting for over seven hundred performances. The cast was headed by Nigel Patrick, Jane Baxter, Ann Casson and Joyce Barbour. The New Statesman critic singled out Irene Handl's brief appearance as a maid as a highlight.\nThe new monarch George VI and his wife Elizabeth attended a performance of the show. Following its London success, Noël Coward directed the work for its transfer to Broadway."
   plot: "The play portrays a day in the lives of a middle-class London family and their servants. They are thrown into chaos by the suddenly announced arrival of their old friends George and Margaret for dinner that evening. The snobbish and domineering mother forces all family members to attend, despite the resentment of her children. However, the anticipated arrival eventually provides a catalyst for various members of the family to resolve their personal crises. The play ends without the title characters George and Margaret ever having appeared on stage."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

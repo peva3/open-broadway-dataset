@@ -20,6 +20,8 @@ from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
 from .obd import Dataset, Show
 from .playbill import fetch_range
+from .playbill_synopsis import fetch_many as fetch_synopses
+from .playbill_synopsis import cached as cached_synopsis
 from .playbill_shows import apply as apply_playbill
 from .playbill_shows import cached_credits, choose as choose_playbill
 from .playbill_shows import fetch_credits, fill as fill_playbill, person_index, person_key
@@ -65,6 +67,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--playbill-awards", type=Path, default=Path("data/cache/playbill_awards"),
         help="Playbill production-page awards cache",
+    )
+    gen.add_argument(
+        "--synopsis", type=Path, default=Path("data/cache/playbill_synopsis"),
+        help="Playbill synopsis cache",
     )
     gen.add_argument(
         "--no-discover", action="store_true",
@@ -131,6 +137,14 @@ def main(argv: list[str] | None = None) -> int:
     pb_awards.add_argument("--workers", type=int, default=8)
     pb_awards.add_argument("--limit", type=int, default=0)
 
+    pb_syn = sub.add_parser(
+        "playbill-synopsis", help="fetch synopses from Playbill production pages"
+    )
+    pb_syn.add_argument("--entries", type=Path, default=Path("data/cache/playbill_shows/entries.json"))
+    pb_syn.add_argument("--cache", type=Path, default=Path("data/cache/playbill_synopsis"))
+    pb_syn.add_argument("--workers", type=int, default=8)
+    pb_syn.add_argument("--limit", type=int, default=0)
+
     box = sub.add_parser("boxoffice", help="fetch Playbill weekly gross reports")
     box.add_argument("--start", type=date.fromisoformat, default=date(1985, 6, 9))
     box.add_argument("--end", type=date.fromisoformat, default=date.today())
@@ -151,6 +165,8 @@ def main(argv: list[str] | None = None) -> int:
         return _bww(args)
     if args.command == "playbill-awards":
         return _playbill_awards(args)
+    if args.command == "playbill-synopsis":
+        return _playbill_synopsis(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -214,6 +230,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     drama_index = bucket_dramanerds(dramas)
 
     person_by_name = person_index(dataset.people)
+    synopsis_ids: dict[str, str] = {}
     for show in shows:
         playbill = entries.get(show.id)
         credit_id = show.id
@@ -227,6 +244,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                     key for key, entry in entries.items() if entry is playbill
                 )
         if playbill:
+            synopsis_ids[show.id] = credit_id
             apply_playbill(show, playbill, dataset.theatres)
             credits = cached_credits(args.credits, credit_id)
             if credits:
@@ -259,16 +277,18 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
 
     used: set[tuple[str, str]] = set()
     written = 0
-    matched_wiki = matched_box = matched_awards = 0
+    matched_wiki = matched_box = matched_awards = matched_synopsis = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
             wiki = None
         box_office = match(show, grosses) if grosses and not show.never_opened else None
         awards = awards_by_show.get(show.id, [])
+        synopsis = cached_synopsis(args.synopsis, synopsis_ids.get(show.id, show.id))
         matched_wiki += bool(wiki)
         matched_box += bool(box_office)
         matched_awards += bool(awards)
+        matched_synopsis += bool(synopsis)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -283,13 +303,15 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 wiki=wiki,
                 box_office=box_office,
                 awards=awards,
+                synopsis=synopsis,
             ),
             encoding="utf-8",
         )
         written += 1
     print(
         f"wrote {written} files under {args.out} "
-        f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards})"
+        f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
+        f"synopsis {matched_synopsis})"
     )
     return 0
 
@@ -376,6 +398,16 @@ def _bww(args: argparse.Namespace) -> int:
         targets, args.cache, workers=args.workers, refresh=args.refresh
     )
     print(f"BroadwayWorld returned data for {found} ({failed} empty or failed)")
+    return 0
+
+
+def _playbill_synopsis(args: argparse.Namespace) -> int:
+    entries = load_entries(args.entries)
+    if args.limit:
+        entries = dict(list(entries.items())[: args.limit])
+    print(f"fetching synopses for {len(entries)} Playbill productions")
+    found, failed = fetch_synopses(entries, args.cache, workers=args.workers)
+    print(f"Playbill synopses found on {found} pages ({failed} failed)")
     return 0
 
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4370"
 title: "The Education of H*Y*M*A*N K*A*P*L*A*N"
 slug: "the-education-of-h-y-m-a-n-k-a-p-l-a-n-1968"
@@ -489,6 +489,10 @@ wikipedia:
   summary: "The Education of H*Y*M*A*N K*A*P*L*A*N is a musical with lyrics and music by Oscar Brand and Paul Nassau. The musical book by Benjamin Bernard Zavin is based on Leo Rosten's stories of the fictional character Hyman Kaplan."
   plot: "The time is 1919 to 1920, and the place is the Lower East Side of New York City. At a night class in English, Hyman Kaplan is an immigrant from Kiev, and tries to learn but has great difficulty. The teacher, Mr. Parkhill, finally concludes that Hyman cannot learn proper English."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321592"
 title: "Johnny No-Trump"
 slug: "johnny-no-trump-1967"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Johnny No-Trump is a 1967 play written by Mary Mercier which ran for one performance on Broadway.\nThe play has been discussed in several books, including Shoptalk: Conversations About Theater and Film With Twelve Writers by Dennis Brown (1993); Broadway's Beautiful Losers by Marilyn Stasio (1972); On Stage: The Making of a Broadway Play by Susan Jacobs (1967); and The Season by William Goldman (1969).  In the latter Goldman calls Johnny No-Trump \"The best new American play of the season\"."
   plot: "Johnny, a teen-aged young man, tries to come to terms with himself and his family. He wants to leave school to be a poet, to the dismay of his schoolteacher mother. The play takes place in February 1965, in a small Long Island, New York town. The characters consist of 16-year-old Johnny Edwards; Florence Edwards, his mother; Alexander Edwards, her estranged husband; Harry Armstrong, Johnny's uncle; and Bettina, a \"very grown-up\" 15-year-old neighbor."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

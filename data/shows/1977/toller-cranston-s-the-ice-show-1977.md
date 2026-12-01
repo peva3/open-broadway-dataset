@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5194"
 title: "Toller Cranston's \"The Ice Show\""
 slug: "toller-cranston-s-the-ice-show-1977"
@@ -194,6 +194,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

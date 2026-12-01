@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323425"
 title: "Outward Bound"
 slug: "outward-bound-1938"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "Outward Bound is a 1923 play written by Sutton Vane."
   plot: "A group of seven passengers meet in the lounge of an ocean liner at sea and realise that they have no idea why they are there, or where they are bound. Each of them eventually discovers that they are dead, and that they have to face judgment from an Examiner, who will determine whether they are to go to Heaven or Hell."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

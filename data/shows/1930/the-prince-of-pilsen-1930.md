@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2183"
 title: "The Prince of Pilsen"
 slug: "the-prince-of-pilsen-1930"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "The Prince of Pilsen is a musical in two acts with music and lyrics by Gustav Luders and a book by Frank S. Pixley."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

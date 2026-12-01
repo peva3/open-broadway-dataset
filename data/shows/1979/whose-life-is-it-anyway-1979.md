@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323396"
 title: "Whose Life is it Anyway?"
 slug: "whose-life-is-it-anyway-1979"
@@ -286,6 +286,10 @@ wikipedia:
   summary: "Whose Life Is It Anyway may refer to:\n\nWhose Life Is It Anyway? (1972 television play), television play by English playwright Brian Clark, directed by Richard Everitt\nWhose Life Is It Anyway? (play), stage adaptation by Brian Clark, opened 1978 (London) and 1979 (New York)\nWhose Life Is It Anyway? (film), a 1981 adaptation directed by John Badham\nWhose Life is it Anyway? a novel adaptation by David Benedictus"
   plot: null
   awards_text: null
+synopsis:
+  text: "A car-crash victim who has been paralyzed fights for his right to die rather than live in an incapacitated state."
+  source: "playbill"
+  url: "https://playbill.com/production/whose-life-is-it-anyway-trafalgar-theatre-vault-0000002726"
 awards:
   - id: "tony-1979-director-play-03"
     award: "tony"
@@ -357,7 +361,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -553,13 +556,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A car-crash victim who has been paralyzed fights for his right to die rather than live in an incapacitated state.
+
+*Synopsis from [Playbill](https://playbill.com/production/whose-life-is-it-anyway-trafalgar-theatre-vault-0000002726).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -569,5 +573,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/whose-life-is-it-anyway-trafalgar-theatre-vault-0000002726): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

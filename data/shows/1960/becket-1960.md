@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323023"
 title: "Becket"
 slug: "becket-1960"
@@ -405,6 +405,10 @@ wikipedia:
   summary: "Becket or The Honour of God (French: Becket ou l'honneur de Dieu), often shortened to Becket, is a 1959 stage play written in French by Jean Anouilh. It is a depiction of the conflict between Thomas Becket and King Henry II of England leading to Becket's assassination in 1170. It contains many historical inaccuracies, which the author acknowledged."
   plot: "The play is a re-enactment of the conflicts between King Henry II and Thomas Becket, which take place as the latter (Henry's best friend) ascends to power. Becket begins as a clever, but hedonistic, companion; as a result of being created Archbishop of Canterbury, he is transformed into an ascetic who does his best to preserve the rights of the church against the king's power.\nUltimately, Becket is slaughtered by several of the king's nobles; and lastly we find the king thrust into penance for the episcopicide."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7495"
 title: "Tenderloin"
 slug: "tenderloin-1960"
@@ -784,6 +784,10 @@ wikipedia:
   summary: "Tenderloin is a musical with a book by George Abbott and Jerome Weidman, lyrics by Sheldon Harnick, and music by Jerry Bock, their follow-up to the highly successful Pulitzer Prize-winning Fiorello! a year earlier.  The musical is based on a 1959 novel by Samuel Hopkins Adams.  Set in the Tenderloin, a red-light district in 1890s Manhattan, the show's story focuses on Reverend Brock, a character loosely based on American clergyman and social reformer Charles Henry Parkhurst."
   plot: "Reverend Brock, a single-minded 1890s social reformer works to sanitize the Tenderloin, a red-light neighborhood in western Manhattan.  He is foiled by everyone associated with the district, including the corrupt politicians and police who are taking their cut from the earnings of the prostitutes who work the streets there. Tommy Howatt, a writer for the local scandal sheet Tatler, infiltrates the minister's church and proceeds to play one side against the other, eventually framing Brock by revealing to the authorities his plan to raid the brothels, but ultimately saving him by siding with him at his trial. As a result, the Tenderloin is shut down and Brock, asked to resign from his church, heads for Detroit with the hope of succeeding there as well."
   awards_text: null
+synopsis:
+  text: "A preacher campaigns to rid 1890s New York City of its red-light district, ultimately falling victim to an attempted frame-up by a tabloid journalist, in Jerry Bock, Sheldon Harnick, George Abbott and Jerome Weidman's musical."
+  source: "playbill"
+  url: "https://playbill.com/production/tenderloin-46th-street-theatre-vault-0000003110"
 awards:
   - id: "tony-1961-actor-musical-02"
     award: "tony"
@@ -1146,5 +1150,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tenderloin (musical)](https://en.wikipedia.org/wiki/Tenderloin_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/tenderloin-46th-street-theatre-vault-0000003110): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

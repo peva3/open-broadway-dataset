@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2971"
 title: "Mule Bone"
 slug: "mule-bone-1991"
@@ -628,6 +628,10 @@ wikipedia:
   summary: "Mule Bone: A Comedy of Negro Life is a 1930 play by American authors Langston Hughes and Zora Neale Hurston. The process of writing the play led Hughes and Hurston, who had been close friends, to sever their relationship. Mule Bone was not staged until 1991, when it was produced in New York City by the Lincoln Center Theater."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2971-1991-theatre-world-award-00"
     award: "Theatre World Award"

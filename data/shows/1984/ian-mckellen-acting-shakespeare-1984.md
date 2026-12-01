@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324330"
 title: "Ian McKellen: Acting Shakespeare"
 slug: "ian-mckellen-acting-shakespeare-1984"
@@ -100,6 +100,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1984-actor-play-03"
     award: "tony"

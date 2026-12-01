@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323868"
 title: "Corpse!"
 slug: "corpse-1986"
@@ -287,6 +287,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323868-1986-outstanding-director-00"
     award: "Outstanding Director"

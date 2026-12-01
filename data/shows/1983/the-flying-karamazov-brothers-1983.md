@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323658"
 title: "The Flying Karamazov Brothers"
 slug: "the-flying-karamazov-brothers-1983"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "The Flying Karamazov Brothers (FKB) are a juggling and comedy troupe that has been performing since 1973. They learned their trade busking as street artists starting in Santa Cruz, California, eventually going on to perform nationally and internationally, including on Broadway stages.\nThe \"brothers\" took their act's name from the Fyodor Dostoevsky novel The Brothers Karamazov, drawing parallels between themselves and the novel's characters. Though they refer to themselves onstage as \"brothers\", none are actually blood relatives. The current troupe is led by co-founder Paul David Magid (Dmitri), who is its director and producer and sole remaining original member."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

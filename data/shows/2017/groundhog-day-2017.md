@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331275"
 title: "Groundhog Day"
 slug: "groundhog-day-2017"
@@ -815,6 +815,10 @@ wikipedia:
   summary: "Groundhog Day is a musical with music and lyrics by Tim Minchin and a book by Danny Rubin. It is based on the 1993 film of the same name, directed by Harold Ramis and written by Ramis and Rubin.\nIt tells the story of Phil Connors, an arrogant Pittsburgh TV weatherman who, during an assignment covering the annual Groundhog Day event in Punxsutawney, Pennsylvania, finds himself in a time loop, repeating the same day again and again.\nThe musical made its world premiere at The Old Vic in London in summer 2016 and was nominated for eight Laurence Olivier Awards in 2017, winning for Best New Musical and Best Actor in a Leading Role in a Musical for Andy Karl; it later opened on Broadway in 2017, and was nominated for seven Tony Awards, including Best Musical and Best Actor in a Leading Role in a Musical for Karl."
   plot: "Phil Connors, an arrogant TV weatherman, is dreading his trip to Punxsutawney, PA to report on the annual Groundhog Day Ceremony, believing it is beneath him. As his weather van arrives in town, the people of Punxsutawney are hoping that the groundhog, Punxsutawney Phil, will not see his shadow, signifying an end to winter and the start of spring (\"There Will Be Sun\"). The next morning, Phil wakes on 2 February full of scorn for everything and everyone he encounters on his way to Gobbler's Knob where the annual ceremony takes place. When he arrives on location he meets up with cameraman Larry and his new producer Rita before the groundhog's forecast of six more weeks of winter. While Phil and Rita eat lunch at a diner, Larry packs the van preparing for their departure, and the sheriff enters and tells them that a bad snowstorm has closed every road out of town, keeping them from leaving. Rita makes an entry in her journal before the Groundhog Day banquet and the townspeople remain ever hopeful for the coming spring (\"Day One\").\nThe next morning, Phil wakes on 2 February and confusedly relives his morning over again, including a run-in with obnoxious high school classmate Ned Ryerson. Phil begrudgingly reports on the ceremony with the same result as the day before, and Rita enjoys the festivities after commenting in her journal about Phil's odd behavior (\"Day Two\"). The next morning, Phil wakes on 2 February and fearing a mental breakdown (\"Day Three\"), consults every doctor and healer in town, none of whom is medically qualified, and all of whom suggest a variety of unusual remedies (\"Stuck\"). Phil decides to self-medicate at the bar instead, and finds camaraderie with two drunks who are stuck in a rut and feel that life is repetitive. The trio takes advantage of not having a future and drive recklessly on train tracks, evading the police before they are eventually caught and Phil is arrested (\"Nobody Cares\").\nThe next morning, Phil wakes on 2 February with a newfound joy as he openly treats others terribly, does as he pleases, and uses his repeated days to meet and reintroduce himself to Nancy Taylor, a local woman that he eventually manages to sleep with (\"Philandering\"). After settling into a hedonistic groove, Phil sets his sights on Rita, determined to sleep with her. He spends several days trying to manufacture her perfect date, and grows more manic as he invariably keeps failing. With success never in sight, Phil wonders why he couldn't repeat a better day, Rita wonders if she'll ever find someone she could love, and the townspeople wonder if they will ever do all the things they've been putting off, waiting for an idealized future (\"One Day\").\n\nNancy contemplates her behaviour patterns and how she presents herself (\"Playing Nancy\"). Phil arrives at Gobbler's Knob for his broadcast and interrupts his report to shoot Punxsutawney Phil and then himself. The next morning, Phil wakes on 2 February and exhausts every way to kill himself, vowing not to give up that he will one day successfully commit suicide and or escape from the time loop (\"Hope\"). Phil returns to the diner and with nothing to lose, tells Rita what is happening, proving his claims by spouting off facts about the townspeople, predicting their actions, and finally telling Rita things he has learned about her (\"Everything About You\"). Intrigued, Rita spends the day with Phil, learning various things he's done about town and theorizing what she would do in his shoes (\"If I Had My Time Again\"). That evening, Rita goes to the bed and breakfast Phil is staying in to see what happens when his day starts over, but falls asleep in his room before she can find out (\"Everything About You (Reprise)\").\nThe next morning, Phil wakes on 2 February, alone again and decides to engage with the townspeople and better himself, even learning to play the piano (\"Philosopher\"). Phil learns that Ned's wife has died, and later that evening, he finds a homeless man dead in the park, …"
   awards_text: null
+synopsis:
+  text: "Phil Connors is a cynical Pittsburgh TV weatherman who is sent to cover the annual Groundhog Day event in the isolated small town of Punxsutawney, Pennsylvania, when he finds himself caught in a time loop, forced to repeat the same day again and again…and again. As each day plays out exactly the same as before Phil becomes increasingly despondent, but is there a lesson to be learnt through his experiences, will he ever unlock the secret and break the cycle?"
+  source: "playbill"
+  url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
 awards:
   - id: "tony-2017-actor-musical-03"
     award: "tony"
@@ -1011,7 +1015,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
-  - id: "playbill-331275-2017-outstanding-actor-in-a-musical-00"
+  - id: "playbill-331275-2017-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2017
     category: "Outstanding Actor in a Musical"
@@ -1404,6 +1408,7 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Groundhog Day (musical)](https://en.wikipedia.org/wiki/Groundhog_Day_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

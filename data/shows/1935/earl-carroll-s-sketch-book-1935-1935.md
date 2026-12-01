@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320482"
 title: "Earl Carroll's Sketch Book [1935]"
 slug: "earl-carroll-s-sketch-book-1935-1935"
@@ -964,6 +964,10 @@ wikipedia:
   summary: "Earl Carroll's Sketch Book, sometimes given as Earl Carroll's Sketchbook, was a musical revue produced and conceived by Earl Carroll that ran in two separate iterations on Broadway; one in 1929-1930 and the other in 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

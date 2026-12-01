@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-theimaginaryinvalid-2026-09-27"
 title: "The Imaginary Invalid"
 slug: "the-imaginary-invalid-2026"
@@ -305,6 +305,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

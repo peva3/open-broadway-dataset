@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2468"
 title: "Hollywood Pinafore"
 slug: "hollywood-pinafore-1945"
@@ -493,6 +493,10 @@ wikipedia:
   summary: "Hollywood Pinafore, or The Lad Who Loved a Salary is a musical comedy in two acts by George S. Kaufman, with music by Arthur Sullivan, based on Gilbert and Sullivan's H.M.S. Pinafore. The adaptation transplants the maritime satire of the original Pinafore to a satire of the glamorous world of 1940s Hollywood film making, but Sullivan's score is retained with minor adaptations.\nThe work premiered on May 8, 1945, at Ford's Grand Opera House in Baltimore for tryouts. It opened on Broadway at the Alvin Theatre on May 31, 1945, and closed on July 14, 1945, after 52 performances. It was directed by Kaufman and starred Annamary Dickey as Brenda Blossom, Shirley Booth as Louhedda Hopsons, Victor Moore as Joseph W. Porter, George Rasely as Mike Corcoran, William Gaxton as Dick, and Mary Wickes as Miss Hebe.  The costumes were designed by Mary Percy Schenck. \nAccording to Howard Teichmann's 1972 biography George S. Kaufman: An Intimate Portrait, Kaufman had the inspiration for Hollywood Pinafore during a poker game with his friend Charles Lederer.  While Lederer was arranging his cards, he idly sang a few bars of \"When I Was a Lad\" from Pinafore while ad-libbing a new lyric: \"Oh, he nodded …"
   plot: "Starlet Brenda Blossom, pining for a lowly writer, Ralph, is promised in marriage by her father (a director looking to advance his own career) to the studio head, Joseph Porter.  If she marries Ralph, she'll be tossed out of Hollywood and forced to make a living on the stage.  Everything turns out for the best when it is discovered that a mix-up in Louhedda Hopsons' gossip column was responsible for Ralph's fall from grace.  In reality, it was Ralph who was meant to head the studio instead of Porter."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

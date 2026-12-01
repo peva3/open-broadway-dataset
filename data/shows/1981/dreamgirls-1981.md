@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4322"
 title: "Dreamgirls"
 slug: "dreamgirls-1981"
@@ -914,6 +914,10 @@ wikipedia:
   summary: "Dreamgirls is a Broadway musical, with music by Henry Krieger and lyrics and book by Tom Eyen. It is based on the show business aspirations and successes of R&B acts such as The Shirelles, James Brown, Jackie Wilson, and others, and particularly The Supremes, as the musical follows the story of a young Black female singing trio from Chicago, Illinois  called \"The Dreams\", who become music superstars.\nStaged with a mostly African-American cast and originally starring Jennifer Holliday, Sheryl Lee Ralph, Loretta Devine, Ben Harney, Cleavant Derricks, Vondie Curtis-Hall, and Obba Babatundé, the musical opened on December 20, 1981, at the Imperial Theatre on Broadway. The musical  was then nominated for 13 Tony Awards, including the Tony Award for Best Musical, and won six. It was later adapted into a motion picture from DreamWorks and Paramount Pictures in 2006, starring Jamie Foxx, Beyoncé, Eddie Murphy, Jennifer Hudson, Danny Glover, Anika Noni Rose, and Keith Robinson."
   plot: "In 1962, The Dreamettes, a hopeful teenage Black girl group from Chicago, enter the famous Amateur Night talent competition at the Apollo Theater in Harlem, New York (\"I'm Looking for Something\", \"Goin' Downtown\", \"Takin' the Long Way Home\"). The group is composed of full-figured lead singer Effie White and her best friends, Deena Jones and Lorrell Robinson. For the contest, the Dreamettes sing \"Move (You're Steppin' on My Heart)\", a song written by Effie's brother, C.C., who accompanies them to the talent show. Unfortunately, they lose the talent show, but backstage, the girls and C.C. meet Curtis Taylor Jr., a former car salesman who offers to manage them.\nCurtis convinces James (Jimmy) \"Thunder\" Early, a popular R&B star, and his manager, Marty, to hire The Dreamettes as backup singers. Though Jimmy Early and the Dreamettes' first performance together is successful (\"Fake Your Way to the Top\"), Jimmy is desperate for new material. Curtis convinces Jimmy and Marty that they should venture beyond traditional rhythm and blues and soul audiences and aim for the pop market. C.C. composes \"Cadillac Car\" for Jimmy and the Dreamettes, who tour (\"Cadillac Car (Reprise)\") and record the single upon their return (\"Cadillac Car (Second Reprise)\"). \"Cadillac Car\" makes its way up the pop charts, but a cover version by white pop singers Dave and the Sweethearts (\"Cadillac Car\" (Third Reprise)) steals the original recording's thunder. Angered by \"Cadillac Car\"'s usurpation, Curtis, C.C., and Jimmy's producer, Wayne, resort to payola, bribing DJs across the nation to play Jimmy Early and the Dreamettes' next single, \"Steppin' to the Bad Side\". As a result, the record becomes a major pop hit. \nConflict arises between Marty and Curtis when Curtis moves in on Marty's turf, Jimmy Early. Curtis tries to convince Marty to change Jimmy's image and sound to appeal to the white audience and make Jimmy more successful, and suggests Jimmy play in Miami's Atlantic Hotel, a place that refuses to hire non-white performers; Marty rebuffs and tells Curtis to back off his client. Later, on Lorrell's 18th birthday party, Curtis, referring to himself as Jimmy's manager, calls the Atlantic Hotel's manager to discuss hiring Jimmy Early as a performer; at the same time, Effie and Curtis start a relationship, and Jimmy, a married man, starts an affair with Lorrell. Curtis then succeeds in getting Jimmy to perform in the Atlantic Hotel, which everyone celebrates (\"Party, Party\").\nStrongly determined to make his Black singers household names, Curtis transforms Jimmy Early into a Perry Como-esque pop singer through his performance at the Atlantic Hotel with the Dreamettes (\"I Want You Baby\"), and later, concentrates on establishing the Dreamettes as their own act, renaming them The Dreams, changing their act to give them a more sophisticated and pop-friendly look and sound. The most crucial of these changes is the establishment of Deena as lead singer, instead of Effie. Effie is resentful of her change in status within the group. C.C. convinces her to go along with Curtis's plan (\"Family\"). After a fight between Marty and Curtis, Marty quits as Jimmy's manager and Curtis takes over. The Dreams make their club debut in the Crystal Room in Cleveland, singing their first single (\"Dreamgirls\"). After a triumphant show, the press is eager to meet the newly minted stars (\"Press Conference\"). Curtis declares to Deena, \"I'm going to make you the most famous woman who's ever lived,\" as the slighted Effie asks \"What about me?\" (\"Only the Beginning\"). Over the next few years, the Dreams become a mainstream success with hit singles. As Deena is increasingly feted as a star and Curtis continuously fixates on her, Effie becomes temperamental and unpredictable, suspecting that Curtis and Deena may be having an affair. Effie and Deena quarrel, while Lorrell attempts to keep peace between her bandmates. As Effie continues to disrupt performances and squabble with Deena, Curtis …"
   awards_text: null
+synopsis:
+  text: "An opportunistic show business promoter sets the career of a female trio of black singers soaring as 1960s Motown music becomes popular with both white and black audiences, necessitating the overweight lead singer's demotion in favor of a more glamorous singer who had previously sung backup."
+  source: "playbill"
+  url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
 awards:
   - id: "tony-1982-actor-musical-00"
     award: "tony"
@@ -1230,7 +1234,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
-  - id: "playbill-4322-1982-outstanding-actress-in-a-musical-00"
+  - id: "playbill-4322-1982-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1982
     category: "Outstanding Actress in a Musical"
@@ -1245,7 +1249,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
-  - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1982
     category: "Outstanding Featured Actor in a Musical"
@@ -1634,5 +1638,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

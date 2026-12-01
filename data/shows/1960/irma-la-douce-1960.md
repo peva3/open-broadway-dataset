@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5247"
 title: "Irma La Douce"
 slug: "irma-la-douce-1960"
@@ -463,6 +463,10 @@ wikipedia:
   summary: "Irma la douce ([iʁ.ma la dus], \"Irma the Sweet\") is a 1956 French musical with music by Marguerite Monnot and lyrics and book by Alexandre Breffort. The musical premiered in Paris in 1956, and was subsequently produced in the West End in 1958 and on Broadway, by David Merrick, in 1960. The English lyrics and book (1958) are by Julian More, David Heneker, and Monty Norman."
   plot: "Irma La Douce is a successful prostitute in Paris. A poor law student, Nestor le Fripé, falls in love with her and is jealous of her clients. In order to keep her for himself, he assumes the disguise of a rich older man, \"Oscar\", and takes many jobs. Finally no longer able to sustain his exhausting life, he \"kills\" Oscar, is convicted of murder, and is transported to the Devil's Island penal colony. He escapes and returns to Paris, and proves that he is innocent. He and Irma reunite."
   awards_text: null
+synopsis:
+  text: "In Paris, a poor student falls for a good-hearted prostitute but resents having to \"share\" her. He disguises himself as a rich client who insists on seeing her exclusively, leading to many comic complications."
+  source: "playbill"
+  url: "https://playbill.com/production/irma-la-douce-plymouth-theatre-vault-0000009610"
 awards:
   - id: "tony-1961-actress-musical-00"
     award: "tony"
@@ -821,4 +825,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irma La Douce (musical)](https://en.wikipedia.org/wiki/Irma_La_Douce_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/irma-la-douce-plymouth-theatre-vault-0000009610): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

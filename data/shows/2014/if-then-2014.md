@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330657"
 title: "If/Then"
 slug: "if-then-2014"
@@ -895,6 +895,10 @@ wikipedia:
   summary: "If/Then is a musical with a libretto by Brian Yorkey and a theatrical score by Tom Kitt, directed by Michael Greif. It tells the story of a 38-year-old woman named Elizabeth who moves back to New York City for a fresh start.\nIf/Then began previews on Broadway at the Richard Rodgers Theatre on March 5, 2014, opened on March 30, 2014, and closed on March 22, 2015, a total of 401 performances and 29 previews. The cast recording was released by Masterworks Broadway on June 3, 2014, and debuted at number 19 on the Billboard 200, the highest-charting Broadway cast recording since the cast recording of The Book of Mormon was released in 2011.\nIf/Then started its national tour in Denver, Colorado, on October 13, 2015. On January 27, 2016, Jackie Burns replaced Idina Menzel as Elizabeth for the remainder of the tour."
   plot: "38-year-old divorcee Elizabeth moves back to her hometown of New York City to start her life anew. Her kindergarten teacher friend Kate suggests she adopt the nickname Liz and attend a concert, while her activist friend Lucas suggests she return to her college nickname of Beth and join him at a rally. The work switches back and forth between the two possible timelines.\nLiz meets an army doctor named Josh, and after a brief hesitation, falls in love with him. Josh introduces Lucas to his friend David, and they too begin a relationship. Liz and Josh have two children, but Josh, having delayed his third tour of duty as long as possible, is deployed and killed in action. Meanwhile, Kate's marriage ends in divorce, and David encourages Liz to confront her loss.\nBeth, having brushed off Josh, receives a call from her former classmate Stephen, who offers her a job as a city planner. After an awkward kiss with Stephen, Beth invites Lucas over, and they have sex. Lucas is in love with Beth, but she is not interested in him. Beth learns she is pregnant with Lucas's child, but opts to get an abortion, ruining their friendship. Years pass, and Beth throws herself into work while remaining lonely. After a harrowing near-death experience, Beth urges Kate and Anne to make up and love each other while they can.\nFive years after the opening scene, Liz and Beth both meet their friends in the park. Liz reconnects with Stephen, who has a job opportunity for her, while Beth meets Josh, back from his originally scheduled third tour of duty. Both women take the new opportunity and face the future."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actress-musical-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311778"
 title: "A Little Hotel on the Side"
 slug: "a-little-hotel-on-the-side-1992"
@@ -546,6 +546,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

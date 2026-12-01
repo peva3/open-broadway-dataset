@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322632"
 title: "Angel Street"
 slug: "angel-street-1941"
@@ -162,6 +162,10 @@ wikipedia:
   summary: "Angel Street may refer to:\n\nAngel Street (play), the American title of Gas Light, a 1938 play by the British dramatist Patrick Hamilton\nAngel Street (album), an album by the American musician Tony Williams\nAngel Street (TV series), an American crime drama television series\nAngel Street, London"
   plot: null
   awards_text: null
+synopsis:
+  text: "Also: Bijou Theater"
+  source: "playbill"
+  url: "https://playbill.com/production/angel-street-john-golden-theatre-vault-0000008490"
 awards: []
 source_material:
   work: null
@@ -176,7 +180,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -324,7 +327,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Also: Bijou Theater
+
+*Synopsis from [Playbill](https://playbill.com/production/angel-street-john-golden-theatre-vault-0000008490).*
 
 ## Data Gaps
 
@@ -332,7 +337,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -343,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel Street](https://en.wikipedia.org/wiki/Angel_Street) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/angel-street-john-golden-theatre-vault-0000008490): production synopsis.

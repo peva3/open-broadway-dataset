@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2122"
 title: "This Year of Grace"
 slug: "this-year-of-grace-1928"
@@ -546,6 +546,10 @@ wikipedia:
   summary: "This Year of Grace is a revue with words and music by Noël Coward, produced by Charles B. Cochran in London in March 1928 and by Cochran and Archie Selwyn in New York in November of that year. The London cast was headed by Sonnie Hale, Jessie Matthews and Maisie Gay, and Tilly Losch choreographed and performed in dance sequences. Coward himself, together with Beatrice Lillie, starred in the New York production. The show was successful both in the West End and on Broadway, earned mostly strong notices, and introduced some of Coward's enduring songs. After an Australian tour in 1929 it was not revived, although several of the songs have been incorporated in later stage compilations of Coward's works and were performed by Coward in his cabaret appearances and recordings."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321305"
 title: "The Cave Dwellers"
 slug: "the-cave-dwellers-1957"
@@ -234,6 +234,10 @@ wikipedia:
   summary: "The Cave Dwellers is a dramatic stage play written by American playwright William Saroyan. The play premiered on Broadway at the Bijou Theatre in 1957. The play follows a group of people who are homeless residing inside an abandoned theatre, until a demolition crew shows up."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actress-play-02"
     award: "tony"

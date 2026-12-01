@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323259"
 title: "The Sunshine Boys"
 slug: "the-sunshine-boys-1972"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "The Sunshine Boys is an original two-act play written by Neil Simon that premiered December 20, 1972, on Broadway starring Jack Albertson as Willie Clark and Sam Levene as Al Lewis and later adapted for film and television."
   plot: "The play's protagonists are Al Lewis and Willie Clark.  Lewis and Clark were once a successful vaudevillian comedy duo known as the Sunshine Boys.  During the later years of their 43-year run, animosity between the partners grew to the point where they ceased to speak with each other. Eleven years prior to the events of the play, Al retired from show business, leaving Willie struggling to keep his career afloat.\nWillie, now an old man struggling with memory loss, reluctantly accepts an offer from his nephew Ben, a talent agent, to reunite with Al for a CBS special on the history of comedy.  Willie and Al meet in Willie's apartment to rehearse their classic doctor and tax collector sketch.  The reunion gets off to a bad start, with the two getting into heated arguments over various aspects of the performance.  However, thanks to the urging of Al's daughter, the two decide to go through with the performance.\nWillie and Al's dress rehearsal at CBS' studio is derailed by Al's aggressive habit of poking Willie's chest with his index finger and spitting at him every time he says a word that has a \"T\" in it. One of the running gags in \"The Sunshine Boys\" involves Willie's resentment over having been constantly poked in the chest by his partner's all‐too‐emphatic forefinger in the course of their countless routines on stage. Willie cries, \"I had a black and blue hole in my chest. He gave me the finger for 43 years!\"  As Al walks off the stage in regret, Willie has a heart attack as a result of his agitated state.\nTwo weeks later, Willie is recovering under the care of a nurse.  Upon Ben's recommendation, he decides to move into an actors' retirement home in New Jersey.  Al, concerned about Willie's well-being, makes a visit. When the two talk, it is revealed that Al will be moving into the same home as Willie.\nNeil Simon was inspired by two venerable vaudeville teams. The longevity of \"Lewis and Clark\" was inspired by Smith and Dale who, unlike their theatrical counterparts, were inseparable lifelong friends. The undercurrent of backstage hostility between \"Lewis and Clark\" was inspired by the team of Gallagher and Shean, who were successful professionally but argumentative personally. Other sources say this is based on Weber and Fields."
   awards_text: null
+synopsis:
+  text: "Two elderly former vaudevillians wake all their old feuds when they are reunited for a TV special."
+  source: "playbill"
+  url: "https://playbill.com/production/the-sunshine-boys-broadhurst-theatre-vault-0000002030"
 awards:
   - id: "tony-1973-actor-play-01"
     award: "tony"
@@ -556,5 +560,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-sunshine-boys-broadhurst-theatre-vault-0000002030): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

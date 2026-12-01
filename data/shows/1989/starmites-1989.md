@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2955"
 title: "Starmites"
 slug: "starmites-1989"
@@ -485,6 +485,10 @@ wikipedia:
   summary: "Starmites is a musical with music and lyrics by Barry Keating and a book by Stuart Ross and Barry Keating. It was first presented in 1980 off-off-Broadway by the Ark Theatre Company. It opened off-Broadway in 1987 and on-Broadway on April 27, 1989, where it ran for 60 performances. It received six nominations at the 43rd Tony Awards, including Best Musical, and won zero."
   plot: "Eleanor, a shy teenager from the 80s, creates and explores a dream world (Innerspace) featuring various fictional characters and settings pulled from her large sci-fi comic book collection.  The bulk of the show follows Eleanor's self-insert character Milady and her misadventures with the Starmites, a troupe of spacefaring rogues that are portrayed as an old school boy band."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-musical-01"
     award: "tony"

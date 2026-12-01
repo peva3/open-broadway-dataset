@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323545"
 title: "Love for Love"
 slug: "love-for-love-1974"
@@ -371,6 +371,10 @@ wikipedia:
   summary: "Love for Love is a Restoration comedy written by English playwright William Congreve. It premiered on 30 April 1695 at the  Lincoln's Inn Fields Theatre. Staged by Thomas Betterton's company, the original cast included Betterton as Valentine, William Smith as Scandal, John Bowman as Tattle, Thomas Doggett as Ben, Samuel Sandford as Foresight, William Bowen as Jeremy, John Freeman as Buckram, Anne Bracegirdle as Angelica, Elizabeth Bowman as Mrs Foresight, Elizabeth Barry as Mrs Frail, Elinor Leigh as Nurse and Abigail Lawson as Jenny."
   plot: "Valentine has fallen under the displeasure of his father by his extravagance, and is besieged by creditors. His father, Sir Sampson Legend, offers him £4,000, only enough to pay his debts, if he will sign a bond engaging to make over his right to his inheritance to his younger brother Ben. Valentine, to escape from his embarrassment, signs the bond. He is in love with Angelica, who possesses a fortune of her own, but so far she has not yielded to his suit.\nSir Sampson has arranged a match between Ben, who is at sea, and Miss Prue, an awkward country girl, the daughter of Foresight, a superstitious old fool who claims to be an astrologer. Valentine, realizing the ruin entailed by the signature of the bond, tries to move his father by submission, and fails; then pretends to be mad and unable to sign the final deed of conveyance to his brother.\nFinally Angelica intervenes. She induces Sir Sampson to propose marriage to her, pretends to accept, and gets possession of Valentine's bond. When Valentine, in despair at finding that Angelica is about to marry his father, declares himself ready to sign the conveyance, she reveals the plot, tears up the bond, and declares her love for Valentine."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323545-1975-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

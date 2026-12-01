@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3559"
 title: "Blackbirds of 1933"
 slug: "blackbirds-of-1933-1933"
@@ -196,6 +196,10 @@ wikipedia:
   summary: "Blackbirds of 1933 is a musical revue with a book by Nat N. Dorfman, Mann Holiner, and Lew Leslie. It is a sequel to Blackbirds of 1928. The original production premiered on December 2, 1933 at the Apollo Theatre in New York. \nThe musical features music and lyrics by Mann Holiner, Alberta Nichols, Ned Washington, Joseph Young and Victor Young. It also featured the premiere of the Joseph Young/Ned Washington's standard \"A Hundred Years From Today.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

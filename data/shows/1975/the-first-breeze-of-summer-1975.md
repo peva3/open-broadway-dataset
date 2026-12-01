@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323294"
 title: "The First Breeze of Summer"
 slug: "the-first-breeze-of-summer-1975"
@@ -299,6 +299,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1976-play-01"
     award: "tony"

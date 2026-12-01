@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11383"
 title: "November"
 slug: "november-2008"
@@ -446,6 +446,10 @@ wikipedia:
   summary: "November is a play written by David Mamet which premiered on Broadway in 2008."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2008-actress-featured-role-play-03"
     award: "tony"

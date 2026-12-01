@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9965"
 title: "The Blonde in the Thunderbird"
 slug: "the-blonde-in-the-thunderbird-2005"
@@ -155,6 +155,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

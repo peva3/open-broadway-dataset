@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321586"
 title: "The Unknown Soldier and His Wife"
 slug: "the-unknown-soldier-and-his-wife-1967"
@@ -300,6 +300,10 @@ wikipedia:
   summary: "The Unknown Soldier and His Wife is a 1967 play by Peter Ustinov. The play opened at the Vivian Beaumont Theater on July 6, 1967, after being previewed the week before. The play's initial run of 148 performances was directed by John Dexter and had its scenery and costumes designed by the Motley Theatre Design Group.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Unknown Soldier goes off to die in 2,000 years worth of battles, before finally deciding not to go to war again."
+  source: "playbill"
+  url: "https://playbill.com/productions/the-unknown-soldier-and-his-wife-vivian-beaumont-theatre-vault-0000011307"
 awards: []
 source_material:
   work: null
@@ -310,7 +314,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -479,12 +482,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Unknown Soldier goes off to die in 2,000 years worth of battles, before finally deciding not to go to war again.
+
+*Synopsis from [Playbill](https://playbill.com/productions/the-unknown-soldier-and-his-wife-vivian-beaumont-theatre-vault-0000011307).*
 
 ## Data Gaps
 
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -495,3 +499,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Unknown Soldier and His Wife](https://en.wikipedia.org/wiki/The_Unknown_Soldier_and_His_Wife) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/the-unknown-soldier-and-his-wife-vivian-beaumont-theatre-vault-0000011307): production synopsis.

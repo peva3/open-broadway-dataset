@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7544"
 title: "Three's a Crowd"
 slug: "three-s-a-crowd-1930"
@@ -323,6 +323,10 @@ wikipedia:
   summary: "Three's A Crowd is a 1930 Broadway revue with songs primarily by Howard Dietz and Arthur Schwartz. It included the first performance in the United States of the Johnny Green-composed jazz standard \"Body and Soul\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

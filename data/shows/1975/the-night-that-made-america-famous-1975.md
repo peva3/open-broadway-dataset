@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2796"
 title: "The Night That Made America Famous"
 slug: "the-night-that-made-america-famous-1975"
@@ -319,6 +319,10 @@ wikipedia:
   summary: "The Night That Made America Famous is a 1975 musical revue featuring the songs of Harry Chapin. The music consists of a combination of songs written for the musical and songs from Chapin's four previous albums, the latter including \"What Made America Famous?\", a song about a plumber who rescues a group of hippies from a fire. A lyric from that song gives the musical its title.\nChapin appeared in the mixed–media musical, alongside a cast that included his brothers, Tom and Stephen, who were both featured performers and musicians. The production was directed by Gene Frankel. Originally scheduled to open February 4, 1975, it opened at the Ethel Barrymore Theatre in New York on February 26, 1975, after fourteen previews, and closed on April 5, 1975 after 47 performances."
   plot: null
   awards_text: "Tony Award for Best Featured Actor in a Musical - Gilbert Price\nTony Award for Best Featured Actress in a Musical - Kelly Garrett\n\nDrama Desk Award for Outstanding Featured Actor in a Musical - Gilbert Price\nDrama Desk Award for Outstanding Featured Actress in a Musical - Kelly Garrett"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-featured-role-musical-04"
     award: "tony"

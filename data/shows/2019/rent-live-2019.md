@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333010"
 title: "Rent: Live"
 slug: "rent-live-2019"
@@ -308,6 +308,10 @@ wikipedia:
   summary: "Rent: Live is an American television special that was broadcast by Fox on January 27, 2019. It is a partially live production of the 1996 Tony Award-winning musical Rent, which tells the story of a group of impoverished young artists struggling to survive and create a life in Lower Manhattan's East Village in the thriving days of Bohemian Alphabet City, under the shadow of HIV/AIDS. The special was produced by Marc Platt Productions, Revolution Studios, Sony Pictures Television and 20th Century Fox Television."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

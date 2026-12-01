@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317388"
 title: "The Wingless Victory"
 slug: "the-wingless-victory-1936"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "The Wingless Victory is a 1936 three-act tragedy written by Maxwell Anderson, set in the year 1800. It was produced on Broadway by Katharine Cornell and staged by Guthrie McClintic, running for 110 performances from December 23, 1936, to March 1937 at the Empire Theatre. Jo Mielziner created the scenic and costume design."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

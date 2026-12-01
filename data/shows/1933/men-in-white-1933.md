@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315871"
 title: "Men in White"
 slug: "men-in-white-1933"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Men in White is a 1933 play written by American playwright Sidney Kingsley. \nIt was produced by the Group Theatre, Sidney Harmon and James Ramsey Ullman,\ndirected by Lee Strasberg with scenic design created by Mordecai Gorelik. It ran for \n351 performances from September 26, 1933 to July 28, 1934 at the Broadhurst Theatre. The play won the 1934 Pulitzer Prize for Drama.\nIt was included in Burns Mantle's The Best Plays of 1933–1934."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-315871-1934-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

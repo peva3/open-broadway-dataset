@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thelostboys-2026-03-29"
 title: "The Lost Boys"
 slug: "the-lost-boys-2026"
@@ -857,6 +857,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2026-best-musical-01"
     award: "tony"
@@ -1203,7 +1207,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
-  - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-00"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"
@@ -1398,7 +1402,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
-  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-01"
     award: "Outstanding Featured Performer in a Broadway Musical"
     year: 2026
     category: "Outstanding Featured Performer in a Broadway Musical"
@@ -1413,7 +1417,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
-  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2026
     category: "Outstanding Direction of a Musical"

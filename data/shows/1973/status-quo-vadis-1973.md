@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321736"
 title: "Status Quo Vadis"
 slug: "status-quo-vadis-1973"
@@ -248,6 +248,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321736-1973-most-promising-performer-00"
     award: "Most Promising Performer"

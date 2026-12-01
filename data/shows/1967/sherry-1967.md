@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7117"
 title: "Sherry!"
 slug: "sherry-1967"
@@ -540,6 +540,10 @@ wikipedia:
   summary: "Sherry! is a musical with a book and lyrics by James Lipton and music by Laurence Rosenthal. The musical is based on the 1939 George S. Kaufman-Moss Hart play The Man Who Came to Dinner.\nIn 1967, following a short run on Broadway and poor reviews, the score to Sherry! was apparently lost, until being rediscovered at the Library of Congress more than thirty years later. A studio recording based on the rediscovered score was released in 2004."
   plot: "Sheridan Whiteside, a pompous radio personality, terrorizes the family of Ernest W. Stanley of Mesalia, Ohio, when a slip on their icy front steps forces him to recuperate in their home at Christmas time. Whiteside commandeers the household and staff and disrupts the lives of everyone who comes within his orbit, including his private secretary Maggie Cutler, journalist-playwright Bert Jefferson, Broadway diva Lorraine Sheldon, antic Harpo Marx-like comedian Banjo, bon vivant Beverly Carlton, and absent-minded physician and aspiring memoirist Dr. Bradley."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

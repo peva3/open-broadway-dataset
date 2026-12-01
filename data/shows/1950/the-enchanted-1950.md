@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321092"
 title: "The Enchanted"
 slug: "the-enchanted-1950"
@@ -241,6 +241,10 @@ wikipedia:
   summary: "The Enchanted  is a 1950 English adaptation by Maurice Valency of the play  Intermezzo  written in 1933 by French dramatist Jean Giraudoux."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

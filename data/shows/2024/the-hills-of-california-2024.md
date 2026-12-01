@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thehillsofcalifornia-2024-09-15"
 title: "The Hills of California"
 slug: "the-hills-of-california-2024"
@@ -515,6 +515,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the sweltering heat of a 1970s summer, the Webb sisters return to their childhood home in Blackpool, an English seaside town, where their mother Veronica lies dying upstairs. Gloria and Ruby now have families of their own. Jill never left. And Joan? No one’s heard from her in twenty years… but Jill insists that their mother’s favorite won’t let them down this time. The run-down Sea View Guest House is haunted by bittersweet memories of amusement park rides and overdue bills. Back in the 1950s, each night the girls rehearse their singing act, managed by their fiercely loving single mom. But when a record producer offers a shot at fame and a chance to escape, it will cost them all dearly."
+  source: "playbill"
+  url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
 awards:
   - id: "tony-2025-best-play-02"
     award: "tony"
@@ -752,7 +756,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -973,13 +976,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the sweltering heat of a 1970s summer, the Webb sisters return to their childhood home in Blackpool, an English seaside town, where their mother Veronica lies dying upstairs. Gloria and Ruby now have families of their own. Jill never left. And Joan? No one’s heard from her in twenty years… but Jill insists that their mother’s favorite won’t let them down this time. The run-down Sea View Guest House is haunted by bittersweet memories of amusement park rides and overdue bills. Back in the 1950s, each night the girls rehearse their singing act, managed by their fiercely loving single mom. But when a record producer offers a shot at fame and a chance to escape, it will cost them all dearly.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -990,6 +994,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

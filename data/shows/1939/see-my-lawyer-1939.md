@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322593"
 title: "See My Lawyer"
 slug: "see-my-lawyer-1939"
@@ -221,6 +221,10 @@ wikipedia:
   summary: "See My Lawyer is a 1945 American comedy film directed by Edward F. Cline and written by Edmund Hartmann and Stanley Davis. It is based on the 1939 musical See My Lawyer by Richard Maibaum and Harry Clork. The film stars Ole Olsen, Chic Johnson, Alan Curtis, Grace McDonald, Noah Beery Jr., Franklin Pangborn, and Edward Brophy. The film was released on March 9, 1945, by Universal Pictures."
   plot: "Comedians Olsen and Johnson are under contract as the resident headliners at B. J. Wagonhorn's nightclub, so they can't accept a movie offer from Hollywood. A struggling law firm convinces them to break their nightclub contract. The comedians hire stooges to pose as the club's customers, who will be insulted and abused by Olsen and Johnson's slapstick antics. These \"customers\" file 39 phony lawsuits against Wagonhorn, and in desperation he sells the nightclub to Olsen and Johnson. The stratagem backfires, however, when a genuine lawsuit is filed against Olsen and Johnson. The case is tried in a courtroom, but is decided on the scene at Olsen & Johnson's nightclub."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

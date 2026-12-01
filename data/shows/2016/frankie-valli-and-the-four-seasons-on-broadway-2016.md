@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331613"
 title: "Frankie Valli and the Four Seasons on Broadway"
 slug: "frankie-valli-and-the-four-seasons-on-broadway-2016"
@@ -133,6 +133,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

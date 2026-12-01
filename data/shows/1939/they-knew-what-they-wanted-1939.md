@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321854"
 title: "They Knew What They Wanted"
 slug: "they-knew-what-they-wanted-1939"
@@ -262,6 +262,10 @@ wikipedia:
   summary: "They Knew What They Wanted is a 1924 play written by Sidney Howard. The play premiered on Broadway in 1924 and had three Broadway revivals as well as a London production."
   plot: null
   awards_text: "The play was awarded the 1925 Pulitzer Prize for Drama. The Pulitzer committee noted: \"We have chosen it positively, because we believe that it would stand out in any season, as one of the best plays ever written by an American author. They Knew What They Wanted treats a difficult and delicate theme with rare human insight and even rarer philosophical profundity.\"\nThe 1976 Broadway revival received nominations:\n\nTony Award, Featured Actor in a Play (Barry Bostwick)\nTony Award, Featured Actress in a Play (Lois Nettleton)\nDrama Desk, Outstanding Actor in a Play (Louis Zorich)\nDrama Desk, Outstanding Actress in a Play (Lois Nettleton)\nDrama Desk, Outstanding Costume Design (Albert Wolsky)\nDrama Desk, Outstanding Director of a Play (Stephen Porter)\nDrama Desk, Outstanding Lighting Design (James Tilton)\nDrama Desk, Outstanding Revival\nDrama Desk, Outstanding Set Design (James Tilton)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

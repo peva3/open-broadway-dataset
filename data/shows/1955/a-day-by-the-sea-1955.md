@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321237"
 title: "A Day By The Sea"
 slug: "a-day-by-the-sea-1955"
@@ -161,6 +161,10 @@ wikipedia:
   summary: "A Day by the Sea is a 1953 play by the British writer N. C. Hunter, first produced in 1953."
   plot: "There is little incident in the play, which is a study of the various characters rather than a narrative. It is set in and near the Dorset country house of Laura Anson, a brisk and sensible elderly woman, determined to keep the family home going, though worried that once she is dead nobody will succeed her in this. Her son, Julian, is a workaholic diplomat who abruptly realises that his obsession with his work has left him without a personal life. He attempts to interest the widowed, emotionally damaged Frances, but after two disastrous marriages she cannot face another deep personal relationship. David Anson, Julian's uncle, is an octogenarian who muses on the transitory nature of life. The governess, Miss Mathieson, despairs of finding a husband and makes an unsuccessful attempt to engage the affections of the bibulous but shrewd Dr Farley. While the characters are having a picnic on the beach a Foreign Office official comes to tell Julian he is no longer required in the embassy in Paris and must return to London."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

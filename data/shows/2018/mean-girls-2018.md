@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332088"
 title: "Mean Girls"
 slug: "mean-girls-2018"
@@ -1424,6 +1424,10 @@ wikipedia:
   summary: "Mean Girls is a rock musical with a book by Tina Fey, lyrics by Nell Benjamin, and music by Jeff Richmond. It is based on the 2004 film by Mark Waters, which was also written by Fey and was in turn inspired by Rosalind Wiseman's 2002 book Queen Bees and Wannabes. The musical focuses on Cady Heron, a teenage girl who transfers to a public high school after being homeschooled her whole life in Africa. At school, she befriends outsiders Janis Sarkisian and Damian Hubbard who persuade her to infiltrate the \"Plastics\", a clique consisting of wealthy but insecure Gretchen Wieners, sweet but dimwitted Karen Smith, and \"queen bee\" Regina George.\nDirected and choreographed by Casey Nicholaw, and produced by Lorne Michaels, the original production of Mean Girls premiered on Broadway at the August Wilson Theatre in 2018, after completing pre-Broadway tryouts in Washington, D.C. at the National Theatre in 2017. The show received positive to mixed reviews from critics and was nominated for twelve awards at the 72nd Tony Awards, including Best Musical. A recording featuring the original Broadway cast was released in 2018 by Atlantic Records. The show closed after 833 performances on Broadway on …"
   plot: "Janis Sarkisian and Damian Hubbard introduce the audience to Cady Heron, breaking the fourth wall (\"A Cautionary Tale\"). Cady and her parents have moved to a Chicago suburb from Kenya, but Cady soon realizes that her high school classmates do not readily accept others who differ from them. She accepts the challenge of fitting in at the high school (\"It Roars\"), only to find that no one seems to like her or even acknowledge her (\"It Roars\" (reprise)). Janis and Damian decide to help her find her social group (\"Where Do You Belong?\"), describing the school's clique of social royalty dubbed \"the Plastics\". The clique consists of Regina George, the \"Queen Bee\"; Gretchen Wieners, Regina's eager-to-please second-in-command; and Karen Smith, a stereotypical dumb blonde. The Plastics invite Cady to eat lunch with them for the rest of the week (\"Meet the Plastics\"). Janis urges Cady to accept and report back.\nIn calculus class, Cady falls for dreamy Aaron Samuels (\"Stupid with Love\"). Kevin, head of the Mathletes, is impressed with Cady's performance in class and asks her to join the team, but Gretchen warns Cady that joining the Mathletes is social suicide; Regina makes Kevin leave. Cady thinks Regina is protecting her, but Janis warns her that Regina is dangerous. Amazed and intoxicated by her newfound power, Cady ignores Janis's words (\"Apex Predator\"). Cady tells Gretchen and Karen about her feelings for Aaron; horrified, they declare him \"off limits\", as he is Regina's ex-boyfriend. At Regina's house, Cady meets Regina's \"cool mom\" and the Plastics show Cady their old Burn Book, where they write mean comments under classmates' photos. Under Janis' photo are homophobic comments. Regina says that she and Janis and were best friends until they argued in middle school. Regina claims Janis freaked out at not being invited to Regina's thirteenth birthday party and ended up in art therapy. Later, Gretchen tells Cady that her friendship with Regina has left her deeply insecure (\"What's Wrong with Me?\").\nThe next day, Aaron tells Cady that his relationship with Regina made him feel unlike himself; he has sworn off dating. Cady pretends to need help with math to get closer to Aaron (\"Stupid with Love\" (reprise)). Aaron invites Cady to his Halloween party. Karen mentions that Halloween in high school is all about looking sexy (\"Sexy\"), but Cady fails to understand and is embarrassed to arrive at the party in a \"scary\" costume. At the party, Gretchen tells Regina about Cady's crush on Aaron. Regina flirts with Aaron to spite Cady (\"Someone Gets Hurt\"). Cady is devastated when Aaron kisses Regina.\nFurious, Cady tells Damian and Janis what happened. Damian reveals that Regina's and Janis's friendship ended in 6th grade when Regina accused Janis of being a lesbian. Janis did not deny it, and classmates bullied her until she left school. The three get revenge on Regina by giving her high calorie protein bars to make her gain weight. They also trick Gretchen by sending a fake gift to Cady from \"Regina\" saying that the two are now best friends. Gretchen then reveals Regina cheated on Aaron with a football player; Cady tells Aaron (\"Revenge Party\"). After the Plastics' disastrous dance at the school's talent show, people start noticing Regina's weight gain. Later, when she breaks one of the Plastics' arbitrary clothing rules, Cady stands up to her, banning her from sitting at their table; everyone is relieved to be freed from Regina's rule (\"Fearless\").\n\nAfter the winter break, Cady is the new \"Queen Bee\", leading Karen and Gretchen (\"A Cautionary Tale\" (reprise)), though Damian and Janis disapprove of this. Cady says that she cannot attend Janis's art show. Damian and other girls in school try to forestall Cady's growing social obsessions (\"Stop\"). Gretchen and Karen persuade Cady to throw a party while her parents are away. Gretchen starts to feel that Cady treats her like Regina did. Meanwhile, Mrs. George wonders why her daughter refuses to …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2018-actress-musical-04"
     award: "tony"
@@ -1740,7 +1744,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
@@ -1905,7 +1909,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-distinguished-performance-00"
+  - id: "playbill-332088-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -1920,7 +1924,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-projection-design-00"
+  - id: "playbill-332088-2018-outstanding-projection-design-02"
     award: "Outstanding Projection Design"
     year: 2018
     category: "Outstanding Projection Design"
@@ -1935,7 +1939,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-projection-design-01"
+  - id: "playbill-332088-2018-outstanding-projection-design-03"
     award: "Outstanding Projection Design"
     year: 2018
     category: "Outstanding Projection Design"
@@ -1980,7 +1984,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-book-of-a-musical-00"
+  - id: "playbill-332088-2018-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2018
     category: "Outstanding Book of a Musical"
@@ -1995,7 +1999,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-actress-in-a-musical-00"
+  - id: "playbill-332088-2018-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2018
     category: "Outstanding Actress in a Musical"
@@ -2010,7 +2014,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"
@@ -2025,7 +2029,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
-  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-03"
     award: "Outstanding Featured Actress in a Musical"
     year: 2018
     category: "Outstanding Featured Actress in a Musical"

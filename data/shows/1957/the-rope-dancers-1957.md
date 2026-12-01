@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322951"
 title: "The Rope Dancers"
 slug: "the-rope-dancers-1957"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "The Rope Dancers is a dramatic stage play written by American playwright Morton Wishengrad (1913–1963). The play premiered on Broadway at the Cort Theatre in 1957. The play was a critical and commercial success, and transferred to the Henry Miller Theatre beginning January 27, 1958 for an extended run. The play was nominated for the Tony Award for Best Play. The plays tells the story of Margaret and James Hyland, who have a daughter born with six fingers and suffers from Saint Vitus' dance."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actress-play-03"
     award: "tony"

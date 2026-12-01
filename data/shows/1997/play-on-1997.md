@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6684"
 title: "Play On!"
 slug: "play-on-1997"
@@ -643,6 +643,10 @@ wikipedia:
   summary: "Play On! is a musical adaptation of Shakespeare's Twelfth Night, featuring the music of Duke Ellington, conceived by Sheldon Epps, with a book by Cheryl L. West. The musical relocates the story from Illyria to 1940s Swing-era Harlem.\nPremiering at the Old Globe Theatre in San Diego, the production moved to Broadway at the Brooks Atkinson Theatre in 1997. The New York production received three nominations at the 51st Tony Awards, including for performances by Tonya Pinkins and André De Shields."
   plot: "Vy comes to swinging 1940s Harlem to write songs for the Duke, Harlem's greatest band leader.  To overcome the sexist barriers of the time against women songwriters, she disguises herself as a man, Vy-man.  She finds the Duke in tears over his loss of Lady Liv, Harlem's \"queen of the blues\".  The Duke likes Vy-man's music, so he instructs the songwriter to go to the Cotton Club and present one of her songs as if it were a new song written by the Duke for Lady Liv. Once Lady Liv finds Vy-man to be quite charming, a series of mistaken pairings ensue.\nMeanwhile, Jester and several other Cotton Club performers are rebelling against the overly serious and tyrannical club manager, Rev. Since Rev has a crush on Lady Liv, the performers persuade him that he should woo her by learning to swing and scat, giving up his old fashioned ballads.  More confusion results before the truth is revealed, and the couples are appropriately united."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actress-musical-02"
     award: "tony"

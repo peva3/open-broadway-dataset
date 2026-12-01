@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323742"
 title: "The Floating Light Bulb"
 slug: "the-floating-light-bulb-1981"
@@ -200,6 +200,10 @@ wikipedia:
   summary: "The Floating Light Bulb is a 1981 Broadway play by Woody Allen. Semi-autobiographical, it focuses on a lower middle class family living in Canarsie, Brooklyn, New York City, in 1945."
   plot: "Matriarch Enid Pollack, who once aspired to be a dancer in George White's Scandals, spends her days hounding neighbors with telephone business schemes in order to support the family. Her philandering husband Max is a gambler, furtively planning his escape from his marriage. Stuttering teenaged son Paul is a frail, bright, shy boy who tries to perfect magic tricks — including a floating light bulb illusion — in his bedroom.\nWhen talent agent Jerry Wexler arrives at the house, seemingly to audition Paul, Enid seizes the opportunity for Paul to shine in the spotlight that eluded her, only to have her hopes dashed when she realizes Wexler is more interested in wooing her than signing her son as a client."
   awards_text: "The Tony Award is presented by the American Theatre Wing and The Broadway League. Considered the highest honor in US theatre."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-actor-play-03"
     award: "tony"

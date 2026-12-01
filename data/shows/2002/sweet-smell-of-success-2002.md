@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7436"
 title: "Sweet Smell of Success"
 slug: "sweet-smell-of-success-2002"
@@ -794,6 +794,10 @@ wikipedia:
   summary: "Sweet Smell of Success is a musical created by Marvin Hamlisch (music), Craig Carnelia (lyrics), and John Guare (book).  The show is based on the 1957 movie of the same name, which in turn was based on the 1955 novelette of the same name by Ernest Lehman. The show tells the story of a powerful newspaper columnist named J. J. Hunsecker (based on famed New York columnist Walter Winchell) who uses his connections to ruin his sister's relationship with a man he deems inappropriate.\nIt was a critical and commercial failure."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-actor-musical-00"
     award: "tony"
@@ -975,7 +979,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
-  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2002
     category: "Outstanding Actor in a Musical"
@@ -1095,7 +1099,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
-  - id: "playbill-7436-2002-outstanding-choreography-00"
+  - id: "playbill-7436-2002-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2002
     category: "Outstanding Choreography"
@@ -1110,7 +1114,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
-  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2002
     category: "Outstanding Actor in a Musical"
@@ -1125,7 +1129,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
-  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-03"
     award: "Outstanding Actor in a Musical"
     year: 2002
     category: "Outstanding Actor in a Musical"

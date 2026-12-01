@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329670"
 title: "A Free Man Of Color"
 slug: "a-free-man-of-color-2010"
@@ -785,6 +785,10 @@ wikipedia:
   summary: "A Free Man of Color is a play written by John Guare. The play is set in New Orleans in 1801 as the United States is attempting to purchase Louisiana from France, as well as some scenes taking place in Haiti and France. The story follows main character Jacques Cornet, \"a new world Don Juan\" and the wealthiest colored man in New Orleans. Cornet gains all of his money from his father who is a wealthy plantation owner. With extreme wealth comes much responsibility for which Cornet is not quite ready. Cornet spends his time searching for maps of the New World and sleeping with women all over the city who find Cornet's money very attractive. During the time of the play New Orleans lacked any true law and order and the city is a parade of young men and women. Guare directs the play through the actions of Cornet as he is able to meet with characters Thomas Jefferson and Napoleon Bonaparte throughout the play. By showing these confrontations the reader is able to learn about significant historical data such as the Yellow Fever, Napoleonic tactics, and the slave rebellion that nearly took over Santo Domingo's government. Cornet deals with a significant amount of adversity as the city goes …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Set in New Orleans in 1802, the play concerns Jacques Cornet, a new-world Don Juan and the wealthiest inhabitant of this sexually charged and racially progressive city. All is well in his paradise until history intervenes, setting off a chain of events that no one realizes is about to splinter the world."
+  source: "playbill"
+  url: "https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211"
 awards:
   - id: "playbill-329670-2011-outstanding-costume-design-00"
     award: "Outstanding Costume Design"
@@ -809,7 +813,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1085,12 +1088,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Set in New Orleans in 1802, the play concerns Jacques Cornet, a new-world Don Juan and the wealthiest inhabitant of this sexually charged and racially progressive city. All is well in his paradise until history intervenes, setting off a chain of events that no one realizes is about to splinter the world.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1098,5 +1102,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Free Man of Color](https://en.wikipedia.org/wiki/A_Free_Man_of_Color) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321783"
 title: "All Over Town"
 slug: "all-over-town-1974"
@@ -304,6 +304,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321783-1975-outstanding-new-play-american-00"
     award: "Outstanding New Play (American)"

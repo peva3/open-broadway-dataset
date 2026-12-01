@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6905"
 title: "Roberta"
 slug: "roberta-1933"
@@ -711,6 +711,10 @@ wikipedia:
   summary: "Roberta is a musical from 1933 with music by Jerome Kern, and lyrics and book by Otto Harbach. The playful romantic comedy is based on the novel Gowns by Roberta by Alice Duer Miller. It features the songs \"Yesterdays\", \"Smoke Gets in Your Eyes\", \"Let's Begin\", \"You're Devastating\", \"Something Had To Happen\", \"The Touch of Your Hand\" and \"I'll Be Hard to Handle\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

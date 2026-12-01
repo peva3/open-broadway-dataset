@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7598"
 title: "Top Banana"
 slug: "top-banana-1951"
@@ -786,6 +786,10 @@ wikipedia:
   summary: "Top Banana is a musical with music and lyrics by Johnny Mercer and book by Hy Kraft which premiered on Broadway in 1951. The show was written as a star vehicle for comedian Phil Silvers, who played the host of a television variety show program. Silvers won the Tony Award for Best Performance by a Leading Actor in a Musical in 1952."
   plot: "Setting: New York City\nJerry Biffle is the star of the Blendo Soap Program.  He has been invited to participate in an autograph-signing party for his new book at an important department store.  Jerry meets Sally Peters, one of the department-store models, and makes her part of his TV troupe.  As part of his campaign to court Sally, Jerry gets Cliff Lane, the tenor of his TV company, to sing to her over the phone.  When Sally and Cliff meet, they fall in love, with Biffle ignorant of the complications.\nBiffle engineers a big publicity wedding between Cliff and \"a girl\", not knowing that the woman is Sally.  To further complicate his life, Jerry learns that he is about to lose his sponsor.  The publicity elopement between his girl and Cliff almost shatters his entire career and life.\nWhen it seems that his whole world will cave in, Jerry's sponsor comes up with a new format for the Blendo program, and as far as Jerry is concerned, the day is saved."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1952-actor-musical-00"
     award: "tony"

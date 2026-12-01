@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6650"
 title: "Pipe Dream"
 slug: "pipe-dream-1955"
@@ -508,6 +508,10 @@ wikipedia:
   summary: "Pipe Dream is the seventh musical by the team of Richard Rodgers and Oscar Hammerstein II; it premiered on Broadway on November 30, 1955. The work is based on John Steinbeck's novel Sweet Thursday—Steinbeck wrote the novel, a sequel to Cannery Row, in the hope of having it adapted into a musical. Set in Monterey, California, the musical tells the story of the romance between Doc, a marine biologist, and Suzy, who in the novel is a prostitute; her profession is only alluded to in the stage work. Pipe Dream was not an outright flop but was a financial disaster for Rodgers and Hammerstein.\nBroadway producers Cy Feuer and Ernie Martin held the rights to Sweet Thursday and wanted Frank Loesser to compose a musical based on it.  When Loesser proved unavailable, Feuer and Martin succeeded in interesting Rodgers and Hammerstein in the project. As Hammerstein adapted Sweet Thursday, he and Rodgers had concerns about featuring a prostitute as female lead and setting part of the musical in a bordello. They signed operatic diva Helen Traubel to play Fauna, the house madam.\nAs the show progressed through tryouts, Hammerstein repeatedly revised it, obscuring Suzy's profession and the nature of …"
   plot: "The action of the play is in the mid-1950s, and takes place on Cannery Row in Monterey, California. In the Steinbeck book which forms the basis for the musical, the Bear Flag is a bordello and Suzy a prostitute. This is alluded to in the musical, but never expressed outright."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actor-musical-02"
     award: "tony"

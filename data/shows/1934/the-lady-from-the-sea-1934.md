@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316410"
 title: "The Lady from the Sea"
 slug: "the-lady-from-the-sea-1934"
@@ -132,6 +132,10 @@ wikipedia:
   summary: "The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden. The drama was first translated in English by Eleanor Marx in 1890. The drama introduces the character of Hilde Wangel who is again portrayed in Ibsen's later play The Master Builder. Hilde Wangel has been portrayed twice in contemporary film, most recently in the 2014 film titled A Master Builder."
   plot: "The central character, Ellida, is the daughter of a lighthouse-keeper, and grew up where the fjord met the open sea; she loves the sea. Her husband, Doctor Wangel, is a physician in a small fjord town in northern Norway who has two daughters (Bolette and Hilde) by his previous wife, now deceased. He and Ellida had a son who died as a baby. Ellida is restless and troubled by a former romantic attachment.  Wangel, fearing for Ellida’s mental health, has invited up Arnholm, Bolette’s former tutor, and a former suitor to Ellida, in the hope that he can help Ellida.\nSome years earlier Ellida was deeply in love and engaged to a sailor, but because he murdered his captain he had to escape. Nevertheless, he asked her to wait for him to come and fetch her. She tried to break the engagement, but he had too great a hold over her. The sailor then returns all these years later to claim her. Ellida then has to choose between her former lover or her husband. Dr Wangel finally recognises and accepts her freedom to choose since he comes to realise that he has no other option. This goes in his favour as she then chooses to remain with him. The play ends with the sailor leaving and Ellida and Wangel deciding to take up their lives again together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

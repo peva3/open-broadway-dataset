@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-deathofasalesman-2022-09-18"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-2022"
@@ -445,6 +445,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "One man and his family are caught up in the pressures and delusions of living the American Dream. Miller's play is the story of a traveling salesman whose illusions of picture-perfect business and family life cave in on him."
+  source: "playbill"
+  url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
 awards:
   - id: "tony-2023-best-performance-by-an-actor-in-a-leading-role-in-a-play-04"
     award: "tony"
@@ -506,7 +510,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
-  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-00"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-01"
     award: "Outstanding Lead Performance in a Play"
     year: 2023
     category: "Outstanding Lead Performance in a Play"
@@ -551,7 +555,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
-  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2023
     category: "Outstanding Revival of a Play"
@@ -591,7 +595,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -797,12 +800,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+One man and his family are caught up in the pressures and delusions of living the American Dream. Miller's play is the story of a traveling salesman whose illusions of picture-perfect business and family life cave in on him.
+
+*Synopsis from [Playbill](https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -813,6 +817,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

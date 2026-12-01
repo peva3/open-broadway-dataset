@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320432"
 title: "Radio City Music Hall Inaugural Program"
 slug: "radio-city-music-hall-inaugural-program-1932"
@@ -155,6 +155,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

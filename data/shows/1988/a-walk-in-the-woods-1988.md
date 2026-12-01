@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311773"
 title: "A Walk in the Woods"
 slug: "a-walk-in-the-woods-1988"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "A Walk in the Woods is a 1988 play by Lee Blessing. The play depicts the developing relationship between two arms limitation negotiators, one Russian and one American, over a year of negotiations."
   plot: "Two arms negotiators stroll in the woods above Geneva, Switzerland, in the late summer, away from the glare of the negotiating table. They are a Soviet diplomat, Andrey Botvinnik, age 57, and John Honeyman, age 45, an American negotiator. The two men eventually develop a relationship, although their personalities differ. Botvinnik is friendly and enjoys American culture, Honeyman is formal and idealistic.\nNote: the play is suggested by a real-life incident, which occurred in 1982. \"Negotiators Paul H. Nitze and Yuli A. Kvitsinsky left the official Geneva sessions for an unofficial \"walk in the woods\" and achieved a breakthrough, soon rejected by their Governments.\""
   awards_text: "The play was nominated for the 1988 Tony Award, Play and Actor in a Play (Prosky). Prosky won the 1988 Outer Critics Circle Award, Outstanding Actor in a Play.\nThe play was a finalist for the 1987 Pulitzer Prize for Drama.\nAlec Guinness was nominated for the 1988 Olivier Award, Actor of the Year in a New Play, and the play was nominated as the BBC Award for the Play of the Year"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1988-actor-play-03"
     award: "tony"

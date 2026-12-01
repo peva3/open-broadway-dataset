@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318350"
 title: "Coastwise"
 slug: "coastwise-1931"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Coastwise is a play in three acts by Don Mullally and H. A. Archibald. The work premiered on Broadway at the Provincetown Playhouse on November 30, 1931, where it ran for a total of 37 performances. The play is set in a cabin in Northwestern Canada. The original production starred Shirley Booth as Annie Duvall, Richard Stevenson as Alan Farquhar, Lucia Moore as Mrs. Farquhar, Thomas McQuillan as Marty, Priscilla Knowles as Minnie, Charles Gibney as Alec MacDonald, Alexander Campbell as Roberts, and Gordon Hamilton as Nelson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

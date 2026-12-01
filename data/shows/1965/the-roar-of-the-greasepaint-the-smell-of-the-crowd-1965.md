@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6899"
 title: "The Roar of the Greasepaint - The Smell of the Crowd"
 slug: "the-roar-of-the-greasepaint-the-smell-of-the-crowd-1965"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "The Roar of the Greasepaint – The Smell of the Crowd is a musical with a book, music, and lyrics by Leslie Bricusse and Anthony Newley. The musical is best known for introducing the standards \"Look at That Face\", \"A Wonderful Day Like Today\", \"Who Can I Turn To?\", \"Feeling Good\", and \"The Joker\". The show title is a transposition of the phrase \"the smell of the greasepaint, the roar of the crowd,\" referring to the experience of theatre performers."
   plot: "Resembling a music hall production more than a book musical, the allegorical plot examines the maintenance of the status quo between the upper and lower classes of British society in the 1960s. The two main characters are Sir and Cocky. Since Sir is forever changing the rules of the game of life, downtrodden young Cocky always gets the short end of the stick. Assisting Sir is his eager disciple Kid, anxious to pick up bits of wisdom while helping keep Cocky in his place.  Cocky tries to beat Sir at the game, first by getting a job, and then with love, but Sir bests him both times. Cocky is re-inspired when he sees a new character, the Negro, win the game behind his and Sir's backs. By ignoring the rules, Cocky manages to win, but neither he nor Sir can function without the other. The show ends with both of them frozen in a pose arguing which way to go next."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actor-musical-02"
     award: "tony"

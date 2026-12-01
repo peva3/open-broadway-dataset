@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4251"
 title: "Dirty Rotten Scoundrels"
 slug: "dirty-rotten-scoundrels-2005"
@@ -1319,6 +1319,10 @@ wikipedia:
   summary: "Dirty Rotten Scoundrels is a 2004 musical comedy, with music and lyrics by David Yazbek and a book by Jeffrey Lane; it is based on the 1988 film of the same name. The musical premiered on Broadway in 2005 and ran for 626 performances despite mixed reviews. It has since received tours and international productions. The Australian production opened in 2013 to rave reviews and was called the \"best musical to hit Sydney this century\" by The Sydney Morning Herald. A West End production opened in 2014 to generally warm reviews."
   plot: "Inside a lively casino near the French Riviera (\"Overture\"), con-artist Lawrence Jameson is tricking wealthy women out of their money with the help of his \"bodyguard\" Andre (\"Give Them What They Want\"). Muriel Eubanks and a few other women express their devotion and amorous feelings for Lawrence, who has conned them (\"What Was a Woman To Do\"). Andre warns Lawrence about a highly successful con-artist known as \"The Jackal\", who is said to be visiting the area. Later, aboard a train, Lawrence watches an American named Freddy Benson (who he figures is The Jackal) swindle a woman, but notes that Freddy makes much less money than Lawrence does. Lawrence brings Freddy to his lavish mansion, where Freddy envies Lawrence's success as a swindler and describes everything he'll have when he's rich (\"Great Big Stuff\"). Freddy asks Lawrence to show him his ways. Andre thinks Freddy is unworthy of Lawrence's attention and compares Freddy to a chimp in a suit (\"Chimp in a Suit\"). Lawrence is reluctant Freddy's request until Jolene Oakes, a woman he's conned, informs him at gunpoint that he's going to marry her and move with her to Oklahoma (\"Oklahoma?\"). Lawrence decides to use Freddy's help: Freddy poses as Lawrence's repulsive brother Ruprecht. Seeing that Lawrence plans to make Ruprecht a large part of their life together, Jolene calls off the wedding and leaves him behind. (\"All About Ruprecht\")\nAfter the pair argue over who did the most work, Lawrence begins to think that there isn't enough room in town for both him and Freddy. They make a bet: the first to swindle a woman out of $50,000 gets to stay in town, while the other has to leave. Immediately after they agree on this, the arrival of \"The American Soap Queen\" is announced. Her name is Christine Colgate, and she is optimistic, naive and hopelessly clumsy, constantly bumping into people (\"Here I Am\"). Both con men decide to target her. Freddy presents himself as a war veteran paralyzed from the waist down to win Christine's sympathy and get close to her. Christine and Freddy discuss his medical options and he explains that only one therapist, Dr. Shuffhausen, can help him, but he can't afford Dr. Shuffhausen's $50,000 fee. Christine tells him to keep his hopes up (\"Nothing Is Too Wonderful To Be True\") and offers to pay for the therapy just as Freddy had hoped (\"The Miracle\"). She reveals that Dr. Shuffhausen is at the hotel, and Freddy is shocked to discover that Lawrence is posing as Shuffhausen.\n\nAfter a short introduction (\"Entr'acte\"), Lawrence as Shuffhausen performs several torturous tests on Freddy's legs (\"Ruffhousin' Mit Shuffhausen\"), who has to endure them without complaint. In the side show Muriel meets Andre and the two fall in love (\"Like Zis/Like Zat\"). Taking Christine to a dance, Lawrence makes every effort to get close to her while Freddy helplessly watches (\"The More We Dance\"). When he realizes that Christine is not as rich as the men thought after she tells him she sold her possessions to afford the fee, Lawrence tells Freddy that they should call off their $50,000 bet. Freddy reluctantly agrees and they agree on new terms: whoever beds Christine gets to stay. Freddy convinces two sailors to kidnap Lawrence so that he can have Christine to himself.\nFreddy meets with Christine at the hotel where he tells her his condition isn't physical, but he needs emotional motivation to get out of his chair. She says she'll be his motivation (\"Love Is My Legs\"). She sits on the bed until he is finally able to stand up out of his chair and walk to her on the bed (where he \"accidentally\" falls on top of her in exhaustion). Lawrence then shows up and it turns out to be a test planned by him and Christine. Afterwards, Lawrence has the same two sailors kidnap Freddy while he takes Christine to the train station so she can leave, though feels conflicted after seeing how virtuous she was (\"Love Sneaks In\"). Freddy shows up, having escaped the sailors too late to get to …"
   awards_text: null
+synopsis:
+  text: "Composer-lyricist David Yazbek and librettist Jeffrey Lane adapt the 1988 film about two conmen — one elegant and one slovenly — who scheme to bilk rich women out of their money on the French Riviera."
+  source: "playbill"
+  url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
 awards:
   - id: "tony-2005-actor-musical-00"
     award: "tony"
@@ -1665,7 +1669,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
-  - id: "playbill-4251-2005-outstanding-choreography-00"
+  - id: "playbill-4251-2005-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2005
     category: "Outstanding Choreography"
@@ -1680,7 +1684,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
-  - id: "playbill-4251-2005-outstanding-new-broadway-musical-00"
+  - id: "playbill-4251-2005-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2005
     category: "Outstanding New Broadway Musical"
@@ -1695,7 +1699,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
-  - id: "playbill-4251-2005-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4251-2005-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2005
     category: "Outstanding Actor in a Musical"
@@ -1710,7 +1714,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
-  - id: "playbill-4251-2005-outstanding-actress-in-a-musical-00"
+  - id: "playbill-4251-2005-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2005
     category: "Outstanding Actress in a Musical"
@@ -1725,7 +1729,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
-  - id: "playbill-4251-2005-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4251-2005-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2005
     category: "Outstanding Featured Actress in a Musical"
@@ -2135,6 +2139,7 @@ Freddy meets with Christine at the hotel where he tells her his condition isn't 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dirty Rotten Scoundrels (musical)](https://en.wikipedia.org/wiki/Dirty_Rotten_Scoundrels_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

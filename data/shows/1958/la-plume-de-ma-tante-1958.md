@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5496"
 title: "La Plume de Ma Tante"
 slug: "la-plume-de-ma-tante-1958"
@@ -704,6 +704,10 @@ wikipedia:
   summary: "La Plume de Ma Tante is a 1955 musical comedy, written, devised, and directed by Robert Dhéry, with music by Gérard Calvi, and English lyrics by Ross Parker. The play consisted of a number of short sketches in English, French, and pantomime, satirizing French society. \nIt first opened in 1955 at the Garrick Theatre, London, and closed after a run of two and a half years. It then transferred to the USA.\nOn Broadway, it was nominated for the Tony Award for Best Musical, and in three other categories, winning the 1959 Special Tony Award. Pierre Olaf was one of the show's leading actors.\nIt opened on Broadway at the Royale Theater on November 11, 1958 and closed on December 17, 1960 after a total of 835 performances.  Subsequently, the show toured to Las Vegas, Los Angeles and San Francisco during 1961."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-conductor-and-musical-director-03"
     award: "tony"

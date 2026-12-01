@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320964"
 title: "Another Part of the Forest"
 slug: "another-part-of-the-forest-1946"
@@ -194,6 +194,10 @@ wikipedia:
   summary: "Another Part of the Forest is a 1946 play by Lillian Hellman, a prequel to her 1939 drama The Little Foxes."
   plot: null
   awards_text: "Patricia Neal, making her Broadway debut, won both the Tony Award for Best Performance by a Featured Actress in a Play and the Theatre World Award, and Lucinda Ballard won the Tony Award for Best Costume Design. Margaret Phillips won the Clarence Derwent Award for Most Promising Female."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1947-costume-designer-00"
     award: "tony"

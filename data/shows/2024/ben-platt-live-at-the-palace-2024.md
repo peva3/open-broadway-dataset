@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-benplattliveatthepalace-2024-06-02"
 title: "Ben Platt: Live at the Palace"
 slug: "ben-platt-live-at-the-palace-2024"
@@ -169,6 +169,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Join Tony®, Grammy®, and Emmy® Award winner Ben Platt for an exclusive 3-week concert residency at the historic Palace Theatre! From May 28th to June 15th, Ben, along with a star-studded set of special guests, will debut his upcoming album “Honeymind” and perform a number of Broadway favorites from past and present. Directed by Tony Award® winner Michael Arden, Ben Platt: Live at the Palace is set to be be an unforgettable celebration as the curtain rises at the legendary Palace Theatre once more. From Judy Garland and Harry Belafonte to Liza Minnelli and Elvis Presley, Broadway’s past and present will come together as Platt graces the stage, adding a new unforgettable chapter to the Palace’s storied legacy."
+  source: "playbill"
+  url: "https://playbill.com/production/ben-platt-live-at-the-palace-broadway-palace-theatre-2024"
 awards: []
 source_material:
   work: null
@@ -182,7 +186,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -332,13 +335,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Join Tony®, Grammy®, and Emmy® Award winner Ben Platt for an exclusive 3-week concert residency at the historic Palace Theatre! From May 28th to June 15th, Ben, along with a star-studded set of special guests, will debut his upcoming album “Honeymind” and perform a number of Broadway favorites from past and present. Directed by Tony Award® winner Michael Arden, Ben Platt: Live at the Palace is set to be be an unforgettable celebration as the curtain rises at the legendary Palace Theatre once more. From Judy Garland and Harry Belafonte to Liza Minnelli and Elvis Presley, Broadway’s past and present will come together as Platt graces the stage, adding a new unforgettable chapter to the Palace’s storied legacy.
+
+*Synopsis from [Playbill](https://playbill.com/production/ben-platt-live-at-the-palace-broadway-palace-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -350,4 +354,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/ben-platt-live-at-the-palace-broadway-palace-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

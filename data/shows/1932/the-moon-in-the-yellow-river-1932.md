@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316956"
 title: "The Moon in the Yellow River"
 slug: "the-moon-in-the-yellow-river-1932"
@@ -173,6 +173,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

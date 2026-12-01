@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2484"
 title: "Park Avenue"
 slug: "park-avenue-1946"
@@ -268,6 +268,10 @@ wikipedia:
   summary: "Park Avenue is a musical with a book by George S. Kaufman and Nunnally Johnson, music by Arthur Schwartz and lyrics by Ira Gershwin. It was produced by Max Gordon with costumes by Tina Leser.  The plot focused on the many divorces and marriages of the rich and \"black tie\" set. The production performed poorly and was Gershwin's last work for Broadway."
   plot: "The preparations for the wedding of young lovers Madge Bennett and Ned Scott are proceeding at the Long Island summer home of her mother Sybil and her 4th husband Ogden. The guests are the rich habitués of Park Avenue, who divorce and remarry so often that their lawyer, Mr. Meachem, becomes confused as to who is married to whom. Between husbands, the women discuss what to do with their time (\"Don't Be A Woman if You Can\"), listing their choices over clothing and nail polish.  Mrs. Bennett and Mr. Meachem praise the \"divorce capitol\", \"Sweet Nevada\", as they waltz.  Madge and Ned see the crumbled marriages around them and decide to call off their wedding plans (\"Goodbye to All That\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

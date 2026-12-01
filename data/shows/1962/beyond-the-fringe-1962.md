@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3505"
 title: "Beyond the Fringe"
 slug: "beyond-the-fringe-1962"
@@ -177,6 +177,10 @@ wikipedia:
   summary: "Beyond the Fringe is a British comedy stage revue written and performed by Alan Bennett, Peter Cook, Jonathan Miller and Dudley Moore. It debuted at the 1960 Edinburgh Festival and went on to play in London's West End and then in America, both on tour and on New York's Broadway in the early 1960s. Hugely successful, it is widely regarded as central to the \"satire boom\", the rise of satirical comedy in 1960s Britain."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-stage-technician-01"
     award: "tony"

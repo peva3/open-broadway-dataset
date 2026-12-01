@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2922"
 title: "Oh Coward!"
 slug: "oh-coward-1986"
@@ -233,6 +233,10 @@ wikipedia:
   summary: "Oh, Coward! is a musical revue in two acts devised by Roderick Cook and containing music and lyrics by Noël Coward. The revue consists of two men and one woman in formal dress, performing songs based on the following themes: England, family album, travel, theatre, love and women. There are also sketches, such as  \"London Pastoral\" which tells of the joys of London in the spring, \"Family Album\" about relatives who \"were not excessively bright\", and a scene with excerpts from several of Coward's plays, such as Private Lives.\nIt ran Off-Broadway in 1972, in London in 1975 and on Broadway in 1986. Also in 1972 a revue along similar lines, Cowardy Custard played in London."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1987-actor-musical-01"
     award: "tony"

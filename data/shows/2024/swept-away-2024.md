@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-sweptaway-2024-11-03"
 title: "Swept Away"
 slug: "swept-away-2024"
@@ -575,6 +575,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When a violent storm sinks their whaling ship off the coast of New Bedford, Mass., the four survivors face a reckoning: how far will they go to stay alive? And can they live with the consequences? With music and lyrics from The Avett Brothers, whose 2004 “Mignonette” was inspired by an 1884 shipwreck and the struggle of four men to survive, Swept Away is an electrifying, soul-stirring new musical exploring how facing tragedy can open the door to forgiveness… if only we’ll let it."
+  source: "playbill"
+  url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
 awards:
   - id: "tony-2025-best-scenic-design-of-a-musical-01"
     award: "tony"
@@ -691,7 +695,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -916,12 +919,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When a violent storm sinks their whaling ship off the coast of New Bedford, Mass., the four survivors face a reckoning: how far will they go to stay alive? And can they live with the consequences? With music and lyrics from The Avett Brothers, whose 2004 “Mignonette” was inspired by an 1884 shipwreck and the struggle of four men to survive, Swept Away is an electrifying, soul-stirring new musical exploring how facing tragedy can open the door to forgiveness… if only we’ll let it.
+
+*Synopsis from [Playbill](https://playbill.com/production/swept-away-broadway-longacre-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -932,6 +936,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/swept-away-broadway-longacre-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

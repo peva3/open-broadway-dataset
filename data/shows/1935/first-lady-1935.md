@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315993"
 title: "First Lady"
 slug: "first-lady-1935"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "First Lady is a 1935 play written by Katharine Dayton and George S. Kaufman. It is a three-act comedy, with three settings and a large cast. There are four scenes, which occur at monthly intervals starting with the December prior to a presidential election year. The story concerns a Washington, D.C. socialite who almost lets her rivalry with another social maven impede her husband's political future. The title is a play on the usual term accorded to a president's wife, suggesting it really belongs to the leading society hostess in the capitol.\nIt was first produced by Sam H. Harris, staged by George S. Kaufman, with sets by Donald Oenslager, costumes by John Hambleton, and starred Jane Cowl. It ran on Broadway from November 1935 through June 1936. It was third on the Best Plays of the Season list by Burns Mantle of the New York Daily News. The play was adapted for a film of the same name in 1937, and was revived for a limited engagement on Broadway during 1952."
   plot: "Lucy Chase Wayne, wife of the secretary of state, who exemplifies the pedigreed Washington hostess, is incensed with the upstart Irene Hibbard, wife of a Supreme Court justice. Irene has stolen away Lucy's cook, an unforgivable social transgression. It is doubly mortifying, for though Irene is only the daughter of a Midwest auto seller, she has acquired a sophisticated image from her European education and a brief prior marriage to a \"Slovanian\" prince. Furthermore, Lucy learns that Irene is contemplating divorce from her elderly and dyspeptic husband Carter, whose only interests are fishing, comic strips, and radio programs. Irene is ambitious to become First Lady, and has chosen for her vehicle a personable young senator Keane from the Western United States.\nTo thwart Irene, Lucy creates a rumor that Carter is highly thought of for his party's nomination. She spreads it by flattering Mrs. Creevey and Ellsworth T. Ganning with her \"confidences\". Her reasoning is that the rumors will force Irene to stick with Carter, whose age and unambitious nature is unlikely to excite a nominating committee. However, as the months go by she finds that a groundswell of popular opinion, now propelled by Irene, is floating Carter Hibbard's candidacy. Senator Hardwick remonstrates with Lucy, because the party elders had been contemplating her own husband Stephen Wayne for the nomination. Aghast, Lucy tries to find a way to stymie Irene's campaign. It comes from an unexpected source, Jason Fleming, a State department expert on the Balkans, who is dating her niece Emmy. Lucy learns that a treaty between the US and Slovania was never ratified, so the divorce Irene obtained in that country is not recognized in the states. Lucy uses her knowledge to pressure Irene into backing down, allowing Stephen's candidacy to gain momentum."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

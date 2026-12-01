@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323324"
 title: "Checking Out"
 slug: "checking-out-1976"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Checking Out is a 1976 Broadway play written by Allen Swift. It opened on September 14, 1976, at the Longacre Theatre and closed on September 25, 1976, after 16 performances."
   plot: "An aging Yiddish stage actor decides to schedule and stage-manage his own death."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

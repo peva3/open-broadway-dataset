@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6136"
 title: "My Darlin' Aida"
 slug: "my-darlin-aida-1952"
@@ -917,6 +917,10 @@ wikipedia:
   summary: "My Darlin’ Aida  is a 1952 Broadway musical play with music by Giuseppe Verdi, lyrics by Charles Friedman, based on Verdi's opera, Aida.  It was produced by Robert L. Joseph."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314203"
 title: "The Letter"
 slug: "the-letter-1927"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "The Letter is a 1927 play by W. Somerset Maugham, dramatised from a short story that he had published in Hearst's International Magazine in 1924, and in his 1926 collection The Casuarina Tree. The story was inspired by the real-life Ethel Proudlock case which involved the wife of the headmaster of Victoria Institution in Kuala Lumpur who was convicted in a murder trial after shooting dead a male friend in April 1911. She was eventually pardoned."
   plot: "In the play, the action takes place in the house of a plantation owner, Robert Crosbie, and his wife Leslie in the then-British colony of Malaya, and later in the Chinese quarter of Singapore. With the husband away on business, the wife claims that she shot her husband's friend, Geoff Hammond, in self-defence, following an attempted rape; it is later revealed that Hammond was her lover, but had rejected her in favour of a native woman. The play focuses on the steps taken by the wife's lawyer to convince the court of her innocence, following the discovery of an incriminating letter, which he bribes the native woman to return. Leslie is acquitted but sees her punishment as being that she has killed the man she really loved."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

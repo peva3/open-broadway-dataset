@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-isthisaroom-2021-09-26"
 title: "Is This A Room"
 slug: "is-this-a-room-2021"
@@ -312,6 +312,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A true story, still unfolding. June 3, 2017. A 25-year-old former Air Force linguist named Reality Winner is surprised at her home by the FBI, interrogated, and then charged with leaking evidence of Russian interference in U.S elections. Reality remains in jail with a record-breaking sentence. The FBI transcript of her interrogation is the heart of Is This a Room, in which an extraordinary human drama unfolds between the complex and witty Reality, and the agents who question her. As Reality’s autonomy shrinks before her eyes, a simmering real-life thriller emerges, asking what it is to have honor in this American moment, and how the personal can reverberate globally."
+  source: "playbill"
+  url: "https://playbill.com/production/is-this-a-roomlyceum-theatre-2021-2022"
 awards: []
 source_material:
   work: null
@@ -323,7 +327,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -480,12 +483,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A true story, still unfolding. June 3, 2017. A 25-year-old former Air Force linguist named Reality Winner is surprised at her home by the FBI, interrogated, and then charged with leaking evidence of Russian interference in U.S elections. Reality remains in jail with a record-breaking sentence. The FBI transcript of her interrogation is the heart of Is This a Room, in which an extraordinary human drama unfolds between the complex and witty Reality, and the agents who question her. As Reality’s autonomy shrinks before her eyes, a simmering real-life thriller emerges, asking what it is to have honor in this American moment, and how the personal can reverberate globally.
+
+*Synopsis from [Playbill](https://playbill.com/production/is-this-a-roomlyceum-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -497,4 +501,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/is-this-a-roomlyceum-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

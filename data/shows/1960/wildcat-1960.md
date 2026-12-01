@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7866"
 title: "Wildcat"
 slug: "wildcat-1960"
@@ -465,6 +465,10 @@ wikipedia:
   summary: "Wildcat is a musical with a book by N. Richard Nash, lyrics by Carolyn Leigh, and music by Cy Coleman.\nThe original production opened on Broadway in 1960, starring a 49-year-old Lucille Ball in her only Broadway show.\nThe show introduced the song \"Hey, Look Me Over\", which was subsequently performed as a cover version by several musicians.\nAn original cast album was issued by RCA Victor."
   plot: "Wildcat \"Wildy\" Jackson arrives in 1912 in Centavo City with dreams of striking oil but with neither capital nor know-how to help her accomplish her goal. Joe Dynamite, the most successful crew foreman in the territory, finds her ruggedness appealing and agrees to work with her if she can prove ownership to her claimed land and hire a crew. She finds 10 acres (40,000 m2) owned by a hermit prospector, but Joe is certain the property is dry. Wildy attempts to lure him with her female charms, but when he still rejects her plans she has him falsely arrested, then released into her custody. A grateful Joe agrees to start work on the project but abandons it once he discovers it was Wildy who had him jailed. Left high and literally dry by her partner and crew, Wildy resorts to desperate measures to strike a Texas-sized gusher."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-7866-1961-outstanding-actor-in-a-musical-00"
     award: "Outstanding Actor in a Musical"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329976"
 title: "Nice Work If You Can Get It"
 slug: "nice-work-if-you-can-get-it-2012"
@@ -1203,6 +1203,10 @@ wikipedia:
   summary: "Nice Work If You Can Get It is a musical featuring songs by George and Ira Gershwin, with a book written by Joe DiPietro, and based on material by Guy Bolton and P. G. Wodehouse. Nice Work premiered on Broadway in April 2012."
   plot: "Act I\nIt's 1927, in the midst of a riotous bachelor party for the oft-married Jimmy Winter (\"Sweet and Lowdown\"). Outside, a trio of bootleggers – Cookie, Billie and Duke – are trying to figure out where to hide the 400 cases of gin they have stashed on their boat. As a stranger approaches, Duke and Cookie rush off. A drunken Jimmy staggers and comes across the pants-wearing Billie and is immediately smitten. He explains his plight – he must marry someone respectable or his mother will disinherit him, so he's marrying someone he doesn't truly love. Billie isn't all that interested in his tale of woe, until he reveals that he has a huge Long Island beach house that he never uses, so she swipes his wallet to discover the address. Jimmy assumes Billie is falling for him, but Billie insists that love is for suckers. Jimmy vehemently disagrees (\"Nice Work If You Can Get It\"). Jimmy passes out, and Billie focuses on this interesting man unconscious on the ground before her (\"Nice Work If You Can Get It - Reprise\"). Cookie and Duke rush back on, and Billie tells them that she found a place to store their bootleg – a Long Island beach house. A police whistle pierces the air, and the bootleggers scatter. Senator Max Evergreen and Chief Berry enter, along with Duchess Estonia Dulworth, who has brought along her Vice Squad and vows to rid society of its greatest evil (\"Demon Rum\").\nThe next morning, Billie, Cookie and Duke have stored their 400 cases of gin in the cellar of Jimmy's ritzy beach house. Eileen Evergreen, the finest interpreter of modern dance in the world, enters with Jimmy. They were married that morning, and they are on their honeymoon, though Eileen has yet to allow Jimmy to touch her. Cookie, disguised as a butler, enters and they naturally assume he's their servant. They send him off, and Eileen tells Jimmy that she's ready for the honeymoon shenanigans to begin – as soon as she takes a bath. She exits into the house as Billie enters, stunned to see Jimmy. Jimmy has no memory of meeting her last night, and as Jimmy flirts with her, Billie confesses that she's never been kissed. Strictly for educational purposes, Jimmy kisses Billie, and she realizes what she's been missing (\"Someone to Watch Over Me\").\nFour and a half hours later, Eileen is still bathing (\"Delishious\"). In the ritzy living room, Cookie and Billie devise a plan for Billie to distract Jimmy from the 400 cases of gin in his cellar. Billie runs off as Jimmy enters, followed by a gaggle of chorus girls who invite him for a group swim, which Jimmy almost accepts (\"I've Got to be There\"). Eileen enters with a flourish, and just as she is about to let Jimmy touch her, he receives a telegram revealing that his last wife has refused to sign the annulment, and an irate Eileen storms off to get her father. That night in Jimmy's ritzy bedroom, Billie breaks in and tries to seduce him, badly (\"Treat Me Rough\"). Chief Berry, who has been pursuing Billie, barges in to arrest her. But Jimmy convinces him that Billie is actually his newest wife (\"Let's Call the Whole Thing Off\") and Billie and Jimmy are forced to spend the whole night together in his bedroom.\nThe next morning, Jeannie, a happy-go-lucky chorus girl, comes upon Duke, a lug from New Jersey, and mistakes him for an actual English Duke. Duke, who is perpetually nervous around women, tries to escape, but Jeannie does everything in her power to  get him to notice her (\"Do it Again\").\nIn the ritzy living room, Jimmy and Billie realize that they are hopelessly in love (\"'S Wonderful\") But Eileen returns with her father – the ultra-conservative Senator Evergreen – and her aunt – the Duchess  Estonia Dulworth – to demand that Jimmy and Eileen have a legal wedding. Jimmy has no choice but to marry Eileen, and Billie pretends to be a cockney maid so she can stick around and guard the bootleg. As Eileen beelines towards the cellar to get the wedding china, Jimmy and Cookie frantically distract the wedding party away …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2012-actress-musical-03"
     award: "tony"
@@ -1384,7 +1388,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2012
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1564,7 +1568,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-actress-in-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2012
     category: "Outstanding Actress in a Musical"
@@ -1579,7 +1583,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-costume-design-00"
+  - id: "playbill-329976-2012-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2012
     category: "Outstanding Costume Design"
@@ -1609,7 +1613,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-book-of-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2012
     category: "Outstanding Book of a Musical"
@@ -1624,7 +1628,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2012
     category: "Outstanding Featured Actress in a Musical"
@@ -1639,7 +1643,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"
@@ -1654,7 +1658,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-director-of-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2012
     category: "Outstanding Director of a Musical"
@@ -1669,7 +1673,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
-  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2012
     category: "Outstanding Featured Actor in a Musical"

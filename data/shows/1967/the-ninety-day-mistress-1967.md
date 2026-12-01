@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321597"
 title: "The Ninety Day Mistress"
 slug: "the-ninety-day-mistress-1967"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "The Ninety Day Mistress is a 1967 sex comedy play. The original production starred Walter Abel, Martin Milner and Dyan Cannon and ran for 24 performances."
   plot: "A woman, Leona, will only go out with men for ninety days. She picks up a man, Danny, not knowing he's a private investigator hired to investigate her mother Judith."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

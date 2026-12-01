@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323274"
 title: "Ulysses in Nighttown"
 slug: "ulysses-in-nighttown-1974"
@@ -495,6 +495,10 @@ wikipedia:
   summary: "Ulysses in Nighttown is a play based on the fifteenth episode of  James Joyce's 1922 novel Ulysses. It was adapted by Marjorie Barkentin and contains incidental music by Peter Link. The episode it is based on, \"Circe\", is unique in that it is written as a play script.\nThe show opened Off-Broadway in 1958 with Zero Mostel to a long and successful run, earning Mostel an Obie Award. The cast included Robert Brown, Michael Clarke-Laurence, Belita, Susan Steell, James Kenny, Pauline Flanagan, Anne Meara, John Astin, Lucille Patton, Carroll O'Connor, Sean Dillon, Swen Swenson, Aza Bard, Eve Beck, and James Payton. It was put on at the Rooftop Theatre at 111 E Houston Street.\nIt debuted on Broadway on February 15, 1974, at the Winter Garden Theatre and ran for 69 performances. The show had previously done a preview run of 26 performances in Philadelphia. The cast included Zero Mostel, Margery Beddow, Fionnula Flanagan, Gale Garnett, Tommy Lee Jones, John Astin, and David Ogden Stiers.\nIn 1974, the play received six nominations at the 28th Tony Awards, winning for Best Lighting Design in a Play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actor-play-01"
     award: "tony"

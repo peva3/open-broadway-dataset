@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7450"
 title: "Swing!"
 slug: "swing-1999"
@@ -1061,6 +1061,10 @@ wikipedia:
   summary: "Swing! is a musical conceived by Paul Kelly with music by various artists. It celebrates the music of the Swing era of jazz (1930s–1946), including many well-known tunes by artists like Duke Ellington, William \"Count\" Basie, Benny Goodman and others. It received a nomination for the 2000 Tony Award for Best Musical and other Tony Awards."
   plot: "Swing! combines high energy dancing, singing and acrobatics.  There is no dialogue in the show, and the story is told entirely through music and dance. The show tries to recreate the swing style of jazz, which used large bands, fixed musical arrangements and solo-driven improvisations. Together with the development of the music, various forms of swing dancing emerged, varying by geographic regions, such as the Lindyhop or Jitterbug in Harlem or the Whip in Houston.\nThere are also story-driven numbers for example \"I'll Be Seeing You\", with Scott Fowler and Carol Bentley doing a Gene Kelly kind of ballet.\nThe show includes music and dance styles from early swing, West Coast, to other jazz styles, and even hip-hop (as shown as in an all-male version of \"Boogie Woogie Bugle Boy\"). Some of the individual couples, for example Ryan Francois and Jenny Thomas, perform their own choreography. Francois and Thomas are established stars in the world of swing, having been the Lindy champions in 1997 The American Swing Dance Championships and the U.S. Open Championships.\nSome of the songs have new lyrics, but most are well-known swing-era hits, including \"It Don't Mean a Thing (If It Ain't Got That Swing)\"; \"Sing, Sing, Sing\", \"Jumpin at the Woodside\"; and \"Boogie Woogie Bugle Boy (of Company B)\"."
   awards_text: null
+synopsis:
+  text: "Music by Duke Ellington, Benny Goodman, Hoagy Carmichael and many other big-band era favorites propels this song and dance revue."
+  source: "playbill"
+  url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
 awards:
   - id: "tony-2000-actress-featured-role-musical-01"
     award: "tony"
@@ -1212,7 +1216,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
-  - id: "playbill-7450-2000-outstanding-choreography-00"
+  - id: "playbill-7450-2000-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2000
     category: "Outstanding Choreography"
@@ -1257,7 +1261,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
-  - id: "playbill-7450-2000-theatre-world-award-00"
+  - id: "playbill-7450-2000-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2000
     category: "Theatre World Award"
@@ -1652,6 +1656,7 @@ Some of the songs have new lyrics, but most are well-known swing-era hits, inclu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Swing!](https://en.wikipedia.org/wiki/Swing%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/swing-st-james-theatre-vault-0000004171): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

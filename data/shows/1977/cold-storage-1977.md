@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323363"
 title: "Cold Storage"
 slug: "cold-storage-1977"
@@ -187,6 +187,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323363-1977-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

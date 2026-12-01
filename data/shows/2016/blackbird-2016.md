@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331396"
 title: "Blackbird"
 slug: "blackbird-2016"
@@ -341,6 +341,10 @@ wikipedia:
   summary: "Blackbird is a 2005 play written by Scottish playwright David Harrower. It was inspired in part by the crimes of sex offender Toby Studebaker, and depicts a young woman meeting a middle-aged man fifteen years after being sexually abused by him when she was twelve.\nDavid Harrower's Blackbird is not to be confused with the Adam Rapp play of the same name."
   plot: "At his workplace, 55-year-old Ray Brooks is shocked to be visited by a young woman, 27-year-old Una Spencer. Fifteen years earlier, Ray had sexually assaulted Una for three months when Una was twelve and Ray was forty; subsequently, Ray had been jailed for three years for statutory rape. Ultimately, they ran off together, and, while Ray was taking time to compose himself after realising what he had just done, he left her alone in a motel room. She got worried and left to find him, which led to both of them frantically searching for one another and raising suspicions within the small coastal town where they were staying. Eventually, a couple out walking their dog took Una in and called the police after learning why she was there. Ray was then arrested and imprisoned. Upon his release, he managed to establish a reasonably successful new life under another name, but Una recognised him in a photograph and tracked him down.\nRay takes Una to the office break room, where the two engage in a long and difficult confrontation involving Una's continuing struggles to understand and come to terms with the abuse and her intensely conflicting emotions, which pivot between anger, curiosity, confusion, and even a persistent attachment to Ray, whom Una loved – and she believed that he loved her. The fearful Ray, who is himself trying to forget the past and the potential feelings he had for Una, parries her demanding questions and descriptions of her feelings and experiences, all the while uncertain of her intentions."
   awards_text: null
+synopsis:
+  text: "Una and Ray had a relationship fifteen years ago and haven’t set eyes on each other since. Now she’s found him again."
+  source: "playbill"
+  url: "https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145"
 awards:
   - id: "tony-2016-actor-play-02"
     award: "tony"
@@ -638,6 +642,7 @@ Ray takes Una to the office break room, where the two engage in a long and diffi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blackbird (play)](https://en.wikipedia.org/wiki/Blackbird_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

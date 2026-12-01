@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321713"
 title: "An Evening With Richard Nixon and..."
 slug: "an-evening-with-richard-nixon-and-1972"
@@ -329,6 +329,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321713-1972-outstanding-performance-00"
     award: "Outstanding Performance"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317924"
 title: "Experience Unnecessary"
 slug: "experience-unnecessary-1931"
@@ -155,6 +155,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "After Experience Unnecessary closed at the Longacre Theatre, the production went on a road tour. It then returned to New York for a return engagement at the National Theatre."
+  source: "playbill"
+  url: "https://playbill.com/production/experience-unnecessary-longacre-theatre-vault-0000007000"
 awards: []
 source_material:
   work: null
@@ -171,7 +175,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -289,7 +292,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After Experience Unnecessary closed at the Longacre Theatre, the production went on a road tour. It then returned to New York for a return engagement at the National Theatre.
+
+*Synopsis from [Playbill](https://playbill.com/production/experience-unnecessary-longacre-theatre-vault-0000007000).*
 
 ## Data Gaps
 
@@ -298,7 +303,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -308,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/experience-unnecessary-longacre-theatre-vault-0000007000): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2877"
 title: "Lena Horne: \"The Lady and Her Music\""
 slug: "lena-horne-the-lady-and-her-music-1981"
@@ -270,6 +270,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2877-1981-outstanding-musical-00"
     award: "Outstanding Musical"

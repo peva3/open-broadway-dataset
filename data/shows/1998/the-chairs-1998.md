@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324086"
 title: "The Chairs"
 slug: "the-chairs-1998"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "The Chairs (French: Les Chaises) is a one-act play by Eugène Ionesco, described as an absurdist \"tragic farce\". It was first performed in Paris in 1952."
   plot: "An old married couple are alone waiting for guests to arrive. The Old Man tells a favourite story from their past, and the Old Woman, who seems to be both wife and mother, says he could have been much more in life than a caretaker. He says he has a great message for mankind, and has engaged an orator to deliver it to their guests. When the guests arrive, they are invisible to the audience, yet the couple bring chairs and engage them in conversation. They include the Old Man's former lover and a photographer with whom the Old Woman flirts. The old couple tell them contradictory stories about their past lives. They frantically arrange chairs for more and more invisible guests. The room appears to be packed and the couple act as ushers. They are very excited when the Emperor arrives, also invisible. The Old Man talks with increasing grandiosity about his life and the message that he hopes will save mankind. When the Orator arrives (a real person), the old couple leap from separate windows to their deaths. The Orator tries to speak but only makes the guttural sound of a deaf-mute. He writes a few jumbled words on a blackboard, and then exits leaving only the chairs and sounds of an invisible audience."
   awards_text: null
+synopsis:
+  text: "An eccentric old couple entertains and provides chairs for a growing number of invisible guests, in Eugene Ionesco's absurdist play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386"
 awards:
   - id: "tony-1998-actor-play-01"
     award: "tony"
@@ -634,6 +638,7 @@ An old married couple are alone waiting for guests to arrive. The Old Man tells 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chairs](https://en.wikipedia.org/wiki/The_Chairs) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314017"
 title: "Rodney Dangerfield On Broadway!"
 slug: "rodney-dangerfield-on-broadway-1988"
@@ -99,6 +99,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

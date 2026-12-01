@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321319"
 title: "Who Was That Lady I Saw You With?"
 slug: "who-was-that-lady-i-saw-you-with-1958"
@@ -271,6 +271,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-stage-technician-01"
     award: "tony"

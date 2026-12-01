@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331482"
 title: "Heisenberg"
 slug: "heisenberg-2016"
@@ -291,6 +291,10 @@ wikipedia:
   summary: "Heisenberg is a play by English playwright Simon Stephens. It opened off-Broadway on June 3, 2015, in a Manhattan Theatre Club production at New York City Center (Stage II), under the direction of Mark Brokaw. The production transferred to Broadway's Samuel J. Friedman Theatre opening on October 13, 2016. Both productions starred Mary-Louise Parker and Denis Arndt.\nThe play opened at Wyndham's Theatre in London's West End on October 3, 2017. The production starred Anne-Marie Duff and Kenneth Cranham.\nHeisenberg should not be confused with the play Copenhagen by Michael Frayn, about the physicist Werner Heisenberg."
   plot: "Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet in a London railway station. They begin a relationship and eventually travel to New Jersey to search for Georgie's missing son."
   awards_text: "2017 Tony Award for Best Actor in a Play nominee for Denis Arndt"
+synopsis:
+  text: "Amidst the bustle of a crowded London train station, Georgie spots Alex, a much older man, and plants a kiss on his neck. This electric encounter thrusts these two strangers into a fascinating and life-changing game."
+  source: "playbill"
+  url: "https://playbill.com/production/heisenberg-samuel-j-friedman-theatre-vault-0000014158"
 awards:
   - id: "tony-2017-actor-play-01"
     award: "tony"
@@ -517,5 +521,6 @@ Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heisenberg (play)](https://en.wikipedia.org/wiki/Heisenberg_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/heisenberg-samuel-j-friedman-theatre-vault-0000014158): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

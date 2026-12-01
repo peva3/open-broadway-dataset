@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314185"
 title: "Crashing Through"
 slug: "crashing-through-1928"
@@ -165,6 +165,10 @@ wikipedia:
   summary: "Crashing Through may refer to:\n\nCrashing Through (album), a 2002 box set by Beat Happening\nCrashing Through (film), a 1928 American silent Western film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323649"
 title: "Fifth of July"
 slug: "fifth-of-july-1980"
@@ -310,6 +310,10 @@ wikipedia:
   summary: "Fifth of July is a 1978 play by Lanford Wilson. Set in rural Missouri in 1977, it revolves around the Talley family and their friends, and focuses on the disillusionment in the wake of the Vietnam War. It premiered on Broadway in 1980 and was later produced as a made-for-television movie.\nThe play is part of the Talley Trilogy, a series of Wilson plays revolving around the Talley family of Lebanon, Missouri. The other plays, both set on July 4, 1944, are Talley's Folly, a one-act dialogue between Sally Talley and her husband-to-be, Matthew Friedman, and Talley & Son, the story of a power struggle between Sally's father and grandfather."
   plot: "Kenneth Talley Jr. is a gay double amputee Vietnam veteran living in his childhood home with his boyfriend, botanist Jed Jenkins. At the beginning of the play, he is due to return to his former high school to teach English, but has decided not to. Visiting Ken and Jed are Ken's sister, June Talley, and her daughter, Shirley, as well as Ken and June's longtime friends, John Landis and his wife Gwen, inheritor of a large industrial copper conglomerate. John is ostensibly visiting to purchase the Talley house for Gwen to convert to a recording studio, so that she can have a career as a country singer. Unbeknownst to anyone but June, John and Ken, Shirley is actually John's daughter, and the visit is also his attempt to gain joint custody of Shirley. Ken, meanwhile, believes that the singing career is a way of distracting Gwen so that John can take over her business. Other visitors include Weston Hurley, Gwen's guitarist, and Ken's aunt, Sally Talley, who still has her husband Matt's ashes in a candy box a year after his death. The play culminates with a \"bidding war\" between Sally and John for the house, after it is revealed that Ken plans on selling it to Landis. Sally ultimately outbids Landis and says she will give the house to Jed so he can finish his garden."
   awards_text: null
+synopsis:
+  text: "A paraplegic Vietnam War veteran prepares to sell his family's Missouri homestead to fellow college radicals of the 1960. This is one of Lanford Wilson's three plays about the Talley family."
+  source: "playbill"
+  url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
 awards:
   - id: "tony-1981-actress-featured-role-play-00"
     award: "tony"
@@ -722,5 +726,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fifth of July (play)](https://en.wikipedia.org/wiki/Fifth_of_July_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

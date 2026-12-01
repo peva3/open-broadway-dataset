@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311803"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-2001"
@@ -114,6 +114,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Austin’s hottest holiday tradition returns with new music and surprises! ZACH’s adaptation of Dickens’ A Christmas Carol is a musical sleigh ride through rhythm and time, infusing the traditional Victorian story with a score that spans all genres and eras. This family-friendly spectacular creates a joyous spirit that has everyone dancing in the aisles. Join the Cratchit family and three soulful ghosts as they take Scrooge on a joyride to rediscover his heart and love for human kindness."
+  source: "playbill"
+  url: "https://playbill.com/production/a-christmas-carol-marquis-theatre-vault-0000008184"
 awards: []
 source_material:
   work: null
@@ -128,7 +132,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -271,7 +274,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Austin’s hottest holiday tradition returns with new music and surprises! ZACH’s adaptation of Dickens’ A Christmas Carol is a musical sleigh ride through rhythm and time, infusing the traditional Victorian story with a score that spans all genres and eras. This family-friendly spectacular creates a joyous spirit that has everyone dancing in the aisles. Join the Cratchit family and three soulful ghosts as they take Scrooge on a joyride to rediscover his heart and love for human kindness.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-christmas-carol-marquis-theatre-vault-0000008184).*
 
 ## Data Gaps
 
@@ -279,7 +284,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -289,4 +293,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-marquis-theatre-vault-0000008184): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

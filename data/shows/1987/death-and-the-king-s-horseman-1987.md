@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323685"
 title: "Death and the King's Horseman"
 slug: "death-and-the-king-s-horseman-1987"
@@ -518,6 +518,10 @@ wikipedia:
   summary: "Death and the King's Horseman is a play by Wole Soyinka. It is based on a real incident that took place in Nigeria during the colonial era, where the horseman of a Yoruba King was prevented from committing ritual suicide by the colonial authorities. In addition to the intervention of the colonial authorities, Soyinka calls the horseman's own conviction toward suicide into question, posing a problem that throws off the community's balance.\nSoyinka wrote the play in Cambridge, where he was a fellow at Churchill College during his political exile from Nigeria. He has also written a preface to the play, explaining what he sees as the greatest misconceptions in understanding it. In particular, he says that the play should not be considered as \"clash of cultures.\" Rather, the play demonstrates the need for interaction between African and European cultures, as per Soyinka's post-Biafran cultural philosophy."
   plot: "Death and the King's Horseman builds upon the true story on which Soyinka based the play. It focuses on the character of Elesin, the King's Horseman of the title. According to some Yoruba traditions, the death of the king must be followed by the ritual suicide of the king's horseman, alongside the king's dog and horse, because the horseman's spirit is essential to helping the King's spirit ascend to the afterlife.  Otherwise, the king's spirit will wander the earth and bring harm to his people. The first half of the play documents the process of this ritual, with the potent, life-loving figure Elesin living out his final day in celebration before the ritual process begins. At the last minute, the local colonial administrator, Simon Pilkings, intervenes, the suicide being viewed as illegal and unnecessary by the colonial authorities.\nIn the play, the result for the community is catastrophic, as the breaking of the ritual means the disruption of the cosmic order of the universe and thus the well-being and future of the collectivity is in doubt. The community blames Elesin as much as Pilkings, accusing him of being too attached to the earth to fulfil his spiritual obligations. Events lead to tragedy when Elesin's son, Olunde, who has returned to Nigeria from studying medicine in Europe, takes on the responsibility of his father and commits ritual suicide in his place so as to restore the honour of his family and the order of the universe. Consequently, Elesin kills himself, condemning his soul to a degraded existence in the next world. In addition, the dialogue of the native suggests that this may have been insufficient and that the world is now \"adrift in the void\".\nAnother Nigerian playwright, Duro Ladipo, had already written a play in the Yoruba language based on this incident, called Oba waja (\"The King is Dead\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

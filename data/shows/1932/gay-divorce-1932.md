@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4720"
 title: "Gay Divorce"
 slug: "gay-divorce-1932"
@@ -320,6 +320,10 @@ wikipedia:
   summary: "Gay Divorce is a musical with music and lyrics by Cole Porter and book by Dwight Taylor, adapted by Kenneth Webb and Samuel Hoffenstein. It was Fred Astaire's last Broadway show and featured the hit song \"Night and Day\" in which Astaire danced with co-star Claire Luce.\nRKO Radio Pictures released a film production of the musical  in 1934, starring Astaire and Ginger Rogers, renamed The Gay Divorcee."
   plot: "Guy Holden, an American writer traveling in England, falls madly in love with a woman named Mimi, who disappears after their first encounter. To take his mind off his lost love, his friend Teddy Egbert, a British attorney, takes him to Brighton, where Egbert has arranged for a \"paid co-respondent\" to assist his client in obtaining a divorce from her boring, aging, geologist husband Robert.\nWhat Holden does not know is that the client is none other than Mimi, who in turn mistakes him — because he is too ashamed of his occupation to say what it is, namely pseudonymously writing cheap \"bodice ripper\" romance novels — for the paid co-respondent.\nAt the end, when her husband appears, he is unconvinced by the faked adultery—but is then unwittingly revealed, by the waiter at the resort, to have been genuinely adulterous himself."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

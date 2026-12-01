@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323310"
 title: "A Matter of Gravity"
 slug: "a-matter-of-gravity-1976"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "A Matter of Gravity is a play by Enid Bagnold."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1976-scenic-designer-01"
     award: "tony"

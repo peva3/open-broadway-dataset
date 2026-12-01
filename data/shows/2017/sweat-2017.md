@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331748"
 title: "Sweat"
 slug: "sweat-2017"
@@ -468,6 +468,10 @@ wikipedia:
   summary: "Sweat is a 2015 play by American playwright Lynn Nottage. It won the 2017 Pulitzer Prize for Drama. The play premiered at the Oregon Shakespeare Festival in 2015; it was produced Off-Broadway in 2016 and on Broadway in 2017. The play is centered on the working class of Reading, Pennsylvania."
   plot: "The play portrays a meeting between a parole officer and two ex-convicts, and three women who were childhood friends and had worked in the same factory. Most of the action takes place in a fictional bar in Reading, Pennsylvania.\nThere are a group of friends that work for the steel factory, named Tracey, Cynthia and Jessie. Tracey is a middle-aged white woman. She loves to hang out at the bar with her friends and she has a gruff kind of humor. She cannot stand the way Reading has been changing over the years. Her friend Cynthia is a black woman who also loves to hang out with her friends at the bar and is a hardworking woman in the factory. She is on and off with her husband, Brucie, who is addicted to drugs. During the play, Cynthia applies and is hired for a managing job at the plant which causes tension. Jessie, another worker at the factory, is not so happy with how her life has turned out and has a problem with alcohol abuse. This is shown in many of the bar scenes. Stan, the bartender, used to work at the plant, but he was injured in a factory accident. Oscar, the busboy at the bar, is Colombian and is not acknowledged often by the patrons. Some characters use xenophobic slurs towards Latinos and show him that he isn't welcome in the Olstead factory. Jason is a white man who is Tracey's son. His best friend is Chris, Cynthia’s son. They both work at the factory and worry that they will be laid off. They both are arrested for assault and are released eight years later.\nNottage shifts in time, switching scenes and showing events of eight years earlier. Variety quotes the bartender, Stan, as warning the other characters that \"You could wake up tomorrow and all your jobs are in Mexico\", to which the characters respond with lethargy and disbelief. Variety described Nottage as going into \"the heart of working-class America\". Reviews of the play have described the characters as representing blue-collar workers who voted in Donald Trump as president.\nThe play also examines the disintegration of a friendship, after two of the women – one white, one black – apply for the same management job. The latter character gets the position, but soon the company moves jobs to Mexico. The trade union goes on strike, and company management locks out the workers. The management/worker division begins to separate the friends, and racial tensions separate them further."
   awards_text: null
+synopsis:
+  text: "Reading, Pennsylvania is a blue-collar town with generations of hardworking folks, many of whom work at Olstead’s factory and down cold beers together after hours. But the post-Y2K economy is changing, NAFTA is a new reality and rumors fly about layoffs. Promotions and pride inevitably collide, forming cracks in decades-old friendships that crumble when the factory breaks with the union. From the politically charged opening scene to its electrifying conclusion, Sweat boldly confronts issues of race, immigration, deindustrialization and the ever-slipping grip on middle-class life — all with Nottage’s signature humor and heart."
+  source: "playbill"
+  url: "https://playbill.com/production/sweat-studio-54-2016-2017"
 awards:
   - id: "tony-2017-actress-featured-role-play-01"
     award: "tony"
@@ -544,7 +548,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
-  - id: "playbill-331748-2017-outstanding-play-00"
+  - id: "playbill-331748-2017-outstanding-play-01"
     award: "Outstanding Play"
     year: 2017
     category: "Outstanding Play"
@@ -574,7 +578,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweat-studio-54-2016-2017"
-  - id: "playbill-331748-2017-distinguished-performance-00"
+  - id: "playbill-331748-2017-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2017
     category: "Distinguished Performance"
@@ -894,6 +898,7 @@ The play also examines the disintegration of a friendship, after two of the wome
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweat (play)](https://en.wikipedia.org/wiki/Sweat_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/sweat-studio-54-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

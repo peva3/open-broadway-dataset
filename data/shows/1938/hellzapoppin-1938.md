@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5059"
 title: "Hellzapoppin"
 slug: "hellzapoppin-1938"
@@ -628,6 +628,10 @@ wikipedia:
   summary: "Hellzapoppin' can refer to:\n\nHellzapoppin (musical), a 1938 musical\nHellzapoppin' (film), a 1941 film\nHellzapoppin, a one-shot 1972 television variety show\nHellzapoppin' (album), a 1992 album by New Zealand band The 3Ds"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

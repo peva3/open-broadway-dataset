@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-titanque-2026-03-29"
 title: "Titaníque"
 slug: "titanique-2026"
@@ -621,6 +621,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "This global splash hit reimagines Jack and Rose’s timeless love story aboard the ship of dreams through the French-Canadian eyes of someone who was totally there: Céline Dion! (Not the real Céline — but she would approve.) The superstar singer remembers the doomed romance with more shocking twists, mega-diva antics, and face-melting vocals belting her favorite hit songs – and not even an iceberg can stop her."
+  source: "playbill"
+  url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
 awards:
   - id: "tony-2026-best-musical-02"
     award: "tony"
@@ -712,7 +716,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
-  - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-titanque-2026-03-29-2026-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -817,7 +821,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/titanique-broadway-st-james-theatre-2026"
-  - id: "playbill-pb-titanque-2026-03-29-2026-distinguished-performance-00"
+  - id: "playbill-pb-titanque-2026-03-29-2026-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"
@@ -842,7 +846,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1074,12 +1077,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This global splash hit reimagines Jack and Rose’s timeless love story aboard the ship of dreams through the French-Canadian eyes of someone who was totally there: Céline Dion! (Not the real Céline — but she would approve.) The superstar singer remembers the doomed romance with more shocking twists, mega-diva antics, and face-melting vocals belting her favorite hit songs – and not even an iceberg can stop her.
+
+*Synopsis from [Playbill](https://playbill.com/production/titanique-broadway-st-james-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1090,6 +1094,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/titanique-broadway-st-james-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

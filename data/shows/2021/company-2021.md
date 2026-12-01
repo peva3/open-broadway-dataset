@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333346"
 title: "Company"
 slug: "company-2021"
@@ -838,6 +838,10 @@ wikipedia:
   summary: "Company is a musical with music and lyrics by Stephen Sondheim and book by George Furth. The original 1970 production was nominated for a record-setting 14 Tony Awards, winning six. Company was among the first book musicals to deal with contemporary dating, marriage, and divorce, and is a notable example of a concept musical lacking a linear plot. In a series of vignettes, Company follows bachelor Bobby interacting with his married friends, who throw a party for his 35th birthday."
   plot: "In the early 1990s, Furth and Sondheim revised the libretto, cutting and altering dialogue that had become dated and rewriting the end of act one. This synopsis is based on the revised libretto."
   awards_text: "Source: Internet Broadway database\n\nSource: Internet Broadway Database\n\nDue to a performer only being allowed to win the Drama League Award for Distinguished Performance once in their lifetime, LuPone wasn't able to be officially nominated again; she was however given an honorable mention for her work in Company."
+synopsis:
+  text: "In a series of vignettes, New York bachelor Bobby learns about the perils and pleasures of love, marriage, dating and divorce from his married friends."
+  source: "playbill"
+  url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-revival-of-a-musical-00"
     award: "tony"
@@ -1064,7 +1068,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
-  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
@@ -1109,7 +1113,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
-  - id: "playbill-333346-2022-outstanding-revival-of-a-musical-00"
+  - id: "playbill-333346-2022-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2022
     category: "Outstanding Revival of a Musical"
@@ -1154,7 +1158,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
-  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2022
     category: "Outstanding Featured Actress in a Musical"
@@ -1169,7 +1173,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
-  - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2022
     category: "Outstanding Featured Actor in a Musical"
@@ -1513,6 +1517,7 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321503"
 title: "The Changeling"
 slug: "the-changeling-1964"
@@ -418,6 +418,10 @@ wikipedia:
   summary: "The Changeling is a Jacobean tragedy written by Thomas Middleton and William Rowley. Widely regarded as being among the best tragedies of the English Renaissance, the play has accumulated a large amount of critical commentary.\nThe play was licensed for performance by Sir Henry Herbert, the Master of the Revels, on 7 May 1622, and was first published in 1652 by the bookseller Humphrey Moseley."
   plot: "There are two parallel plots. The main plot in Alicante (\"Alligant\") focuses on Beatrice-Joanna; Alonzo, to whom she is betrothed; and Alsemero, whom she loves. To rid herself of Alonzo, Beatrice makes De Flores (who secretly loves her) murder him. This, predictably, has a tragic outcome. The sub-plot in the madhouse involves Alibius and his young wife Isabella. Franciscus and Antonio are in love with her and pretend to be a madman and a fool, respectively, to see her. Lollio also wants her. This ends comically."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322626"
 title: "The Land Is Bright"
 slug: "the-land-is-bright-1941"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "The Land Is Bright is a 1941 dramatic play by George S. Kaufman and Edna Ferber.\nThe play, which opened as World War II raged and shortly before American entry into that war, is an epic with patriotic themes. It covers three generations of the fictional Kincaid family, robber barons who made their family fortune with questionable tactics in the 19th century (the family patriarch may have actually robbed, cheated, and even murdered in his rise from humble railroad worker to multi-millionaire). The second and third acts follow the family over the next generations as they strive to become acceptable in respectable New York high society. The second and some of the third generation engages in much difficult behavior (consorting with murderous gangsters, multiple marriages, abandoning America) but as the play moves to current time the last generation redeems the family: the patriarch's grandson abjures the pursuit of wealth to serve in the government for the emergency, one great-grandson has enlisted in the Air Corps, and most of the other Kincaids exhibit redemptive behavior and learn the nature of patriotic sacrifice in order to become true Americans. The final act ends with a rousing …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

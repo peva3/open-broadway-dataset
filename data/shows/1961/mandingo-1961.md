@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321397"
 title: "Mandingo"
 slug: "mandingo-1961"
@@ -224,6 +224,10 @@ wikipedia:
   summary: "Mandingo is an American theatrical play written by Jack Kirkland and based on the 1957 novel of the same name by Kyle Onstott. The cast of the Broadway production included Dennis Hopper, Brooke Hayward, Franchot Tone, Rockne Tarkington, and Georgia Burke. The story was made into a film by Paramount Pictures in 1975, directed by Richard Fleischer."
   plot: "An African slave is trained to fight other slaves on an antebellum Southern plantation."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

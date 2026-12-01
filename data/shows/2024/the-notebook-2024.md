@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thenotebook-2024-02-11"
 title: "The Notebook"
 slug: "the-notebook-2024"
@@ -733,6 +733,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Relive the romance! Based on the best-selling novel that inspired the iconic film, this world premiere new musical is led by a powerhouse creative team, teaming up to stage a deeply moving portrait of the enduring power of love. Beginning with a whirlwind summer romance, the decades-long love story between a mill worker named Noah and a privileged debutante named Allie spans a lifetime—in spite of the differences that threaten to pull them apart."
+  source: "playbill"
+  url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
 awards:
   - id: "tony-2024-best-book-of-a-musical-02"
     award: "tony"
@@ -794,7 +798,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
-  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-00"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-01"
     award: "Outstanding Featured Performer in a Musical"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
@@ -854,7 +858,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
-  - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-00"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -894,7 +898,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1132,12 +1135,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Relive the romance! Based on the best-selling novel that inspired the iconic film, this world premiere new musical is led by a powerhouse creative team, teaming up to stage a deeply moving portrait of the enduring power of love. Beginning with a whirlwind summer romance, the decades-long love story between a mill worker named Noah and a privileged debutante named Allie spans a lifetime—in spite of the differences that threaten to pull them apart.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1148,6 +1152,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

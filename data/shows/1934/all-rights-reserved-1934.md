@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314097"
 title: "All Rights Reserved"
 slug: "all-rights-reserved-1934"
@@ -195,6 +195,10 @@ wikipedia:
   summary: "All Rights Reserved is a 1935 comedy play by the British writer N.C. Hunter.\nIt was first performed at the King's Theatre in Hammersmith. It then transferred to the Criterion Theatre, where it ran for 86 performances between 30 April and 13 July 1935. The cast included Nora Swinburne, Ronald Squire, Edmund Breon and Esma Cannon."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

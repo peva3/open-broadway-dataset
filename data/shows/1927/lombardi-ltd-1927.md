@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316101"
 title: "Lombardi, Ltd."
 slug: "lombardi-ltd-1927"
@@ -197,6 +197,10 @@ wikipedia:
   summary: "Lombardi, Ltd. (also sometimes styled Lombardi Limited in publicity materials) is a surviving 1919 American silent feature comedy film. It was adapted by June Mathis from a 1917 play of the same name by Frederick and Fanny Hatton, and directed by Jack Conway. Warner Baxter had an early uncredited minor role in the film."
   plot: "Tito Lombardi's struggling Fifth Avenue couture house is spiraling into financial failure. Through a Broadway investor he meets and falls for a showgirl who soon proves to be a gold-digger; his attractive but unassuming female assistant Norah loves him but has never made her feelings known. With money from a third-party inheritance and some ingenuity on Norah's part, the House of Lombardi is resurrected. Lombardi and Norah find true love together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

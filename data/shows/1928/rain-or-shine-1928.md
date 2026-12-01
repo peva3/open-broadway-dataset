@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2114"
 title: "Rain or Shine"
 slug: "rain-or-shine-1928"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "Rain or Shine is a musical in two acts with music by Milton Ager and Owen Murphy, lyrics by Jack Yellen, and a book by James Gleason and Maurice Marks. Set in Higginstown, Rhode Island, the musical takes place within a circus and features a variety of circus acts in addition to the typical song and dance numbers from a musical of its time period. It was one of several hit Broadway musicals in 1928."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

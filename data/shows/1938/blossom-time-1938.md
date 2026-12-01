@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3586"
 title: "Blossom Time"
 slug: "blossom-time-1938"
@@ -283,6 +283,10 @@ wikipedia:
   summary: "Blossom Time may refer to:\n\nBlossom Time (operetta), a 1921 English-language adaptation of the operetta Das Dreimäderlhaus\nBlossom Time (1934 film), a British musical drama film, based on the operetta Das Dreimäderlhaus\nBlossom Time (1940 film), a Swedish drama film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

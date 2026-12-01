@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11402"
 title: "The Coast of Utopia: Part 1 - Voyage"
 slug: "the-coast-of-utopia-part-1-voyage-2006"
@@ -753,6 +753,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

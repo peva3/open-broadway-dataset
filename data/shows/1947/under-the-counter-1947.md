@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321006"
 title: "Under the Counter"
 slug: "under-the-counter-1947"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "Under the Counter is a musical comedy composed by Manning Sherwin from a book by Arthur Macrae with lyrics by Harold Purcell. The plot is centred around shortages and black market activity during wartime rationing.\nAfter premiering at the Grand Theatre, Leeds, before transferring for a lengthy run of 665 performances at the Phoenix Theatre in London's West End between 22 November 1945 and 5 July 1947. It starred Cicely Courtneidge, who was replaced for a month by Florence Desmond before she returned to the role. It was produced by Courtneidge's husband Jack Hulbert. The cast also included Cyril Raymond, Thorley Walters, Hartley Power, Robert Dorning, Irene Handl and Jeanne Stuart. It then toured the British provincial theatres.\nIn late 1947, the musical ran for 27 performances at the Shubert Theatre on Broadway, with Courtneidge and several other cast members reprising their roles alongside Ballard Berkeley and Wilfred Hyde-White. Critics praised Courtnedge but were critical of the plot and musical numbers. It was the first British musical to transfer to New York in a decade, and its failure discouraged other producers for several years. Courtneidge took the play to tour Australia …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

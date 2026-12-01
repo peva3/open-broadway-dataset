@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321760"
 title: "My Sister, My Sister"
 slug: "my-sister-my-sister-1974"
@@ -224,6 +224,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321760-1974-outstanding-new-playwright-00"
     award: "Outstanding New Playwright"

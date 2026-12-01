@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317418"
 title: "Wednesday's Child"
 slug: "wednesday-s-child-1934"
@@ -216,6 +216,10 @@ wikipedia:
   summary: "Wednesday's Child is a 1934 Broadway two-act drama written by Leopold L. Atlas, produced by H.C. Potter and George Haight, staged by Potter with scenic design created by Tom Adrian Cracraft. It ran for 56 performances from January 16, 1934, to March 1934 at the Longacre Theatre.\nThe play was included in Burns Mantle's The Best Plays of 1933-1934.\nIt was adapted into the 1934 film Wednesday's Child directed by John S. Robertson and starring Edward Arnold and Karen Morley with Frank Thomas Jr. recreating his role as Bobby Phillips. It was also adapted into the 1946 film Child of Divorce."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

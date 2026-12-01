@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3192"
 title: "Angel in the Wings"
 slug: "angel-in-the-wings-1947"
@@ -335,6 +335,10 @@ wikipedia:
   summary: "Angel in the Wings is a 1947 musical revue with songs by Bob Hilliard and Carl Sigman and sketches by Hank Ladd, Ted Luce, Paul Hartman, and Grace Hartman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1948-actor-musical-00"
     award: "tony"

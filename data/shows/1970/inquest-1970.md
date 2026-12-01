@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321669"
 title: "Inquest"
 slug: "inquest-1970"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "Inquest is a 1931 British mystery play written by Michael Barringer. It was first staged as the Windmill Theatre's first performance in 1931, and was later adapted into films in 1931 and 1939. \nA young widow is suspected of murdering her husband by the coroner. To prove her innocence she enlists the help of a leading King's Counsel, who reluctantly agrees to assist her but soon becomes convinced of her innocence. Together they hunt down the real murderer."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

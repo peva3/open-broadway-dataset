@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321535"
 title: "Inadmissible Evidence"
 slug: "inadmissible-evidence-1965"
@@ -229,6 +229,10 @@ wikipedia:
   summary: "Inadmissible Evidence is a play written by John Osborne in 1964. It was film adapted in 1968."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actor-play-03"
     award: "tony"

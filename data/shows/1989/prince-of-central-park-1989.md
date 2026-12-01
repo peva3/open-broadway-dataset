@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6746"
 title: "Prince of Central Park"
 slug: "prince-of-central-park-1989"
@@ -531,6 +531,10 @@ wikipedia:
   summary: "Prince of Central Park is a 1989 Broadway musical with music by Don Sebesky, lyrics by Gloria Nissenson and a book by Evan H. Rhodes.  It is based on Rhodes' 1974 novel The Prince of Central Park and its 1977 television movie adaptation which starred Ruth Gordon and Brooke Shields.  The musical was a notorious flop, losing nearly $2 million and closing after only four performances.  Today, it is best remembered for a humorously negative review by Frank Rich in The New York Times."
   plot: "The musical tells the story of Jay-Jay, a 12-year-old runaway who tries to escape an abusive foster mother and the terrors of New York City by living in a tree in Central Park.  Communicating via chalk messages on a park bench, he begins an unlikely correspondence with Margie Miller, a middle aged divorcé who jogs through the park and whose daughter is conspiring to send her to a Florida retirement village.  Eventually Margie befriends Jay-Jay, helping him to fight off the gangs and drug pushers of the park, while learning about life and herself in the process.  Together they become a sort of surrogate family."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

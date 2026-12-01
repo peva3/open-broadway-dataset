@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2738"
 title: "Operation Sidewinder"
 slug: "operation-sidewinder-1970"
@@ -395,6 +395,10 @@ wikipedia:
   summary: "Operation Sidewinder may refer to:\n\nOperation Sidewinder, a coalition military operation of the Iraq War\nOperation Sidewinder (play), by Sam Shepard, 1970"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2738-1970-outstanding-costume-design-00"
     award: "Outstanding Costume Design"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2878"
 title: "The Moony Shapiro Songbook"
 slug: "the-moony-shapiro-songbook-1981"
@@ -382,6 +382,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-book-musical-02"
     award: "tony"

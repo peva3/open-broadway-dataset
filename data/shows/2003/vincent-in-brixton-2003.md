@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311684"
 title: "Vincent In Brixton"
 slug: "vincent-in-brixton-2003"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "Vincent in Brixton is a 2002 play by Nicholas Wright. The play premiered at London's National Theatre with Jochum ten Haaf in the title role. It transferred to the Playhouse Theatre and later to Broadway.\nIt focuses on artist Vincent van Gogh's time in Brixton, London in 1873. In the play, which is largely fictional, he falls in love with an English widow. It was revived by The Original Theatre Company in 2009.\nVincent Van Gogh was played by Doro Surcel."
   plot: null
   awards_text: "Awards\n2003 Laurence Olivier Award for Best New Play\nNominations\n2003 Tony Award for Best Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2003-actress-play-03"
     award: "tony"
@@ -430,7 +434,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
-  - id: "playbill-311684-2003-outstanding-actress-in-a-play-00"
+  - id: "playbill-311684-2003-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2003
     category: "Outstanding Actress in a Play"
@@ -475,7 +479,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/vincent-in-brixton-john-golden-theatre-vault-0000008381"
-  - id: "playbill-311684-2003-theatre-world-award-00"
+  - id: "playbill-311684-2003-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2003
     category: "Theatre World Award"

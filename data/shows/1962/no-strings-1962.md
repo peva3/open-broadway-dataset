@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6276"
 title: "No Strings"
 slug: "no-strings-1962"
@@ -567,6 +567,10 @@ wikipedia:
   summary: "No Strings is a musical drama with book by Samuel A. Taylor and words and music by Richard Rodgers. No Strings is the only Broadway score for which Rodgers wrote both lyrics and music, and the first musical he composed after the death of his long-time collaborator, Oscar Hammerstein II. The musical opened on Broadway in 1962 and ran for 580 performances.  It received six Tony Award nominations, winning three, for Best Leading Actress in a Musical, Best Original Score and Best Choreography."
   plot: "Fashion model Barbara Woodruff, living in Paris, meets and falls in love with expatriate American David Jordan, a Pulitzer Prize-winning novelist who has suffered from an intense case of writer's block since his arrival in France. She attempts to restore his confidence in his creativity, but the easy life he's enjoying, flitting about Monte Carlo, Honfleur, Deauville, and St. Tropez, is too much of a distraction. Concluding that he can work only if he returns home to Maine, he invites her to go with him; but she realizes she could never have the freedom she enjoys living in Paris. Recognizing they have no future together, they part with \"no strings\" attached."
   awards_text: null
+synopsis:
+  text: "An African-American fashion model in Paris falls for a white American novelist who is enjoying the high life at the expense of his work. She convinces him to return home for inspiration, and he does — without her."
+  source: "playbill"
+  url: "https://playbill.com/production/no-strings-54th-street-theatre-vault-0000003729"
 awards:
   - id: "tony-1962-actor-musical-03"
     award: "tony"
@@ -995,5 +999,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Strings](https://en.wikipedia.org/wiki/No_Strings) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/no-strings-54th-street-theatre-vault-0000003729): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

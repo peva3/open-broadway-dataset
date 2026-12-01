@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322634"
 title: "Cafe Crown"
 slug: "cafe-crown-1942"
@@ -285,6 +285,10 @@ wikipedia:
   summary: "Cafe Crown is a three-act play by Hy Kraft that premiered on Broadway on January 23, 1942, at the Cort Theatre. The cast included Sam Jaffe and Morris Carnovsky. Its action presented \"a motley group of amiable squatters found in a Second Avenue restaurant ... members of the Yiddish theatre\", 21 characters in all. Elia Kazan directed and Boris Aronson designed the set. Brooks Atkinson, writing in The New York Times, called it a \"hospitable comedy\", \"simple but warm-hearted\", set in the cafe where:\n\nEvery one knows every one else. Business is conducted with tremendous outbursts of temperament. No one has any secrets and no one stands on ceremony. They are not exactly one happy family, but they are clannish, emotional, self-contained, cultivated, and loyal to Second Avenue.\nIt ended its run on May 23 after 140 performances. It was revived at the Public Theatre in 1988 with Eli Wallach and Anne Jackson. It moved to Broadway, pared to two acts, in the spring of 1989 and ran for 45 performances.\nA musical version with the same name premiered in 1964. It had music by Albert Hague, lyrics by Marty Brill and a book by Kraft. It opened in previews on Broadway at the Martin Beck Theatre on …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

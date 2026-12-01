@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3713"
 title: "Bring in 'Da Noise, Bring in 'Da Funk"
 slug: "bring-in-da-noise-bring-in-da-funk-1996"
@@ -1313,6 +1313,10 @@ wikipedia:
   summary: "Bring in 'da Noise, Bring in 'da Funk is a musical that debuted Off-Broadway at the New York Shakespeare Festival/Public Theater in 1995 and moved to Broadway in 1996. The show was conceived and directed by George C. Wolfe, and featured music by Daryl Waters, Zane Mark and Ann Duquesnay; lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay; and a book by Reg E. Gaines. The choreography was by Savion Glover."
   plot: null
   awards_text: null
+synopsis:
+  text: "Songs and dance, particularly innovative tap stylings led by choreographer Savion Glover, highlight the history of black men in America from slavery to the present day."
+  source: "playbill"
+  url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
 awards:
   - id: "tony-1996-actor-musical-01"
     award: "tony"
@@ -1562,7 +1566,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1853,12 +1856,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Songs and dance, particularly innovative tap stylings led by choreographer Savion Glover, highlight the history of black men in America from slavery to the present day.
+
+*Synopsis from [Playbill](https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1866,6 +1870,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring in 'da Noise, Bring in 'da Funk](https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

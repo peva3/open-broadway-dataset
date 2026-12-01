@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317383"
 title: "Spring Thaw"
 slug: "spring-thaw-1938"
@@ -161,6 +161,10 @@ wikipedia:
   summary: "Spring Thaw was an annual Canadian theatrical revue first produced in Toronto, Ontario, in 1948 by the New Play Society. Combining topical sketches, songs, solos and impersonations, the show satirized Canadian politics, culture and current events and became one of the best-known Canadian revues of the postwar period. It ran annually from 1948 to 1971 and was later revived in the 1980s.\nThe revue was closely associated with Dora Mavor Moore and her son Mavor Moore, and became a showcase for Canadian performers and writers including Don Harron, Jane Mallett, Eric Christmas, Alfie Scopp, Dave Broadfoot, Barbara Hamilton, Don Francks, Robert Goulet, Norman Jewison, Lou Jacobi, Alan Lund and others."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

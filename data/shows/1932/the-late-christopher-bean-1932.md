@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316414"
 title: "The Late Christopher Bean"
 slug: "the-late-christopher-bean-1932"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "The Late Christopher Bean is a comedy drama adapted from Prenez garde à la peinture by René Fauchois. It exists in two versions: an American adaptation by Sidney Howard (1932) and an English version by Emlyn Williams (1933). Williams's is an anglicisation of Howard's, with the action moved from near Boston to the English countryside. The events are unchanged, although two characters are renamed. The family maid, Abby in Howard's version, becomes Gwenny, a Welsh woman of mature years, and the ingénue's young admirer Warren Creamer becomes the Scottish Bruce McRae in Williams's adaptation.\nHoward's version was first published in 1932 under the title Muse of All Work. It was first performed at the Ford's Opera House in Baltimore on October 24, 1932. It opened a week later on Halloween at the Henry Miller's Theatre in New York. It was produced by Gilbert Miller. After the initial run it was neglected and was not revived in New York until 2009 by TACT/The Actors Company Theatre. A film version of the play, titled Christopher Bean starring Marie Dressler and Lionel Barrymore, was released by Metro-Goldwyn-Mayer in 1933.\nWilliams's version opened at the St James's Theatre, London on May …"
   plot: "(From Howard's version of the text)"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

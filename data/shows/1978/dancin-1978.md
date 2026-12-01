@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4173"
 title: "Dancin'"
 slug: "dancin-1978"
@@ -585,6 +585,10 @@ wikipedia:
   summary: "Dancin' is a musical revue created, directed, and choreographed by Bob Fosse and originally produced on Broadway in 1978. The plotless, dance-driven revue is a tribute to the art of dance, matched with a wide variety of music styles, from classical to jazz to American pop songs. The original production received seven 1978 Tony Award nominations, with Fosse winning for best choreography.\nOriginal cast member Wayne Cilento helmed the first Broadway revival in 2023."
   plot: null
   awards_text: null
+synopsis:
+  text: "This anthology of dance vignettes, using a wide variety of styles, existing songs and no book, is directed and choreographed by Bob Fosse."
+  source: "playbill"
+  url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
 awards:
   - id: "tony-1978-actor-featured-role-musical-02"
     award: "tony"
@@ -778,7 +782,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1055,14 +1058,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This anthology of dance vignettes, using a wide variety of styles, existing songs and no book, is directed and choreographed by Bob Fosse.
+
+*Synopsis from [Playbill](https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1072,5 +1076,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancin'](https://en.wikipedia.org/wiki/Dancin%27) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

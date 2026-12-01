@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314593"
 title: "It Pays to Sin"
 slug: "it-pays-to-sin-1933"
@@ -194,6 +194,10 @@ wikipedia:
   summary: "It Pays to Sin is an American play in four scenes with an English adaptation by Louis Macloon and George Redman from the Hungarian by Johann Vaszary.\nThe Broadway production was directed by Monty Collins at the Morosco Theatre, opening on November 3, 1933, and closing on November 5, 1933.  It survived only 3 performances, receiving scathing reviews from the critics.  Leon Ames, who played David Janossy (credited as \"Leon Waycoff\") and Garnett Lucille Ryman, who played Greta Kasda (credited as Jane Starr), each made their Broadway debut.  Victor Sutherland played Zoltan Keleti."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

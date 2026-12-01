@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-waterforelephants-2024-02-25"
 title: "Water For Elephants"
 slug: "water-for-elephants-2024"
@@ -947,6 +947,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "After losing what matters most, a young man jumps a moving train unsure of where the road will take him and finds a new home with the remarkable crew of a traveling circus, and a life—and love—beyond his wildest dreams. Seen through the eyes of his older self, his adventure becomes a poignant reminder that if you choose the ride, life can begin again at any age."
+  source: "playbill"
+  url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
 awards:
   - id: "tony-2024-best-musical-04"
     award: "tony"
@@ -1323,7 +1327,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
-  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-00"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-02"
     award: "Outstanding Choreography"
     year: 2024
     category: "Outstanding Choreography"
@@ -1338,7 +1342,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
-  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-01"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-03"
     award: "Outstanding Choreography"
     year: 2024
     category: "Outstanding Choreography"
@@ -1353,7 +1357,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
-  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2024
     category: "Outstanding Direction of a Musical"
@@ -1393,7 +1397,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1669,12 +1672,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After losing what matters most, a young man jumps a moving train unsure of where the road will take him and finds a new home with the remarkable crew of a traveling circus, and a life—and love—beyond his wildest dreams. Seen through the eyes of his older self, his adventure becomes a poignant reminder that if you choose the ride, life can begin again at any age.
+
+*Synopsis from [Playbill](https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1685,6 +1689,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

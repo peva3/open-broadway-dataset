@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321277"
 title: "Ruth Draper"
 slug: "ruth-draper-1956"
@@ -77,6 +77,10 @@ wikipedia:
   summary: "Ruth Draper (December 2, 1884 – December 30, 1956) was an American actress, dramatist and noted diseuse who specialized in character-driven monologues and monodrama. Her best-known pieces include The Italian Lesson, Three Women and Mr. Clifford, Doctors and Diets, and A Church in Italy."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

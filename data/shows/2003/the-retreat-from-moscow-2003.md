@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11473"
 title: "The Retreat From Moscow"
 slug: "the-retreat-from-moscow-2003"
@@ -363,6 +363,10 @@ wikipedia:
   summary: "The Retreat from Moscow is a play written by William Nicholson.\nThe play is about the end of a three-decade marriage and the subsequent emotional fallout.  The title is taken from Napoleon's costly invasion of Moscow and the subsequent retreat.  It was first performed at the Chichester Festival Theatre in October, 1999.  It was eventually produced in New York on Broadway at the Booth Theatre, on October 23, 2003 with John Lithgow, Eileen Atkins and Ben Chaplin, under the direction of Daniel Sullivan.\nIn 2019 the play was adapted by Nicholson into the feature film Hope Gap with Annette Bening, Bill Nighy and Josh O'Connor."
   plot: null
   awards_text: null
+synopsis:
+  text: "A history teacher and an editor of poetry discover that after 33 years their marriage is over. Their adult son is caught in the middle."
+  source: "playbill"
+  url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
 awards:
   - id: "tony-2004-actress-play-01"
     award: "tony"
@@ -439,7 +443,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
-  - id: "playbill-11473-2004-outstanding-actress-in-a-play-00"
+  - id: "playbill-11473-2004-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2004
     category: "Outstanding Actress in a Play"
@@ -462,7 +466,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -670,12 +673,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A history teacher and an editor of poetry discover that after 33 years their marriage is over. Their adult son is caught in the middle.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -683,6 +687,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Retreat from Moscow](https://en.wikipedia.org/wiki/The_Retreat_from_Moscow) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

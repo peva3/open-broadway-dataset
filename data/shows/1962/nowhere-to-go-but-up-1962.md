@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6301"
 title: "Nowhere to Go But Up"
 slug: "nowhere-to-go-but-up-1962"
@@ -597,6 +597,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6301-1963-theatre-world-award-00"
     award: "Theatre World Award"

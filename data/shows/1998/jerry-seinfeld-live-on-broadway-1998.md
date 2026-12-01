@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311883"
 title: "Jerry Seinfeld: Live On Broadway"
 slug: "jerry-seinfeld-live-on-broadway-1998"
@@ -89,6 +89,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Jerry Seinfeld offers comic observations on contemporary life, from sex to New York cabbies."
+  source: "playbill"
+  url: "https://playbill.com/production/jerry-seinfeld-live-on-broadway-broadhurst-theatre-vault-0000002195"
 awards: []
 source_material:
   work: null
@@ -103,7 +107,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -235,7 +238,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jerry Seinfeld offers comic observations on contemporary life, from sex to New York cabbies.
+
+*Synopsis from [Playbill](https://playbill.com/production/jerry-seinfeld-live-on-broadway-broadhurst-theatre-vault-0000002195).*
 
 ## Data Gaps
 
@@ -243,7 +248,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -253,4 +257,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/jerry-seinfeld-live-on-broadway-broadhurst-theatre-vault-0000002195): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

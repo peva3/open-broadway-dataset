@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320652"
 title: "Mr. and Mrs. North"
 slug: "mr-and-mrs-north-1941"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "Mr. and Mrs. North are fictional American amateur detectives. Created by Frances and Richard Lockridge, the couple was featured in a series of 26 Mr. and Mrs. North novels, a Broadway play, a motion picture and several radio and television series."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

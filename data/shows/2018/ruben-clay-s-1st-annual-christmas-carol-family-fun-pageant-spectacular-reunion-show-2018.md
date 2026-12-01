@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332897"
 title: "Ruben & Clay's 1st Annual Christmas Carol Family Fun Pageant Spectacular Reunion Show"
 slug: "ruben-clay-s-1st-annual-christmas-carol-family-fun-pageant-spectacular-reunion-show-2018"
@@ -113,6 +113,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

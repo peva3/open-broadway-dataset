@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323162"
 title: "My Sweet Charlie"
 slug: "my-sweet-charlie-1966"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "My Sweet Charlie is a 1970 American made-for-television drama film directed by Lamont Johnson. The teleplay by Richard Levinson and William Link is based on the novel of the same name by David Westheimer. Produced by Universal Television and broadcast by NBC on January 20, 1970, it later had a brief theatrical release. It is considered a landmark in television films. The film was made on location in Port Bolivar, Texas."
   plot: "Set during the Civil Rights Movement, Charlie Roberts is a militant African American attorney from New York City falsely accused of murder during a demonstration in rural Texas.\nEscaping from his captors, Charlie breaks into a vacant coastal vacation home, where he encounters white Marlene Chambers, an uneducated, prejudiced, unwed pregnant teenager who has been shunned by her father and boyfriend due to her pregnancy and who sought refuge in the vacant home a few weeks before Charlie arrives.\nRealizing their survival depends upon their willingness to help each other, their relationship, at first defined by mutual contempt, prejudice, and hostility, slowly evolves into a touching friendship."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323162-1967-theatre-world-award-00"
     award: "Theatre World Award"

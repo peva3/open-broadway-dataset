@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-astrangeloop-2022-04-17"
 title: "A Strange Loop"
 slug: "a-strange-loop-2022"
@@ -608,6 +608,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Michael R. Jackson’s blisteringly funny masterwork exposes the heart and soul of a young artist grappling with desires, identity, and instincts he both loves and loathes. Meet Usher: a Black, queer writer writing a musical about a Black, queer writer writing a musical about a Black, queer writer. Usher wrestles with the thoughts in his head in an attempt to capture and understand his own strange loop."
+  source: "playbill"
+  url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-musical-00"
     award: "tony"
@@ -819,7 +823,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
-  - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-00"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2022
     category: "Distinguished Performance"
@@ -834,7 +838,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
-  - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-00"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2022
     category: "Outstanding Actor in a Musical"
@@ -874,7 +878,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1093,12 +1096,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Michael R. Jackson’s blisteringly funny masterwork exposes the heart and soul of a young artist grappling with desires, identity, and instincts he both loves and loathes. Meet Usher: a Black, queer writer writing a musical about a Black, queer writer writing a musical about a Black, queer writer. Usher wrestles with the thoughts in his head in an attempt to capture and understand his own strange loop.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1109,6 +1113,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

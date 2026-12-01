@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320477"
 title: "Panic"
 slug: "panic-1935"
@@ -423,6 +423,10 @@ wikipedia:
   summary: "Panic is a 1935 verse play by Archibald MacLeish. A tragedy that is one of the author's least-known works, it was written during the sixth year of the Great Depression. The drama is set during the bank panic of 1933 and concerns the fall of the world's richest man, a banker named McGafferty. First presented March 14–16, 1935, at the Imperial Theatre in Manhattan, the production featured Orson Welles's first leading performance on the American stage. Panic was produced by John Houseman and Nathan Zatkin as the first project of their new Phoenix Theatre. Sets and lighting were designed by Jo Mielziner; Martha Graham directed the movements of the chorus."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

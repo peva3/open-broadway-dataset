@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11511"
 title: "Passion"
 slug: "passion-2004"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "Passion is a one-act musical, with music and lyrics by Stephen Sondheim and a book by James Lapine. The story is adapted from Ettore Scola's 1981 film Passione d'Amore, and its source material, Iginio Ugo Tarchetti's 1869 novel Fosca. Central themes include love, sex, obsession, illness, passion, and the nature of beauty and power. Passion is notable as one of the few projects that Sondheim himself conceived, along with Sweeney Todd and Road Show.\nSet in Risorgimento-era Italy, the plot concerns a young soldier and the changes in him brought about by the obsessive love of Fosca, his Colonel's homely, ailing cousin."
   plot: "The musical is usually presented in one act. An intermission was added only for the London production."
   awards_text: null
+synopsis:
+  text: "A young Italian soldier has a passionate affair with a beautiful, married woman, until a transfer to a remote outpost causes him to meet a sickly, unattractive but devoted woman. Her love leads him to rethink the nature of passion, in Stephen Sondheim and James Lapine's musical adaptation of the film Passione d'Amore."
+  source: "playbill"
+  url: "https://playbill.com/production/passion-broadway-ambassador-theatre-2004"
 awards: []
 source_material:
   work: null
@@ -366,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/passion-broadway-ambassador-theatre-2004): production synopsis.

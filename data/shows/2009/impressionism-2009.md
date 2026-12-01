@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311894"
 title: "Impressionism"
 slug: "impressionism-2009"
@@ -480,6 +480,10 @@ wikipedia:
   summary: "Impressionism is a 2009 play by Michael Jacobs about \"an international photojournalist and a New York gallery owner whose unexpected brush with intimacy leads them to realize that there is an art to repairing broken lives.\""
   plot: "The setting is the small art gallery of Katharine Keenan, where Thomas Buckle has been employed for the past two years. They use the gallery as a hiding place, to separate themselves from a world which has shattered them. He, by his time as a world traveling photojournalist, and she, by horribly failed relationships. Thomas brings Katharine coffee each morning, and tells her stories of its particular origin, although these stories are actually reflections of his own experiences. These lead to flashbacks of iconic moments that have led to their present state, as well as their relationship to the art that hangs in the gallery, which Katharine will not easily sell. In the end, we journey through a love story which shows Katharine and Thomas, that just like the Impressionist art on the walls, the more they step away from the canvas of their lives up to now, the more they realize that their future together might hold more depth than the past that has led them to each other."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

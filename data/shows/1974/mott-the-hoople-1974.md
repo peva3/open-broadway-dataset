@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321755"
 title: "Mott the Hoople"
 slug: "mott-the-hoople-1974"
@@ -61,6 +61,10 @@ wikipedia:
   summary: "Mott the Hoople were  an English rock band formed in Hereford in 1966. Originally named the Doc Thomas Group, the band changed their name after signing with Island Records in 1969. The band released albums at the beginning of the 1970s but failed to find any success. On the verge of breaking up, the band were encouraged by David Bowie to stay together. Bowie wrote their glam-style signature song \"All the Young Dudes\" for them, which became their first hit in 1972. Bowie subsequently produced their album of the same name, which added to their success.\nDespite membership changes, the band experienced further commercial success with the albums Mott (1973) and The Hoople (1974). Lead singer Ian Hunter departed the band in 1974, after which the band's commercial fortunes began to diminish. They remained together amid ongoing membership changes until their breakup in 1980. The band have had reunions in 2009, 2013, 2018 and 2019."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

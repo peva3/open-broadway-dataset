@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3834"
 title: "Candide"
 slug: "candide-1997"
@@ -919,6 +919,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actor-musical-02"
     award: "tony"
@@ -1025,7 +1029,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
-  - id: "playbill-3834-1997-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3834-1997-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1997
     category: "Outstanding Actor in a Musical"
@@ -1055,7 +1059,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
-  - id: "playbill-3834-1997-outstanding-revival-of-a-musical-00"
+  - id: "playbill-3834-1997-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 1997
     category: "Outstanding Revival of a Musical"

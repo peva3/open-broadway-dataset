@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5558"
 title: "Legs Diamond"
 slug: "legs-diamond-1988"
@@ -897,6 +897,10 @@ wikipedia:
   summary: "Legs Diamond is a musical with a book by Harvey Fierstein and Charles Suppon based on the Warner Brothers film The Rise and Fall of Legs Diamond (1960), with a screenplay by Joseph Landon. The music and lyrics are by Peter Allen, who starred as the title character in the Broadway production.\nThe \"Almost Totally Fictitious Musical Hystery\" [sic] of Legs Diamond follows the travails of its title character, a Depression-era mobster who wants to break into show business."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actress-featured-role-musical-03"
     award: "tony"

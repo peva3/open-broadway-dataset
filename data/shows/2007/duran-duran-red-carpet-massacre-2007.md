@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11397"
 title: "Duran Duran: Red Carpet Massacre"
 slug: "duran-duran-red-carpet-massacre-2007"
@@ -193,6 +193,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When the Broadway stagehands strike forced the Nov. 10, 12 and 13 performances of Duran Duran: A Red Carpet Massacre to be canceled, the group played two replacement shows at the Roseland Ballroom on Nov. 12 and 13."
+  source: "playbill"
+  url: "https://playbill.com/production/duran-duran-red-carpet-massacre-ethel-barrymore-theatre-vault-0000004291"
 awards: []
 source_material:
   work: null
@@ -207,7 +211,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -341,14 +344,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When the Broadway stagehands strike forced the Nov. 10, 12 and 13 performances of Duran Duran: A Red Carpet Massacre to be canceled, the group played two replacement shows at the Roseland Ballroom on Nov. 12 and 13.
+
+*Synopsis from [Playbill](https://playbill.com/production/duran-duran-red-carpet-massacre-ethel-barrymore-theatre-vault-0000004291).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -358,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/duran-duran-red-carpet-massacre-ethel-barrymore-theatre-vault-0000004291): production synopsis.

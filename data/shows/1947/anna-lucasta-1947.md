@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321966"
 title: "Anna Lucasta"
 slug: "anna-lucasta-1947"
@@ -196,6 +196,10 @@ wikipedia:
   summary: "Anna Lucasta is a 1944 American play by Philip Yordan. Inspired by Eugene O'Neill's Anna Christie, the play was originally written about a Polish American family. The American Negro Theatre director Abram Hill and director Harry Wagstaff Gribble adapted the script for an all African American cast, and presented the first performance on June 16, 1944. The play moved from Harlem to Broadway's Mansfield Theatre, running August 30, 1944 – November 30, 1946. The Broadway cast included Hilda Simms, Canada Lee, and Alice Childress."
   plot: "A girl making her way through life as a prostitute seeks forgiveness from her family. The Lucastas, working-class people in a coal mining town, are selfish people whose daughter, Anna, has left home to lead what they consider a \"life of shame\" in the city. Rudolf, the son of a friend, comes to visit them on the suggestion of his father. He has several hundred dollars in his pocket and is eager to marry. The family decides that the youth is a hick, but there is a chance to marry off Anna \"respectably\". However, Rudolf turns out to be rather attractive and has graduated from an agriculture college. When Anna returns home, she is fascinated by him and the two fall in love, though she is still in love with her sailor boyfriend Danny. Anna gradually awakens to find out what it means to be treated by a kind young man. For Anna is not a degenerate, but a high spirited girl driven from home by her father's puritanical cruelty. Without telling Rudolf about her past, she agrees to marry him. But on her wedding day, Danny shows up. Anna, believing that a life with Rudolf is impossible, returns to her old haunts in the city. Rudolf realizes he loves Anna more deeply, and sets out to find her. He makes her realize his love for her and they go off together."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

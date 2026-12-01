@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311784"
 title: "Angels in America: Perestroika"
 slug: "angels-in-america-perestroika-1993"
@@ -493,6 +493,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the second part of Tony Kushner's epic tale of AIDS, homosexuality and religion in 1980s New York, the plague of the illness worsens, relationships fall apart as new ones form, and unexpected friendships take form."
+  source: "playbill"
+  url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
 awards:
   - id: "tony-1994-actor-play-00"
     award: "tony"
@@ -659,7 +663,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
-  - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-00"
+  - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-01"
     award: "Outstanding Supporting Actor in a Play"
     year: 1994
     category: "Outstanding Supporting Actor in a Play"
@@ -730,7 +734,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -950,13 +953,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the second part of Tony Kushner's epic tale of AIDS, homosexuality and religion in 1980s New York, the plague of the illness worsens, relationships fall apart as new ones form, and unexpected friendships take form.
+
+*Synopsis from [Playbill](https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -965,5 +969,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331875"
 title: "Harry Potter and the Cursed Child"
 slug: "harry-potter-and-the-cursed-child-2018"
@@ -3408,6 +3408,10 @@ wikipedia:
   summary: "Harry Potter and the Cursed Child is a play written by Jack Thorne from an original story by Thorne, J. K. Rowling, and John Tiffany. The plot occurs nineteen years after the events of Rowling's novel Harry Potter and the Deathly Hallows. It follows Albus Severus Potter, the second son of Harry Potter, now the Head of the Department of Magical Law Enforcement at the Ministry of Magic. When Albus arrives at Hogwarts to get sorted into Gryffindor, he gets officially sorted into Slytherin and feels unable to live up to his father's legacy, making him resentful of his father.\nSince its premiere, Harry Potter and the Cursed Child has received mostly positive reviews from critics for its performances, story, illusions, and stage wizardry, though reception from the Harry Potter fandom was more polarised. The original West End production premiered at the Palace Theatre on 7 June 2016. It received a record-breaking (at the time) eleven nominations and won a to-this-day unprecedented tally of nine awards, including Best New Play, at the 2017 Laurence Olivier Awards. A Broadway production opened at the Lyric Theatre on 22 April 2018. That production received ten nominations and won six …"
   plot: "The play is divided into two parts, consisting of two acts each."
   awards_text: null
+synopsis:
+  text: "Prepare to be on the edge of your seat as Harry, Ron and Hermione launch into a thrilling new adventure that begins 19 years later in a one show incarnation following its world premiere as a two-part play. SCHEDULE: December 1–13: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 14–20: Monday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 21–27: Monday @7pm, Tuesday @1pm and 7pm, Wednesday @1pm and 7pm, Saturday @2pm and 8pm, Sunday @2pm and 8pm December 28–January 3: Monday @7pm, Tuesday @1pm and 7pm, Wednesday @1pm and 7pm, Saturday @2pm and 8pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
 awards:
   - id: "tony-2018-actor-play-02"
     award: "tony"
@@ -3754,7 +3758,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-distinguished-performance-00"
+  - id: "playbill-331875-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -3769,7 +3773,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2018
     category: "Outstanding Featured Actor in a Play"
@@ -3799,7 +3803,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-outstanding-projection-design-00"
+  - id: "playbill-331875-2018-outstanding-projection-design-02"
     award: "Outstanding Projection Design"
     year: 2018
     category: "Outstanding Projection Design"
@@ -3814,7 +3818,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-outstanding-projection-design-01"
+  - id: "playbill-331875-2018-outstanding-projection-design-03"
     award: "Outstanding Projection Design"
     year: 2018
     category: "Outstanding Projection Design"
@@ -3904,7 +3908,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-outstanding-director-of-a-play-00"
+  - id: "playbill-331875-2018-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2018
     category: "Outstanding Director of a Play"
@@ -3949,7 +3953,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
-  - id: "playbill-331875-2018-outstanding-debut-performance-00"
+  - id: "playbill-331875-2018-outstanding-debut-performance-01"
     award: "Outstanding Debut Performance"
     year: 2018
     category: "Outstanding Debut Performance"
@@ -4487,6 +4491,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

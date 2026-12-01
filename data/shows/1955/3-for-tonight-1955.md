@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2570"
 title: "3 for Tonight"
 slug: "3-for-tonight-1955"
@@ -317,6 +317,10 @@ wikipedia:
   summary: "3 for Tonight is a musical revue in two acts with music by composer Walter Schumann and lyrics by Robert Wells. It premiered at the Plymouth Theatre on Broadway in 1955, where it played for 85 performances."
   plot: "3 for Tonight had music composed by Walter Schumann and lyrics by Robert Wells. In addition to the original material by Schumann and Wells, the revue also included the song \"In That Great Gettin' Up Mornin\" by Jester Hairston and two songs by Jack Norworth, \"By the Light of the Silvery Moon\" and \"Shine on, Harvest Moon\".\n3 for Tonight was described as \"not really a concert, not really a revue,\" instead a night of music celebrating the talents of the performers. It did not have a unifying theme or narrative, nor a specific style or era of music. A Time Magazine review of the show described it as \"sceneryless and recital-like.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2570-1955-outstanding-musical-00"
     award: "Outstanding Musical"

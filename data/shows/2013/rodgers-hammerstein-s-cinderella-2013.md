@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330230"
 title: "Rodgers + Hammerstein's Cinderella"
 slug: "rodgers-hammerstein-s-cinderella-2013"
@@ -1141,6 +1141,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The Tony Award-winning musical from the creators of South Pacific and The Sound of Music. Douglas Carter Beane’s adaptation of this well-loved classic invites us to build a better, kinder world together. When she meets a dragon-slaying young prince who is just assuming control of his government, Ella helps spark transformation and empower the disenfranchised in their kingdom. With the help of her fairy godmother, a pumpkin and a little magic and humor, Ella, Prince Topher and their generous friends will inspire and delight the whole family. Featuring designs inspired by French pop-up books and spellbinding on-stage illusions, this triumphant Cinderella fits like a glass slipper!"
+  source: "playbill"
+  url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
 awards:
   - id: "tony-2013-actor-musical-02"
     award: "tony"
@@ -1442,7 +1446,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
-  - id: "playbill-330230-2013-outstanding-actress-in-a-musical-00"
+  - id: "playbill-330230-2013-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2013
     category: "Outstanding Actress in a Musical"
@@ -1487,7 +1491,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
-  - id: "playbill-330230-2013-outstanding-revival-of-a-musical-00"
+  - id: "playbill-330230-2013-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2013
     category: "Outstanding Revival of a Musical"
@@ -1517,7 +1521,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
-  - id: "playbill-330230-2013-outstanding-costume-design-00"
+  - id: "playbill-330230-2013-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2013
     category: "Outstanding Costume Design"
@@ -1543,7 +1547,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1917,13 +1920,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Tony Award-winning musical from the creators of South Pacific and The Sound of Music. Douglas Carter Beane’s adaptation of this well-loved classic invites us to build a better, kinder world together. When she meets a dragon-slaying young prince who is just assuming control of his government, Ella helps spark transformation and empower the disenfranchised in their kingdom. With the help of her fairy godmother, a pumpkin and a little magic and humor, Ella, Prince Topher and their generous friends will inspire and delight the whole family. Featuring designs inspired by French pop-up books and spellbinding on-stage illusions, this triumphant Cinderella fits like a glass slipper!
+
+*Synopsis from [Playbill](https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1932,5 +1936,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

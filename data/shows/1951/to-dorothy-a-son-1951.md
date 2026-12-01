@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321150"
 title: "To Dorothy, A Son"
 slug: "to-dorothy-a-son-1951"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "To Dorothy a Son (U.S. title: Cash on Delivery) is a black and white 1954 British comedy film in the form of a farce directed by Muriel Box and starring Shelley Winters, John Gregson and Peggy Cummins. It was written by Peter Rogers based on the 1950 play To Dorothy, a Son by Roger MacDougall. It was distributed in America by RKO Pictures in January 1956."
   plot: "Tony Rapallo, a composer, is married (or so he thinks) and his wife Dorothy is pregnant and expecting their child. All is thrown into confusion when his first wife Myrtle appears from America claiming that they are still married. However, her motivation is not to get Tony back, but to ensure she is the recipient of a $2 million inheritance from her New Yorker uncle, Uncle Joe. His will states that if a son is born to Tony before 9 am on a certain day, then the son will inherit the money; if not, then Myrtle inherits all. Myrtle therefore hopes the birth will be after 9 am.\nIt gets more complicated when the lawyer explains Tony and Myrtle were never legally married in the first place, because they were married in Tonga and although they thought they had been there 7 days they had only been there six days due to the International Date Line and therefore fell short of the minimum stay before marriage was permitted.\nWhen the crucial 9 am passes, she celebrates, but Tony is more concerned about the baby. However, he suddenly realises the will meant 9 am New York time, which is five hours ahead. With 15 minutes to go and Myrtle in tow, a baby starts to cry. After brief celebration, it seems it is a girl so Myrtle still gets the money, but it is twins and the second child born with seconds to go is a boy. Tony offers Myrtle half the money, which she accepts. When she calls her boyfriend, he says the relevant time is actually 10am not 9am, because they are on Summer Time, so Myrtle is entitled to all the money. She decides to give Tony half."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

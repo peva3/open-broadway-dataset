@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7570"
 title: "A Time for Singing"
 slug: "a-time-for-singing-1966"
@@ -555,6 +555,10 @@ wikipedia:
   summary: "A Time for Singing is a musical with music by John Morris, lyrics by Gerald Freedman and John Morris, and a book by Freedman and Morris. The work was based on Richard Llewellyn's novel of a Welsh mining village, How Green Was My Valley. The show takes place in the memory of Protestant minister David Griffith, recalling conflict within the Morgan family over the possible formation of a miners' union within the village, and the romance between Griffith himself and Angharad of the Morgans, who ultimately marries the mine owner instead.\nThe show starred Ivor Emmanuel (as David Griffith), Tessie O'Shea, Shani Wallis and Laurence Naismith.\nThe original Broadway production began a series of ten previews at The Broadway Theatre on May 12, 1966, and opened officially on May 21, 1966, running for a total of only 41 performances. It closed on June 25, 1966.\nAn Alexander H. Cohen production, it has been called \"probably the best musical he ever produced.\" Cohen used an \"extravagant publicity machine\" to bring attention to the show, with the first 100 ticket buyers receiving \"folding chairs and a picnic lunch catered by the Brasserie restaurant.\" \nKen Mandelbaum argued that A Time for Singing …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

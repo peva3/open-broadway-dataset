@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323617"
 title: "Mummenschanz"
 slug: "mummenschanz-1977"
@@ -126,6 +126,10 @@ wikipedia:
   summary: "Mummenschanz is a Swiss mask theater troupe who perform in a surreal mask- and prop-oriented style. Founded in 1972 by Bernie Schürch (August 3, 1944), Andres Bossard (August 9, 1944 – March 25, 1992), and Italian-American Floriana Frassetto (December 9, 1950), the group became popular for its play with bizarre masks and forms, light and shadow, and their subtle choreography. The name Mummenschanz (Pronunciation: [ˈmʊmənˌʃanʦ] ) is German for \"mummery\", or a play involving mummers. Mummer is an Early Modern English term for a mime artist."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323617-1977-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

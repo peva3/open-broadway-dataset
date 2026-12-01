@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311689"
 title: "Dinner At Eight"
 slug: "dinner-at-eight-2002"
@@ -563,6 +563,10 @@ wikipedia:
   summary: "Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. The plot deals with the Jordan family, who are planning a society dinner, and what they, as well as various friends and acquaintances—all of whom have their own problems and ambitions—do as they prepare for the event. The film adaptation Dinner at Eight followed, and Mentone Productions released a spoof, Supper at Six. Several revivals, a made-for-TV movie, and an opera followed."
   plot: null
   awards_text: null
+synopsis:
+  text: "A couple in financial trouble invite a variety of socially prominent, social-climbing and socially fading characters to a dinner party at their home."
+  source: "playbill"
+  url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
 awards:
   - id: "tony-2003-actress-featured-role-play-01"
     award: "tony"
@@ -714,7 +718,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
-  - id: "playbill-311689-2003-outstanding-revival-of-a-play-00"
+  - id: "playbill-311689-2003-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2003
     category: "Outstanding Revival of a Play"
@@ -744,7 +748,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
-  - id: "playbill-311689-2003-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-311689-2003-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2003
     category: "Outstanding Featured Actress in a Play"
@@ -774,7 +778,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224"
-  - id: "playbill-311689-2003-outstanding-costume-design-00"
+  - id: "playbill-311689-2003-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2003
     category: "Outstanding Costume Design"
@@ -797,7 +801,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1053,12 +1056,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A couple in financial trouble invite a variety of socially prominent, social-climbing and socially fading characters to a dinner party at their home.
+
+*Synopsis from [Playbill](https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1066,6 +1070,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

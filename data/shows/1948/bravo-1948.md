@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322743"
 title: "Bravo!"
 slug: "bravo-1948"
@@ -229,6 +229,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322743-1949-theatre-world-award-00"
     award: "Theatre World Award"

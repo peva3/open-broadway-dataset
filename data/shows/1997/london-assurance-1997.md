@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324451"
 title: "London Assurance"
 slug: "london-assurance-1997"
@@ -348,6 +348,10 @@ wikipedia:
   summary: "London Assurance (originally titled Out of Town) is a five-act comedy co-authored by Dion Boucicault and John Brougham. While the play was collaboratively written by both playwrights, after the play's initial premiere Broughman, who originated the role of Dazzle, relinquished his authorship rights to the work in a lawsuit settlement and left the production. It was the second play that Boucicault wrote but his first to be produced. Its first production was by Charles Matthews and Madame Vestris's company and ran from 4 March 1841 at the Theatre Royal, Covent Garden. It was Boucicault's first major success."
   plot: "Charles and Dazzle arrive at Sir Harcourt's London home after a night on the town and manage to avoid Harcourt with Cool's help; Harcourt still believes that Charles is a clean-living innocent. Max arrives to make the final arrangements for Harcourt's marriage to Max's niece Grace. Grace's late father, Max's brother, has made Grace's inheritance contingent on her marrying Harcourt; if she does not, it will pass to Charles. In return, Harcourt has financially helped him. Harcourt leaves and Dazzle bumps into Max, gaining himself an invitation to Oak Hall in Gloucestershire, Max's country house, and Charles will accompany him on the trip.\n\nAt Oak Hall, Grace tells her maid Pert about her acceptance of marriage to the aged Sir Harcourt and explains her view of love as an \"epidemic madness\". Charles and Dazzle arrive; Charles does not know of his father's marriage plans and immediately starts courting Grace. Harcourt arrives and Charles tells him that he is actually named Augustus Hamilton and merely bears a remarkable likeness to Charles. His father is convinced for a time.\n\nLady Gay Spanker and her husband \"Dolly\" arrive, and Sir Harcourt immediately falls in love with the former. Grace begins to fall in love with Charles/Augustus in spite of herself. When Lady Gay interrupts their courtship, Charles easily persuades the lady to distract Sir Harcourt from marriage to Grace by apparently accepting his affections. Charles leaves as 'Augustus', returning as Charles to tell Grace that 'Augustus' has been killed, to see if she really loves him, whilst Lady Gay and Sir Harcourt plan to elope.\n\nThe elopement is frustrated by Max, Dolly and the local lawyer Meddle. Dolly challenges Sir Harcourt to a duel. Sir Harcourt realises he has been duped and resolves to release Grace from their marriage contract.\n\nMax prevents the duel and Grace insists on going through with the marriage to Sir Harcourt, as a ruse to force Charles's hand. Charles's creditors catch up with him. Dolly forgives Gay and Sir Harcourt finds out his son's true nature as well as acceding to Charles's marriage to Grace."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actor-play-01"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314631"
 title: "If Love Were All"
 slug: "if-love-were-all-1931"
@@ -138,6 +138,10 @@ wikipedia:
   summary: "\"If Love Were All\" is a song by Noël Coward, published in 1929 and written for the operetta Bitter Sweet. The song is considered autobiographical, and has been described as \"self-deprecating\" as well as \"one of the loneliest pop songs ever written\".\nIvy St. Helier introduced the song on stage and also performed it in the 1933 film version of Bitter Sweet.\nIn June 2009, an Off-Broadway play of the same name about Coward's relationship with Gertrude Lawrence premiered at Lucille Lortel Theatre in New York City."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

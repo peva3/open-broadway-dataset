@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321131"
 title: "The King of Friday's Men"
 slug: "the-king-of-friday-s-men-1951"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "King of Friday's Men (1948) is an Irish play in three acts by Michael Joseph (M.J.) Molloy and is considered his first masterpiece. The first production was on October 18, 1948, in the Abbey Theatre in Dublin, Ireland."
   plot: "The story is set in 1787, in Ireland, where a young woman, Una Brehony, is rescued by an aged man, Bartley Dowd, from an Anglo-Irish landlord, Caesar French, who sought her \"for the first night\" before she was marry her future husband, which was disturbing and frightful. Dowd, although an elderly man, is capable of fighting with the shillelagh or wooden walking stick in the process of rescuing her. The story has twist and turns as Brehony has actually used Dowd to rescue the man she actually loves, her future husband.\nThe play brings up the issue of claims that feudal lords had Droit du seigneur or lus primae noctis (right to the first night) from serfs in medieval Europe. Dowd beings to see himself a servant of the Christian messiah, one of the men of \"The King of Friday's Men\". An ancient prayer in Ireland refers to Jesus as \"The King of Friday\" due to his death on Good Friday."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

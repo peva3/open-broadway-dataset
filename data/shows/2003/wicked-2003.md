@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7848"
 title: "Wicked"
 slug: "wicked-2003"
@@ -9129,6 +9129,10 @@ wikipedia:
   summary: "Wicked (known in full as Wicked: The Untold Story of the Witches of Oz) is a musical with music and lyrics by Stephen Schwartz and a book by Winnie Holzman. It is loosely based on the 1995 novel of the same name by Gregory Maguire, a reimagining of the 1900 novel The Wonderful Wizard of Oz by L. Frank Baum and its 1939 film adaptation. Set in the Land of Oz before and after Dorothy Gale's arrival from Kansas, the musical explores the complex relationship between Elphaba Thropp and Glinda Upland – the future Wicked Witch of the West and Glinda the Good — as they are tested by their contrasting perspectives, shared love interest, and reactions to the Wizard's corrupt rule, culminating in Elphaba's tragic fall.\nProduced by Universal Stage Productions with producers Marc Platt, Jon B. Platt and David Stone, director Joe Mantello and choreographer Wayne Cilento, the original production of Wicked premiered on Broadway at the Gershwin Theatre in October 2003, after completing pre-Broadway tryouts at San Francisco's Curran Theatre in May and June of that year. Its original stars included Idina Menzel as Elphaba, Kristin Chenoweth as Glinda, Norbert Leo Butz as Fiyero, and Joel Grey as the …"
   plot: "The citizens of Oz are celebrating the death of the Wicked Witch of the West. Glinda the Good Witch appears and reminisces about their past, beginning with the troubled childhood of the Witch (born Elphaba Thropp) after her mother had an affair and her father, the Governor of Munchkinland, disowned her when she was born with green skin (\"No One Mourns the Wicked\").\nFlashing back many years earlier, Elphaba arrives at Shiz University with her younger paraplegic sister Nessarose, where she is ostracized for her green skin and sarcastic personality (\"Dear Old Shiz\"). The school's headmistress, Madame Morrible, assigns Elphaba to room with the popular Galinda Upland. Recognizing Elphaba's magical potential, Morrible decides to privately tutor Elphaba in sorcery (\"The Wizard and I\"), making Galinda intensely jealous. The two girls soon come to loathe each other (\"What Is This Feeling?\"). Meanwhile, Dr. Dillamond, the only animal professor at Shiz, informs Elphaba of a conspiracy to stop all animals from speaking (\"Something Bad\").\nA roguish prince, Fiyero, begins attending Shiz and arranges a party for his fellow students. Galinda becomes immediately enamored with him, and convinces her admirer, the Munchkin Boq, to take Nessarose to the party instead so that she can go with Fiyero. At Nessarose's urging, Elphaba asks Morrible to begin teaching Galinda sorcery. When Elphaba is mocked at the party for wearing an ugly hat Galinda gave her as a practical joke, Galinda has a change of heart and decides to dance with Elphaba (\"Dancing Through Life\"). In their room, the girls finally bond and Galinda gives Elphaba a makeover (\"Popular\"). The next day, Dillamond tells the class he has been dismissed. His human replacement showcases a cage, a new invention in Oz designed to stop animals from speaking. Elphaba, furious, frees the lion cub imprisoned within it and escapes with Fiyero. They share a private moment, but Elphaba laments that Fiyero has chosen Galinda (\"I'm Not That Girl\").\nMorrible tells Elphaba that the Wizard of Oz wants to meet her, and she goes with Galinda, who changes her name to Glinda in honor of Dillamond (who mispronounced her name as such), to the Emerald City (\"One Short Day\"). The two meet the Wizard and are surprised to discover his mortal nature (\"A Sentimental Man\"). Morrible appears and announces she is the Wizard's new press secretary. After being tricked into enchanting the Wizard's monkey servants to painfully sprout wings, Elphaba deduces that the Wizard is behind the suppression of animals and is a fraud who uses parlor tricks and lies to stay in power. Elphaba flees his chambers, declaring against Glinda's wishes that she must do what is right. Though empathetic, Glinda refuses to leave with Elphaba, and the two friends bid farewell before Elphaba enchants a broom to fly away from the Emerald City, vowing to fight the Wizard with all of her power (\"Defying Gravity\").\n\nYears later, Elphaba has become known as the Wicked Witch of the West for her opposition to the Wizard's regime, while Glinda has been positioned by Madame Morrible as the Wizard's spokesperson. Fiyero, now Captain of the Wizard's Guard and unwitting fiancé to Glinda, hopes to find Elphaba (\"Thank Goodness\").\nElphaba visits Nessarose, who is now the governor of Munchkinland following their father's death and has removed the Munchkins' few rights to prevent Boq from leaving her. Feeling guilty, Elphaba enchants Nessa's silver shoes to allow her to walk, but Boq takes this as proof that Nessarose no longer needs him and attempts to leave her for Glinda. An infuriated Nessarose attempts to cast a love spell on him, but pronounces the incantation wrong and shrinks his heart instead. Elphaba tries to save him, but can only transform him into a tin man who does not need a heart to live (\"The Wicked Witch of the East\"). Boq flees as Nessarose blames Elphaba.\nElphaba returns to the Emerald City to free the Wizard's monkey servants, but the Wizard …"
   awards_text: "The original Broadway production of Wicked was nominated for ten Tony Awards in 2004, including Best Musical, Book, Orchestrations, Original Score, Choreography, Costume Design, Lighting Design, Scenic Design while receiving two nominations for Best Actress – for Menzel and Chenoweth. Menzel won the Best Actress award, and the show also won the Award for Best Scenic Design and Best Costume Design, notably losing Best Book, Original Score and ultimately Best Musical to Avenue Q. The same year, the show also won 6 Drama Desk Awards out of 11 nominations, including Outstanding Musical, Book, Director, and Costume Design.\nSubsequent productions have received awards and nominations as well. The West End production received five Laurence Olivier Award nominations, including Best Director, Best Set Design and Best Costume Design and later won the Audience Award for Most Popular Show at the 2010 and 2015 Olivier Awards. The original Australian production received six Helpmann Awards out of 12 nominations, including Best Musical. Wicked was named the Best Musical of the Decade by Entertainment Weekly magazine and hailed \"a cultural phenomenon\" by Variety magazine. While not technically an \"award\", the character of Elphaba was named 79th on Entertainment Weekly's list of The 100 Greatest Characters of the Past 20 Years."
+synopsis:
+  text: "Long before Dorothy arrives in Oz, there is another young woman born with emerald-green skin—smart, fiery, misunderstood and possessing an extraordinary talent. When she meets a bubbly blonde who is exceptionally popular, their initial rivalry turns into the unlikeliest of friendships… until the world decides to call one \"good,\" and the other one \"wicked.\" SCHEDULE: December 1 –13: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @2pm and 7pm December 15 –20: Tuesday @7pm, Wednesday @2pm and 7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @2pm and 7pm December 21 –27: Monday @7pm, Tuesday @2pm and 7pm, Wednesday @7pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @2pm and 7pm December 28 –January 3: Monday @7pm, Tuesday @2pm and 7pm, Wednesday @2pm and 7pm, Saturday @2pm and 8pm, Sunday @2pm"
+  source: "playbill"
+  url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
 awards:
   - id: "tony-2004-actress-musical-00"
     award: "tony"
@@ -9295,7 +9299,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2004
     category: "Outstanding Actress in a Musical"
@@ -9475,7 +9479,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-director-of-a-musical-00"
+  - id: "playbill-7848-2004-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2004
     category: "Outstanding Director of a Musical"
@@ -9505,7 +9509,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-new-broadway-musical-00"
+  - id: "playbill-7848-2004-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2004
     category: "Outstanding New Broadway Musical"
@@ -9520,7 +9524,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-02"
     award: "Outstanding Actress in a Musical"
     year: 2004
     category: "Outstanding Actress in a Musical"
@@ -9535,7 +9539,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7848-2004-outstanding-actress-in-a-musical-03"
     award: "Outstanding Actress in a Musical"
     year: 2004
     category: "Outstanding Actress in a Musical"
@@ -9565,7 +9569,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-lighting-design-00"
+  - id: "playbill-7848-2004-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2004
     category: "Outstanding Lighting Design"
@@ -9610,7 +9614,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/wicked-broadway-gershwin-theatre-2003"
-  - id: "playbill-7848-2004-outstanding-costume-design-00"
+  - id: "playbill-7848-2004-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2004
     category: "Outstanding Costume Design"
@@ -10485,6 +10489,7 @@ Elphaba returns to the Emerald City to free the Wizard's monkey servants, but th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wicked (musical)](https://en.wikipedia.org/wiki/Wicked_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/wicked-broadway-gershwin-theatre-2003): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

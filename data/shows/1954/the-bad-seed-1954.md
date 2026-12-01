@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322888"
 title: "The Bad Seed"
 slug: "the-bad-seed-1954"
@@ -192,6 +192,10 @@ wikipedia:
   summary: "The Bad Seed is a 1954 play by American playwright Maxwell Anderson, adapted from the 1954 novel of the same name by American writer William March."
   plot: "The play focuses on the seemingly perfect little girl Rhoda Penmark, who is able to charm her way into getting just about anything she wants.  Anything, except a highly coveted penmanship medal that her teacher has awarded to Claude Daigle, one of Rhoda's classmates.  During a school outing near the shore, Claude goes missing and it is soon discovered that Claude has drowned near a pier. Rhoda's mother, Christine, begins to suspect that Rhoda had something to do with the boy's death when she finds Claude's penmanship medal hidden in Rhoda's room. Gradually Christine comes to believe that Rhoda was behind other sudden deaths surrounding the family.\nHer suspicions challenge Christine to look into her own past, and she learns not only that she was adopted, but also that her biological mother was a ruthless serial killer.  Near the end of the play, Christine decides to take both Rhoda's life and her own.  She gives Rhoda a large quantity of sleeping pills, telling her they are vitamins.  Then she shoots herself in the head, killing herself.  Rhoda survives because the sound of the gunshot has alerted her neighbors to investigate and they find Rhoda just in time to save her."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1955-actress-play-00"
     award: "tony"

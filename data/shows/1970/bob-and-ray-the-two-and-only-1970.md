@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2736"
 title: "Bob and Ray - the Two and Only"
 slug: "bob-and-ray-the-two-and-only-1970"
@@ -129,6 +129,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

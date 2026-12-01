@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2633"
 title: "Mr. President"
 slug: "mr-president-1962"
@@ -840,6 +840,10 @@ wikipedia:
   summary: "Mr. President is a musical with a book by Howard Lindsay and Russel Crouse and music and lyrics by Irving Berlin.  The story focuses on fictional US President Stephen Decatur Henderson, who runs into political trouble following a disastrous trip to the Soviet Union, and his problems with his children. Bored with life as a civilian after his presidency ends, he decides to return to political life.\nThe original 1962 Broadway production ran for 265 performances and starred Robert Ryan and Nanette Fabray. The show received a generally unenthusiastic response and was Irving Berlin's last musical."
   plot: "President Stephen Decatur Henderson is a true patriot and loves his family.  His daughter Leslie has recently had a series of romantic liaisons, some liberal and some conservative.  Her newest romance is with Youssein Davair, the son of a Middle Eastern ruler; the sincerity of his affection is questionable.  Pat Gregory, a Secret Service agent, has watched Leslie grow up and has fallen in love with her but doesn't believe that she could be interested in a simple guy like him. With the Cold War as a backdrop, Henderson, together with Nell, his First Lady, and their children go on a \"good-will tour\" of Europe, including the Soviet Union. Henderson gets in trouble for jokingly comparing the Soviet leader to a \"wild cat\". But the President lands in Moscow anyhow and gives a conciliatory and humanizing speech, assisted by his Russian-speaking son Larry, that earns the respect of the Soviets. Nevertheless, back at home, the gaffe plagues him and hurts his party's popularity. Larry is a bit of a hot-head and punches the party chairman on TV to defend his father. The presidential term of office ends, and the Hendersons leave the White House.\nIn Act II, Henderson finds his post-politics life in Ohio mundane.  The family is invited to a party at the White House, and there Leslie finds that Youssein is now interested in Betty Chandler, the daughter of the new president, and so they break up. Leslie leaves the party with Pat. Meanwhile, one of Ohio's senators dies, and the governor asks Henderson to finish his term of office. Henderson yearns to return to public life, but he questions the governor's motives and declines the job. Soon afterwards, however, another opportunity comes: the new president asks Henderson to attend an international summit meeting on behalf of the US, because of the respect that he commands in the Soviet Union."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actress-musical-02"
     award: "tony"

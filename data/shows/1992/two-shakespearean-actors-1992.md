@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311577"
 title: "Two Shakespearean Actors"
 slug: "two-shakespearean-actors-1992"
@@ -524,6 +524,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Richard Nelson's play dramatizes the 1849 incident in which legendary British actor William Charles Macready brought his interpretation of Macbeth to America, only to discover a young American actor, Edwin Forrest, was performing it at the same time, and audiences were willing to riot to show their preferences."
+  source: "playbill"
+  url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
 awards:
   - id: "tony-1992-actor-play-03"
     award: "tony"
@@ -630,7 +634,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
-  - id: "playbill-311577-1992-outstanding-actor-in-a-play-00"
+  - id: "playbill-311577-1992-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1992
     category: "Outstanding Actor in a Play"
@@ -669,7 +673,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -904,12 +907,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Richard Nelson's play dramatizes the 1849 incident in which legendary British actor William Charles Macready brought his interpretation of Macbeth to America, only to discover a young American actor, Edwin Forrest, was performing it at the same time, and audiences were willing to riot to show their preferences.
+
+*Synopsis from [Playbill](https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -918,6 +922,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

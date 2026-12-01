@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2640"
 title: "Here's Love"
 slug: "here-s-love-1963"
@@ -697,6 +697,10 @@ wikipedia:
   summary: "Here's Love is a musical with a book, music, and lyrics by Meredith Willson. An adaptation of the film Miracle on 34th Street, the show is currently licensed under the film's name as Miracle on 34th Street: The Musical.\nThe musical, much like the film that inspired it, tells the tale of a skeptical young girl who doubts the existence of Santa Claus. When the real Kris Kringle is hired inadvertently to represent jolly St. Nick in the Macy's Thanksgiving Day Parade, he must convince the child and her cynical divorced mother (the department store's special events director) that he is the genuine article."
   plot: "Susan Walker and her mother, Doris, live alone in New York City in the 1960s.  Doris works in an executive position at Macy's and, at the start of the musical, is busy organizing the Macy's Thanksgiving Day Parade.  Susan meets an ex-marine named Fred Gaily, who takes it upon himself to rid her of her \"realistic\" outlook on life by taking her to see Santa Claus at Macy's.  Kris (Santa) manages to win Susan over while love blooms between Fred and Doris.  The second act sees Kris appearing in the New York Supreme Court, with Fred helping him defend his sanity.  In the conclusion, Fred uses the Post Office to prove to the court (and the world) that Santa Claus does exist: Kris Kringle."
   awards_text: null
+synopsis:
+  text: "A man convinces the cynical daughter of a Macy's department store employee, and eventually everyone else, that he is really Santa Claus, in Meredith Willson's musical adaptation of the 1947 film Miracle on 34th Street."
+  source: "playbill"
+  url: "https://playbill.com/production/heres-love-shubert-theatre-vault-0000010488"
 awards: []
 source_material:
   work: null
@@ -959,3 +963,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Here's Love](https://en.wikipedia.org/wiki/Here%27s_Love) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/heres-love-shubert-theatre-vault-0000010488): production synopsis.

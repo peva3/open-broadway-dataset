@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330280"
 title: "Golden Boy"
 slug: "golden-boy-2012"
@@ -560,6 +560,10 @@ wikipedia:
   summary: "Golden Boy is a drama by Clifford Odets. The play was initially produced on Broadway by The Group Theatre in 1937. Odets' biggest hit was made into a 1939 film of the same name, starring William Holden in his breakthrough role, and also served as the basis for a 1964 musical with Sammy Davis Jr."
   plot: "Joe Bonaparte, a young Italian American man and talented violinist, dreams of becoming a professional musician.  Joe, however, fights a boxing match for manager Tom Moody, which he wins. Joe's father, Mr. Bonaparte, has scraped up enough money to afford a top-of-the-line violin for Joe's 21st birthday. However, upon learning of Joe's fight from Joe's brother Frank, Mr. Bonaparte decides not to give Joe the violin. Two months later, Joe has become a successful boxer for Moody and Roxy Gottlieb, a prizefight promoter. However, Joe won't throw punches, attempting to protect his hands. Later, Joe prepares to go on a boxing tour, where Mr. Bonaparte presents Joe with the violin. Joe plays it, but tells his father to return it.\nSix months later, Joe's career continues to advance. Infamous gangster Eddie Fuseli approaches Moody and Roxy, demanding to be signed on as a partner, which Joe agrees to. Moody, believing Joe to be distracted by his fame, convinces his girlfriend Lorna to talk to Joe. She does so, and the pair profess their love to each other. Despite this, Lorna cannot bring herself to break off her relationship with Moody. Feeling that he has lost Lorna as well as his father's respect, Joe no longer holds back in the ring. In his next match, Joe defeats his opponent, but breaks a hand, thereby ruining any future career he may have had as a violinist.\nSix months later, Joe has become a top-ranked prizefighter. He has become disillusioned with his fame and his managers, and has become more vicious in the ring. After learning Lorna is engaged to Moody, Joe confronts her and they argue, where Lorna accuses Joe of being a killer like Fuseli. Disoriented, Joe is unable to stay focused against his opponent, but pulls through with a victory. Before the celebration begins, Joe learns his final blow has killed his opponent. Meanwhile, Joe's managers arrive at the Bonaparte home to wait for Joe and Lorna. Frank receives a call informing him that Joe and Lorna have died in a car accident. Mr. Bonaparte prepares to retrieve the body, saying he will bring Joe \"home ... where he belongs.\""
   awards_text: null
+synopsis:
+  text: "Joe Bonaparte is a gifted young violinist with extraordinary talent and a future in music, until a chance at fame and fortune lures him into the brutal world of professional boxing. Pressured by a ruthless manager, tempted by a forbidden love, and bound by the expectations of his Italian-American family, Joe is a young man torn between the seductive promise of the American Dream and the quiet honor of a decent life. He must confront what he’s willing to sacrifice, who he’s willing to become, and how to find his place in a world that demands he choose a side."
+  source: "playbill"
+  url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
 awards:
   - id: "tony-2013-actor-featured-role-play-01"
     award: "tony"
@@ -756,7 +760,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
-  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
@@ -771,7 +775,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
-  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-02"
     award: "Outstanding Featured Actor in a Play"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
@@ -786,7 +790,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
-  - id: "playbill-330280-2013-outstanding-revival-of-a-play-00"
+  - id: "playbill-330280-2013-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2013
     category: "Outstanding Revival of a Play"
@@ -816,7 +820,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
-  - id: "playbill-330280-2013-outstanding-set-design-00"
+  - id: "playbill-330280-2013-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 2013
     category: "Outstanding Set Design"
@@ -1116,6 +1120,7 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315889"
 title: "Tomorrow and Tomorrow"
 slug: "tomorrow-and-tomorrow-1931"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Tomorrow and Tomorrow may refer to:\n\nTomorrow and Tomorrow (film), a 1932 film based on a Broadway play\nTomorrow and Tomorrow (novel), a 1997 science fiction novel by Charles Sheffield\n\"Tomorrow and Tomorrow\", the second subtitled section of \"Epitaph\" (song), a 1969 song by King Crimson\n\"Tomorrow and Tomorrow\", one of the main musical themes of Final Fantasy XIV: Shadowbringers\n\"Tomorrow and Tomorrow and so Forth\", a 1955 short story by John Updike"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

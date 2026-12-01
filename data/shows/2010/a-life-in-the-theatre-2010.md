@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329756"
 title: "A Life in the Theatre"
 slug: "a-life-in-the-theatre-2010"
@@ -324,6 +324,10 @@ wikipedia:
   summary: "A Life in the Theatre is a 1977 play by David Mamet.\nIt focuses on the relationship between two actors, the play's only characters. One, Robert, is a stage veteran while John is a young, promising actor. As the play goes on they are involved in a variety of productions, and gradually their relationship begins to change."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

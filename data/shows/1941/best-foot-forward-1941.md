@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3476"
 title: "Best Foot Forward"
 slug: "best-foot-forward-1941"
@@ -735,6 +735,10 @@ wikipedia:
   summary: "Best Foot Forward is a 1941 musical with songs by Hugh Martin and Ralph Blane, and a book by John Cecil Holm. Produced by George Abbott,  the production opened on Broadway on October 1, 1941, at the Ethel Barrymore Theatre after an out-of-town tryout, where it ran for 326 performances. It was directed by Abbott, with choreography by Gene Kelly and starred Rosemary Lane. The show was Nancy Walker's Broadway debut and also launched June Allyson into stardom. Sets and lighting were by Jo Mielziner, and costumes were by Miles White.\nThe musical's success led to a 1943 film adaptation starring Lucille Ball, June Allyson and Nancy Walker, and a 1954 television adaptation. A 1953 tour featured Debbie Reynolds and Joan Bennett.\nThe 1963 Off-Broadway revival at Stage 73 ran for 224 performances. It was directed and choreographed by Danny Daniels and featured newcomer Liza Minnelli, who won a Theatre World Award, and Christopher Walken. Veronica Lake was a replacement for Paula Wayne as Gale. A recording of this revival is available on CD."
   plot: "Just for fun, prep school student Bud Hooper writes a fan letter asking his idol, Hollywood actress Gale Joy, to come to Philadelphia to be his partner at the junior prom. His school is Winsocki Military Academy. Jack Haggerty, the actress' manager in Hollywood, sees an opportunity for publicity and advises Gale to accept Bud's invitation. The appearance of the famous star at Winsocki is greeted with excitement, and Bud abandons his own girl Helen Schlessinger to accompany Gale to the ball. Out of jealousy, Helen tears Gale's sash while she is dancing, which causes a riot. Others begin to tear off pieces of Gale's clothes as well, but only to gain souvenirs from the famous star.\nThe boys hide Gale in their dormitory, where farcical comings and goings ensue. The school regards the incident as a scandal, and Bud is now in danger of being expelled. Gale and Jack try to avoid furor and go back to Hollywood. After Bud and Helen settle their arguments and any other problems are solved, everything at Winsocki goes back to normal."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

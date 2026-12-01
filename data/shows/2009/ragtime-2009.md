@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324664"
 title: "Ragtime"
 slug: "ragtime-2009"
@@ -1043,6 +1043,10 @@ wikipedia:
   summary: "Ragtime is a musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Terrence McNally. It is based on the 1975 novel by E. L. Doctorow.\nSet in the early 20th century, Ragtime tells the story of three groups in the United States: African Americans, represented by Coalhouse Walker Jr., a Harlem musician; upper-class suburbanites, represented by Mother, the matriarch of a white upper-class family in New Rochelle, New York; and Eastern European immigrants, represented by Tateh, a Jewish immigrant from Latvia. The show also incorporates historical figures such as Harry Houdini, Evelyn Nesbit, Booker T. Washington, J. P. Morgan, Henry Ford, Stanford White, Harry Kendall Thaw, Admiral Peary, Matthew Henson, and Emma Goldman."
   plot: "Narration by J. P. Morgan, Henry Ford, Booker T. Washington, Emma Goldman, Harry Houdini, and Evelyn Nesbit connects three families: an upper-class White family from New Rochelle – Little Boy (Edgar), his Father (who runs a fireworks factory), Mother, Mother's Younger Brother, and Grandfather; a Black couple from Harlem in New York City – Sarah, who adores the pianist Coalhouse Walker Jr.; and Jewish immigrants from Europe on the Lower East Side – Latvian artist Tateh and his young daughter (“Prologue: Ragtime”).\nAs Father leaves on Robert Peary's 1909 expedition to the North Pole, he asks Mother to oversee his affairs and assures her that nothing will change in his absence, but Mother feels adrift without her husband to guide her (“Goodbye, My Love”). A \"rag ship\" arrives, carrying a hopeful Tateh and his Little Girl to America, while Mother wishes Father safe passage (“Journey On”). Meanwhile, Mother's Younger Brother, an intense and awkward young man yearning for purpose who works at Father's fireworks factory, attends the vaudeville act of Evelyn Nesbit, a young woman who became famous after her wealthy lover Stanford White was killed by her millionaire husband Harry K. Thaw (“Crime of the Century”). After her show ends, Younger Brother confesses his love to Evelyn. She kisses him, but only for the benefit of a press photographer, then cheerfully rejects him afterward.\nAt home in New Rochelle, Mother discovers a still-living newborn Black baby, partly buried alive in her garden. The police arrive with Sarah, the baby's mother. Pitying her, Mother takes responsibility for Sarah and her child. Brother thanks her. Surprised at herself, she remarks that her husband would never have allowed her to make such a decision (“What Kind of Woman”). At Ellis Island, the immigrants arrive (“A Shtetl Iz Amereke”). Tateh eagerly begins his new life, drawing silhouettes and selling them on the street. He and Little Girl quickly descend into poverty. Emma attempts to get him to join the Socialist movement, but he refuses. A wealthy man even offers to purchase Little Girl, whom Tateh now keeps on a leash for safety. Inspired by immigrant magician Harry Houdini, Tateh resolves to begin again somewhere else (“Success”). In Harlem, Coalhouse, a popular pianist, informs his audience that he's finally found his lost love, Sarah, and is going to win her back (“His Name Was Coalhouse”/“Gettin' Ready Rag”). He then purchases a Model T while Henry Ford and his workers glorify industry (“Henry Ford”).\nTateh and Little Girl leave for Boston; en route, they meet Mother and Edgar in New Rochelle and politely make conversation (“Nothing Like the City”). At Mother's home, Sarah explains her desperate actions to her baby (“Your Daddy's Son”). Also en route to New Rochelle, Coalhouse is harassed by a racist fire squad led by Chief Willie Conklin, who taunt him for driving his own car. He arrives at Mother's house, where he has heard a Black woman is living. He is stunned to learn of the baby's existence, and when Sarah refuses to see him, he returns weekly (“The Courtship”) until Mother invites him inside. Grandfather asks Coalhouse to play a minstrel song on the parlor piano; instead, Coalhouse plays a ragtime song. Father returns home while Coalhouse is playing, and is stunned by the changes to his family's life, while Mother and Younger Brother are proud of her choices. Eventually, Sarah reconciles with Coalhouse (“New Music”). The two go on an idyllic picnic where, inspired by the words of Booker T. Washington, he dreams of a just, future America that their son will grow up in (“Wheels of a Dream”).\nAt a worker's hall, Younger Brother hears Emma speak passionately about a textile mills strike in Lawrence, Massachusetts, where Tateh and his daughter are among those targeted by federal troops and strikebreakers. Younger Brother imagines that Emma is speaking directly to him (“The Night That Goldman Spoke at Union Square”). Emma is arrested, prompting a …"
   awards_text: null
+synopsis:
+  text: "Based on the novel by E.L. Doctorow, this timeless musical masterpiece celebrates the soaring sounds and hopeful spirit of America at the dawn of the last century. To the syncopated rhythms of a hopeful new age, this unforgettable theatrical tapestry interweaves the delights of vaudeville, baseball, and nickelodeon with the hurly-burly of labor rallies and racial unrest, tracing the lives of an enterprising Jewish immigrant, a courageous Harlem pianist, and a conflicted upper-class wife in a jubilant, inclusive tribute to the American Dream"
+  source: "playbill"
+  url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
 awards:
   - id: "tony-2010-actress-musical-03"
     award: "tony"
@@ -1284,7 +1288,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
-  - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2010
     category: "Outstanding Featured Actor in a Musical"
@@ -1665,6 +1669,7 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324102"
 title: "The Beauty Queen of Leenane"
 slug: "the-beauty-queen-of-leenane-1998"
@@ -466,6 +466,10 @@ wikipedia:
   summary: "The Beauty Queen of Leenane is a 1996 dramatic play by Martin McDonagh which was premiered by the Druid Theatre Company in Galway, Ireland. It also enjoyed successful runs at London's West End, Broadway and Off-Broadway.\nThe original London production was nominated for Best New Play at the 1997 Laurence Olivier Awards, and the 1998 Broadway production was nominated for six Tony Awards, winning four, for Best Leading Actress in a Play (Marie Mullen), Best Featured Actor in a Play (Tom Murphy), Best Featured Actress in a Play (Anna Manahan), and Best Direction of a Play (Garry Hynes)."
   plot: null
   awards_text: "Best New Play (nomination)\n\nBest Play (nomination)\nBest Leading Actress in a Play – Marie Mullen (winner)\nBest Featured Actor in a Play – Tom Murphy (winner)\nBest Featured Actor in a Play – Brían F. O'Byrne (nomination)\nBest Featured Actress in a Play – Anna Manahan (winner)\nBest Direction of a Play – Garry Hynes (winner)\n\nOutstanding Play (winner)\nOutstanding Actress in a Play – Marie Mullen (nomination)\n\n1998 Drama League Award for Best Play (winner)\n1998 Lucille Lortel Award for Outstanding Play (winner)\n1998 Lucille Lortel Award for Outstanding Director (winner)\n1998 Outer Critics Circle Award Best Broadway Play (winner)\n1998 Drama Critics Circle Award (nomination)"
+synopsis:
+  text: "A lonely Irish spinster yearns for a relationship but must cope with the manipulative mother who lives with her."
+  source: "playbill"
+  url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
 awards:
   - id: "tony-1998-actress-play-00"
     award: "tony"
@@ -647,7 +651,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
-  - id: "playbill-324102-1998-outstanding-director-of-a-play-00"
+  - id: "playbill-324102-1998-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1998
     category: "Outstanding Director of a Play"
@@ -662,7 +666,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
-  - id: "playbill-324102-1998-outstanding-new-broadway-play-00"
+  - id: "playbill-324102-1998-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 1998
     category: "Outstanding New Broadway Play"
@@ -692,7 +696,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
-  - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
+  - id: "playbill-324102-1998-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1998
     category: "Outstanding Actress in a Play"
@@ -707,7 +711,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
-  - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
+  - id: "playbill-324102-1998-outstanding-actress-in-a-play-02"
     award: "Outstanding Actress in a Play"
     year: 1998
     category: "Outstanding Actress in a Play"
@@ -747,7 +751,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -956,13 +959,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A lonely Irish spinster yearns for a relationship but must cope with the manipulative mother who lives with her.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -972,6 +976,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beauty Queen of Leenane](https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

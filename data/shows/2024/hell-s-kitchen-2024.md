@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-hellskitchen-2024-03-31"
 title: "Hell's Kitchen"
 slug: "hell-s-kitchen-2024"
@@ -1372,6 +1372,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the mid 90’s, in an apartment high above the energy and grit of Manhattan’s Hell’s Kitchen neighborhood, 17-year-old Ali squints toward the horizon until she can just see the Hudson River. Despite the warnings of her protective mother, the symphony of the street calls to her—promising freedom, excitement, and the possibility of love. Finding herself. When a wise piano teacher helps her find her voice, Ali learns she can make the city her own"
+  source: "playbill"
+  url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
 awards:
   - id: "tony-2024-best-musical-01"
     award: "tony"
@@ -1658,7 +1662,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
-  - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-featured-performer-in-a-musical-00"
+  - id: "playbill-pb-hellskitchen-2024-03-31-2024-outstanding-featured-performer-in-a-musical-01"
     award: "Outstanding Featured Performer in a Musical"
     year: 2024
     category: "Outstanding Featured Performer in a Musical"
@@ -1718,7 +1722,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024"
-  - id: "playbill-pb-hellskitchen-2024-03-31-2024-distinguished-performance-00"
+  - id: "playbill-pb-hellskitchen-2024-03-31-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -1773,7 +1777,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -2096,12 +2099,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the mid 90’s, in an apartment high above the energy and grit of Manhattan’s Hell’s Kitchen neighborhood, 17-year-old Ali squints toward the horizon until she can just see the Hudson River. Despite the warnings of her protective mother, the symphony of the street calls to her—promising freedom, excitement, and the possibility of love. Finding herself. When a wise piano teacher helps her find her voice, Ali learns she can make the city her own
+
+*Synopsis from [Playbill](https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -2112,6 +2116,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/hells-kitchen-broadway-sam-s-shubert-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

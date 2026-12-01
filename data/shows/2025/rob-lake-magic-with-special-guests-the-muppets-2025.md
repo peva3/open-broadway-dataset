@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-roblakemagicwithspecialgueststhemuppets-2025-11-02"
 title: "Rob Lake Magic with Special Guests The Muppets"
 slug: "rob-lake-magic-with-special-guests-the-muppets-2025"
@@ -317,6 +317,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "After an appearance on America’s Got Talent launched him to international stardom, Rob Lake’s illusions have dazzled millions around the world, playing to sold-out audiences in casinos, arenas, and theatres in more than 60 countries. Now the lifelong theater kid will present his award-winning show the way he’s always dreamed of: with The Muppets."
+  source: "playbill"
+  url: "https://playbill.com/production/rob-lake-magic-with-special-guests-the-muppets-broadway-broadhurst-theatre-2025"
 awards: []
 source_material:
   work: null
@@ -328,7 +332,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -503,12 +506,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After an appearance on America’s Got Talent launched him to international stardom, Rob Lake’s illusions have dazzled millions around the world, playing to sold-out audiences in casinos, arenas, and theatres in more than 60 countries. Now the lifelong theater kid will present his award-winning show the way he’s always dreamed of: with The Muppets.
+
+*Synopsis from [Playbill](https://playbill.com/production/rob-lake-magic-with-special-guests-the-muppets-broadway-broadhurst-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -520,4 +524,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/rob-lake-magic-with-special-guests-the-muppets-broadway-broadhurst-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

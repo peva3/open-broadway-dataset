@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311919"
 title: "A Texas Trilogy: The Last Meeting of the Knights of the White Magnolia"
 slug: "a-texas-trilogy-the-last-meeting-of-the-knights-of-the-white-magnolia-1976"
@@ -267,6 +267,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311919-1977-outstanding-director-of-a-play-00"
     award: "Outstanding Director of a Play"

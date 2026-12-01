@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7871"
 title: "The Will Rogers Follies"
 slug: "the-will-rogers-follies-1991"
@@ -1837,6 +1837,10 @@ wikipedia:
   summary: "The Will Rogers Follies is a musical with a book by Peter Stone, lyrics by Betty Comden and Adolph Green, and music by Cy Coleman.\nIt focuses on the life and career of humorist and performer Will Rogers, using as a backdrop the Ziegfeld Follies, which he often headlined, and describes episodes in his life in the form of production numbers.  The Rogers character also performs rope tricks in between scenes. The revue contains snippets of Rogers' \"homespun\" style of wisdom."
   plot: "Act I\nRogers frequently speaks directly to the audience and to Florenz Ziegfeld himself, who often interjects to question the progress of the show and to give some directorial advice.  After introducing the audience to his friends and family, Rogers discusses leaving home at 19 to become a cowboy in Argentina.  Ziegfeld tells Rogers that he must \"meet the girl\".  Although Rogers met Betty Blake at a train station, Ziegfeld creates a more \"theatrical\" meeting by having her lowered romantically from the Moon.\nBecause Betty is eager to marry Rogers, the show moves forward several years to a time when Rogers is playing in a small Wild West revue.  The couple is about to be married, but Ziegfeld interrupts, saying that the wedding has to be delayed, because it must occur in the first act finale.  So, as Rogers' success continues to grow, he and Betty travel around the country performing and produce four children.  Rogers gets his big break when he is invited to join the Ziegfeld Follies and, by the early 1910s, he is a big vaudeville and radio star.  He is about to leave for Hollywood to start a career in film, when it is at last time for the finale and the wedding.\n\nAct II\nRogers is at the zenith of his popularity, the country's biggest and highest paid star of every medium of his time– stage, screen, radio, newspapers, and public appearances– and is even asked to run for president.  This doesn't leave him much time for Betty, and she begins to feel neglected and starts singing the blues.  Rogers comes home with \"a treasury of precious jewels,\" and all is forgiven.  The good mood doesn't last long, however, as bill collectors and creditors come knocking at the door.  Ziegfeld has lost his fortune, and the Great Depression is in full swing.  Herbert Hoover asks Rogers to give a speech to the nation.  Rogers also reconciles with his estranged father.  The show ends with the fatal plane ride in Alaska that Rogers shares with Wiley Post, a character whose cheerful invitation, \"Let's go flyin' Will!\" is heard throughout the show."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actor-musical-01"
     award: "tony"

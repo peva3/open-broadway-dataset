@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329887"
 title: "Fat Pig"
 slug: "fat-pig-2012"
@@ -91,6 +91,10 @@ wikipedia:
   summary: "Fat Pig is a play by Neil LaBute. The play premiered off-Broadway in 2004 and won the 2005 Outer Critics Circle Award for Outstanding Off-Broadway Play. The play had its West End premiere in 2008 and was nominated for the Laurence Olivier Award for Best New Comedy. The play involves a romantic relationship between a plus-size woman and a young professional man whose friend denigrates the woman as being \"fat\". The play was also adapted into an opera in 2022 by composer Matt Boehler."
   plot: null
   awards_text: "Winner of the  Outstanding Off-Broadway Play in 2005\nNominated for Laurence Olivier Awards for Best New Comedy in 2005"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

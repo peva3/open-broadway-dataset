@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2908"
 title: "Mayor"
 slug: "mayor-1985"
@@ -250,6 +250,10 @@ wikipedia:
   summary: "Mayor is a musical with a book by Warren Leight and music  and lyrics by Charles Strouse. It is based on the  memoir by former New York City Mayor Ed Koch and depicts a single day in the life of the city's mayor. The musical ran on Broadway in 1985 after an Off-Broadway run."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2908-1986-outstanding-music-00"
     award: "Outstanding Music"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331104"
 title: "Fun Home"
 slug: "fun-home-2015"
@@ -853,6 +853,10 @@ wikipedia:
   summary: "Fun Home is a musical theatre adaptation of Alison Bechdel's 2006 graphic memoir of the same name, with music by Jeanine Tesori, and book and lyrics by Lisa Kron. The story concerns Bechdel's discovery of her own lesbian sexuality, her relationship with her closeted gay father, and her attempts to unlock the mysteries surrounding his life. It is told in a series of non-linear vignettes connected by narration provided by the adult Alison character.\nThe musical was developed through several readings and performances, including at the Ojai Playwrights Conference in 2009 and at the Sundance Theatre Lab and The Public Theater's Public Lab in 2012. It opened Off-Broadway at the Public Theater in September 2013 to positive reviews. Its run was extended several times, until January 2014. The Public Theater production of Fun Home was nominated for nine Lucille Lortel Awards (winning three, including Outstanding Musical), two Obie Awards and eight Drama Desk Awards, among others. The musical was a finalist for the 2014 Pulitzer Prize for Drama.\nThe original Broadway production began previews at the Circle in the Square Theatre in March 2015 and opened in April 2015. It was nominated for …"
   plot: "As she works on her memoir in the present day, successful middle-aged cartoonist Alison Bechdel (Alison) recalls two time periods in her life. The first is her childhood, around age 10 (Small Alison), when she struggles against her father Bruce's obsessive demands and begins to identify her inchoate sexuality. The second is her first year in college (Medium Alison), when she begins her first relationship and comes out of the closet as a lesbian.\nAlison remembers herself, as a child, demanding that her father Bruce play \"airplane\" with her, while he sorts through a box of junk and valuables he has salvaged from a barn (\"It All Comes Back\"). Bruce tells the family that a visitor from the local historical society is coming to see their ornate Victorian home that he has restored, and his wife Helen prepares the house to Bruce's demanding aesthetic standard (\"Welcome to Our House on Maple Avenue\"). In a phone call with her father and a journal entry, Medium Alison expresses her anxiety about starting college (\"Not Too Bad\"). At the Bechdel Funeral Home, Small Alison and her brothers John and Christian perform an imaginary advertisement for the funeral home (\"Come to the Fun Home\"). Medium Alison hesitates outside the door of the college's Gay Union, and is flummoxed when she meets Joan, a confident young lesbian. Bruce invites Roy, a young man whom he has hired to do yard work, into the house. Bruce begins to seduce Roy in the library while Helen is playing the piano upstairs, trying her best to ignore it (\"Helen's Etude\").\nMedium Alison writes a letter to her parents about college life but does not mention Joan or her recent realization that she is a lesbian (\"Thanks for the Care Package\"). Bruce orders Small Alison to put on a dress, but she would rather wear jeans. Bruce tells her that the other children would laugh at her; she reluctantly obeys him (\"Party Dress\"). Medium Alison proudly tells Joan that she has written a letter to her parents telling them that she is a lesbian, but begins to second-guess herself until Joan kisses her. That night, she is delirious with joy after having had sex with Joan and finally discovering her sexuality (\"Changing My Major\").\nAlison considers the connection between her coming out and her father's death. Small Alison has a homework assignment to draw a map of places her family has been to, but Bruce aggressively takes over, drawing it the way he thinks it should look. Alison realizes that despite having traveled widely, her father's place of birth, life, work and death can all be placed in a small circle in Beech Creek, Pennsylvania (\"Maps\"). Bruce offers a ride and a beer to an underage boy, and it is later implied that they had a sexual encounter. Medium Alison writes to her parents, asking for a response to her coming-out letter. Small Alison watches The Partridge Family, but Bruce angrily switches it off. Small Alison talks to him and finds out that he is going to see a psychiatrist, but he is ambiguous about the reason. Alison expresses annoyance that he lied to her; the reason he was going was because he was arrested for what he did to the underage boy. Helen attempts to reassure Small Alison that the psychiatrist will help her father, but she too refuses to elaborate. Bruce starts a vicious argument with Helen and breaks several of her possessions along with some library books. Small Alison fantasizes about her family as the happy family singing together on television (\"Raincoat of Love\").\nAlison remembers a time when Bruce took her and her brothers on a trip to New York City. After a long day, Small Alison, Christian and John settle into sleeping bags. Small Alison wakes up and catches Bruce sneaking out. Bruce sings her a lullaby (\"Pony Girl\"). He reassures his daughter that he is just going out for a paper, but Alison realizes he was probably going cruising. Medium Alison is angered by a noncommittal letter from Bruce responding to her coming out. At a luncheonette with her father, …"
   awards_text: "The Public Theater production of Fun Home was nominated for the 2014 Edward M. Kennedy Prize for Drama Inspired by American History, nine Lucille Lortel Awards (winning three, including Outstanding Musical), seven Outer Critics Circle Awards (winning Outstanding New Off-Broadway Musical), three Drama League Awards and eight Drama Desk Awards, and it won the Off Broadway Alliance Award for Best New Musical. Many critics predicted that Fun Home would win the 2014 Pulitzer Prize for Drama. The musical was a finalist for the Pulitzer, but The Flick by Annie Baker won the award. The Pulitzer committee called the musical \"A poignant musical adaptation of a graphic memoir\". The production won the New York Drama Critics' Circle Award for Best Musical and the Obie Award for Musical Theater, and 10-year-old Sydney Lucas won an Obie in the Performance category, becoming the youngest performer ever to win an Obie.\nThe original Broadway production was nominated for 12 Tony Awards, winning five, including Best Musical. Jeanine Tesori & Lisa Kron were the first female writing team to win the Tony Award for Best Original Score. Kron won for Best Book, Cerveris won for Best Leading Actor, and Gold won for Best Direction. Both Lucas and Skeggs won Theatre World Awards."
+synopsis:
+  text: "Alison is 9, begging her father to play with her. She is 19, overcome by the aching and joyous pain of first love. She is 43, an out lesbian hunting for the truth of her brilliant, volatile, and closeted father’s life and death. She is all three at once, trying to untangle the central mystery of her childhood: How did she survive their shared hometown, when her father could not? With a score that ranges from exuberant 70s pop to aching melodies and dissonant harmonies of characters longing to be known, Fun Home is the Tony Award-winning story of a daughter and father, of coming out and coming to terms with a life shaped by a family’s secrets. BUY TICKETS"
+  source: "playbill"
+  url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
 awards:
   - id: "tony-2015-actor-musical-00"
     award: "tony"
@@ -1184,7 +1188,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2015-distinguished-performance-00"
+  - id: "playbill-331104-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -1229,7 +1233,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
@@ -1244,7 +1248,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2014-outstanding-director-of-a-musical-00"
+  - id: "playbill-331104-2014-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2014
     category: "Outstanding Director of a Musical"
@@ -1259,7 +1263,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
@@ -1289,7 +1293,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2014-outstanding-book-of-a-musical-00"
+  - id: "playbill-331104-2014-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2014
     category: "Outstanding Book of a Musical"
@@ -1364,7 +1368,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
-  - id: "playbill-331104-2015-theatre-world-award-00"
+  - id: "playbill-331104-2015-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2015
     category: "Theatre World Award"
@@ -1677,6 +1681,7 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fun Home (musical)](https://en.wikipedia.org/wiki/Fun_Home_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

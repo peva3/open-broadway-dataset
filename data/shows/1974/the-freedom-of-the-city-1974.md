@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321753"
 title: "The Freedom of the City"
 slug: "the-freedom-of-the-city-1974"
@@ -290,6 +290,10 @@ wikipedia:
   summary: "The Freedom of the City is a 1973 play written by Irish playwright Brian Friel. The play is set in Derry, Northern Ireland in 1970 during the Troubles, and follows three civil rights protestors who mistakenly find themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march. Their presence in the Guildhall is mistakenly interpreted as an occupation, and the play depicts the protestor's final hours in the Guildhall, a failed escape attempt which leads to their killing at the hands of the British security forces and the resulting tribunal into their deaths. Friel had originally intended on writing a play set in Derry after moving to the city in 1968, and changed its contents after being present at the Bloody Sunday massacre in January 1972."
   plot: "In Derry, Northern Ireland in 1970, the play interweaves the present (a tribunal into the deaths of three civil rights protestors at the hands of the British security forces and the reaction of the city's populace to the killings) and the past (the final hours of the three protestors who have mistakenly found themselves in the Mayor of Derry's parlour in the Guildhall after attending a Northern Ireland Civil Rights Association march). The protestors, who stumbled into the parlour after the march was targeted with tear gas by the security forces, discuss their personal stories as they attempt to wait out the violence in order to go home.\nThey are gradually revealed as Lily, a 43-year-old mother of eleven, Michael, a 22-year-old unemployed man, and \"Skinner\", a 21-year-old jobless man who signs himself as 'Freeman of the City' in the Guildhall's guestbook. Their presence in the building is mistakenly interpreted as an occupation, and the three eventually attempt to escape from the Guildhall, but are shot and killed by three soldiers after surrendering. The tribunal concludes with the judge finding the soldiers innocent of any criminal charges, based on fictional eyewitness accounts which stated that Lily and Michael were armed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

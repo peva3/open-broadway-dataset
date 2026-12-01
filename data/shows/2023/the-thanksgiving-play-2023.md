@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thethanksgivingplay-2023-03-26"
 title: "The Thanksgiving Play"
 slug: "the-thanksgiving-play-2023"
@@ -316,6 +316,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Four (very) well-intentioned theatre people walk into an elementary school. The work at hand: a Thanksgiving pageant that won’t ruffle any feathers. What could possibly go wrong? In MacArthur Genius Larissa FastHorse’s skewering and satirical comedy, well, just about everything. Rambunctious, thorny and not altogether politically correct, The Thanksgiving Play serves up the hypocrisies of woke America on a big, family-style, platter. Come get ya some."
+  source: "playbill"
+  url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
 awards:
   - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-outstanding-revival-of-a-play-00"
     award: "Outstanding Revival of a Play"
@@ -372,7 +376,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -557,12 +560,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Four (very) well-intentioned theatre people walk into an elementary school. The work at hand: a Thanksgiving pageant that won’t ruffle any feathers. What could possibly go wrong? In MacArthur Genius Larissa FastHorse’s skewering and satirical comedy, well, just about everything. Rambunctious, thorny and not altogether politically correct, The Thanksgiving Play serves up the hypocrisies of woke America on a big, family-style, platter. Come get ya some.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -573,5 +577,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

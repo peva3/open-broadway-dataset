@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315920"
 title: "The Woman of Bronze"
 slug: "the-woman-of-bronze-1927"
@@ -208,6 +208,10 @@ wikipedia:
   summary: "The Woman of Bronze is a 1923 American silent drama film directed by King Vidor and distributed through Metro Pictures. It is based on a 1920 Broadway play by Henry Kistemaeckers (adapted by Paul Kester) which starred Margaret Anglin, John Halliday, and Mary Fowler. The film version is considered to be lost."
   plot: "Vivian, a long-suffering wife, endures her artist husband’s infidelity with Sylvia, his young model. Leonard redeems himself when he recognizes the spiritual character of his wife. Vidor considered the film “out of my line.”"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

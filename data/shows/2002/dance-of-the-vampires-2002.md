@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4172"
 title: "Dance of the Vampires"
 slug: "dance-of-the-vampires-2002"
@@ -1031,6 +1031,10 @@ wikipedia:
   summary: "Dance of the Vampires is a musical adaptation of the 1967 Roman Polanski film (known as The Fearless Vampire Killers in the United States). Polanski also directed the musical’s original German-language production (titled Tanz der Vampire). The music was composed by Jim Steinman, orchestrated by Steve Margoshes, and Michael Kunze wrote the original German book and lyrics."
   plot: "Note: This synopsis applies to European and Japanese productions only. The Broadway version was heavily rewritten. In addition, portions of this synopsis may reflect later changes to the European show, which will become clear when reading the song list below."
   awards_text: null
+synopsis:
+  text: "This campy musical, based on the Roman Polanski film The Fearless Vampire Killers, follows Professor Abronsius and his bumbling assistant Alfred as they attempt to prove the existence of vampires in Transylvania. Alfred falls for innkeeper's daughter Sarah, unaware that she is being pursued by the mysterious Count von Krolock."
+  source: "playbill"
+  url: "https://playbill.com/production/dance-of-the-vampires-minskoff-theatre-vault-0000002330"
 awards: []
 source_material:
   work: null
@@ -1398,4 +1402,5 @@ Note: This synopsis applies to European and Japanese productions only. The Broad
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dance of the Vampires (musical)](https://en.wikipedia.org/wiki/Dance_of_the_Vampires_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dance-of-the-vampires-minskoff-theatre-vault-0000002330): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

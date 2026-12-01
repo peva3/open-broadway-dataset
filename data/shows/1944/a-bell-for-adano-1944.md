@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322677"
 title: "A Bell for Adano"
 slug: "a-bell-for-adano-1944"
@@ -349,6 +349,10 @@ wikipedia:
   summary: "A Bell for Adano is a 1945 American war film directed by Henry King and starring John Hodiak and Gene Tierney. It was adapted from the 1944 novel of the same title by John Hersey, which won the Pulitzer Prize for fiction in 1945.\nThe story had been staged as a Broadway play in 1944 starring Fredric March."
   plot: "The story concerns Italian-American U.S. Army major Joppolo, who is placed in charge of the town of Adano during the invasion of Sicily. The priest explains that the heart of the town's activities centered upon the ringing of a 700-year-old bell that was taken at the start of the war to be melted for weapons. Joppolo begins a long struggle to replace the bell. Through his actions, Joppolo also wins the trust and love of the people.\nShort-tempered American commander General Marvin removes Joppolo from his position when Joppolo disobeys an order to prohibit mule-cart traffic in Adano. Although the carts have been disrupting Allied supply trucks, they are vital to the survival of the town."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

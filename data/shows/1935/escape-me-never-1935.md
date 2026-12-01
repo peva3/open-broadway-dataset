@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316927"
 title: "Escape Me Never"
 slug: "escape-me-never-1935"
@@ -257,6 +257,10 @@ wikipedia:
   summary: "Escape Me Never is a 1934 play written by Margaret Kennedy based upon her 1930 novel The Fool of the Family.\nSet in pre World War I Europe, it tells the story of two brothers (Caryl and Sebastian Durbok) who are composers, share a flat, and are both in love with two women—an heiress and a young innocent.\nThe original West End run of the play at the Apollo Theatre starred Elisabeth Bergner for whom the play was written. Bergner, in her Broadway debut, starred also in the play's 1935 production at the Shubert Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

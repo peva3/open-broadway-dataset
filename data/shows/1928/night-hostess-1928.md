@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314182"
 title: "Night Hostess"
 slug: "night-hostess-1928"
@@ -397,6 +397,10 @@ wikipedia:
   summary: "Night Hostess is a 1928 play in three acts written by Philip Dunning. Its author called it a Dramatic comedy, but most contemporary reviewers said it was a melodrama. It has a large cast, fast pacing, and one setting. The main storyline concerns a crooked nightclub manager who is robbing customers and cheating the owner, complicated by two murders and a romantic triangle.\nProduced by John Golden and staged by Winchell Smith, it starred Norman Foster, Ruth Lyons, Averell Harris, Maurice Freeman, and Gail DeHart. After tryouts in Atlantic City and Minneapolis-St. Paul during July and August, it ran on Broadway from September through December 1928. Night Hostess drew unfavorable comparisons from critics with the author's earlier Broadway.\nKatharine Hepburn made her Broadway debut in Night Hostess, playing a bit part as one of the \"Other Hostesses\". She was billed under her own name (spelled as \"Katherine\") for the tryout in Minneapolis, but according to IBDb took the stage name of \"Katherine Burns\" for the Broadway run."
   plot: "Chris Miller, manager of the Little Casino nightclub has been cheating the proprietor, Ben Fischer, for some time. Miller's girlfriend Julia, and his henchmen Hardware Herman and Hennessy have been setting up \"chumps\" for rolling after a big win. Miller is getting interested in hostess Buddy Miles, who also sings for the customers a ditty called Everybody's Buddy. One night a rolling goes wrong, and the chump is murdered, with Julia leaving her cigarette case behind in the apartment. Meanwhile, Ben Fischer has been getting suspicious about the club's income dip when it is busy every night. He sends for Rags Conway, a vaudeville performer, to be his secret informant in the club. Rags and Buddy have had a relationship going, but Miller has gotten Buddy's attention by promising her a part in a Chicago stage show in which he has an interest.\nJulia, whose substance abuse has led her to a near breakdown, becomes jealous of Buddy, and threatens to spill about the murder. Miller kills her and stuffs her body in a trunk. Tom Hayes, assigned to investigate the killing, recognizes the cigarette case as belonging to his estranged wife, Julia. He questions Miller about her whereabouts, but gets no satisfaction. Miller, panicking, has some hoodlums shift the trunk with Julia's body several times. This draws the attention of Conway and Hayes, who finally are able to find the trunk. Miller sends for some hoodlums to take out Conway and Hayes, but the doorman Tish won't pass them thru into the club. Pursued by Hayes, Miller meets his literal downfall courtesy of an open elevator shaft."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

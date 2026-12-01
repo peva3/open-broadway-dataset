@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321436"
 title: "Tiger Tiger Burning Bright"
 slug: "tiger-tiger-burning-bright-1962"
@@ -232,6 +232,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actress-play-03"
     award: "tony"

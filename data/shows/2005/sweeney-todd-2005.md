@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9655"
 title: "Sweeney Todd"
 slug: "sweeney-todd-2005"
@@ -712,6 +712,10 @@ wikipedia:
   summary: "Sweeney Todd: The Demon Barber of Fleet Street (often referred to simply as Sweeney Todd) is a 1979 musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. It is based on the 1970 play Sweeney Todd by Christopher Bond. The character of Sweeney Todd first appeared in a Victorian penny dreadful titled The String of Pearls.\nSweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the Tony Award for Best Musical and Olivier Award for Best New Musical. It has been revived many times and inspired a film adaptation. A panel of five American critics assembled by New York magazine in 2011 described the work as being among the three \"greatest New York\" musicals."
   plot: "The citizens of London, who act as a Greek chorus throughout the play, drop a body bag and pour ashes into a shallow grave. Sweeney Todd rises forth (\"The Ballad of Sweeney Todd\"), and introduces the drama."
   awards_text: null
+synopsis:
+  text: "Sweeney Todd: The Demon Barber of Fleet Street, a deliciously thrilling story of revenge and retribution, continues our celebration of the titan of musical theater: Stephen Sondheim. After 15 years in exile, Sweeney Todd, an unsettling man with a mysterious past, arrives in a dark and gritty London, hungry for vengeance against the judge who destroyed his life. Todd joins forces with Mrs. Lovett, the unhinged proprietress of a failing pie shop, and together they develop a spinetingling plot to exact revenge. When the lights go down and the curtain goes up, you won’t dare look away."
+  source: "playbill"
+  url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
 awards:
   - id: "tony-2006-actress-musical-02"
     award: "tony"
@@ -983,7 +987,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
-  - id: "playbill-9655-2006-outstanding-director-of-a-musical-00"
+  - id: "playbill-9655-2006-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2006
     category: "Outstanding Director of a Musical"
@@ -998,7 +1002,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
-  - id: "playbill-9655-2006-outstanding-actor-in-a-musical-00"
+  - id: "playbill-9655-2006-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2006
     category: "Outstanding Actor in a Musical"
@@ -1013,7 +1017,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
-  - id: "playbill-9655-2006-outstanding-actress-in-a-musical-00"
+  - id: "playbill-9655-2006-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2006
     category: "Outstanding Actress in a Musical"
@@ -1028,7 +1032,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
-  - id: "playbill-9655-2006-outstanding-lighting-design-00"
+  - id: "playbill-9655-2006-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2006
     category: "Outstanding Lighting Design"
@@ -1043,7 +1047,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
-  - id: "playbill-9655-2006-outstanding-revival-of-a-musical-00"
+  - id: "playbill-9655-2006-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2006
     category: "Outstanding Revival of a Musical"
@@ -1344,6 +1348,7 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

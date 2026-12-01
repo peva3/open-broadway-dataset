@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331382"
 title: "Cirque du Soleil Paramour"
 slug: "cirque-du-soleil-paramour-2016"
@@ -997,6 +997,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Set in the glamorous world of Golden Age Hollywood, this groundbreaking event from Cirque du Soleil spins the tale of a beautiful young poet forced to choose between love and art."
+  source: "playbill"
+  url: "https://playbill.com/production/paramour-lyric-theatre-vault-0000014143"
 awards: []
 source_material:
   work: null
@@ -1006,7 +1010,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1272,11 +1275,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Set in the glamorous world of Golden Age Hollywood, this groundbreaking event from Cirque du Soleil spins the tale of a beautiful young poet forced to choose between love and art.
+
+*Synopsis from [Playbill](https://playbill.com/production/paramour-lyric-theatre-vault-0000014143).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1286,4 +1290,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/paramour-lyric-theatre-vault-0000014143): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

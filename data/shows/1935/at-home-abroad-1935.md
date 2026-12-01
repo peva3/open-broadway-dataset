@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3311"
 title: "At Home Abroad"
 slug: "at-home-abroad-1935"
@@ -671,6 +671,10 @@ wikipedia:
   summary: "At Home Abroad is a revue with music by Arthur Schwartz and lyrics by Howard Dietz.  It introduced the songs \"Love Is a Dancing Thing\", \"What a Wonderful World\" and \"Got a Bran' New Suit\", among others.  The revue follows a bored couple who flee America and go on a musical world tour."
   plot: "The setting is a cruise around the world, featuring 25 musical numbers at various locations: a London store, an African jungle (\"Hottentot Potentate\"), a Balkan country where Powell taps spy messages, and a West Indies dockside for \"Loadin' Time\", to mention a few.  The revue gave Bea Lillie the range of a variety of exotic locations. She had the tongue-twister lines \"two dozen double damask dinner napkins\"; became a Russian ballerina who could not \"face the mujik\"; and disrupted the line of geisha girls with \"It's better with your shoes off\" in a Japanese garden. In \"Paree\", she was a Parisian grisette in the Moulin Rouge in Paris, and \"made something of a carnival of this song, with lyrics like 'I want to kiss your right bank, kiss your left bank; kiss Montparnasse' with the emphasis on the last syllable.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

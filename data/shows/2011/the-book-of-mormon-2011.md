@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329767"
 title: "The Book of Mormon"
 slug: "the-book-of-mormon-2011"
@@ -5340,6 +5340,10 @@ wikipedia:
   summary: "The Book of Mormon is an American musical comedy with music, lyrics, and book by Trey Parker, Robert Lopez, and Matt Stone. The story follows two missionaries of the Church of Jesus Christ of Latter-day Saints as they attempt to preach the faith to the inhabitants of a remote Ugandan village. The earnest young men are challenged by the lack of interest from the locals, who are distracted by more pressing issues such as HIV/AIDS, famine, and oppression by the local warlord.\nThe show premiered on Broadway at the Eugene O'Neill Theatre in March 2011, starring Andrew Rannells and Josh Gad. It garnered critical acclaim and set records in ticket sales for the Eugene O'Neill Theatre. The Book of Mormon was awarded nine Tony Awards, including Best Musical, and a Grammy Award for Best Musical Theater Album. The success of the Broadway production has spawned many stagings worldwide, including a long-running West End replica and several US national tours.\nThe Book of Mormon has grossed over $900 million, making it one of the most successful musicals of all time. As of September 2026, it is the ninth longest-running Broadway show, having played more than 5,000 performances."
   plot: "At a Missionary Training Center of the Church of Jesus Christ of Latter-day Saints, devout missionary-to-be Elder Kevin Price leads his classmates in a demonstration of the door-to-door method to convert people to the Church of Jesus Christ of Latter-day Saints (\"Hello!\"). Price believes if he prays enough, he will be sent to Orlando, Florida, for his two-year mission. However, he learns he will instead be sent to Uganda and paired with Elder Arnold Cunningham, an insecure, pop culture–obsessed compulsive liar (\"Two by Two\"). Price is sure he is destined to do something incredible, while Cunningham is just happy to follow (\"You and Me (But Mostly Me)\").\nUpon arrival in northern Uganda, the two are robbed by soldiers of a local warlord, General Butt Fucking Naked. The missionaries are welcomed to the village by Mafala Hatimbi. A group of villagers share their daily reality of living in appalling conditions while being ruled by the General. To help them feel better in times of trouble, the villagers repeat a phrase that translates as \"Fuck you, God!\" (\"Hasa Diga Eebowai\").\nPrice and Cunningham are led to their living quarters by Nabulungi, Mafala's daughter. They meet their fellow missionaries stationed in the area, who have been unable to convert anyone to the Church. Elder McKinley, the district leader, teaches Price and Cunningham to suppress upsetting ideas (\"Turn It Off\"). By the time they retire for the night, Price is riddled with anxiety, but Cunningham reassures him that he will succeed and that, as his companion, Cunningham will be by his side no matter what (\"I Am Here for You\").\nPrice is confident he can succeed where the other elders have failed, teaching the villagers about Joseph Smith through a song that begins as a tribute to Smith but eventually descends into a tribute by Price to himself (\"All-American Prophet\"). The General arrives and announces his demand for the genital mutilation of all female villagers. After a villager protests, the General murders him. Taking every last measure to protect her, Mafala commands Nabulungi to stay in their house with all the doors locked and windows closed. She protests, insisting that the women of the village will not have to stay in hiding if they listen to the missionaries, as they hold the secrets to liberation, protection, and eternal happiness. Though her protests to go out and talk to them fail, she calms down after remembering how she was moved by Price's promise of an earthly paradise. She yearns to live in that new land, Salt Lake City, with all of her fellow villagers (\"Sal Tlay Ka Siti\").\nThe mission president has requested a progress report on their mission. Shocked by the execution and the reality of Africa, Price decides to abandon his mission and requests a transfer to Orlando. Meanwhile, ever-loyal Cunningham assures Price that he will follow him anywhere. However, Price unceremoniously dumps him as mission companion (\"I Am Here for You [Reprise]\"). Cunningham is crushed and alone, but Nabulungi comes to him, wanting to learn more about the Book of Mormon and having convinced the villagers to listen to him. Cunningham finds the courage to take control of the situation (\"Man Up\").\n\nCunningham attempts to teach the Book of Mormon to the villagers, but when they become frustrated and begin leaving, Cunningham quickly develops stories, combining what he knows of LDS Church doctrine with pieces of science fiction and fantasy. Cunningham's conscience (personified by his father, Joseph Smith, Hobbits, Lt. Uhura, Darth Vader, and Yoda) admonishes him, but he rationalizes that if it helps people, it surely cannot be wrong (\"Making Things Up Again\"). Meanwhile, Price joyfully arrives in Orlando, but then realizes that he is dreaming his childhood nightmares of Hell and sees Jesus, Satan, Genghis Khan, Jeffrey Epstein (it had previously been Jeffrey Dahmer prior to 2026), Adolf Hitler, and Johnnie Cochran, who all call him out on abandoning Cunningham (\"Spooky Mormon …"
   awards_text: null
+synopsis:
+  text: "A pair of mismatched Mormon missionaries, one serious and dedicated and the other socially awkward yet well meaning, are sent to Uganda to convert citizens to the Mormon religion. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7pm, Sunday @2pm and 7pm December 21–January 3: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7pm, Saturday @2pm and 7pm, Sunday @2pm and 7pm"
+  source: "playbill"
+  url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
 awards:
   - id: "tony-2011-actor-musical-01"
     award: "tony"
@@ -5986,7 +5990,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
-  - id: "playbill-329767-2011-outstanding-director-of-a-musical-00"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-02"
     award: "Outstanding Director of a Musical"
     year: 2011
     category: "Outstanding Director of a Musical"
@@ -6001,7 +6005,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
-  - id: "playbill-329767-2011-outstanding-director-of-a-musical-01"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-03"
     award: "Outstanding Director of a Musical"
     year: 2011
     category: "Outstanding Director of a Musical"
@@ -6016,7 +6020,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
-  - id: "playbill-329767-2011-outstanding-actor-in-a-musical-00"
+  - id: "playbill-329767-2011-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2011
     category: "Outstanding Actor in a Musical"
@@ -6031,7 +6035,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
-  - id: "playbill-329767-2011-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-329767-2011-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2011
     category: "Outstanding Featured Actress in a Musical"
@@ -6614,6 +6618,7 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Book of Mormon (musical)](https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

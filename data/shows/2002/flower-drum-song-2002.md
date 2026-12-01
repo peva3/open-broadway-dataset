@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4577"
 title: "Flower Drum Song"
 slug: "flower-drum-song-2002"
@@ -866,6 +866,10 @@ wikipedia:
   summary: "Flower Drum Song was the eighth musical by the team of Rodgers and Hammerstein. It is based on the 1957 novel, The Flower Drum Song, by Chinese-American author C. Y. Lee. It premiered on Broadway in 1958 and was then performed in the West End and on tour. It was adapted for a 1961 musical film.\nAfter their extraordinary early successes, beginning with Oklahoma! in 1943, Richard Rodgers and Oscar Hammerstein II had written two musicals in the 1950s that did not do well and sought a new hit to revive their fortunes. Lee's novel focuses on a father, Wang Chi-yang, a wealthy refugee from China, who clings to traditional values in San Francisco's Chinatown. Rodgers and Hammerstein shifted the focus of the musical to his son, Wang Ta, who is torn between his Chinese roots and assimilation into American culture. The team hired Gene Kelly to make his debut as a stage director with the musical and scoured the country for a suitable Asian – or at least, plausibly Asian-looking – cast. The musical, more light-hearted than Lee's novel, was profitable on Broadway and was followed by a national tour.\nAfter the release of the 1961 film version, the musical was rarely produced, as it presented …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A traditional Chinese bride is brought to San Francisco to marry an assimilating son who exasperates his old-world father by chasing after an Americanized nightclub singer, in Rodgers and Hammerstein's musical adaptation of C.Y. Lee's novel."
+  source: "playbill"
+  url: "https://playbill.com/production/flower-drum-song-virginia-theatre-vault-0000005230"
 awards:
   - id: "tony-2003-book-musical-03"
     award: "tony"
@@ -950,7 +954,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1271,12 +1274,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A traditional Chinese bride is brought to San Francisco to marry an assimilating son who exasperates his old-world father by chasing after an Americanized nightclub singer, in Rodgers and Hammerstein's musical adaptation of C.Y. Lee's novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/flower-drum-song-virginia-theatre-vault-0000005230).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1284,6 +1288,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/flower-drum-song-virginia-theatre-vault-0000005230): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

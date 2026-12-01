@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2728"
 title: "Buck White"
 slug: "buck-white-1969"
@@ -230,6 +230,10 @@ wikipedia:
   summary: "Buck White is the name of:\n\nBuck White (American football) (1900–1993), player for Chicago Bulls (AFL)\nBuck White (golfer) (1911–1982), American golfer\nBuck White (musical), a 1969 Broadway musical with music by Oscar Brown, see Muhammad Ali in media and popular culture#Music\nBuck White (1930–2025), member of country singing group The Whites with daughters Sharon and Cheryl"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

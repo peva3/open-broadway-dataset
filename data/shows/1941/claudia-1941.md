@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322619"
 title: "Claudia"
 slug: "claudia-1941"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Claudia, a story about the titular wife's maturation, is a 1941 play by Rose Franken."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

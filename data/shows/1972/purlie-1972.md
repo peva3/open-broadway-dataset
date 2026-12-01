@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6794"
 title: "Purlie"
 slug: "purlie-1972"
@@ -483,6 +483,10 @@ wikipedia:
   summary: "Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, lyrics by Udell and music by Gary Geld. It is based on Davis's 1961 play Purlie Victorious."
   plot: "Purlie is set in an era when Jim Crow laws still were in effect in the American South. Its focus is on the dynamic traveling preacher Purlie Victorious Judson, who returns to his small Georgia town hoping to save Big Bethel, the community's church, and emancipate the cotton pickers who work on oppressive Ol' Cap'n Cotchipee's plantation. With the assistance of Lutiebelle Gussie Mae Jenkins, Purlie hopes to pry loose from Cotchipee an inheritance due his long-lost cousin and use the money to achieve his goals. Also playing a part in Purlie's plans is Cotchipee's son Charlie, who ultimately proves to be far more fair-minded than his Simon Legree–like father and who saves the church from destruction with an act of defiance that has dire consequences for the tyrannical Cap'n."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

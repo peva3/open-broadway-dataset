@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11518"
 title: "A Thousand Clowns"
 slug: "a-thousand-clowns-1962"
@@ -203,6 +203,10 @@ wikipedia:
   summary: "A Thousand Clowns is a comedic stage play written by American playwright Herb Gardner. The play premiered on Broadway in 1962 and was a critical and commercial success. The play was nominated for the Tony Award for Best Play and since the original production has been revived twice on Broadway in 1996 and 2001."
   plot: null
   awards_text: null
+synopsis:
+  text: "A nonconformist television writer's custody of his young nephew is threatened when the Child Welfare Bureau comes calling."
+  source: "playbill"
+  url: "https://playbill.com/production/a-thousand-clowns-eugene-oneill-theatre-vault-0000004736"
 awards:
   - id: "tony-1963-actor-featured-role-play-01"
     award: "tony"
@@ -259,7 +263,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -417,13 +420,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A nonconformist television writer's custody of his young nephew is threatened when the Child Welfare Bureau comes calling.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-thousand-clowns-eugene-oneill-theatre-vault-0000004736).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -433,4 +437,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Thousand Clowns (play)](https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-thousand-clowns-eugene-oneill-theatre-vault-0000004736): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

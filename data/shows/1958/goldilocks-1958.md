@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4853"
 title: "Goldilocks"
 slug: "goldilocks-1958"
@@ -590,6 +590,10 @@ wikipedia:
   summary: "Goldilocks is a musical with a book by Jean and Walter Kerr, music by Leroy Anderson, and lyrics by the Kerrs and Joan Ford."
   plot: null
   awards_text: "Source: Playbill\n\nTony Award for Best Featured Actor in a Musical (Nype, winner, in a tie)\nTony Award for Best Featured Actress in a Musical (Stanley, winner)\nTony Award for Best Costume Design (nominee)\nTony Award for Best Choreography (nominee)\nTony Award for Best Conductor and musical director (nominee)"
+synopsis:
+  text: "A silent filmmaker cons a stage actress preparing to give up her career for marriage into making a film for him, not entirely for professional reasons."
+  source: "playbill"
+  url: "https://playbill.com/production/goldilocks-lunt-fontanne-theatre-vault-0000005085"
 awards:
   - id: "tony-1959-actor-featured-role-musical-00"
     award: "tony"
@@ -677,7 +681,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -918,14 +921,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A silent filmmaker cons a stage actress preparing to give up her career for marriage into making a film for him, not entirely for professional reasons.
+
+*Synopsis from [Playbill](https://playbill.com/production/goldilocks-lunt-fontanne-theatre-vault-0000005085).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -935,4 +939,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goldilocks (musical)](https://en.wikipedia.org/wiki/Goldilocks_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/goldilocks-lunt-fontanne-theatre-vault-0000005085): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

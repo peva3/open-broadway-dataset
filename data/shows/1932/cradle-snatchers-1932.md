@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314610"
 title: "Cradle Snatchers"
 slug: "cradle-snatchers-1932"
@@ -180,6 +180,10 @@ wikipedia:
   summary: "Cradle Snatchers is a 1927 American silent comedy film directed by Howard Hawks. The picture is based on the 1925 Russell Medcraft and Norma Mitchell stage play of the same name that starred Mary Boland, Edna May Oliver, Raymond Hackett, Gene Raymond, and Humphrey Bogart.\nThe film was remade as Why Leave Home? (1929)."
   plot: "Three unhappy, middle-aged housewives teach their adulterous husbands a lesson by starting affairs with college-aged men during the Jazz Age."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

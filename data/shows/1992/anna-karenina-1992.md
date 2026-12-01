@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3200"
 title: "Anna Karenina"
 slug: "anna-karenina-1992"
@@ -503,6 +503,10 @@ wikipedia:
   summary: "Anna Karenina is a 1992 musical with a book and lyrics by Peter Kellogg and music by Daniel Levine.  \nBased on the classic 1877 Leo Tolstoy novel of the same name, it focuses on the tragic title character, a fashionable but unhappily married woman, and her ill-fated liaison with Count Vronsky, which ultimately leads to her downfall."
   plot: "In 1870s Russia, Anna Karenina is a virtuous woman married to a government official 15 years older than she.  Anna falls in love with the handsome and charming Count Alexei Vronsky, but she is torn by her loyalty to her husband and small son.\nMeanwhile, Vronsky had first courted Ekaterina \"Kitty\" Alexandrovna Shcherbatsky, who chose him over gentleman farmer Konstantin Dmitrievich Levin.  When Vronsky falls in love with Anna instead, Kitty becomes ill, and Levin, heartsick, withdraws to his country estate.  Kitty and Levin finally declare their love for each other.\nAnna's choice of love over duty leads to tragedy:  Her affair with Vronsky is revealed, and she is shunned; eventually, she throws herself in front of an oncoming train."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actress-musical-01"
     award: "tony"

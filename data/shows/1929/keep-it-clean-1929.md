@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320406"
 title: "Keep It Clean"
 slug: "keep-it-clean-1929"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "Keep It Clean is a 1956 British black-and-white comedy film directed by David Paltenghi and starring Ronald Shiner and Joan Sims. The screenplay was by Carl Nystrom and R. F. Delderfield."
   plot: "Advertising agent Bert Lane plans to market his brother-in-law Peter's new miracle cleaning machine. However, Bert's boss Mr. Bouncenboy wants him to advertise Mrs Anstey's famous crumpets, but Bert's cheesecake advertising slogans incur the wrath of Mrs Anstey and her Purity League, as well as that of his boss."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

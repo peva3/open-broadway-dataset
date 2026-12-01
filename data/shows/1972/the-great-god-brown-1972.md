@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322132"
 title: "The Great God Brown"
 slug: "the-great-god-brown-1972"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "The Great God Brown is a play by Eugene O'Neill, first staged on January 23, 1926 at the Greenwich Theatre. O'Neill began writing notes for the play in 1922 – \"Play of masks – removable – the man who really is and the mask he wears before the world\" – and wrote the play between January and March 1925. Noted for its use of masks  the play was included in Burns Mantle's The Best Plays of 1925-1926. The original Broadway production was directed by James Light."
   plot: "Dion Anthony and his friend William A. \"Billy\" Brown are sons of business partners. Both love Margaret, but she falls in love with Dion when he is presented behind a cruel and cynical mask, even though he is a sensitive artist. After the two men inherit the business, Dion retires to paint, but fails and eventually dies. Billy takes the mask and poses as Margaret's husband. By the time she finds out, the \"real\" Billy has faded away. Brown is accused of killing his \"real\" self, and only the unmasked prostitute Cybel is there to comfort him. Eventually Billy dies as well, and years later Margaret pledges her undying love to Dion's mask."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-featured-role-play-02"
     award: "tony"
@@ -315,7 +319,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
-  - id: "playbill-322132-1973-outstanding-performance-00"
+  - id: "playbill-322132-1973-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1973
     category: "Outstanding Performance"

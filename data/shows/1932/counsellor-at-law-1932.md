@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316428"
 title: "Counsellor-at-Law"
 slug: "counsellor-at-law-1932"
@@ -398,6 +398,10 @@ wikipedia:
   summary: "Counsellor at Law is a 1933 American pre-Code drama film directed by William Wyler. The screenplay by Elmer Rice is based on his 1931 Broadway play of the same title."
   plot: "The story focuses on several days in a critical juncture in the life of George Simon, who rose from his humble roots in a poor Jewish ghetto on the Lower East Side of Manhattan to become a shrewd, highly successful attorney. Earlier in his career, he allowed a guilty client to perjure himself on the witness stand because he believed the man could be rehabilitated if freed. Rival lawyer Francis Clark Baird has learned about the incident and is threatening to expose George, which will lead to his disbarment. The possibility of a public scandal horrifies his socialite wife Cora, who plans to flee to Europe with Roy Darwin. Devastated by his wife's infidelity, George is about to leap from the window of his office in the Empire State Building when his secretary Regina, who is in love with him, comes to his rescue."
   awards_text: null
+synopsis:
+  text: "Counsellor-at-Law closed at the Plymouth Theatre for a summer hiatus on July 16, 1932, after 296 performances. The reason given for the hiatus was that its star Paul Muni had to fulfill his motion picture contracts in Hollywood."
+  source: "playbill"
+  url: "https://playbill.com/production/counsellor-at-law-plymouth-theatre-vault-0000009680"
 awards: []
 source_material:
   work: null
@@ -597,3 +601,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Counsellor at Law](https://en.wikipedia.org/wiki/Counsellor_at_Law) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/counsellor-at-law-plymouth-theatre-vault-0000009680): production synopsis.

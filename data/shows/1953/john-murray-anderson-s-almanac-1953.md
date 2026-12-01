@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5338"
 title: "John Murray Anderson's Almanac"
 slug: "john-murray-anderson-s-almanac-1953"
@@ -814,6 +814,10 @@ wikipedia:
   summary: "John Murray Anderson's Almanac is a musical revue, featuring the music of the songwriting team of Richard Adler and Jerry Ross, as well as other composers. It was conceived by John Murray Anderson.  An earlier version of the show had been produced in 1929 with the title Murray Anderson's Almanac. The earlier production included Henry Sullivan for composing the music and Noël Coward as part of the script writing team. Sullivan would go on to write music for the 1953 production mentioned here. The full title for the show was John Murray Anderson's Almanac: A Musical Harlequinade."
   plot: null
   awards_text: "Note: Hermione Gingold would go on to make a cameo in the film Around the World in 80 Days (1956)."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1954-actor-featured-role-musical-00"
     award: "tony"
@@ -845,7 +849,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/john-murray-andersons-almanac-imperial-theatre-vault-0000006060"
-  - id: "playbill-5338-1954-theatre-world-award-00"
+  - id: "playbill-5338-1954-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1954
     category: "Theatre World Award"

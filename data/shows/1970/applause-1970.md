@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3248"
 title: "Applause"
 slug: "applause-1970"
@@ -806,6 +806,10 @@ wikipedia:
   summary: "Applause is a musical with a book by Betty Comden and Adolph Green, lyrics by Lee Adams, and music by Charles Strouse. The musical is based on the 1950 film All About Eve and the short story on which the movie is based, Mary Orr's \"The Wisdom of Eve\". The story centers on aging star Margo Channing, who innocently takes a fledgling actress under her wing, unaware that the ruthless Eve is plotting to steal her career and her man.\nThe musical opened on Broadway on March 30, 1970, running for 896 performances. The production was nominated for ten Tony Awards and ultimately won four: the overall production won the Tony Award for Best Musical, Lauren Bacall won the Tony Award for Best Actress in a Musical, and Ron Field won both the Tony Award for Best Direction of a Musical and the Tony Award for Best Choreography."
   plot: "Middle-aged actress Margo Channing presents the Tony Award to rising star Eve Harrington, who graciously thanks \"my producer, my director, my writer and above all, Margo Channing\". In flashback, Margo recalls the opening night for one of her plays a year-and a-half before, when Eve entered her life. Margo's admirers crowd her dressing room and fill the air with \"Backstage Babble\". Among the admirers is Eve, a young woman who says that she, alone and friendless in New York, has found solace in watching her hero, Margo, perform. As soon as Margo can be alone with Bill Sampson, her director and fiancé, she tries to convince him to stay with her and not go to Rome to direct a movie. Bill firmly but lovingly tells her goodbye (\"Think How It's Gonna Be\"). Margo dreads facing the opening night party alone, and, wanting to have a good time, she persuades Duane, her gay hairdresser, to take her and Eve to a gay nightclub in Greenwich Village (\"But Alive\"). The lively evening ends back at Margo's apartment. Eve declares that it has been the best time she's ever had (\"The Best Night of My Life\"). Margo, seeing her 19-year-old self in one of her old movies on TV, senses the impact her increasing age will have on her career and sarcastically asks, \"Who's That Girl?\".\nFour months later, Eve has become Margo's indispensable assistant, impressing Margo's close friends, including her producer, Howard Benedict. Howard takes Eve to a \"gypsy\" hangout. \"Gypsy,\" Howard explains, \"is the name dancers affectionately give themselves as they go camping from show to show.\" The \"gypsies\", led by one of their own, Bonnie, celebrate \"the sound that says love\" – \"Applause\". That night, at three a.m. after a phone call from Bill in Rome, Margo longingly wishes he would \"Hurry Back\". Bill arranges to hurry back two weeks later, but at Margo's welcome home party for him, a misunderstanding leads to a disastrous evening (\"Fasten Your Seat Belts\"). Eve, as Margo's ever-present assistant, knows Margo's part in the play completely, and Eve contrives to get herself hired as Margo's understudy. Margo, feeling betrayed and threatened, faces Eve with an ironic \"Welcome to the Theatre\". Bill accuses her of being paranoid about Eve, and after a bitter fight, he says goodbye to Margo, ending his relationship with her. Margo is left alone on an empty stage.\n\nMargo is visiting her friends, playwright Buzz Richards and his wife Karen, in their Connecticut home. Karen, thinking Margo behaved unfairly to Eve, arranges for Margo to miss a performance by draining the car's gas tank so they cannot return to New York in time for the evening's performance. Stuck in the country for the night, they express their warm feelings as \"Good Friends\". Back in New York, Eve gives a triumphant performance in Margo's role. Howard again takes Eve to the \"gypsy\" hangout where she snubs Bonnie and her friends, who do a scathing parody of a girl who becomes an overnight star (\"She's No Longer a Gypsy\").\nMargo is devastated when she reads a nasty interview that Eve has given in which she refers to \"aging stars.\" Bill now realizes what Eve's true intentions are and rushes back full of love for Margo, telling her she's \"One of a Kind\". Margo, though, is too focused on her career to want to return to Bill. Eve, who has made an unsuccessful pass at Bill, ensnares the playwright, Buzz, and she rejoices that she now has a man who can help her career (\"One Hallowe'en\"). Her plans with Buzz are crushed by Howard who claims her for himself, telling her \"We both know what you want and you know I'm the one who can get it for you\" – Eve needs Howard's influence as a producer as well as his silence concerning her devious rise to stardom.\nMargo seems to have lost everything because of Eve, but suddenly she realizes she could be the winner because she now has a chance at \"Something Greater\" – a life with Bill. In the finale, she and Bill join with everybody answering the question \"why do we live this crazy …"
   awards_text: null
+synopsis:
+  text: "Legendary actress Margo Channing becomes close to stage-struck young hopeful Eve Harrington, who turns out not to be as sweet as she seems, in Charles Strouse, Lee Adams, Betty Comden and Adolph Green's musical adaptation of the Mary Orr story that inspired the 1950 film All About Eve."
+  source: "playbill"
+  url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
 awards:
   - id: "tony-1970-actor-musical-01"
     award: "tony"
@@ -1017,7 +1021,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
-  - id: "playbill-3248-1970-outstanding-performance-00"
+  - id: "playbill-3248-1970-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1970
     category: "Outstanding Performance"
@@ -1047,7 +1051,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
-  - id: "playbill-3248-1970-theatre-world-award-00"
+  - id: "playbill-3248-1970-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1970
     category: "Theatre World Award"
@@ -1389,5 +1393,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Applause (musical)](https://en.wikipedia.org/wiki/Applause_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/applause-palace-theatre-vault-0000009177): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

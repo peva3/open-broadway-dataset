@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321190"
 title: "A Pin to See the Peepshow"
 slug: "a-pin-to-see-the-peepshow-1953"
@@ -290,6 +290,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7080"
 title: "Seventeen"
 slug: "seventeen-1951"
@@ -510,6 +510,10 @@ wikipedia:
   summary: "Seventeen is a 1951 American musical that debuted in the United States starring Kenneth Nelson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-7080-1952-theatre-world-award-00"
     award: "Theatre World Award"
@@ -526,7 +530,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/seventeen-broadhurst-theatre-vault-0000002085"
-  - id: "playbill-7080-1952-theatre-world-award-00"
+  - id: "playbill-7080-1952-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1952
     category: "Theatre World Award"

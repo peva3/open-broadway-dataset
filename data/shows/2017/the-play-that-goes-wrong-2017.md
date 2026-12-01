@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331744"
 title: "The Play That Goes Wrong"
 slug: "the-play-that-goes-wrong-2017"
@@ -880,6 +880,10 @@ wikipedia:
   summary: "The Play That Goes Wrong is a play by Henry Lewis, Jonathan Sayer, and Henry Shields of Mischief Theatre Company. The story follows a performance of a murder mystery, produced by a university drama society, during which the ill-fated theatre company encounters numerous mishaps.\nThe original production has been running since 2012 in London, where it won Best New Comedy at the 2015 Laurence Olivier Awards. Since 2014, the play has undertaken five tours of the UK, and a Broadway production ran from 2017–2019 and then continued off-Broadway."
   plot: "The Cornley Polytechnic Drama Society, after being forced by a lack of personnel to stage scaled-down productions such as Two Sisters, The Lion and The Wardrobe, Cat, and James and the Peach, has received a substantial bequest and is putting on a performance of The Murder at Haversham Manor – a 1920s murder mystery play, similar to The Mousetrap, which has the right number of parts for its members. The cast is headed by Chris Bean, who plays Inspector Carter and serves as the show's director, set designer, costume designer, props maker, box office manager, press and PR person, voice and dialect coach, and fight choreographer.\nBefore the play starts the backstage staff makes last-minute adjustments to the set, including trying to mend a broken mantelpiece and find a dog that has run off. \nDuring the performance, a plethora of disasters befalls the actors, including doors sticking or failing to stay closed, loose floorboards, set pieces falling, and platforms collapsing. Cast members fall down, are struck by set pieces, misplace and break props, forget lines, miss cues, break character, drink white spirit instead of Scotch whisky, mispronounce words, step on fingers, are hidden in a grandfather clock, and are manhandled off stage. One cast member is knocked unconscious, and her replacement (the group's technician reading the lines from a script) refuses to yield when the actress returns. An actor repeats an earlier line of dialogue, cuing the other actors to repeat the whole dialogue sequence, ever more frenetically, several times. During intermission, a few of the actors will interact directly with patrons in the lobby as Bean desperately tries to corral them back into the dressing room. In the climax, virtually the whole of the remaining set collapses."
   awards_text: null
+synopsis:
+  text: "Get ready for a night of mishaps, mischief, and madcap mania! It’s the opening night of the Cornley Drama Society’s newest production, “The Murder at Haversham Manor,” and things have quickly gone from bad…to utterly disastrous. The troupe’s ambitious 1920s whodunit has everything you never want in a show: falling props, collapsing scenery, an unconscious leading lady, a corpse that can’t play dead, and actors who trip over everything…including their lines. How will this eager ensemble battle against all of the disastrous odds? Will they make it to the final curtain call? An international hit that’s equal parts Monty Python and Sherlock Holmes – The Play That Goes Wrong is full of hilarious perfection."
+  source: "playbill"
+  url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
 awards:
   - id: "tony-2017-scenic-design-play-00"
     award: "tony"
@@ -1176,6 +1180,7 @@ During the performance, a plethora of disasters befalls the actors, including do
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

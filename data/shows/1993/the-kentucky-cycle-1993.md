@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323700"
 title: "The Kentucky Cycle"
 slug: "the-kentucky-cycle-1993"
@@ -508,6 +508,10 @@ wikipedia:
   summary: "The Kentucky Cycle is a series of nine one-act plays by Robert Schenkkan that explores American mythology, particularly the mythology of the West, through the intertwined histories of three fictional families struggling over a portion of land in the Cumberland Plateau. The play won the 1992 Pulitzer Prize for Drama."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1994-actor-featured-role-play-03"
     award: "tony"

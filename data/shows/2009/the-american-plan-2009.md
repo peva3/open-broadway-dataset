@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311651"
 title: "The American Plan"
 slug: "the-american-plan-2009"
@@ -314,6 +314,10 @@ wikipedia:
   summary: "The American Plan is a play by Richard Greenberg, which ran both Off-Broadway in 1990 and on Broadway in 2009."
   plot: "In 1960 Eva Adler, who is a widow, has a vacation home in the Catskill Mountains, in New York, across a lake from a resort. Her daughter, Lili Adler, is a socially awkward 20-year old who feels trapped by her mother's constant attention. Lili meets Nick Lockridge, an aspiring architect who is engaged to a woman from a wealthy family. Lili and Nick develop a romantic relationship over the course of the summer. Eva, Lili's controlling mother, is against any relationship and works to discredit Nick."
   awards_text: "Joan Copeland won the 1990-1991 OBIE Award, Performance."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

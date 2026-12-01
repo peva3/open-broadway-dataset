@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330208"
 title: "Shatner's World: We Just Live In It"
 slug: "shatner-s-world-we-just-live-in-it-2012"
@@ -143,6 +143,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

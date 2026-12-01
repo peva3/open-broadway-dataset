@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320801"
 title: "The Patriots"
 slug: "the-patriots-1943"
@@ -271,6 +271,10 @@ wikipedia:
   summary: "The Patriots is a play written in a prologue and three acts by Sidney Kingsley in 1943. It won the New York Drama Critics' Circle award for Best Play, and ran for 173 performances."
   plot: "Thomas Jefferson has just returned from France, hoping to relax with his daughters at Monticello. George Washington however, has a favor to ask of him. Hit by tough political opposition, specifically afraid of rising monarch strength, he urges Jefferson to become his Secretary of State. Jefferson accepts, albeit grudgingly. Not long after, he is battling his archrival, Alexander Hamilton, a Federalist just before his election in 1800."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

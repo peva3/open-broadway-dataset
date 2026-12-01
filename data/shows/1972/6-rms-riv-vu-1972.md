@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323255"
 title: "6 Rms Riv Vu"
 slug: "6-rms-riv-vu-1972"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "6 Rms Riv Vu is a play by Bob Randall."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-play-01"
     award: "tony"

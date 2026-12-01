@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-allincomedyaboutlove-2024-12-15"
 title: "All In: Comedy About Love"
 slug: "all-in-comedy-about-love-2024"
@@ -444,6 +444,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "All In: Comedy About Love is a series of hilarious stories about dating, heartbreak, marriage and that sort of thing, adapted from the short stories of Simon Rich, and performed by a rotating cast of some of the funniest people on the planet. Sometimes they will play pirates, sometimes they will play dogs, and there’s one where we make them talk in British accents. But even though the show’s kind of all over the place, it’s meant to tell one simple story: that the most important part of life is who we share it with. We hope everybody will relate to it, even if it was their date’s idea to come and they are starting out from a place of quiet resentment."
+  source: "playbill"
+  url: "https://playbill.com/production/all-in-comedy-about-love-broadway-hudson-theatre-2024"
 awards: []
 source_material:
   work: null
@@ -455,7 +459,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -646,12 +649,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+All In: Comedy About Love is a series of hilarious stories about dating, heartbreak, marriage and that sort of thing, adapted from the short stories of Simon Rich, and performed by a rotating cast of some of the funniest people on the planet. Sometimes they will play pirates, sometimes they will play dogs, and there’s one where we make them talk in British accents. But even though the show’s kind of all over the place, it’s meant to tell one simple story: that the most important part of life is who we share it with. We hope everybody will relate to it, even if it was their date’s idea to come and they are starting out from a place of quiet resentment.
+
+*Synopsis from [Playbill](https://playbill.com/production/all-in-comedy-about-love-broadway-hudson-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -663,4 +667,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/all-in-comedy-about-love-broadway-hudson-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11430"
 title: "Barefoot in the Park"
 slug: "barefoot-in-the-park-2006"
@@ -389,6 +389,10 @@ wikipedia:
   summary: "Barefoot in the Park is a romantic comedy stage play by Neil Simon. The play premiered on Broadway in 1963, starring Robert Redford and Elizabeth Ashley. It was made into a film in 1967, which starred Redford and Jane Fonda."
   plot: "Corie and Paul Bratter are a newlywed couple. For their first home, they live in an apartment on the top floor of a brownstone in New York City. Corie is optimistic about their future together, while Paul, the more anxious and grounded half of the couple, worries about the various flaws in the apartment, such as a hole in the skylight, their leaky closet, and the lack of a bathtub. Shortly after moving in, Corie attempts to set her mother up with their eccentric neighbor Mr. Velasco. During the course of four days, the couple learns to live together while facing the usual daily ups-and-downs. Corie wants Paul to become more easy-going: for example, to run \"barefoot in the park\"."
   awards_text: null
+synopsis:
+  text: "A free-spirited bride and her buttoned-down groom settle down to some rocky happily-ever-aftering in a Greenwich Village walk-up, occasionally invaded by the bride's easily winded mother and the quirky bohemian who lives in the attic."
+  source: "playbill"
+  url: "https://playbill.com/production/barefoot-in-the-park-cort-theatre-vault-0000003469"
 awards: []
 source_material:
   work: null
@@ -606,4 +610,5 @@ Corie and Paul Bratter are a newlywed couple. For their first home, they live in
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot in the Park](https://en.wikipedia.org/wiki/Barefoot_in_the_Park) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/barefoot-in-the-park-cort-theatre-vault-0000003469): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

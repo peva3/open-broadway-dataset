@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315794"
 title: "Mr. Pim Passes By"
 slug: "mr-pim-passes-by-1927"
@@ -138,6 +138,10 @@ wikipedia:
   summary: "Mr Pim Passes By is a three act comedy by A. A. Milne, first produced in 1919, and seen in the West End in 1920 and on Broadway and in Australia in 1921. There were later stage revivals in London and New York, and the play has been adapted for radio, television and cinema.\nThe play centres on the turbulence in a respectable English household when the fallible memory of an elderly visitor leads a husband and wife to believe that they may inadvertently be bigamously married."
   plot: "The play takes place at the Marden house in Buckinghamshire."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

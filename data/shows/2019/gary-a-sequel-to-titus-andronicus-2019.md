@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332861"
 title: "Gary: A Sequel to Titus Andronicus"
 slug: "gary-a-sequel-to-titus-andronicus-2019"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "Gary: A Sequel to Titus Andronicus is a play written by Taylor Mac. The play is set in the aftermath of William Shakespeare's Titus Andronicus. The play premiered on Broadway in April 2019 starring Nathan Lane and received seven Tony Award nominations."
   plot: null
   awards_text: null
+synopsis:
+  text: "It's the fall of the Roman Empire, and the years of bloody battles are over. The civil war has ended. The country has been stolen by madmen, and there are casualties everywhere. Two very lowly servants are charged with cleaning up the bodies. It’s only 400 B.C.—but it feels like the end of the world."
+  source: "playbill"
+  url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-play-02"
     award: "tony"
@@ -533,7 +537,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -735,12 +738,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It's the fall of the Roman Empire, and the years of bloody battles are over. The civil war has ended. The country has been stolen by madmen, and there are casualties everywhere. Two very lowly servants are charged with cleaning up the bodies. It’s only 400 B.C.—but it feels like the end of the world.
+
+*Synopsis from [Playbill](https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -748,6 +752,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gary: A Sequel to Titus Andronicus](https://en.wikipedia.org/wiki/Gary%3A_A_Sequel_to_Titus_Andronicus) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

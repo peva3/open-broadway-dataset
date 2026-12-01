@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323172"
 title: "Daphne in Cottage D"
 slug: "daphne-in-cottage-d-1967"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Daphne in Cottage D is a 1967 play written by Stephen Levi. The play premiered on Broadway on October 15, 1967 after previews from October 9, 1967, and closed on November 18, 1967 after 41 performances, losing over $100,000. The play starred Sandy Dennis and William Daniels, and was directed by Martin Fried."
   plot: "Daphne and Joseph meet by accident one day in a resort hotel. She is the alcoholic widow of a movie star and has a seven year old son called Bill who lives with a guardian. Joseph is a doctor who two years ago ran over and killed his son Billy, who would now be seven."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

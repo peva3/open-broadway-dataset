@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4725"
 title: "The Gay Life"
 slug: "the-gay-life-1961"
@@ -642,6 +642,10 @@ wikipedia:
   summary: "The Gay Life is a musical with a book by Fay and Michael Kanin, lyrics by Howard Dietz, and music by Arthur Schwartz.\nBased on a cycle of seven short plays by Arthur Schnitzler, published in 1893 and first staged in 1910, The Gay Life focuses on womanizing playboy Anatol von Huber. The score is a mixture of traditional Broadway show tunes and operetta."
   plot: "In Vienna in 1904, Anatol von Huber is to marry Liesl, but his former mistress is discovered with him on his wedding day. In flashback Anatol remembers how he arrived at this circumstance.\nAnatol, a confirmed bachelor and playboy, has decided the time has come to settle down and get married. His target is the sister of his best friend Max, the virginal Liesl, whose longtime crush on him makes her the likeliest candidate. But the young lady is determined to tame the philanderer and make him swear to be true to her before she accepts his proposal.\nAfter meeting Anatol for the first time since she was a child at the marriage mart in Carlsbad, Liesl decides that Anatol is the  man for her. However, as the guests waltz, Anatol leaves with the Frenchwoman Mimi.\nWhen they meet again on Christmas Eve, Liesl tells Anatol how she feels, even though he is with Mimi.\nAnatol learns that Mimi plans on leaving him, and he invents a story about his relationship with Liesl. Anatol does in fact propose, but Liesl is doubtful they will really marry. Her doubts seem to come true when his old flame, Magda, is found in his bedroom. Although Liesl declares that she will not marry him, he proposes again, and they marry."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-featured-role-musical-01"
     award: "tony"

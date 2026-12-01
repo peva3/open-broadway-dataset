@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317369"
 title: "Spring Meeting"
 slug: "spring-meeting-1938"
@@ -169,6 +169,10 @@ wikipedia:
   summary: "Spring Meeting is a 1938 British comedy play written by Molly Keane (as M.J. Farrell) and John Perry. It was a hit in the West End, running for 310 performances at the Ambassadors Theatre between May 1938 and March 1939. Directed by John Gielgud, the cast included Niall MacGinnis, Edmund Breon, Nicholas Phipps, Joyce Carey, Zena Dare, Betty Chancellor and Margaret Rutherford. Rutherford's performance in particular attracted strong reviews. From December 1938 a Broadway version ran at the Morosco Theatre with a cast including Gladys Cooper and A.E. Matthews, lasting for 98 performances."
   plot: "Tiny Fox-Collier, a penniless and divorced adventuress brings her son Tony with her to Ireland intending to marry him to the eldest daughter of her old flame, Sir Richard Furze,  a member of the Anglo-Irish aristocracy. However she is already in love with a local stable hand, while he rapidly falls for the younger daughter. To add to the complications Tiny begins to rekindle her old relationship with Sir Richard."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

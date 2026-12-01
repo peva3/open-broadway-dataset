@@ -22,6 +22,7 @@
     "people",
     "box_office",
     "wikipedia",
+    "synopsis",
     "awards",
     "source_material",
     "adaptations",
@@ -32,7 +33,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": 3
+      "const": 4
     },
     "id": {
       "type": "string",
@@ -378,6 +379,35 @@
           ]
         },
         "awards_text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "synopsis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "source",
+        "url"
+      ],
+      "properties": {
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
           "type": [
             "string",
             "null"

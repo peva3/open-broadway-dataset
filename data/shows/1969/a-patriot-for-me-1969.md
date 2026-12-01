@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323208"
 title: "A Patriot for Me"
 slug: "a-patriot-for-me-1969"
@@ -657,6 +657,10 @@ wikipedia:
   summary: "A Patriot for Me is a 1965 play by the English playwright John Osborne, based on the true story of Alfred Redl. The controversial refusal of a performance licence by the Lord Chamberlain's Office played a role in the passage of the Theatres Act 1968."
   plot: "The play depicts Redl, a homosexual in the Austro-Hungarian intelligence service in the 1890s, as he is blackmailed by the Russians into a series of treasonous betrayals. The play highlights the dangers that a non-conformist faces in a declining empire. Its dramatic climax, and the scene that most excited the censor, is the Drag Ball, in which members of the upper echelons of Viennese society appear in drag. Mary McCarthy, the American novelist, wrote in The Observer that the play's \"chief merit is to provide work for a number of homosexual actors, or normal actors who can pass as homosexual\". A Patriot for Me remains rarely performed because of the large cast required."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-actor-featured-role-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7700"
 title: "The Vamp"
 slug: "the-vamp-1955"
@@ -618,6 +618,10 @@ wikipedia:
   summary: "The Vamp is a stage musical with a book by Sam Locke and John La Touche with lyrics by La Touche and music by James Mundy.\nThe show is set in the 1920s and tells the story of Flora Weems, a farm girl turned actress and the behind the scenes drama of making a silent film version of Samson and Delilah."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actress-musical-01"
     award: "tony"

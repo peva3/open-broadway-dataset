@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330751"
 title: "After Midnight"
 slug: "after-midnight-2013"
@@ -989,6 +989,10 @@ wikipedia:
   summary: "After Midnight is a Broadway musical that premiered at the Brooks Atkinson Theatre in 2013. The revue is based on an earlier 2011 revue, titled Cotton Club Parade, which ran in concert at Encores! in 2011 and 2012."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actress-featured-role-musical-03"
     award: "tony"
@@ -1110,7 +1114,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
-  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1125,7 +1129,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
-  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-02"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1140,7 +1144,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
-  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-03"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2014
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1170,7 +1174,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
-  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-01"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1185,7 +1189,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
-  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-02"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2014
     category: "Outstanding Female Dancer in a Broadway Show"

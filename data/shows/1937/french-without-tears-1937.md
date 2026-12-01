@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318257"
 title: "French Without Tears"
 slug: "french-without-tears-1937"
@@ -169,6 +169,10 @@ wikipedia:
   summary: "French Without Tears is a comic play written by a 25-year-old Terence Rattigan in 1936."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

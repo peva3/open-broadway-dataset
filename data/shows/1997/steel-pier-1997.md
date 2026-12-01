@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7309"
 title: "Steel Pier"
 slug: "steel-pier-1997"
@@ -1007,6 +1007,10 @@ wikipedia:
   summary: "Steel Pier is a musical written by the songwriting team of Kander and Ebb with an original book by David Thompson."
   plot: "Act I\nStunt pilot Bill Kelly lies face down on the 1933 Atlantic City shore, his flight jacket torn. He manages to stand up, looking at a raffle ticket he holds in his hand and then to the sky, and exclaims, \"Alright! I understand! I've got three weeks! Three weeks!\" before hurrying off.\nAging celebrity Rita Racine, once famously known as 'Lindy's Lovebird' for being the first woman to kiss Lindbergh when he arrived home from France, comes on the stage and waits for her partner so she can enter the dance marathon on the Steel Pier. Bill appears and watches her for a moment, but as soon as she drops her suitcase, he hurries down to help her pick up her things and seizes the moment to talk with her. He asks if she has a partner yet and reluctantly walks away when she says she does. Alone, Rita rejoices the fact that this will be her last marathon and she will finally be able to return home (\"Willing to Ride\"). After her song, Rita sees that the rest of the contestants are making their way into the ballroom and follows them inside with hopes of finding her partner there.\nInside, emcee Mick Hamilton gets the marathon underway (\"Everybody Dance\"). The rules: contestants must dance for forty-five minutes every hour, followed by a fifteen-minute break; if they fall, collapse, or for any reason stop dancing, they will be disqualified. Realizing at the last minute that her partner is a no-show, Rita is forced to accept Bill's offer and quickly discovers he has two left feet. He tells Rita about his daredevil stunts at the Trenton Air Show where he crashed his plane but bought the winning raffle ticket for a kiss and a dance from 'Lindy's Lovebird'. In song, he tells her how this is his \"Second Chance\".\nDuring the first fifteen-minute break, other partners introduce themselves: Shelby Stevens, a former cook in a lumber camp who knows how to get around, and harmonica virtuoso Luke Adams; struggling young newlyweds from Utah, Precious and Happy McGuire; Olympic wrestler Johnny Adel and one-time socialite Dora Foster; and vaudeville brother-and-sister team Bette and Buddy Becker. While the contestants meet one another, Rita sneaks off to Mick, where it is revealed that he and she are secretly married. Their scheme: Mick makes sure she wins, they take the prize money, and move on to the next town. Mick promises her that this marathon will be the last, but as she leaves to get ready for the next hour, he confides in his sidekick, Mr. Walker, that this, too, is a trick and there are many more marathons ahead (\"A Powerful Thing\").\nAs time passes, the contestants begin dropping off from exhaustion. Mick tries to bring publicity to the marathon, first showcasing Rita's fame (\"Dance With Me/The Last Girl\"), then Shelby's vocal talents (\"Everybody's Girl\"), and finally decides to publicize the romance between Bill and Rita and plans a pretend dance floor wedding, insisting that Rita tell Bill in spite of her misgivings. After the \"Two Step\", Rita goes to tell Bill the plan and finds him on the boardwalk. After joking about Bill's inability to swim (\"Wet\"), Rita kisses Bill and quickly retreats, realizing that she's falling for him.\nRemembering that she didn't get the chance to tell Bill of Mick's plan, Rita gets frightened as Mick brings Bill on stage to make the announcement himself on the nightly radio broadcast, but Bill proposes anyway, unprompted by either. In celebration, Mick has Rita sing her signature tune (\"Lovebird\") as the scene flashes back to her act at the Trenton Air Show where Bill first saw her. The scene shifts back to the Steel Pier where, in order to knock out some of the competition, Mick announces that it's time to run \"The Sprints\". Rita falls, but Bill somehow manages to stop and rewind time so that she won't be disqualified before his 'time is up'. On her second chance, she doesn't fall and the marathon continues.\n\nAct II\nAs the publicity stunt wedding approaches, Rita is drawn even closer to Bill. During a …"
   awards_text: "Steel Pier was nominated for eleven Tony Awards but won none. This tied Chicago, also written by Kander and Ebb, for most Tony nominations without a win. Another Kander-Ebb musical, The Scottsboro Boys, was nominated for twelve Tony Awards but won none, besting Steel Pier and Chicago by one.\nKristin Chenoweth won a Theatre World Award (which honors notable New York theatre debuts) for her performance."
+synopsis:
+  text: "On the dance marathon circuit of the 1930s, contestant Rita Racine deals with her nefarious promoter boyfriend, until a mysterious pilot partners with her in the contest and teaches her to believe in her own dreams."
+  source: "playbill"
+  url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
 awards:
   - id: "tony-1997-actor-musical-03"
     award: "tony"
@@ -1308,7 +1312,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-00"
+  - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-01"
     award: "Outstanding Set Design for a Musical"
     year: 1997
     category: "Outstanding Set Design for a Musical"
@@ -1338,7 +1342,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7309-1997-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1997
     category: "Outstanding Actress in a Musical"
@@ -1368,7 +1372,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
@@ -1383,7 +1387,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-director-of-a-musical-00"
+  - id: "playbill-7309-1997-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1997
     category: "Outstanding Director of a Musical"
@@ -1413,7 +1417,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-costume-design-00"
+  - id: "playbill-7309-1997-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1997
     category: "Outstanding Costume Design"
@@ -1428,7 +1432,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-choreography-00"
+  - id: "playbill-7309-1997-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1997
     category: "Outstanding Choreography"
@@ -1473,7 +1477,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7309-1997-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1997
     category: "Outstanding Actor in a Musical"
@@ -1503,7 +1507,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
-  - id: "playbill-7309-1997-theatre-world-award-00"
+  - id: "playbill-7309-1997-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1997
     category: "Theatre World Award"
@@ -1914,6 +1918,7 @@ As the publicity stunt wedding approaches, Rita is drawn even closer to Bill. Du
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steel Pier (musical)](https://en.wikipedia.org/wiki/Steel_Pier_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

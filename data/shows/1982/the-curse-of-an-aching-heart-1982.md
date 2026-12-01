@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2884"
 title: "The Curse of an Aching Heart"
 slug: "the-curse-of-an-aching-heart-1982"
@@ -320,6 +320,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

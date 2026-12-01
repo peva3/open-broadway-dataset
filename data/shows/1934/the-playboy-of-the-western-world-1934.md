@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314583"
 title: "The Playboy of the Western World"
 slug: "the-playboy-of-the-western-world-1934"
@@ -151,6 +151,10 @@ wikipedia:
   summary: "The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.\nThe play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films."
   plot: "On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.\nEventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as \"master\" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: \"I've lost the only playboy of the western world.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

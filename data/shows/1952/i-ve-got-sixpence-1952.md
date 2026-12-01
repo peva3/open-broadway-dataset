@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321176"
 title: "I've Got Sixpence"
 slug: "i-ve-got-sixpence-1952"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "I've Got Sixpence is a 1952 play by the British writer John Van Druten. The plot follows two girls who are roommates and their contrasting relationships with men.\nAfter tryout runs in November, 1952 at both the Shubert Theatre (New Haven) and Philadelphia's Walnut Street Theatre, it ran on Broadway at the Barrymore Theatre for 23 performances from 2 December to 20 December 1952. The cast included Viveca Lindfors, Edmond O'Brien and Patricia Collinge.\nIt was not well-received by critics, who felt that O'Brien was miscast. He returned to Los Angeles and resumed his film acting career."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

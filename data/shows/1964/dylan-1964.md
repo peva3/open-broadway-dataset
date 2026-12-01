@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323101"
 title: "Dylan"
 slug: "dylan-1964"
@@ -345,6 +345,10 @@ wikipedia:
   summary: "Dylan is a 1964 play by Sidney Michaels."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actor-play-00"
     award: "tony"

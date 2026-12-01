@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2749"
 title: "Wild and Wonderful"
 slug: "wild-and-wonderful-1971"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "Wild and Wonderful is a 1964 comedy film directed by Michael Anderson and starring Tony Curtis and Christine Kaufmann.  The screenplay concerns a clever French poodle named Monsieur Cognac, and the dog's effect on the newly married couple portrayed by Curtis and Kaufmann.  The film was co-produced by Harold Hecht and Curtis, the actor's last under his long contractual relationship with Universal Studios."
   plot: "\"Monsieur Cognac\" is a white male poodle, a television and advertising star of 1960s Paris. The pampered pooch takes time out periodically by escaping his young mistress, Mademoiselle Giselle Ponchon, to roam the streets of Paris by night.\nAt a jazz bar American Terry Williams is performing with his combo. Monsieur Cognac takes a sip of the eponymous beverage from one of the musician's cups, but is really there to see the pretty female poodles appearing on the program. He teams up with Terry on a pub crawl, gets drunk - and accidentally turns green. Terry meets Giselle, Monsieur Cognac's owner, the following morning, when she, her father and the police storm Terry's apartment to arrest him for dog-napping.\nSoon Terry and Giselle fall in love and even get married - much to the dismay of Giselle's father and Monsieur Cognac; the dog is jealous and tries to get rid of Terry. To have some peace and quiet on the wedding night at least, Terry pours a powdered sleeping pill into Monsieur Cognac's champagne glass. But the dog smells the ruse and switches glasses on Terry, who falls asleep on the wedding night!  Next day Terry tries to make peace with a private \"handshake\", but the wily dog squeaks so loudly that Giselle, her father and her uncle rush into the room, assuming that Terry has hurt the dog.\nAlthough Giselle ultimately catches on to Cognac's 'injured' act everyone else is duped, and the couple are driven apart when Terry walks out. Visiting his musician friends, Terry suddenly realizes that Monsieur Cognac is missing a Madame Cognac – and sets about to introduce him to Madam Poupée, a lovely white female poodle who appears at the jazz bar; Terry “borrows” her to smuggle onto the set where Giselle is recording a TV show with Monsieur Cognac. When Poupée's owner appears and accuses those present of kidnapping her, the poodles run riot.  All ends well when Terry and Giselle finally kiss – in front of the TV camera."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

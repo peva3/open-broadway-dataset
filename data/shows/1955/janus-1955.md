@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322918"
 title: "Janus"
 slug: "janus-1955"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "Janus is a 1955 romantic comedy play by Carolyn Green."
   plot: "The action concerns two people, Jessica and Denny (married, but not to each other), who get together in New York for a couple of months each year, to engage romantically and also to write a novel each year, which novels (published under the pen name \"Janus\") are regularly best-sellers. Jessica's husband (a shipping tycoon) turns up for a surprise visit, and complications ensue, including a dogged taxman who is after Denny for false tax filings – specifically, not claiming enough deductions. The taxman proves that the shipping tycoon owes enormous taxes on his wife's earnings, and so for their financial well-being – and since Jessica is so charming about it all – he accepts the arrangement, and all ends well."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

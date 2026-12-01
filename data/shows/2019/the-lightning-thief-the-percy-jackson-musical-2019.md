@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333295"
 title: "The Lightning Thief: The Percy Jackson Musical"
 slug: "the-lightning-thief-the-percy-jackson-musical-2019"
@@ -421,6 +421,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Percy Jackson has newly discovered powers he can’t control, monsters on his trail, and he is on a quest to find Zeus’s lightning bolt and prevent a war between the Greek gods. Normal is a myth when you’re a demigod."
+  source: "playbill"
+  url: "https://playbill.com/production/the-lightning-thief-the-percy-jackson-musicallongacre-theatre-2019-2020"
 awards: []
 source_material:
   work: null
@@ -431,7 +435,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -632,12 +635,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Percy Jackson has newly discovered powers he can’t control, monsters on his trail, and he is on a quest to find Zeus’s lightning bolt and prevent a war between the Greek gods. Normal is a myth when you’re a demigod.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-lightning-thief-the-percy-jackson-musicallongacre-theatre-2019-2020).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -647,4 +651,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lightning-thief-the-percy-jackson-musicallongacre-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

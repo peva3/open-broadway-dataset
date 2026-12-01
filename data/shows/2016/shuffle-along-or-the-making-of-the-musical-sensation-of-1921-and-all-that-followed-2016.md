@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331367"
 title: "Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed"
 slug: "shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-2016"
@@ -801,6 +801,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In May 1921, Shuffle Along, a new musical conceived by Flournoy Miller and Aubrey Lyles with music and lyrics by Eubie Blake and Noble Sissle, became the unlikeliest of hits, significantly altering the face of the Broadway musical as well as that of New York City. This production presents both the 1921 musical itself, and additionally details the events that catalyzed the songwriting team of Noble Sissle and Eubie Blake, and librettists F.E. Miller and Aubrey Lyles to create this ground-breaking work."
+  source: "playbill"
+  url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
 awards:
   - id: "tony-2016-actor-featured-role-musical-01"
     award: "tony"
@@ -1237,7 +1241,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
-  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1252,7 +1256,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
-  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-02"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2016
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1471,7 +1475,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1801,12 +1804,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In May 1921, Shuffle Along, a new musical conceived by Flournoy Miller and Aubrey Lyles with music and lyrics by Eubie Blake and Noble Sissle, became the unlikeliest of hits, significantly altering the face of the Broadway musical as well as that of New York City. This production presents both the 1921 musical itself, and additionally details the events that catalyzed the songwriting team of Noble Sissle and Eubie Blake, and librettists F.E. Miller and Aubrey Lyles to create this ground-breaking work.
+
+*Synopsis from [Playbill](https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1815,6 +1819,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

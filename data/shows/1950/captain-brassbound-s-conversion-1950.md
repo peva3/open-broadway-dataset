@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322007"
 title: "Captain Brassbound's Conversion"
 slug: "captain-brassbound-s-conversion-1950"
@@ -354,6 +354,10 @@ wikipedia:
   summary: "Captain Brassbound's Conversion (1900) is a play by G. Bernard Shaw. It was published in Shaw's 1901 collection Three Plays for Puritans (with Caesar and Cleopatra, and The Devil's Disciple). The first American production of the play starred Ellen Terry in 1907. The play explores the relationship between the law, justice, revenge and forgiveness."
   plot: "ACT I, Mogador, Morocco. Sir Howard Hallam, a judge, and his sister-in-law, Lady Cicely Waynflete, a well-known explorer, are at the home of Rankin, a Presbyterian minister. Rankin knows Sir Howard as the brother of an old friend, Miles Hallam, who moved to Brazil after marrying a local woman. Sir Howard tells Rankin that his widow's family illicitly seized his brother's property after his death, but Sir Howard has now recovered it. Lady Cicely decides to explore Morocco with Sir Howard. They are advised to take an armed escort. This can be organised by Captain Brassbound, a smuggler who owns a ship called Thanksgiving. When Brassbound arrives, he warns Sir Howard that justice is ruled by codes of honour, not law courts in the mountain country.\nACT II, A Moorish castle occupied by Brassbound. An Italian Brassbound crew member, Marzo, has been wounded in a feud. Lady Cicely is tending to him, initially to Brassbound's irritation, but she wins him over. Sir Howard complains that Brassbound behaves more like a jailer than a host; Brassbound says Sir Howard is his prisoner. Brassbound explains that he is the son of Sir Howard's deceased brother, Miles. He blames Sir Howard for the death of his mother and for tricking him out of his inheritance by legal technicalities. He intends to hand over Sir Howard to a fanatical Islamist Sheik. He tells Sir Howard that he presides over an unfair justice system that punishes the poor and weak. Now that Sir Howard is powerless, he will receive the justice for revenge. Lady Cicely intercedes and argues with Brassbound that his code of honour is at least as brutal as the legal system he condemns. Brassbound wavers and eventually agrees to give up revenge. When the Sheik arrives, he offers to buy back Sir Howard, but the Sheik will only accept one price – Lady Cicely. Cicely agrees, but the local ruler appears at this point, having learned of the transaction. He frees Sir Howard and arrests Brassbound.\nACT III, Rankin's house. Commander Kearney is to preside over a court of inquiry into Brassbound's actions. Sir Howard says he cannot interfere, but Lady Cicely persuades him to let her tell the court all that happened on the trip. She uses all her powers of persuasion to convince Commander Kearney that Brassbound is innocent of any crime. Kearney agrees to release Brassbound. The liberated Brassbound declares his devotion to Lady Cicely and wishes to marry her. Lady Cicely is powerfully drawn to Brassbound and fears she may succumb to his charisma. As she is about to agree, a gunshot is heard. It is the signal from Brassbound's crew that his ship is ready to depart. He leaves immediately, leaving Lady Cicely to say, \"What an escape!\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

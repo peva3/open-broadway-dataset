@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7566"
 title: "Timbuktu!"
 slug: "timbuktu-1978"
@@ -624,6 +624,10 @@ wikipedia:
   summary: "Timbuktu! is a musical, with lyrics by George Forrest and Robert Wright, set to music by Borodin, Forrest and Wright. The book is by Luther Davis. It is a resetting of Forrest and Wright's musical Kismet (which also had a book co-written by Davis), and the majority of the play's songs are reused from Kismet.  The musical is set in 1361 in Timbuktu, in the Empire of Mali, West Africa.\nFor the 1978 Tony Awards, the play was considered a revival rather than a new work, and was nominated for a Tony in the Best Revival category."
   plot: null
   awards_text: "1978 Tony Award nominations\nTony Award for Best Actor in a Musical - Gilbert Price\nTony Award for Best Actress in a Musical - Eartha Kitt\nTony Award for Best Costume Design - Geoffrey Holder\nTony Award for Most Innovative Production of a Revival - Luther Davis\n1978 Drama Desk Award nominations\nDrama Desk Award for Outstanding Choreography - Geoffrey Holder\nDrama Desk Award Outstanding Costume Design - Geoffrey Holder"
+synopsis:
+  text: "This revision of Kismet, the musical tale of a wily poet who helps his daughter marry a prince while enjoying a dalliance of his own, is set in the half-mythical Timbuktu region of Mali in West Africa, and features an all-black cast and five new songs by Robert Wright and George Forrest taken from African folk music."
+  source: "playbill"
+  url: "https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786"
 awards:
   - id: "tony-1978-actor-musical-03"
     award: "tony"
@@ -726,7 +730,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -978,14 +981,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This revision of Kismet, the musical tale of a wily poet who helps his daughter marry a prince while enjoying a dalliance of his own, is set in the half-mythical Timbuktu region of Mali in West Africa, and features an all-black cast and five new songs by Robert Wright and George Forrest taken from African folk music.
+
+*Synopsis from [Playbill](https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -995,5 +999,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Timbuktu!](https://en.wikipedia.org/wiki/Timbuktu%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

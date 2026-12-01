@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315861"
 title: "Call It a Day"
 slug: "call-it-a-day-1936"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Call It a Day is a play by the British writer Dodie Smith first staged in 1935. Her most successful play, its initial West End run at the Globe Theatre lasted for 509 performances. The original cast included Owen Nares, Fay Compton, Austin Trevor, Muriel George, Patricia Hilliard, Valerie Taylor and Marie Lohr. The play was produced by the impresario Basil Dean. In 1936 it transferred to Broadway where it ran for 194 performances at the Morosco.\nIn 1937 it was adapted into a film of the same title by the Hollywood studio Warner Brothers. Archie Mayo directed a cast featuring Olivia de Havilland, Ian Hunter, Roland Young and Anita Louise. A 1956 German film The First Day of Spring was also inspired by the play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2471"
 title: "Memphis Bound!"
 slug: "memphis-bound-1945"
@@ -482,6 +482,10 @@ wikipedia:
   summary: "Memphis Bound (usually styled Memphis Bound!) is a 1945 American musical based on the Gilbert and Sullivan opera H.M.S. Pinafore. The score was adapted and augmented by Don Walker and Clay Warnick, with a libretto credited to Albert Barker and Sally Benson, \"with gratitude to W. S. Gilbert and Sir Arthur Sullivan.\" The original production starred an all-black cast including Bill \"Bojangles\" Robinson, Avon Long, Billy Daniels, Ada Brown, and Sheila Guyse."
   plot: "An all-African-American touring company is traveling to Memphis on a showboat, the Calliboga Queen. When the boat is run aground in Tennessee, the company mounts a production of Gilbert and Sullivan's H.M.S. Pinafore to raise funds to get it unstuck. Much of the musical consists of a play within a play, as the company presents a musically updated version of the Gilbert and Sullivan opera; the boat pilot (played by Bill Robinson in the original production) takes a major role as Sir Joseph Porter, First Lord of the Admiralty. Another actor (Avon Long in the original) sings and dances the role of Captain Corcoran, while the part of Josephine goes to an Andrews Sisters-style trio of women from the company chorus (Sheila Guyse, Ida James, and Thelma Carpenter)—each had been promised the role, so they join forces and play it simultaneously. The police arrest the company for performing without a license, and the case is taken to court in a scene involving excerpts from another Gilbert and Sullivan work, Trial by Jury."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

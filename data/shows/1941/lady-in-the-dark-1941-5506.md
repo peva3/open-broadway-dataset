@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5506"
 title: "Lady in the Dark"
 slug: "lady-in-the-dark-1941"
@@ -700,6 +700,10 @@ wikipedia:
   summary: "Lady in the Dark is a musical with music by Kurt Weill, lyrics by Ira Gershwin and book and direction by Moss Hart. It was produced by Sam Harris. The protagonist, Liza Elliott, is the unhappy editor of a fashion magazine who is undergoing psychoanalysis. The musical ran on Broadway in 1941, and in the United Kingdom in 1981. A film version was released in 1944, and a live television special followed in 1954."
   plot: "Liza Elliott finds herself constantly plagued by indecision in her professional and personal life. She is courted by two men, the already-married publisher Kendall Nesbitt who is trying to divorce his wife for Liza, and the film star Randy Curtis, and cannot decide whom to choose. When she begins seeing a psychologist, she delves into her dreams and memories of her unhappy childhood, and is haunted by the melody of a song she cannot recall. In one dream, she believes she is being put on trial for her indecision in a circus setting, with her marketing manager Charley Johnson acting as prosecutor, Kendall as chief witness, and Randy as her defense attorney, in which she defends her refusal to make up her mind (\"The Saga of Jenny\"). She eventually comes to realize that the root of her trauma is having been repeatedly rejected in her youth due to her plain appearance; as she makes this breakthrough, she remembers the mysterious song (\"My Ship\"). She realizes that Kendall and Randy both relate to her only on a superficial level, and finds true partnership with Charley, who sees her as an equal."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

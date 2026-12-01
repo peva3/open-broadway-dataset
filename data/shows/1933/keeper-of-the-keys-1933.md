@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314586"
 title: "Keeper of the Keys"
 slug: "keeper-of-the-keys-1933"
@@ -164,6 +164,10 @@ wikipedia:
   summary: "Keeper of the Keys (1932) is the sixth and last mystery in the Charlie Chan series of Earl Derr Biggers; Biggers was planning on continuing the series, but died in 1933 before he could. The films continued the series for him."
   plot: "The setting of the novel is rural California, where Chan has been invited as a houseguest.  He meets a world-famous soprano, Ellen Landini, who is murdered not too long after the meeting.  Chan does not have far to look for suspects—the host is her fourth ex-husband, and the other three are among the house guests.  Her servants, entourage and former husbands all come under suspicion.  Once again, Chan is expected to solve the murder, which he does by understanding the key clues—the actions of a little dog named Trouble, two scarves, and two little boxes.  When he understands how the murder is committed, he learns the role of elderly house servant Ah Sing—the keeper of the keys."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

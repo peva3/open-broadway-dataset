@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321764"
 title: "Flowers"
 slug: "flowers-1974"
@@ -159,6 +159,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321764-1975-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

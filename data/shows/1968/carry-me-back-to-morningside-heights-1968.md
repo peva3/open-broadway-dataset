@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321611"
 title: "Carry Me Back to Morningside Heights"
 slug: "carry-me-back-to-morningside-heights-1968"
@@ -164,6 +164,10 @@ wikipedia:
   summary: "Carry Me Back to Morningside Heights is an American play about a young Jewish man who insists on becoming a slave to an African-American law student as a personal penance for the years of wrongs whites have done to blacks. It was written by Robert Alan Aurthur and premiered on Broadway in 1968, where it ran for seven performances."
   plot: "A Jewish civil rights worker, Seymour Levin, plagued by white guilt, he offers his services to a Black law student, Willie Nurse, as a slave as recompense for American slavery. Levin is more and more exploited by Nurse until Levin is chained to a radiator and Nurse's fiancée sexually assaults him. \nCarry Me Back to Morningside Heights is a three-act comedy play. It takes place at an apartment in Morningside Heights, Manhattan."
   awards_text: null
+synopsis:
+  text: "A young Jewish man insists on becoming a slave to an African-American law student as a personal penance for the years of wrongs whites have done to blacks."
+  source: "playbill"
+  url: "https://playbill.com/production/carry-me-back-to-morningside-heights-john-golden-theatre-vault-0000008436"
 awards: []
 source_material:
   work: null
@@ -328,3 +332,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carry Me Back to Morningside Heights](https://en.wikipedia.org/wiki/Carry_Me_Back_to_Morningside_Heights) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/carry-me-back-to-morningside-heights-john-golden-theatre-vault-0000008436): production synopsis.

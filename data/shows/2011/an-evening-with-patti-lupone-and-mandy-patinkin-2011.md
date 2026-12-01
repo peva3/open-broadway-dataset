@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330013"
 title: "An Evening with Patti LuPone and Mandy Patinkin"
 slug: "an-evening-with-patti-lupone-and-mandy-patinkin-2011"
@@ -211,6 +211,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Tony Award winners and Evita co-stars Patti LuPone and Mandy Patinkin reunite for an intimate telling of a musical love story."
+  source: "playbill"
+  url: "https://playbill.com/production/an-evening-with-patti-lupone-and-mandy-patinkin-ethel-barrymore-theatre-vault-0000013750"
 awards: []
 source_material:
   work: null
@@ -222,7 +226,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -380,12 +383,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Tony Award winners and Evita co-stars Patti LuPone and Mandy Patinkin reunite for an intimate telling of a musical love story.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-evening-with-patti-lupone-and-mandy-patinkin-ethel-barrymore-theatre-vault-0000013750).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -395,4 +399,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-patti-lupone-and-mandy-patinkin-ethel-barrymore-theatre-vault-0000013750): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

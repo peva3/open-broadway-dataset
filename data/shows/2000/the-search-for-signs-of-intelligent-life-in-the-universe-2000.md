@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311856"
 title: "The Search for Signs of Intelligent Life in the Universe"
 slug: "the-search-for-signs-of-intelligent-life-in-the-universe-2000"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "The Search for Signs of Intelligent Life in the Universe (1991) is a one-woman stage show written by Jane Wagner. The original Broadway production starred Lily Tomlin, won the Drama Desk Award for Unique Theatrical Experience, and was turned into a film in 1991.\nThe show, Tomlin's second Broadway billing as a solo performer, follows Tomlin as she performs various characters or personae, all while wearing simple black pants and a white blouse. The show appears disparate at first, but becomes unified under the sensibility of the opening \"bag lady\" persona as the performance progresses. The show is often praised or considered controversial for its feminist material, most notably the compressed history of the feminist movement offered in Act 2. For her stage performance, Tomlin won a Tony, Drama Desk, and Outer Critics' Circle awards.\nA film version was directed by John Bailey and edited by Sally Menke, and stays true to the original stage performance. The film earned the Golden Space Needle Award at the Seattle International Film Festival. For her efforts on the film, Tomlin received a Funniest Actress in a Motion Picture American Comedy Awards, amongst other notable accolades. A …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Weaving together the seemingly disparate tales of a punk-rock rebel, wealthy Californian socialites, and feminist reactionaries in search of aliens, Emmy® award winner Jane Wagner’s beloved play, The Search for Signs of Intelligent Life in the Universe, is a hilarious and timeless play about what makes us human. This 90-minute, one-woman show - originally written for Lily Tomlin - has audiences, “rooting for her from the get-go...” You may not need to travel across the cosmos to find meaning and hope in life here on Earth."
+  source: "playbill"
+  url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-booth-theatre-vault-0000001667"
 awards:
   - id: "tony-2001-revival-play-03"
     award: "tony"
@@ -325,7 +329,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -504,13 +507,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Weaving together the seemingly disparate tales of a punk-rock rebel, wealthy Californian socialites, and feminist reactionaries in search of aliens, Emmy® award winner Jane Wagner’s beloved play, The Search for Signs of Intelligent Life in the Universe, is a hilarious and timeless play about what makes us human. This 90-minute, one-woman show - originally written for Lily Tomlin - has audiences, “rooting for her from the get-go...” You may not need to travel across the cosmos to find meaning and hope in life here on Earth.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-booth-theatre-vault-0000001667).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -520,6 +524,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-booth-theatre-vault-0000001667): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

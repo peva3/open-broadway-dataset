@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311796"
 title: "A Doll's House"
 slug: "a-doll-s-house-1997"
@@ -367,6 +367,10 @@ wikipedia:
   summary: "A Doll's House (Danish and Bokmål: Et dukkehjem; also translated as A Doll House) is a three-act play written by Norwegian playwright Henrik Ibsen. It premiered at the Royal Danish Theatre in Copenhagen, Denmark, on 20 December 1879, having been published earlier that month. The play is set in a Norwegian town c. 1879.\nThe play concerns the fate of a married woman, who, at the time in Norway, lacked reasonable opportunities for self-fulfillment in a male-dominated world. Despite the fact that Ibsen denied it was his intent to write a feminist play, it was a great sensation at the time and caused a \"storm of outraged controversy\" that went beyond the theatre to the world of newspapers and society.\nIn 2006, the centennial of Ibsen's death, A Doll's House held the distinction of being the world's most-performed play that year. UNESCO has inscribed Ibsen's autographed manuscripts of A Doll's House on the Memory of the World Register in 2001, in recognition of their historical value.\nThe title of the play is most commonly translated as A Doll's House, though some scholars use A Doll House. John Simon says that A Doll's House is \"the British term for what [Americans] call a …"
   plot: "Just prior to Christmas, Nora Helmer returns from shopping carrying many packages and presents. Her husband, Torvald, is working in his study. He playfully rebukes Nora for spending so much money on Christmas gifts, calling her his \"little squirrel\". He teases her about how, the previous year, she had spent weeks making gifts and ornaments by hand because money was scarce. Torvald has been recently promoted at the bank where he works, so Nora feels that they can now let themselves go a little. The maid announces two visitors: Mrs. Kristine Linde, an old friend of Nora's, who has come seeking employment; and Dr. Rank, a close friend of the family, who is let into the study. Kristine explains that she has fallen into poverty following her husband's death. Nora is empathetic, recalling her own past troubles: Torvald became very sick, and they had to travel to Italy for a rest cure. Nora promises to talk to Torvald about finding her a job. Kristine gently tells Nora that she is like a child. Nora is offended, so she tells her that she got money from \"some admirer\" so they could travel to Italy to improve Torvald's health.  She told Torvald that her father gave her the money, but, in fact, she illegally borrowed it without his knowledge (women were forbidden from conducting financial activities such as signing cheques without a man's endorsement). Since then, she has been secretly working and saving up to pay off the borrowed money.\nKrogstad, a lower level employee at Torvald's bank, arrives and goes into the study. Nora is uneasy when she sees him. Dr. Rank leaves the study and mentions that he feels wretched, though like everyone he wants to go on living. In contrast to his physical illness, he says that the man in the study, Krogstad, is \"morally diseased\".\nAfter the meeting with Krogstad, Torvald comes out of the study. Nora asks him if he can give Kristine a position at the bank and Torvald is positive about this, saying that this is a fortunate moment, as a position has just become available. Torvald, Kristine, and Dr. Rank leave the house, leaving Nora alone. The nanny returns with the children, and Nora plays with them for a while until Krogstad creeps through the ajar door into the living room and surprises her. Krogstad tells Nora that Torvald intends to fire him from the bank and asks her to intercede with Torvald to allow him to keep his job. She refuses, and Krogstad blackmails her about the loan she took out from him for the trip to Italy; he knows that she obtained this loan by forging her father's signature after his death, a serious offence. Krogstad leaves, and, when Torvald returns, Nora tries to convince him not to fire Krogstad. Torvald refuses to hear her pleas, explaining that Krogstad is a liar and a hypocrite and that, years before, he had committed a crime: he forged other people's signatures. Torvald feels physically ill in the presence of a man \"poisoning his own children with lies and dissimulation\".\n\nKristine arrives to help Nora repair a dress for a fancy-dress party that she and Torvald plan to attend the next day. Torvald returns from the bank, and Nora pleads with him to reinstate Krogstad, claiming she is worried Krogstad will publish libelous articles about Torvald and ruin his career. Torvald dismisses her fears and explains that, although Krogstad is a reasonable worker and seems to have turned his life around, he must be fired because he is too personally familiar with Torvald in front of other bank personnel due to their past friendship, then retires to his study to work.\nDr. Rank then arrives. Nora teases him and builds up to ask him for a favour, but Rank responds by revealing that he has entered the terminal stage of his disease and that he has always been secretly in love with her. Nora tries to deny the first revelation and make light of it but is disturbed by his declaration of love. She then clumsily attempts to tell him that she is not in love with him but loves him dearly as a …"
   awards_text: null
+synopsis:
+  text: "Nora Helmer, a childlike wife and mother accustomed to an existence built around her husband Torvald, comes to confront the truth of her marriage, in Henrik Ibsen's groundbreaking 1879 play. A Doll's House played one additional performance on September 1, 1997 as a benefit for the Actors Fund."
+  source: "playbill"
+  url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
 awards:
   - id: "tony-1997-actress-play-00"
     award: "tony"
@@ -473,7 +477,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
-  - id: "playbill-311796-1997-outstanding-actress-in-a-play-00"
+  - id: "playbill-311796-1997-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1997
     category: "Outstanding Actress in a Play"
@@ -518,7 +522,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
-  - id: "playbill-311796-1997-outstanding-revival-of-a-play-00"
+  - id: "playbill-311796-1997-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 1997
     category: "Outstanding Revival of a Play"
@@ -785,6 +789,7 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322929"
 title: "Long Day's Journey Into Night"
 slug: "long-day-s-journey-into-night-1956"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "Long Day's Journey into Night is a play in four acts written by American playwright Eugene O'Neill in 1939–1941 and first published posthumously in 1956. It is widely regarded as his magnum opus and one of the great American plays of the 20th century. It premiered in Sweden in February 1956 and then opened on Broadway in November 1956, winning the Tony Award for Best Play. O'Neill received the 1957 Pulitzer Prize for Drama posthumously for Long Day's Journey into Night. The work is openly autobiographical in nature. The \"long day\" in the title refers to the setting of the play, which takes place during one day.\nIt has been called the finest work of American theater, by critic Pauline Kael. \nA Moon for the Misbegotten is a sequel to the play."
   plot: "Living-room of the Tyrones' summer home, 8:30 am on a day in August, 1912\nJames Tyrone is a 65-year-old actor who has long relied on a single successful role for his financial stability. He is financially comfortable but has been limited in his career opportunities due to being strongly identified with this one character. He is careful with money, as his assets are tied up in property despite facing financial difficulties. His appearance shows signs of his current circumstances, though he maintains the attire of a classical actor.a 65-year-old actor who had long ago bought a \"vehicle\" play for himself and had established his reputation based on this one role in which he had toured for years. Although that \"vehicle\" had served him well financially, he is now resentful that his having become so identified with this character has limited his scope and opportunities as a classical actor. He is a wealthy but somewhat miserly man. His money is all tied up in property, which he hangs onto despite impending financial hardship. His dress and appearance are showing signs of his strained financial circumstances, but he retains many of the mixed affectations of a classical actor in spite of his classic attire.\nHis wife Mary recently returned from treatment for morphine addiction and has put on some much-needed weight as a result. (Mary's troubles are alluded to, but not made clear until much later in the play.) She is looking much healthier than the family has been accustomed to, and they remark frequently on her improved appearance. However, she still retains the haggard facial features of a long-time addict. As a recovering addict, she is restless and anxious. She also suffers from insomnia. When Edmund, her younger son, hears her moving around at night and entering the spare bedroom, he becomes alarmed, thinking she is succumbing to her addiction. He questions her about it indirectly, but she reassures him that she just wanted to get away from her husband's snoring.\nIn addition to Mary's problems, the family is burdened by Edmund's coughing; they fear that he might have consumption (tuberculosis), and are anxiously awaiting a doctor's diagnosis. Edmund is more concerned about the effect a positive diagnosis might have on his mother than on himself. The constant possibility that she might relapse worries him still further.\n\nThe same, around 12:45 pm; and about a half-hour later\nJamie and Edmund taunt each other about stealing their father's alcohol and watering it down so he won't notice. They speak about Mary's conduct. Jamie berates Edmund for leaving their mother unsupervised. Edmund berates Jamie for being suspicious. Both, however, are deeply worried that their mother's addiction may have resurfaced. Jamie points out to Edmund that they had concealed their mother's addiction from him for ten years, explaining that his naiveté about the nature of the disease was understandable but deluded. They discuss the upcoming results of Edmund's tests for tuberculosis, and Jamie tells him to prepare for the worst.\nMary appears. She is distraught about Edmund's coughing, which he tries to suppress so as not to alarm her, fearing anything that might trigger her addiction again. When Edmund accepts his mother's excuse that she had been upstairs so long because she had been \"lying down\", Jamie looks at them both contemptuously. Mary notices and starts becoming defensive and belligerent, berating Jamie for his cynicism and disrespect for his parents. Jamie is quick to point out that the only reason he has survived as an actor is through his father's influence in the business.\nMary speaks of her frustration with their summer home, its impermanence and shabbiness, and her husband's indifference to his surroundings. With irony, she alludes to her belief that this air of detachment might be the very reason he has tolerated her addiction for so long. Finally, unable to tolerate the way Jamie is looking at her, Mary asks him angrily why he is doing it. …"
   awards_text: null
+synopsis:
+  text: "The Tyrone family — the miserly actor father, the grasping mother addicted to morphine, the alcoholic older son and the tubercular younger son — come to grips with their twisted love for one another in Eugene O'Neill's Pulitzer Prize and Tony Award-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
 awards:
   - id: "tony-1957-actor-play-00"
     award: "tony"
@@ -375,7 +379,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510"
-  - id: "playbill-322929-1957-theatre-world-award-00"
+  - id: "playbill-322929-1957-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1957
     category: "Theatre World Award"
@@ -598,5 +602,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-helen-hayes-theatre-vault-0000004510): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

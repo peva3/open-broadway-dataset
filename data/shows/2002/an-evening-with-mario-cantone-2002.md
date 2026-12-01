@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311805"
 title: "An Evening With Mario Cantone"
 slug: "an-evening-with-mario-cantone-2002"
@@ -114,6 +114,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "An Evening with Mario Cantone played 2 performances May 19-20, 2002 and 2 performances June 16-17, 2002."
+  source: "playbill"
+  url: "https://playbill.com/production/an-evening-with-mario-cantone-american-airlines-theatre-vault-0000010389"
 awards: []
 source_material:
   work: null
@@ -130,7 +134,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -252,7 +255,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An Evening with Mario Cantone played 2 performances May 19-20, 2002 and 2 performances June 16-17, 2002.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-evening-with-mario-cantone-american-airlines-theatre-vault-0000010389).*
 
 ## Data Gaps
 
@@ -261,7 +266,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -271,3 +275,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-mario-cantone-american-airlines-theatre-vault-0000010389): production synopsis.

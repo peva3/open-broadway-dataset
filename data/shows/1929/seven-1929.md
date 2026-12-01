@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318394"
 title: "Seven"
 slug: "seven-1929"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Seven is a documentary play, first performed in 2008, written by seven women playwrights based on interviews with seven women around the world who have fought for the rights and well-being of women and girls."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

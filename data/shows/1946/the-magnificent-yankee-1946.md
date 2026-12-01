@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320933"
 title: "The Magnificent Yankee"
 slug: "the-magnificent-yankee-1946"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "The Magnificent Yankee may refer to:\n\nThe Magnificent Yankee (play) (1946), by Emmet Lavery\nThe Magnificent Yankee (1950 film), adapted by Emmet Lavery and directed by John Sturges\nThe Magnificent Yankee (1965 film), adapted by Robert Hartung, and directed by George Schaefer"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

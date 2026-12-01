@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315793"
 title: "The Mating Season"
 slug: "the-mating-season-1927"
@@ -155,6 +155,10 @@ wikipedia:
   summary: "The mating season is the seasonal period during which members of a certain species of animal tend to mate.\nThe Mating Season or Mating Season, may refer to:\n\nThe Mating Season (novel), a Jeeves and Wooster novel by P. G. Wodehouse\nThe Mating Season (play), a 1969 comedy by Sam Cree whose lead actor in a 1976 revival, Sid James, died on stage\nThe Mating Season (film), a 1951 American comedy based on the play Maggie by Caesar Dunn\nThe Mating Season (1966 film), a Hong Kong Shaw Brothers film\nThe Mating Season (1976 film), a TV comedy film starring Bruce Forsyth broadcast by ITV Thames\nThe Mating Season (1980 film), a TV comedy film starring Lucie Arnaz filmed at The Mountain Camp & Conference Center, Highlands, NC\n\"The Mating Season\" (episode), a 1995 episode of the American TV sitcom The Crew\n\"The Mating Season\" (serial), a 1975 radio drama serial of What Ho! Jeeves based on the P.G. Wodehouse story\nMating Season, an adult-oriented animated sitcom from Nick Kroll, Andrew Goldberg, Mark Levin, and Jennifer Flackett\n\"Mating Season\", a TV programming block on Channel 4 that included the romantic drama TV show Dates (TV series)"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311606"
 title: "As Long As We Both Shall Laugh"
 slug: "as-long-as-we-both-shall-laugh-2003"
@@ -235,6 +235,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Performed only on Sunday and Monday nights."
+  source: "playbill"
+  url: "https://playbill.com/production/as-long-as-we-both-shall-laugh-american-airlines-theatre-vault-0000010385"
 awards: []
 source_material:
   work: null
@@ -247,7 +251,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -411,13 +414,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Performed only on Sunday and Monday nights.
+
+*Synopsis from [Playbill](https://playbill.com/production/as-long-as-we-both-shall-laugh-american-airlines-theatre-vault-0000010385).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -427,4 +431,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/as-long-as-we-both-shall-laugh-american-airlines-theatre-vault-0000010385): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

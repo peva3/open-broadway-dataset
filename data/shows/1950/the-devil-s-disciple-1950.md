@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323466"
 title: "The Devil's Disciple"
 slug: "the-devil-s-disciple-1950"
@@ -419,6 +419,10 @@ wikipedia:
   summary: "The Devil's Disciple  is an 1897 play written by Irish dramatist George Bernard Shaw. The play is Shaw's eighth, and after Richard Mansfield's original 1897 American production it was his first financial success, which helped to affirm his career as a playwright. It was published in Shaw's 1901 collection Three Plays for Puritans together with Captain Brassbound's Conversion and Caesar and Cleopatra.  Set in Colonial America during the Revolutionary era, the play tells the story of Richard Dudgeon, a local outcast and self-proclaimed \"Devil's disciple\".  In a twist characteristic of Shaw's love of paradox, Dudgeon sacrifices himself in a Christ-like gesture despite his professed infernal allegiance."
   plot: "The setting is in the Fall of 1777, during the Saratoga Campaign."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322087"
 title: "A Touch of the Poet"
 slug: "a-touch-of-the-poet-1967"
@@ -212,6 +212,10 @@ wikipedia:
   summary: "A Touch of the Poet is a play by Eugene O'Neill completed in 1942 but not performed until 1958, after his death.\nIt and its sequel, More Stately Mansions, were intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed. Set in the dining room of Melody's Tavern, located in a village a few miles from Boston, it centers on ageing pub owner Major Cornelius (\"Con\") Melody, a braggart, social climber, and victim of the American class system in 1828 Massachusetts.\nThe play has been produced on Broadway four times. The original production, directed by Harold Clurman, opened on October 2, 1958, at the Helen Hayes Theatre (at the time, called The Little Theatre), where it ran for 284 performances. The cast included Helen Hayes, Eric Portman, Betty Field, and Kim Stanley. Both the play and Stanley earned Tony Award nominations."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

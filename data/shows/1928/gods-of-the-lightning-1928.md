@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314687"
 title: "Gods of the Lightning"
 slug: "gods-of-the-lightning-1928"
@@ -271,6 +271,10 @@ wikipedia:
   summary: "Gods of the Lightning was a 1928 Broadway three-act drama written by Maxwell Anderson and \nHarold Hickerson, produced by Hamilton MacFadden and Kellogg Gary and staged by MacFadden. It ran for 29 performances from October 24, 1928, to November 1928 at the Little Theatre. The Sacco-Vanzetti case was the play's inspiration, Charles Bickford in the Sacco character role.\nAnderson later wrote an updated Sacco-Vanzetti play titled Winterset."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

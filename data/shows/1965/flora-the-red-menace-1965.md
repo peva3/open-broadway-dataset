@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4567"
 title: "Flora, the Red Menace"
 slug: "flora-the-red-menace-1965"
@@ -567,6 +567,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "An aspiring fashion illustrator becomes caught up in the Communist Party during the Great Depression."
+  source: "playbill"
+  url: "https://playbill.com/production/flora-the-red-menace-alvin-theatre-vault-0000000893"
 awards:
   - id: "tony-1965-actress-musical-00"
     award: "tony"
@@ -595,7 +599,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -801,14 +804,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An aspiring fashion illustrator becomes caught up in the Communist Party during the Great Depression.
+
+*Synopsis from [Playbill](https://playbill.com/production/flora-the-red-menace-alvin-theatre-vault-0000000893).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -817,4 +821,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/flora-the-red-menace-alvin-theatre-vault-0000000893): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thequeenofversailles-2025-10-12"
 title: "The Queen of Versailles"
 slug: "the-queen-of-versailles-2025"
@@ -642,6 +642,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "From computer engineer to Mrs. Florida to billionairess, Jackie Siegel sees herself as the embodiment of the American Dream. Now, as the wife of David “The Timeshare King” Siegel and mother of their eight children, she invites us to behold their most grandiose venture yet: building the largest private home in America — a $100 million house in Orlando, Florida, big enough for her dreams and inspired by the Palace of Versailles. But with the Great Recession of 2008 looming, Jackie and David’s dreams begin to crumble, along with their lavish lifestyle."
+  source: "playbill"
+  url: "https://playbill.com/production/the-queen-of-versailles-broadway-st-james-theatre-2025"
 awards: []
 source_material:
   work: null
@@ -653,7 +657,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -879,12 +882,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+From computer engineer to Mrs. Florida to billionairess, Jackie Siegel sees herself as the embodiment of the American Dream. Now, as the wife of David “The Timeshare King” Siegel and mother of their eight children, she invites us to behold their most grandiose venture yet: building the largest private home in America — a $100 million house in Orlando, Florida, big enough for her dreams and inspired by the Palace of Versailles. But with the Great Recession of 2008 looming, Jackie and David’s dreams begin to crumble, along with their lavish lifestyle.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-queen-of-versailles-broadway-st-james-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -896,4 +900,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-queen-of-versailles-broadway-st-james-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

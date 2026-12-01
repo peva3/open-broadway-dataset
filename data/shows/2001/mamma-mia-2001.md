@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5851"
 title: "Mamma Mia!"
 slug: "mamma-mia-2001"
@@ -5584,6 +5584,10 @@ wikipedia:
   summary: "Mamma Mia! (promoted as Benny Andersson & Björn Ulvaeus' Mamma Mia!) is a jukebox musical written by British playwright Catherine Johnson, based on songs recorded by Swedish group ABBA and composed by members Benny Andersson and Björn Ulvaeus. The musical's title is taken from the group's 1975 chart-topper \"Mamma Mia\". Ulvaeus and Andersson were involved in the development of the show from the beginning, while singer Anni-Frid Lyngstad was involved financially in the production and also appeared at many of the premieres around the world.\nThe musical includes hits such as \"Super Trouper\", \"Lay All Your Love on Me\", \"Dancing Queen\", \"Knowing Me, Knowing You\", \"Take a Chance on Me\", \"Thank You for the Music\", \"Money, Money, Money\", \"The Winner Takes It All\", \"Voulez-Vous\", \"SOS\" and \"Mamma Mia\". Over 70 million people have seen the show, which has grossed $4.5 billion worldwide since its 1999 debut. A film adaptation starring Meryl Streep, Colin Firth, Pierce Brosnan, Amanda Seyfried, Christine Baranski, Stellan Skarsgård and Julie Walters was released in 2008. \nAs of 2024, the show has productions in London's West End, where it is the fifth longest-running show in West End history …"
   plot: "Before the curtain rises, the orchestra starts playing the overture, which is a montage of instrumental versions of some of ABBA's hit songs."
   awards_text: null
+synopsis:
+  text: "The story-telling magic of ABBA’s timeless songs propels this enchanting tale of love, laughter and friendship, creating an unforgettable show. A large cast, non-stop laughs and explosive dance numbers combine to make Mamma Mia! a smash hit! A mother. A daughter. Three possible dads. And a trip down the aisle you’ll never forget!"
+  source: "playbill"
+  url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
 awards:
   - id: "tony-2002-actress-musical-01"
     award: "tony"
@@ -5675,7 +5679,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
-  - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
@@ -5735,7 +5739,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
-  - id: "playbill-5851-2002-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5851-2002-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2002
     category: "Outstanding Actress in a Musical"
@@ -6321,6 +6325,7 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mamma Mia! (musical)](https://en.wikipedia.org/wiki/Mamma_Mia%21_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

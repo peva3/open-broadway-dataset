@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324017"
 title: "Shakespeare for My Father"
 slug: "shakespeare-for-my-father-1993"
@@ -293,6 +293,10 @@ wikipedia:
   summary: "Shakespeare for My Father is a one-woman play written and performed by Lynn Redgrave. The play concerns Redgrave's relationship with her father, the imposing actor and family patriarch Michael Redgrave. The play was produced and directed by Redgrave's then husband John Clark with lighting designed by Thomas Skelton. It was presented for a week at the Lobero Theatre in Santa Barbara, California and then toured the United States for a year in a production sponsored by CAMI."
   plot: "Redgrave was a shy, somewhat sickly child who saw little of her busy father when growing up. She lived in a fantasy world, and her daydreams, because of watching her father perform, consisted largely of Shakespearean plays and characters. The \"memory and message\" play gave her an opportunity to slip into many of the characters, following her father's life through to his death from Parkinson's disease, and to forgive his failure as a parent."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actress-play-02"
     award: "tony"

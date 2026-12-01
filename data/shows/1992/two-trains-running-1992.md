@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323993"
 title: "Two Trains Running"
 slug: "two-trains-running-1992"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "Two Trains Running is a 1990 play by American playwright August Wilson, the seventh in his ten-part series The Pittsburgh Cycle. The play takes place in 1969 in the Hill District, an African-American neighborhood in Pittsburgh, Pennsylvania. It explores the social and psychological manifestations of changing attitudes toward race from the perspective of its urban Black characters. The play reached Broadway in 1992, won several awards, and was a finalist for the Pulitzer Prize for Drama."
   plot: "In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be demolished by the city. While he fights to be paid a fair price for his property, his employees and regulars search for work, love, and justice as their neighborhood changes around them."
   awards_text: "Awards\n1991 American Theatre Critics Association New Play Award, for the best new play not yet produced in New York\n1992 Tony Award for Best Featured Actor in a Play (Laurence Fishburne)\n1992 Drama Desk Award for Outstanding Featured Actor in a Play (Laurence Fishburne)\n1992 New York Drama Critics' Circle Award for Best American Play\n2007 Lucille Lortel Award for Outstanding Revival\nNominations\n1992 Pulitzer Prize for Drama\n1992 Tony Award for Best Play \n1992 Tony Award for Best Featured Actor in a Play (Roscoe Lee Browne)\n1992 Tony Award for Best Featured Actress in a Play (Cynthia Martells)\n2007 Audelco Award for Dramatic Production of the Year"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-actor-featured-role-play-00"
     award: "tony"
@@ -415,7 +419,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
-  - id: "playbill-323993-1992-outstanding-debut-performance-00"
+  - id: "playbill-323993-1992-outstanding-debut-performance-01"
     award: "Outstanding Debut Performance"
     year: 1992
     category: "Outstanding Debut Performance"
@@ -490,7 +494,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
-  - id: "playbill-323993-1992-theatre-world-award-00"
+  - id: "playbill-323993-1992-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1992
     category: "Theatre World Award"

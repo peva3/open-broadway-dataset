@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315037"
 title: "Love from a Stranger"
 slug: "love-from-a-stranger-1936"
@@ -146,6 +146,10 @@ wikipedia:
   summary: "Love from a Stranger is the name of several works based on the short story Philomel Cottage written by Agatha Christie:\n\nLove from a Stranger (1936 play), written by Frank Vosper based on the short story\nLove from a Stranger (1937 film), a British film directed by Rowland V. Lee; released as A Night of Terror in the USA\nLove from a Stranger (1947 film), an American film directed by Richard Whorf; released as A Stranger Walked In in the United Kingdom\nLove from a Stranger (1938 TV play), a play directed by George More O'Ferrall starring Bernard Lee and Edna Best\nLove from a Stranger (1947 TV play), a play directed by George More O'Ferrall starring Joy Harington  and Henry Oscar"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

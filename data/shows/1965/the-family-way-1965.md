@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321513"
 title: "The Family Way"
 slug: "the-family-way-1965"
@@ -285,6 +285,10 @@ wikipedia:
   summary: "The Family Way is a 1966 British comedy-drama film produced and directed by John and Roy Boulting, respectively, and starring father and daughter John Mills and Hayley Mills. Based on Bill Naughton's play All in Good Time (1963), with screenplay by Naughton, the film began life in 1961 as the television play Honeymoon Postponed. It is about the marital difficulties of a young newlywed couple living in a crowded house with the husband's family."
   plot: "After Jenny Piper and Arthur Fitton's rowdy wedding reception at a local Lancashire pub, the newlyweds spend their wedding night at the Fittons' house. Arthur's father, Ezra Fitton, and some drunken guests loudly sing in the living room. Arthur clashes with Ezra, a lifelong gasworks employee who is unable to understand his son's love of literature and classical music. After a strained evening, the newlyweds retire, only for their marital bed to collapse, the result of a practical joke by Arthur's boorish boss, Joe Thompson. Jenny is amused, but Arthur, believing she is laughing at him, is unable to consummate their marriage. Arthur assures Jenny that everything will be fine once they are on their honeymoon in Majorca, but the next day they discover that the travel agent absconded with their money, cancelling the trip.\nUnable to afford their own home, Jenny and Arthur live with Arthur's parents and adult brother Geoffrey. The thin walls and lack of privacy exacerbate Arthur's discomfort. As days pass into weeks, the marriage remains unconsummated, straining the couple's relationship. Making matters worse, Arthur works at night while Jenny has a day job. Jenny begins socialising with Geoffrey, who is attracted to her, but she rebuffs his advances. At Jenny's urging, Arthur sees a marriage counsellor, but a gossipy charwoman overhears their session and spreads what was discussed. After Jenny confides to her parents, Liz and Leslie Piper, that the marriage is still unconsummated, they tell Jenny's in-laws. Arthur's mother Lucy, reminisces to the Pipers about her own marriage having a slow start. Ezra tries defending himself when Lucy relates how he brought his friend Billy on their honeymoon and spent more time with him than with her. Lucy later tells Mrs Piper about spending an evening with Billy when Ezra worked late, after which Billy disappeared from their lives.\nJoe Thompson, having heard the gossip, mocks Arthur and scornfully \"volunteers\" to satisfy Jenny. An enraged Arthur batters him, then quits his job. Returning home, he berates Jenny for disclosing their private matters. Their quarrel leads to them finally having sex. The gossipy neighbours overhear them and spread the news.\nMeanwhile, the Association of British Travel Agents bond has covered the couple's stolen honeymoon money, and they prepare for a belated one in Blackpool. Jenny's Uncle Fred advises the couple to get their own home; Ezra agrees to help Jenny and Arthur with the down payment on their own cottage, wanting to build a better relationship with Arthur, whom he tearfully calls \"son\". After Arthur leaves, Ezra ingenuously remarks how much Arthur looks and acts like the long-gone Billy, causing Lucy to console him."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

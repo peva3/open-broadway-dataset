@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330622"
 title: "The Testament of Mary"
 slug: "the-testament-of-mary-2013"
@@ -215,6 +215,10 @@ wikipedia:
   summary: "The Testament of Mary is a play written by Colm Tóibín, based on his 2012 novella of the same name and 2011 play Testament. The play is a solo performance depicting \"the mother of Jesus [who] tells her story of her son’s Crucifixion\" and questions his death and divinity. After a 2011 Irish production, the play ran briefly on Broadway in 2013, closing after only two weeks of a scheduled 12-week run, but it was nominated for three Tony Awards, including Best Play."
   plot: null
   awards_text: "The Testament of Mary received three nominations for Tony Awards in the categories of Best Play, Best Lighting Design and Best Sound Design.  Mel Mercier won the Drama Desk Award for Outstanding Sound Design.\nThe play also received two Drama League Award nominations but did not win either. The production received two Outer Critics Circle Award nominations but did not win."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2013-lighting-design-play-02"
     award: "tony"

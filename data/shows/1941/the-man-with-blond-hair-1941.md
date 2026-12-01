@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320683"
 title: "The Man With Blond Hair"
 slug: "the-man-with-blond-hair-1941"
@@ -174,6 +174,10 @@ wikipedia:
   summary: "The Man With Blond Hair is a play by Norman Krasna based on a true story. Although Krasna became better known for comedy this was a drama; the writer later said that he \"really wrote\" the play \"to win the Nobel Peace Prize\". The play only ran for 7 performances on Broadway. This failure prompted him to return to comedy and Krasna wrote Dear Ruth his most popular hit."
   plot: "Two Nazi airmen, Rudolph and Stumer, escape internment in Canada and find themselves in New York where they are arrested.  A policeman arranges for them to escape so the policeman may recapture and beat them.\nStumer escapes but Rudolph is captured by a gang of kids. They are about to force him to jump off a roof when Ruth, fiancée of one boy Involved, takes him away to her apartment via the fire escape.\nAt Ruth's apartment he is fed and well treated by her mother, while the boys search for him. One of the boys is shot by the police before he is about to spot Rudolph. Rudolph gives himself up to the police."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

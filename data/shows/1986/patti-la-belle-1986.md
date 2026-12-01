@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322216"
 title: "Patti La Belle"
 slug: "patti-la-belle-1986"
@@ -77,6 +77,10 @@ wikipedia:
   summary: "Patricia Louise Holte (born May 24, 1944), known professionally as Patti LaBelle, is an American R&B singer and actress. She is also known as the \"Godmother of Soul\". LaBelle began her career in the early 1960s as lead singer and frontwoman of the vocal group Patti LaBelle and the Bluebelles. After the group's name changed to Labelle in the 1970s, they released the US number-one hit \"Lady Marmalade\". After the group disbanded in 1977, LaBelle began a solo career, achieving mainstream success in the 1980s with singles including \"If Only You Knew\", \"New Attitude\" and \"Stir It Up\". In 1986, she achieved both a US number-one album, Winner in You, and a US number-one single with \"On My Own\", a duet with Michael McDonald. LaBelle won a 1992 Grammy for Best Female R&B Vocal Performance for her album Burnin', and a second Grammy in 1999 for the live album Live! One Night Only. She reunited with her Labelle bandmates in 2008 for the album Back to Now.\nLaBelle has also had success as an actress with a role in the Academy Award-nominated film A Soldier's Story, and in television shows such as A Different World and American Horror Story: Freak Show. In 1992, LaBelle starred in her own sitcom …"
   plot: null
   awards_text: "Honorary Doctorates\n\nBerklee College of Music (1996)\nTemple University (2010)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

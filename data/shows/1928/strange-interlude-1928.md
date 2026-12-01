@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317956"
 title: "Strange Interlude"
 slug: "strange-interlude-1928"
@@ -138,6 +138,10 @@ wikipedia:
   summary: "Strange Interlude is an experimental play in nine acts by  American playwright Eugene O'Neill. It won the 1928 Pulitzer Prize for Drama. Strange Interlude is one of the few modern plays to make extensive use of a soliloquy technique, in which the characters speak their inner thoughts to the audience.\nO'Neill began work on it as early as 1923 and developed its scenario in 1925. He wrote the play between May 1926 and the summer of 1927, and completed its text for publication in January 1928, during the final rehearsals for its premiere performance. Strange Interlude opened on Broadway on January 30, 1928, with Lynn Fontanne in the central role of Nina Leeds. It was also produced in London at the Lyric Theatre in 1931. It was included in Burns Mantle's The Best Plays of 1927-1928.\nBecause of its length, around five to six hours if uncut, the play has sometimes been produced with a dinner break or on consecutive evenings. The play's themes – a woman's sexual affairs, mental illness, abortion, and deception over \npaternity – were controversial in the 1920s. It was censored or banned in many cities outside New York."
   plot: "The plot centers on Nina Leeds, the daughter of a classics professor at a college in New England, who is devastated when her adored fiancé is killed in World War I, before they have a chance to consummate their passion. Ignoring the unconditional love of the novelist Charles Marsden, Nina embarks on a series of sordid affairs before determining to marry an amiable fool, Sam Evans. While Nina is pregnant with Sam's child, she learns a horrifying secret known only to Sam's mother: insanity runs in the Evans family and could be inherited by any child of Sam's. Realizing that a child is essential to her own and to Sam's happiness, Nina decides on a \"scientific\" solution. She will abort Sam's child and conceive a child with the physician Ned Darrell, letting Sam believe that it is his. The plan backfires when Nina and Ned's intimacy leads to their falling passionately in love. Twenty years later, Sam and Nina's son Gordon Evans is approaching manhood, with only Nina and Ned aware of the boy's true parentage. In the final act, Sam dies of a stroke without learning the truth. This leaves Nina free to marry Ned Darrell, but she declines, choosing instead to marry the long-suffering Charlie Marsden, who proclaims that he now has \"all the luck at last.\"\nThe meaning of the title is suggested by the aging Nina in a speech near the end of the play: \"Our lives are merely strange dark interludes in the electrical display of God the Father!\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-317956-1928-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"

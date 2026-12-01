@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5158"
 title: "The Human Comedy"
 slug: "the-human-comedy-1984"
@@ -493,6 +493,10 @@ wikipedia:
   summary: "The Human Comedy is a 1983 musical with a book and lyrics by William Dumaresq and music by Galt MacDermot.\nWilliam Saroyan's tale originated as a screenplay he had been hired to write and direct for MGM. When the studio objected to its length and an uncompromising Saroyan was pulled from the project, he rewrote the story as a 1943 novel with the same title that was published shortly prior to the film's release."
   plot: null
   awards_text: "Tony Award for Best Featured Actor in a Musical (Geoffreys, nominee)\nTheatre World Award (Geoffreys and Koloc, winners)\nDrama Desk Award for Outstanding Featured Actress in a Musical (Koloc, nominee)\nDrama Desk Award for Outstanding Music (nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1984-actor-featured-role-musical-01"
     award: "tony"
@@ -554,7 +558,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
-  - id: "playbill-5158-1984-theatre-world-award-00"
+  - id: "playbill-5158-1984-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1984
     category: "Theatre World Award"

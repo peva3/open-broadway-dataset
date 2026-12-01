@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330795"
 title: "Act One"
 slug: "act-one-2014"
@@ -561,6 +561,10 @@ wikipedia:
   summary: "Act One is a play written by James Lapine, based on Moss Hart's 1959 autobiography of the same title. The play premiered on Broadway in 2014."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actor-play-04"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4765"
 title: "Georgy"
 slug: "georgy-1970"
@@ -630,6 +630,10 @@ wikipedia:
   summary: "Georgy is a musical with a book by Tom Mankiewicz, lyrics by Carole Bayer Sager (listed as 'Carole Bayer'), and music by George Fischoff. The story is based on the Margaret Forster novel Georgy Girl and the subsequent 1966 film adaptation,"
   plot: "The show tells the story of awkward, overweight, dowdy music teacher Georgy; her beautiful, self-centered roommate Meredith; Meredith's ne'er-do-well boyfriend Jos; and widower James Leamington, Georgy's father's wealthy employer, who has a lustful eye on the full-figured girl. When Meredith becomes pregnant, an overjoyed Georgy prepares for the blessed event, and soon after finds herself the baby's caregiver when the irresponsible Meredith disappears with a new beau. Georgy and Jos settle into an unlikely relationship threatened by his need to be independent, ultimately forcing Georgy to make a decision based on what's best for the child rather than her own needs and desires."
   awards_text: null
+synopsis:
+  text: "An unattractive but appealing young girl has many romantic misadventures in swinging 1960s London, in this musical adaptation of the film Georgy Girl."
+  source: "playbill"
+  url: "https://playbill.com/production/georgy-winter-garden-theatre-vault-0000011549"
 awards:
   - id: "tony-1970-actress-musical-02"
     award: "tony"
@@ -936,4 +940,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Georgy (musical)](https://en.wikipedia.org/wiki/Georgy_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/georgy-winter-garden-theatre-vault-0000011549): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

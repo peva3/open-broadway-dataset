@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331543"
 title: "The Price"
 slug: "the-price-2017"
@@ -331,6 +331,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When the Great Depression cost his family their fortune, Victor Franz gave up his dream of an education to support his father. Three decades later, Victor has returned to his childhood home to sell the remainder of his parents’ estate. His wife, his estranged brother, and the wily furniture dealer hired to appraise their possessions all arrive with their own agendas, forcing Victor to confront a question, long-stifled, about the value of his sacrifice. SCHEDULE: May 8 - 14 - Tuesday @8pm, Wednesday @2pm and 8pm, Thursday @8pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm"
+  source: "playbill"
+  url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
 awards:
   - id: "playbill-331543-2017-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"
@@ -377,7 +381,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
-  - id: "playbill-331543-2017-outstanding-revival-of-a-play-00"
+  - id: "playbill-331543-2017-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2017
     category: "Outstanding Revival of a Play"
@@ -392,7 +396,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-price-american-airlines-theatre-2016-2017"
-  - id: "playbill-331543-2017-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-331543-2017-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2017
     category: "Outstanding Featured Actor in a Play"
@@ -416,7 +420,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -612,12 +615,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When the Great Depression cost his family their fortune, Victor Franz gave up his dream of an education to support his father. Three decades later, Victor has returned to his childhood home to sell the remainder of his parents’ estate. His wife, his estranged brother, and the wily furniture dealer hired to appraise their possessions all arrive with their own agendas, forcing Victor to confront a question, long-stifled, about the value of his sacrifice. SCHEDULE: May 8 - 14 - Tuesday @8pm, Wednesday @2pm and 8pm, Thursday @8pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @2pm
+
+*Synopsis from [Playbill](https://playbill.com/production/the-price-american-airlines-theatre-2016-2017).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -626,5 +630,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-price-american-airlines-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

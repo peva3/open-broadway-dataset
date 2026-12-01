@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324024"
 title: "Ian McKellen: A Knight Out at the Lyceum"
 slug: "ian-mckellen-a-knight-out-at-the-lyceum-1994"
@@ -106,6 +106,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

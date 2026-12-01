@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321875"
 title: "The Time, the Place and the Girl"
 slug: "the-time-the-place-and-the-girl-1942"
@@ -417,6 +417,10 @@ wikipedia:
   summary: "The Time, the Place and the Girl may refer to:\n\nThe Time, the Place and the Girl (1907 musical), a Broadway musical comedy, music by Joseph E. Howard\nThe Time, the Place and the Girl (1929 film), a musical\nThe Time, the Place and the Girl (1946 film), a musical unrelated to the musical and 1929 film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

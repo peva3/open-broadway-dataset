@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320548"
 title: "Quiet City"
 slug: "quiet-city-1939"
@@ -72,6 +72,10 @@ wikipedia:
   summary: "Quiet City may refer to:\n\nQuiet City (play), a 1939 drama by Irwin Shaw\nQuiet City (music), a 1941 composition by Aaron Copland extracted from his incidental music written for the Shaw play\nQuiet City (film), a 2007 film by Aaron Katz\nQuiet City, a video game developed by Increpare Games"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

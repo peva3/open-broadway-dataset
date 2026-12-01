@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323362"
 title: "Chapter Two"
 slug: "chapter-two-1977"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Chapter Two is a semi-autobiographical play by Neil Simon. The play premiered on Broadway in 1977, where it ran for 857 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actress-play-02"
     award: "tony"

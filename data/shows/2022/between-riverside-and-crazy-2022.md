@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-betweenriversideandcrazy-2022-12-04"
 title: "Between Riverside and Crazy"
 slug: "between-riverside-and-crazy-2022"
@@ -326,6 +326,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "City Hall is demanding more than his signature, the landlord wants him out, the liquor store is closed — and the Church won’t leave him alone. For ex-cop and recent widower Walter “Pops” Washington and his recently paroled son Junior, the struggle to hold on to one of the last great rent stabilized apartments on Riverside Drive collides with old wounds, sketchy new houseguests, and a final ultimatum in this Pulitzer Prize-winning dark comedy from Stephen Adly Guirgis. For Pops and Junior, it seems the old days are dead and gone — after a lifetime living Between Riverside and Crazy."
+  source: "playbill"
+  url: "https://playbill.com/production/between-riverside-and-crazy-broadway-helen-hayes-theatre-2022"
 awards:
   - id: "tony-2023-best-play-02"
     award: "tony"
@@ -382,7 +386,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -571,12 +574,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+City Hall is demanding more than his signature, the landlord wants him out, the liquor store is closed — and the Church won’t leave him alone. For ex-cop and recent widower Walter “Pops” Washington and his recently paroled son Junior, the struggle to hold on to one of the last great rent stabilized apartments on Riverside Drive collides with old wounds, sketchy new houseguests, and a final ultimatum in this Pulitzer Prize-winning dark comedy from Stephen Adly Guirgis. For Pops and Junior, it seems the old days are dead and gone — after a lifetime living Between Riverside and Crazy.
+
+*Synopsis from [Playbill](https://playbill.com/production/between-riverside-and-crazy-broadway-helen-hayes-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -587,6 +591,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/between-riverside-and-crazy-broadway-helen-hayes-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

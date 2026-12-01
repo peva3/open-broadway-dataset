@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333020"
 title: "Frankie and Johnny in the Clair de Lune"
 slug: "frankie-and-johnny-in-the-clair-de-lune-2019"
@@ -324,6 +324,10 @@ wikipedia:
   summary: "Frankie and Johnny in the Clair de Lune is a two-character play by Terrence McNally that was first performed off-Broadway in 1987."
   plot: "The play opens in the dark with a couple making love in her one-room walk-up apartment in the west side of Manhattan.  They are Johnny (originated by F. Murray Abraham), a short order cook, and Frankie (originated by Kathy Bates), a waitress.  Johnny is certain he has found his soul mate in Frankie. She, on the other hand, is far more cautious and disinclined to jump to conclusions and at first has written off the encounter as a one night stand. As the night unfolds, they slowly reveal themselves to each other as they take tentative steps towards the possible start of a new relationship. Describing the scene from which the play gets its name, David Finkle wrote, \"Johnny calls the radio station to request the most beautiful music ever written...Claude Debussy's 'Clair de lune'...floats onto the night air... Johnny, buoyant with love, beckons Frankie to join him at the window and to bask...in the clair de lune. It's a lovely moment...\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2020-best-revival-of-a-play-02"
     award: "tony"

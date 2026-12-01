@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314573"
 title: "A Sleeping Clergyman"
 slug: "a-sleeping-clergyman-1934"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "A Sleeping Clergyman is a 1933 play in Two Acts by James Bridie. Directed by H. K. Ayliff, it opened at Malvern's Festival Theatre in July 1933, before moving to London's Piccadilly Theatre in September, where it ran for 230 performances. It then transferred to Broadway's Guild Theatre in October 1934, where it closed after 40 performances. It was revived, again with Robert Donat, at London’s Criterion Theatre in 1947."
   plot: "Hereditary evil runs through three generations of a medical family, in the 'conflict of social morality and natural desires' - the dissolute and murderous Camerons (from 1867 to 1935) -  before a son and daughter finally redeem the family name."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

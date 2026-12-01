@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314521"
 title: "Danton's Death"
 slug: "danton-s-death-1965"
@@ -303,6 +303,10 @@ wikipedia:
   summary: "Danton's Death (Dantons Tod) was the first play written by Georg Büchner, set during the French Revolution."
   plot: "The play follows the story of Georges Danton, a leader of the French Revolution, during the lull between the first and second terrors. Georges Danton created the office of the Revolutionary Tribunal as a strong arm for the Revolutionary Government. With this, to be accused of anything real or imagined was to be condemned to death without trial, proofs, evidence or witnesses. Within months he knew this power was a terrible mistake and fought to have it ended. Robespierre stopped him and used the Tribunal to have Danton and all opposition killed, consolidate his power and slaughter uncounted thousands of French men, women, and children.  Ultimately he followed Danton to the guillotine.  Witnesses describe Danton as dying bravely comforting other innocents executed with him."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

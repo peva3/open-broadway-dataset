@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323904"
 title: "Serious Money"
 slug: "serious-money-1988"
@@ -370,6 +370,10 @@ wikipedia:
   summary: "Serious Money is a satirical play written by Caryl Churchill first staged in London in 1987. Its subject is the British stock market, specifically the London International Financial Futures and Options Exchange (LIFFE).  Often considered one of Churchill's finest plays along with Cloud 9 (1979) and Top Girls (1982), it is notable for being largely written in rhyming couplets."
   plot: "The plot follows Scilla and Jake who are enjoying the pleasures and the comforts of the upper class. But the story climaxes when Jake Todd turns up murdered during the first few scenes due to his underground trading.\nScilla takes it upon herself to find her brother's killer and the money he was dealing. She later finds out that he was being investigated by the Department of Trade and Industry. Though she does not find the killer, she finds the American business woman Marylou Banes with whom Jake was dealing. Marylou Banes offers her a fresh start. The story takes place around the stock market troubles in Britain.\nAside from that a second story follows Billy Corman's and Zac Zackerman's attempt to take over the Albion company from Duckett. In between this takeover Corman attempts to get Jacinta Condor and Nigel Ajibala [who are the foreigners with an interest in his takeover] to buy shares in his company. They support Corman but decide to give their bid to Duckett in the end.\nThe plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla happily working for Marylou Banes."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1988-actress-featured-role-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321910"
 title: "La Bohème"
 slug: "la-boheme-1945"
@@ -244,6 +244,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A group of bohemian artists struggle to survive the cold Paris winter, as romance between poet Rodolfo and seamstress Mimi heads for tragedy and painter Marcello's affair with unfaithful singer Musetta provides comedy in the landmark Giacomo Puccini opera."
+  source: "playbill"
+  url: "https://playbill.com/production/la-boheme-city-center-vault-0000013216"
 awards: []
 source_material:
   work: null
@@ -260,7 +264,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -394,7 +397,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A group of bohemian artists struggle to survive the cold Paris winter, as romance between poet Rodolfo and seamstress Mimi heads for tragedy and painter Marcello's affair with unfaithful singer Musetta provides comedy in the landmark Giacomo Puccini opera.
+
+*Synopsis from [Playbill](https://playbill.com/production/la-boheme-city-center-vault-0000013216).*
 
 ## Data Gaps
 
@@ -403,7 +408,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -413,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/la-boheme-city-center-vault-0000013216): production synopsis.

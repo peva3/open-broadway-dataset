@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323724"
 title: "I Ought to Be in Pictures"
 slug: "i-ought-to-be-in-pictures-1980"
@@ -204,6 +204,10 @@ wikipedia:
   summary: "I Ought to Be in Pictures is a comedy drama play written by Neil Simon, his 18th. The play opened on Broadway in 1980. It was subsequently made into a film, released in 1982. The play involves a film screenwriter who has abandoned his family, and his daughter who arrives at his home, seeking his help in becoming an actress."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-actress-featured-role-play-00"
     award: "tony"

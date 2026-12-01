@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311788"
 title: "A Tuna Christmas"
 slug: "a-tuna-christmas-1994"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "A Tuna Christmas is the second in a series of comedic plays (preceded by Greater Tuna and followed by Red, White and Tuna and Tuna Does Vegas), each set in the fictional town of Tuna, Texas, the \"third-smallest\" town in the state.  The trilogy was written by Jaston Williams, Joe Sears, and Ed Howard.  The plays are at once an affectionate comment on small-town, Southern life and attitudes but also a withering satire of same.  The plays are notable in that two men play the entire cast of over twenty eccentric characters of multiple genders and various ages.  The first play, Greater Tuna, debuted in 1981 in Austin; A Tuna Christmas debuted in 1989 with touring ending in 2012 after Sears' retirement from the troupe.\nWilliams and Sears regularly toured the country to perform all four plays, with Howard directing.  Sears and Williams did command performances of both Greater Tuna and A Tuna Christmas at the White House for President George H. W. Bush and Barbara Bush.\nA videotaped performance of A Tuna Christmas is available on VHS and DVD.\nThe play continues to be regularly performed across the country to positive reviews."
   plot: "The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display Contest, won 14 times in a row by Vera Carp.  A mysterious \"Christmas Phantom\", known for vandalizing the yard displays, threatens to throw the contest into turmoil.  Among the subplots are Stanley Bumiller's attempts to end his probation and leave Tuna, Bertha Bumiller's trying to hold her family together at Christmas time, and Joe Bob Lipsey's struggle to mount successfully his production of A Christmas Carol despite numerous vexations and obstacles."
   awards_text: null
+synopsis:
+  text: "Come on back to Tuna (the third smallest town in Texas) for the holidays! Thurston Wheelis and Arles Struvie will keep you up to the minute with all the local news as they follow the contentious annual lawn display competition and try to unmask the Christmas Phantom."
+  source: "playbill"
+  url: "https://playbill.com/production/a-tuna-christmas-booth-theatre-vault-0000001676"
 awards:
   - id: "tony-1995-actor-play-03"
     award: "tony"
@@ -414,5 +418,6 @@ The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tuna Christmas](https://en.wikipedia.org/wiki/A_Tuna_Christmas) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-tuna-christmas-booth-theatre-vault-0000001676): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

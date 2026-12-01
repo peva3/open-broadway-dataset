@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4035"
 title: "A Class Act"
 slug: "a-class-act-2001"
@@ -516,6 +516,10 @@ wikipedia:
   summary: "A Class Act is a quasi-autobiographical musical loosely based on the life of composer-lyricist Edward Kleban, who died at the age of 48 in 1987.  Featuring a book by Linda Kline and Lonny Price along with music and lyrics by Kleban himself, the musical uses flashbacks and the device of time running backwards to retrace the high and low points of the composer's personal and professional life.\nThe original production concept was haphazardly thrown together by Kleban's close friend and author of the book by using a trunkful of songs that Kleban had written for a number of unproduced musicals, and writing new scenes or reworking original scenes around them, with Price polishing up the results.\nIn addition to serving as a tribute to one of the award-winning collaborators of A Chorus Line, A Class Act provides another behind-the-scenes glimpse at how a musical is created and brought to the stage. In contrast to A Chorus Line, the piece offers a more severe warning about how an artist's personal life—including struggles with mental illness and cancer—can interfere with, obstruct, and eventually doom his professional and personal pursuits."
   plot: "In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  Ed appears at his own memorial. His friends and colleagues remember him and think back over the past.  As the time shifts backwards, the friends reminisce about the songwriting workshop held by Lehman Engel (now known as the BMI Lehman Engel Musical Theater Workshop).  As Ed interacts with the people in his life, he deals with ambitions, success, failures, and loves."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2001-actress-musical-02"
     award: "tony"

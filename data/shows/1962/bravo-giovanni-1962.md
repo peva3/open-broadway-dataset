@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3684"
 title: "Bravo Giovanni"
 slug: "bravo-giovanni-1962"
@@ -589,6 +589,10 @@ wikipedia:
   summary: "Bravo Giovanni is a musical with a book by A. J. Russell, lyrics by Ronny Graham, and music by Milton Schafer. It is based upon Howard Shaw's 1959 novel, The Crime of Giovanni Venturi. The musical was conceived as a vehicle for opera star Cesare Siepi, and the story concerned a family-owned Italian restaurant's efforts to compete with a restaurant chain."
   plot: "Giovanni Venturi is the owner of a small, family-style trattoria in Rome. When a branch of the upscale Uriti restaurant chain opens up next door and threatens him with bankruptcy, his friend Amadeo suggests he tunnel from his basement to the Uriti basement kitchen, steal food from the dumbwaiter, and serve it in his place at reduced prices in order to stay competitive. Giovanni and his girlfriend Miranda successfully build the tunnel, and their efforts are profitable."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-choreographer-01"
     award: "tony"

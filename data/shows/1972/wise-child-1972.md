@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321702"
 title: "Wise Child"
 slug: "wise-child-1972"
@@ -172,6 +172,10 @@ wikipedia:
   summary: "Wise Child is a 1967 play by English playwright Simon Gray."
   plot: "The play concerns orphaned Jerry Artminster, who blackmails a criminal named Jock Masters by promising he will not reveal his identity if Jock agrees to impersonate the boy's mother in the Reading, Berkshire, (England) hotel where the boy lives. Others involved are Mr. Booker, the gay hotel manager who fancies the boy, and Janice, a black woman who works in the hotel."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actor-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7659"
 title: "Two For The Show"
 slug: "two-for-the-show-1940"
@@ -383,6 +383,10 @@ wikipedia:
   summary: "Two for the Show is a musical revue with sketches and lyrics by Nancy Hamilton and music by Morgan Lewis.  The production was conceived by John Murray Anderson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

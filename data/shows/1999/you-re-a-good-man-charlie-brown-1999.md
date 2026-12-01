@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7962"
 title: "You're a Good Man, Charlie Brown"
 slug: "you-re-a-good-man-charlie-brown-1999"
@@ -465,6 +465,10 @@ wikipedia:
   summary: "You're a Good Man, Charlie Brown is a 1967 musical with music and lyrics by Clark Gesner and (in a 1999 revision) Andrew Lippa. It is based on the characters created by cartoonist Charles M. Schulz in his comic strip Peanuts. The musical has been a popular choice for amateur theatre productions because of its small cast and simple staging."
   plot: "Act I\nCharlie Brown and Linus van Pelt are together, as his friends provide exposition and give their various opinions of him (\"Opening\"). One morning, Charlie Brown wakes to his friends celebrating him as a \"good man\" with the potential to do anything (\"You're A Good Man, Charlie Brown\"). Linus's older sister Lucy expresses her deep infatuation with Schroeder and asks him what he thinks of the idea of marriage. Schroeder is aware of her feelings, but remains aloof as he plays his piano, much to her disappointment (\"Schroeder\").\nSchroeder walks around in the sun, happy with all the peace and quiet. However, that is soon interrupted by Lucy screaming for a ball. Snoopy lies on top of his doghouse, daydreaming about all the children adoring him until birds start to poke his stomach; he then begins to daydream about being a wild jungle beast. He soon realizes his fear of heights in this fantasy and returns to his peaceful state (\"Snoopy\").\nLinus enters, holding his blanket and sucking his thumb. Lucy and Patty show up and mock him for this habit. Lucy tries to pull away the blanket, but fails. Linus decides to abandon his blanket and move on, only to come running back to it in desperation. After the girls leave, Linus decides to relax with his blanket until he can outgrow it (\"My Blanket and Me\"). Charlie Brown tries to get his unusually stubborn kite to soar in the air. Eventually, he succeeds in doing this, and he enjoys a few minutes of triumph before the kite plummets to the ground (\"The Kite\").\nCharlie Brown tries to find the right way to give his perennial crush, the Little Red-Haired Girl, her Valentine's Day card, but he ends up saying \"Merry Christmas\", making a fool out of himself. He finds Patty handing out valentines, and she drops a valentine with the initials C.B. Charlie Brown gives it back to Patty, but soon learns it was Craig Bowerman's valentine. He goes to see Lucy, who is at her psychiatrist booth. He tells her all the things he thinks of himself. Lucy then clears it up by saying that Charlie Brown is unique the way he is, then asks for the five cent price (\"The Doctor Is In\").\nLucy comes up to Schroeder again and talks about if they got married, and potentially having to survive poverty, annoying Schroeder yet again. Linus, Lucy, Schroeder, and Charlie Brown work on their Peter Rabbit book reports, each in his or her own way. Lucy simply rambles to fit the 100-word minimum requirement; Schroeder tries comparing the book to Robin Hood and ends up making his report mostly about the latter; Linus writes an overcomplicated psychological analysis, and Charlie Brown procrastinates out of panic (\"The Book Report\").\n\nAct II\nSnoopy, in his World War I flying ace uniform, climbs atop his doghouse and imagines himself as a pilot searching for the Red Baron. He is defeated by the Red Baron and returns to the aerodrome in France (\"The Red Baron\"). Charlie Brown describes to his pen pal the events of a recent baseball game, where after various mishaps they nearly won the game, only for him to strike out and lose (\"T-E-A-M (The Baseball Game)\").\nLinus and Lucy arrive home. Linus starts to watch TV, but Lucy tells him to switch channels. Lucy tells Linus that when she grows up, she will become a queen. Linus denies, and Lucy decides to cultivate her life for her \"natural beauty\" (\"Queen Lucy\"). The next day, at lunchtime, Charlie Brown talks about his bad days. He then notices the Little Red-Haired Girl approaching and puts a paper bag over his head. It turns out it is Lucy and Patty, chatting together.\nThe friends for Schroeder's Glee Club and sing \"Home on the Range\". Unfortunately, a fight ensues between Lucy and Linus over a pencil, eventually leading to everyone except Schroeder and Snoopy becoming fed up and leaving (\"Glee Club Rehearsal\"). Later, Charlie Brown comes across Lucy teaching Linus about nature the way she views it, with \"facts\" such as bugs pulling the grass to make it grow or snow coming out of the …"
   awards_text: null
+synopsis:
+  text: "Based on the beloved Charles Schulz comic strip, Charlie Brown and the entire Peanuts bunch explore life's great questions as they play baseball, struggle with homework, sing songs, swoon over their crushes, and celebrate the joy of friendship."
+  source: "playbill"
+  url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
 awards:
   - id: "tony-1999-actor-featured-role-musical-00"
     award: "tony"
@@ -616,7 +620,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
-  - id: "playbill-7962-1999-outstanding-director-of-a-musical-00"
+  - id: "playbill-7962-1999-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1999
     category: "Outstanding Director of a Musical"
@@ -631,7 +635,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
-  - id: "playbill-7962-1999-outstanding-revival-of-a-musical-00"
+  - id: "playbill-7962-1999-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 1999
     category: "Outstanding Revival of a Musical"
@@ -646,7 +650,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
-  - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
@@ -661,7 +665,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
-  - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
@@ -955,6 +959,7 @@ The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunatel
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

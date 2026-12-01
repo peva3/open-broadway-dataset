@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311582"
 title: "Crimes of the Heart"
 slug: "crimes-of-the-heart-1981"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "Crimes of the Heart is a play by American playwright Beth Henley. It is set in Hazlehurst, Mississippi in the mid-20th century. The play won the 1981 Pulitzer Prize for Drama and was nominated for the Tony Award for Best Play. In 1986, the play was novelized and released as a book, written by Claudia Reilly."
   plot: "The tragicomedy relates the story of the three Magrath sisters, Meg, Babe, and Lenny, who reunite at Old Granddaddy's home in Hazlehurst, Mississippi, after Babe shoots her abusive husband. The sisters were raised in a dysfunctional family with a penchant for ugly predicaments. Each has endured her share of hardship and misery. Past resentments bubble to the surface as the sisters are forced to deal with assorted relatives and past relationships while coping with Babe's latest incident. Each sister is forced to face the consequences of the \"crimes of the heart\" she has committed."
   awards_text: "Awards\n1981 New York Drama Critics' Circle Award for Best American Play\n1981 Pulitzer Prize for Drama\n1982 Theatre World Award\nLizbeth MacKay\nPeter MacNicol\nNominations\n1982 Tony Award for Best Play\n1982 Tony Award, Best Featured Actress in a Play\nMia Dillon\nMary Beth Hurt\n1982 Tony Award, Best Direction of a Play (Melvin Bernhardt)\n1981 Drama Desk Award for Outstanding New Play\n1981 Drama Desk Award Outstanding Actress in a Play (Mary Beth Hurt)\n1981 Drama Desk Award Outstanding Director of a Play\n2002 Lucille Lortel Award, Outstanding Revival"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actress-featured-role-play-02"
     award: "tony"
@@ -377,7 +381,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: "76384"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -445,7 +449,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
-  - id: "playbill-311582-1982-theatre-world-award-00"
+  - id: "playbill-311582-1982-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1982
     category: "Theatre World Award"

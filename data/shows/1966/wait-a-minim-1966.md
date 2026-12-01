@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2703"
 title: "Wait a Minim!"
 slug: "wait-a-minim-1966"
@@ -206,6 +206,10 @@ wikipedia:
   summary: "Wait a Minim! (1962–68) was a musical revue conceived by Leon Gluckman, with original songs by Jeremy Taylor, and a collection of international folk music arranged by Andrew Tracey. Many authentic instruments were played to accompany dances and pantomimes satirizing the national characteristics and political and social eccentricities of many countries. The only spoken words were when the cast was introduced, and in the South African scene where apartheid was ridiculed.\nThe revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe), and London before opening on Broadway in New York City."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2703-1966-outstanding-musical-00"
     award: "Outstanding Musical"

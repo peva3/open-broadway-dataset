@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5813"
 title: "Maggie Flynn"
 slug: "maggie-flynn-1968"
@@ -576,6 +576,10 @@ wikipedia:
   summary: "Maggie Flynn is a 1968 musical with a book by Morton DaCosta and music and lyrics by Hugo Peretti, Luigi Creatore, and George David Weiss.\nBased on an idea by John Flaxman, it was inspired by a true story set in the New York City draft riots of 1863. The title character, an Irish woman providing asylum for orphaned children of refugee slaves, is on the verge of marrying a Union Army colonel.  Her vagabond husband Phineas Flynn (who abandoned her to pursue a theatrical career and whom she had presumed was dead) returns to the scene.  The cast of characters includes Confederate insurgents, prostitutes and drunks, bigoted socialites, circus performers, and some African-American children endangered by the draft riots."
   plot: "During the American Civil War, Maggie Flynn, a young Irish woman living in New York City, marries Phineas, a charming scoundrel who leaves her to join the circus. Maggie runs an orphanage for black orphans, and soon is engaged to Colonel John Farraday, a steady and faithful beau. However, Phineas, now called \"The Clown,\" returns to win back his wife.  They become caught up in the New York Draft Riots of 1863, and the orphanage is burned down."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actor-musical-02"
     award: "tony"

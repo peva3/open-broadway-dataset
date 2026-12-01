@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318372"
 title: "Alison's House"
 slug: "alison-s-house-1930"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Alison's House is a drama play in three acts by American playwright Susan Glaspell.\nIt was first produced at Eva Le Gallienne's Civic Repertory Theatre on 14th Street, New York, on 1 December 1930, where it was given 25 performances in the regular repertory season. It was awarded the Pulitzer Prize for Drama in 1931. In May 1931 the production was transferred uptown to the Ritz Theatre, but it received indifferent reviews and closed after two weeks.\nIt is 18 years since Alison Stanhope, the country's foremost poet, died. Now the house she lived in must be sold, but it holds secrets. Did Alison sacrifice the man she loved for the sake of her family's reputation? And whom do such sacrifices benefit? The play's struggles are set in 1899, on the cusp of the 20th century, in which very different values will come to prevail. Inspired by the life and work of the American poet Emily Dickinson, Glaspell set the play in her native Iowa."
   plot: null
   awards_text: null
+synopsis:
+  text: "Alison's House ran in repertory at the Civic Repertory Theatre from Dec. 10, 1930 through May 9, 1931. Following the play's Pulitzer Prize win, Lee Shubert took over the production and transferred it uptown to the Ritz Theatre beginning May 11, 1931."
+  source: "playbill"
+  url: "https://playbill.com/productions/alisons-house-civic-repertory-theatre-vault-0000000013"
 awards:
   - id: "playbill-318372-1931-pulitzer-prize-for-drama-00"
     award: "Pulitzer Prize for Drama"
@@ -189,7 +193,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -326,7 +329,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Alison's House ran in repertory at the Civic Repertory Theatre from Dec. 10, 1930 through May 9, 1931. Following the play's Pulitzer Prize win, Lee Shubert took over the production and transferred it uptown to the Ritz Theatre beginning May 11, 1931.
+
+*Synopsis from [Playbill](https://playbill.com/productions/alisons-house-civic-repertory-theatre-vault-0000000013).*
 
 ## Data Gaps
 
@@ -335,7 +340,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -345,4 +349,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Alison's House](https://en.wikipedia.org/wiki/Alison%27s_House) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/alisons-house-civic-repertory-theatre-vault-0000000013): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

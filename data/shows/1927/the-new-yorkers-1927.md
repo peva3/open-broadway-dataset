@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2070"
 title: "The New Yorkers"
 slug: "the-new-yorkers-1927"
@@ -233,6 +233,10 @@ wikipedia:
   summary: "The New Yorkers is a musical with score by Cole Porter and book by Herbert Fields that satirizes New York City types during Prohibition, from high society matrons to con men, bootleggers, thieves, and prostitutes. The musical premiered on Broadway in 1930, based on a story by E. Ray Goetz and Peter Arno, cartoonist for The New Yorker magazine. Star Jimmy Durante contributed additional songs to feature his character. The original Broadway production received mostly positive reviews and ran for 168 performances. \nThe musical introduced \"Love for Sale\", one of Porter's most notable songs, which was banned from radio broadcast for its frank lyrics concerning prostitution."
   plot: "Wealthy New York socialite Alice Wentworth has a romantic interlude with Al Spanish, a nightclub owner and bootlegger. During their time together, they escape from the police and go on many adventures. Jimmy Deegan and his buddies Ronald and Oscar aid in their escapades, invent a new alcoholic drink, murder Feet McGeehan and assist with the gangland wedding of Al and Alice, while offering tributes to money, wood, and \"The Hot Patata\". Jokes and songs about alcohol, and how far people will go to get it, such as \"Drinking Song\" and \"Say It with Gin\", reflect the musical's origin from the Prohibition period."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

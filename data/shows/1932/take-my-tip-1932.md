@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316968"
 title: "Take My Tip"
 slug: "take-my-tip-1932"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Take My Tip is a 1937 British musical comedy film directed by Herbert Mason (who stage managed some musical revues in the past), produced by Michael Balcon and starring Jack Hulbert, Cicely Courtneidge, Harold Huth and Frank Cellier.\nIt was made at the Lime Grove Studios in Shepherd's Bush. The film's sets were designed by art director Ernö Metzner. Songs featured include \"I Was Anything but Sentimental\" and \"I'm Like a Little Birdie out of My Cage\"."
   plot: "A pair of aristocrats adopt various disguises to unmask a confidence trickster."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

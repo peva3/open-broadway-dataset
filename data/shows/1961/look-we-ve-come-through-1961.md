@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321406"
 title: "Look, We've Come Through"
 slug: "look-we-ve-come-through-1961"
@@ -155,6 +155,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In Hugh Wheeler's play, an unattractive young woman is stood up by her date but encounters a closeted gay man with whom she develops a close friendship."
+  source: "playbill"
+  url: "https://playbill.com/production/look-weve-come-through-hudson-theatre-vault-0000005845"
 awards:
   - id: "tony-1962-actress-featured-role-play-01"
     award: "tony"
@@ -185,7 +189,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -320,7 +323,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In Hugh Wheeler's play, an unattractive young woman is stood up by her date but encounters a closeted gay man with whom she develops a close friendship.
+
+*Synopsis from [Playbill](https://playbill.com/production/look-weve-come-through-hudson-theatre-vault-0000005845).*
 
 ## Data Gaps
 
@@ -328,7 +333,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -337,4 +341,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/look-weve-come-through-hudson-theatre-vault-0000005845): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

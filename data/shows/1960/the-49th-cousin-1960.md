@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321383"
 title: "The 49th Cousin"
 slug: "the-49th-cousin-1960"
@@ -180,6 +180,10 @@ wikipedia:
   summary: "The 49th Cousin is a play by Florence Lowe and Caroline Francke. The work premiered on Broadway at the Ambassador Theatre on 27 October 1960 and closed after 102 performances on January 21, 1961.\nThe production was directed by Jack Smight and starred Menasha Skulnik as Issac Lowe, Marian Winters as Tracy Lowe, Martha Scott as Fanny Lowe, Evans Evans as Carrie Lowe, Eli Mintz as Simon Lowe, Gerald Hiken as Moishe (Morris) Golub, John Boruff as Rabbi Ansbacher, David Kurlan as Mr. Kronfeld, Alfred Leberfeld as Mr. Miller, and Paul Tripp as Mr. Cronyn."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

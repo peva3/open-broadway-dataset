@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thepianolesson-2022-09-25"
 title: "The Piano Lesson"
 slug: "the-piano-lesson-2022"
@@ -295,6 +295,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A battle is brewing in the Charles household. At the center lies the family’s prized heirloom piano. On one side, a brother plans to build the family fortune by selling it. On the other, a sister will go to any length to keep it and preserve the family history. Only their uncle stands in between. But even he can’t hold back the ghosts of the past."
+  source: "playbill"
+  url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
 awards:
   - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-wig-and-hair-00"
     award: "Outstanding Wig and Hair"
@@ -341,7 +345,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
-  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-00"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-01"
     award: "Outstanding Featured Performance in a Play"
     year: 2023
     category: "Outstanding Featured Performance in a Play"
@@ -371,7 +375,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
-  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2023
     category: "Outstanding Revival of a Play"
@@ -401,7 +405,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
-  - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-00"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -431,7 +435,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
-  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-00"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-01"
     award: "Outstanding Featured Performer in a Broadway Play"
     year: 2023
     category: "Outstanding Featured Performer in a Broadway Play"
@@ -471,7 +475,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -645,12 +648,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A battle is brewing in the Charles household. At the center lies the family’s prized heirloom piano. On one side, a brother plans to build the family fortune by selling it. On the other, a sister will go to any length to keep it and preserve the family history. Only their uncle stands in between. But even he can’t hold back the ghosts of the past.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -661,5 +665,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

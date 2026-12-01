@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321254"
 title: "Little Glass Clock"
 slug: "little-glass-clock-1956"
@@ -201,6 +201,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-costume-designer-01"
     award: "tony"

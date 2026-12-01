@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10657"
 title: "The Times They are A-Changin'"
 slug: "the-times-they-are-a-changin-2006"
@@ -559,6 +559,10 @@ wikipedia:
   summary: "The Times They Are a-Changin' may refer to:\n\n\"The Times They Are a-Changin'\" (song), a 1964 song by Bob Dylan\nThe Times They Are a-Changin' (Bob Dylan album), the 1964 Bob Dylan album (of which the song is the title track)\nThe Times They Are A-Changin' (Burl Ives album), 1968\nThe Times They Are a-Changin' (musical), a 2006 musical featuring the songs of Bob Dylan\nThe Times They Are a Changing (The Fureys album), 2014\nThe Times They Are a-Changin, a 1966 EP by The Byrds"
   plot: null
   awards_text: null
+synopsis:
+  text: "Tony Award-winning choreographer/director Twyla Tharp uses Bob Dylan's greatest hits to tell the story of an unhappy circus troupe under Captain Ahrab's control."
+  source: "playbill"
+  url: "https://playbill.com/production/the-times-they-are-a-changin-brooks-atkinson-theatre-vault-0000007984"
 awards: []
 source_material:
   work: null
@@ -567,7 +571,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -821,11 +824,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Tony Award-winning choreographer/director Twyla Tharp uses Bob Dylan's greatest hits to tell the story of an unhappy circus troupe under Captain Ahrab's control.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-times-they-are-a-changin-brooks-atkinson-theatre-vault-0000007984).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -834,4 +838,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Times They Are a-Changin'](https://en.wikipedia.org/wiki/The_Times_They_Are_a-Changin%27) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-times-they-are-a-changin-brooks-atkinson-theatre-vault-0000007984): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

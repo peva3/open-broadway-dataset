@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2156"
 title: "Sons O' Guns"
 slug: "sons-o-guns-1929"
@@ -884,6 +884,10 @@ wikipedia:
   summary: "Sons O' Guns is a musical in two acts with music by J. Fred Coots; lyrics co-authored by Arthur Swanstrom and Benny Davis; and a book co-written by Frederick A. Thompson and Jack Donahue. Donahue also starred in the original production as the central character of Jimmy Canfield, an American playboy who is forced to enlist in the United States Army during World War I and has a series of comic adventures and a romance in France."
   plot: "The musical takes place in Rhode Island and in France during the years 1918-1919. The show opens in the United States where Canfield and his servant Hobson enjoy a privileged life of luxury and fun which is interrupted when they are enforced into enlisting into the United States Army during the first World War.  who is with his master as a fellow enlisted serviceman. The pair have a series of misadventures all played for light hearted comic effect rather than serious drama on the Western Front in France; including being mistakenly accused of being German spies with Canfield being arrested. The musical also follows a central Romance between Canfield and the French girl Yvonne. All ends happily in the end."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7995"
 title: "Ziegfeld Follies of 1936"
 slug: "ziegfeld-follies-of-1936-1936"
@@ -1404,6 +1404,10 @@ wikipedia:
   summary: "The Ziegfeld Follies of 1936 is a musical revue with lyrics by Ira Gershwin, music by Vernon Duke and sketches by Gershwin and David Freedman. The Ziegfeld Follies were a series of revues presented from 1907 through 1931, 1934, 1936, 1943, and 1957."
   plot: null
   awards_text: null
+synopsis:
+  text: "Ziegfeld Follies of 1936 played 115 performances from Jan. 30 to May 9, 1936. The revue went on hiatus when Fannie Brice reportedly became ill with neuritis. The production re-opened on Sep. 9, 1936, and it continued for an additional 112 performances."
+  source: "playbill"
+  url: "https://playbill.com/production/ziegfeld-follies-of-1936-winter-garden-theatre-vault-0000011613"
 awards: []
 source_material:
   work: null
@@ -1418,7 +1422,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1767,7 +1770,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Ziegfeld Follies of 1936 played 115 performances from Jan. 30 to May 9, 1936. The revue went on hiatus when Fannie Brice reportedly became ill with neuritis. The production re-opened on Sep. 9, 1936, and it continued for an additional 112 performances.
+
+*Synopsis from [Playbill](https://playbill.com/production/ziegfeld-follies-of-1936-winter-garden-theatre-vault-0000011613).*
 
 ## Data Gaps
 
@@ -1775,7 +1780,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1786,3 +1790,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ziegfeld Follies of 1936](https://en.wikipedia.org/wiki/Ziegfeld_Follies_of_1936) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/ziegfeld-follies-of-1936-winter-garden-theatre-vault-0000011613): production synopsis.

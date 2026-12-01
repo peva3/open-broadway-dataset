@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323136"
 title: "Generation"
 slug: "generation-1965"
@@ -192,6 +192,10 @@ wikipedia:
   summary: "Generation is a 1965 Broadway play written lyrics and by William Goodhart, directed by Gene Saks, produced by Frederick Brisson and Victor Samrock, incidental music by Jerry Bock, stage and lighting design by George Jenkins, costume design by Albert Wolsky.\nIts first preview opened with Henry Fonda in the lead role on September 29, 1965, at the Morosco Theatre. The play official premiered on October 6, 1965, at the same theatre. It ran for 300  performances, and was nominated for a Tony Award in 1966 for the Best Featured Actor in a Play (for A. Larry Haines)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actor-featured-role-play-02"
     award: "tony"

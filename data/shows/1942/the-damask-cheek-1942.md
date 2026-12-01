@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320746"
 title: "The Damask Cheek"
 slug: "the-damask-cheek-1942"
@@ -150,6 +150,10 @@ wikipedia:
   summary: "The Damask Cheek is a 1942 comedy play by the British writer John Van Druten in collaboration with Lloyd Morris.\nIt was first performed in Plymouth Theatre in Boston before a 93 performance Broadway run at the Playhouse Theatre. The cast featured Flora Robson, Celeste Holm and Zachary Scott with Van Druten himself directing.\nIn 1949 it began its first London run at the Lyric Theatre in Hammersmith running for 36 performances. The cast included Bill Travers, Jane Baxter, Iris Hoey and Claire Bloom."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

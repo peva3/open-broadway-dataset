@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330271"
 title: "Bullets Over Broadway: The Musical"
 slug: "bullets-over-broadway-the-musical-2014"
@@ -325,6 +325,10 @@ wikipedia:
   summary: "Bullets Over Broadway the Musical is a jukebox musical written by Woody Allen, based on his and Douglas McGrath's 1994 film Bullets Over Broadway about a young playwright whose first Broadway play is financed by a gangster. The score consists of jazz and popular standards of the years between World War I and about 1930 by various songwriters. It received its premiere on Broadway, in 2014, at the St. James Theatre, and closed on August 24, 2014, after over a hundred performances."
   plot: "In 1929, playwright David Shayne is finally getting his first play God of Our Fathers produced on Broadway. The producer, Julian Marx, has enlisted the wealthy gangster Nick Valenti to pay for the show. Valenti wants to have his dim-witted and untalented girlfriend, Olive Neal, star as one of the leads. Valenti has assigned his strong-arm gangster Cheech to watch over Olive.  Surprisingly, Cheech comes up with great ideas for improving the play.  However, aging diva Helen Sinclair, the real star of the show, romances the younger David, who already has a girlfriend, Ellen. Meanwhile, the leading man, Warner Purcell, has his eye on Olive."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actor-featured-role-musical-02"
     award: "tony"

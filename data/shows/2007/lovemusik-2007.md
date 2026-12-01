@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10719"
 title: "LoveMusik"
 slug: "lovemusik-2007"
@@ -612,6 +612,10 @@ wikipedia:
   summary: "LoveMusik is a musical written by Alfred Uhry, using a selection of music by Kurt Weill. The story explores the romance and lives of Kurt Weill and Lotte Lenya, based on Speak Low (When You Speak Love): The Letters of Kurt Weill and Lotte Lenya, edited and translated by Lys Symonette and Kim H. Kowalke. Harold Prince had read Speak Low and suggested the idea for a musical to Uhry. Uhry and Prince worked on LoveMusik for four years to develop it into a stage work. The story spans over 25 years, from the first meeting of Lenya and Weill as struggling young artists, to their popularity in Europe and America, to Weill's death from a heart attack at age 50."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2007-actor-musical-01"
     award: "tony"
@@ -853,7 +857,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
-  - id: "playbill-10719-2007-outstanding-costume-design-00"
+  - id: "playbill-10719-2007-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2007
     category: "Outstanding Costume Design"
@@ -868,7 +872,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
-  - id: "playbill-10719-2007-outstanding-actor-in-a-musical-00"
+  - id: "playbill-10719-2007-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2007
     category: "Outstanding Actor in a Musical"
@@ -883,7 +887,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
-  - id: "playbill-10719-2007-outstanding-actress-in-a-musical-00"
+  - id: "playbill-10719-2007-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2007
     category: "Outstanding Actress in a Musical"
@@ -898,7 +902,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lovemusik-biltmore-theatre-vault-0000001514"
-  - id: "playbill-10719-2007-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-10719-2007-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2007
     category: "Outstanding Featured Actor in a Musical"

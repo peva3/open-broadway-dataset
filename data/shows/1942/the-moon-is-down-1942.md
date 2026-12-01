@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320718"
 title: "The Moon Is Down"
 slug: "the-moon-is-down-1942"
@@ -237,6 +237,10 @@ wikipedia:
   summary: "The Moon Is Down is a 1942 novel by American writer John Steinbeck. The book is about the military occupation of a small town in Northern Europe by an unnamed army. Steinbeck wrote it as propaganda intended to fuel resistance movements in occupied countries during World War II. The book was widely bootlegged and adapted for the stage in Europe. The Moon Is Down was adapted into a film by Irving Pichel in 1943.\nThe novel's scenario echoed the occupation of Norway by Germany during World War II. Norway awarded Steinbeck the King Haakon VII Freedom Cross for the novel."
   plot: "Taken by surprise, a small coastal town is overrun by an invading army with little resistance. The town is important because it is a port that serves a large coal mine. Colonel Lanser, the head of the invading battalion, along with his staff establishes their headquarters in the house of Orden, the democratically elected and popular mayor.\nAs the reality of occupation sinks in and the weather turns bleak, with the snows beginning earlier than usual, the \"simple, peaceful people\" of the town are angry and confused. Colonel Lanser, a veteran of many wars, tries to operate under a veil of civility and law, but in his heart he knows that \"there are no peaceful people\" amongst those whose freedom has been taken away by force. The calm is soon torn apart when Alexander Morden, an erstwhile alderman and \"a free man\", is ordered to work in the mine. He strikes out at Captain Loft with a pickaxe, but Captain Bentick steps into its path and dies of it. After a showtrial, Morden is executed by a firing squad. This incident catalyzes the people of the town and they settle into \"a slow, silent, waiting revenge.\" Sections of the railroad linking the port with the mine get damaged regularly, the machinery breaks down often, and the dynamo of the electricity generators gets short circuited. Whenever a soldier relaxes his guard, drinks or goes out with a woman, he is killed. Mayor Orden stands by his people, and tries to explain to Colonel Lanser that his goal – \"to break man's spirit permanently\" – is impossible.\nThe cold weather and the constant fear weighs heavy on the occupying force, many of whom wish the war to end so that they can return home. They realize the futility of the war and describe their victories as \"the flies have conquered the flypaper.\" Some members of the resistance escape to England and ask the English for explosives so that the townspeople can intensify their efforts. English planes parachute-drop small packages containing dynamite sticks and chocolates all around the town. After the collaborator Corell receives an order from Lanser's superiors, the invaders take the mayor hostage along with his friend Dr. Winter, the town doctor and historian, and let it be known that any rebellious action will lead to their execution. Mayor Orden refuses to ask his people to stop active resistance, and feels that nothing can stop his people and that his death is imminent. He tells his wife that while he can be killed, the idea of freedom and democracy is beyond the reach of any army. Before his execution, Mayor Orden reminds Dr. Winter of the dialogues of Socrates in the Apology and Phaedo and tells him to make sure that the resistance continues."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2184"
 title: "Princess Charming"
 slug: "princess-charming-1930"
@@ -905,6 +905,10 @@ wikipedia:
   summary: "Princess Charming may refer to:\n\nPrincess Charming (operetta), an operetta by Albert Szirmai\nPrincess Charming (film), a 1934 British musical comedy film, based on the operetta\nPrincess Charming (Philippine TV series), a 2007 Philippine television drama series\nPrincess Charming (German TV series), a 2021 German reality dating show\n\"Princess Charming\", a song by Pussy Riot from Matriarchy Now"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

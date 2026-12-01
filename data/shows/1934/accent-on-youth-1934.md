@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315862"
 title: "Accent on Youth"
 slug: "accent-on-youth-1934"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "Accent on Youth is a Broadway play written by Samson Raphaelson which debuted in 1934. It had three film adaptations and had a 2009 Broadway revival."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

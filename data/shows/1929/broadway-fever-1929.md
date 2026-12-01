@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312637"
 title: "Broadway Fever"
 slug: "broadway-fever-1929"
@@ -61,6 +61,10 @@ wikipedia:
   summary: "Broadway Fever is a 1929 American silent comedy film directed by Edward F. Cline and starring Sally O'Neil, Roland Drew and Corliss Palmer. It is now considered a lost film."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

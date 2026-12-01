@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3755"
 title: "By Jupiter"
 slug: "by-jupiter-1942"
@@ -550,6 +550,10 @@ wikipedia:
   summary: "By Jupiter is a musical with a book by Lorenz Hart and Richard Rodgers, music by Rodgers, and lyrics by Hart. The musical is based on the play The Warrior's Husband by Julian F. Thompson, set in the land of the Amazons. By Jupiter premiered on  Broadway in 1942 and starred Ray Bolger, and was the last musical written by Rodgers and Hart; when Hart’s erratic behavior was often the cause of friction between him and Rodgers and led to a breakup of their partnership the following year before his death. Rodgers then began collaborating with Oscar Hammerstein II."
   plot: "In the land of the Amazons the women rule and do battle while the men stay at home, mind the children, and buy new hats. An army of Greek soldiers, led by Theseus and Hercules, arrives in search of the Sacred Girdle of Diana, currently in the hands of reigning Queen Hippolyta. Accompanying them is war correspondent Homer, author of a recent bestseller called The Iliad. The Greek warriors are captured by the Amazons, and romance blossoms between Theseus and Antiope, the warrior-leader of the Amazons. A subplot involves Hippolyta's foppish husband Sapiens, forced on her by his wealthy mother, in exchange for financing the war against the Greeks, who employs his \"non-traditionally-male wiles\" to get his way with the opposite sex."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

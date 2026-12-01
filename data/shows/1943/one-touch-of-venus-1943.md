@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6420"
 title: "One Touch of Venus"
 slug: "one-touch-of-venus-1943"
@@ -727,6 +727,10 @@ wikipedia:
   summary: "One Touch of Venus is a 1943 musical with music written by Kurt Weill, lyrics by Ogden Nash, and book by S. J. Perelman and Nash, based on the 1885 novella The Tinted Venus by Thomas Anstey Guthrie, and very loosely spoofing the Pygmalion myth. The show satirizes contemporary American suburban values, artistic fads and romantic and sexual mores. Weill had been in America for eight years by the time he wrote this musical, and his music, though retaining his early haunting power, had evolved into a very different Broadway style."
   plot: "Rodney Hatch, a barber, is engaged to Gloria Kramer. While visiting an art museum, he feels drawn to a sculpture of Venus, the Roman goddess of love, though other patrons dismiss it as out of step with current art trends. On a whim, Rodney puts his engagement ring on the statue's finger, bringing the statue to life. Venus falls in love with Rodney and begins pursuing him, causing turmoil in his relationship with Gloria. When Venus becomes annoyed with Gloria, she transports her to the North Pole. To further complicate matters, with the statue missing from the museum, Rodney is arrested for art theft, but Venus helps him escape. Rodney begins to fall in love with the goddess, but their time together is cut short when she is called away by the gods and becomes a statue again. When Gloria returns from the North Pole, she is furious with Rodney and breaks off their engagement. Rodney returns to the museum and looks at the statue again. He unexpectedly bumps into a young woman from out of town who bears a striking resemblance to the statue. Rodney leaves the museum with her, and as she starts to tell him her name, he responds, \"You don't have to tell me. I know.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

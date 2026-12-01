@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311831"
 title: "The 24 Hour Plays 2003"
 slug: "the-24-hour-plays-2003-2003"
@@ -291,6 +291,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

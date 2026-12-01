@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321326"
 title: "Handful of Fire"
 slug: "handful-of-fire-1958"
@@ -274,6 +274,10 @@ wikipedia:
   summary: "Handful of Fire is a 1958 play in two acts by American playwright N. Richard Nash. The play opened on Broadway at the Martin Beck Theatre on October 1, 1958, closing after five performances on October 4, 1958."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

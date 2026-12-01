@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2088"
 title: "Yes, Yes, Yvette"
 slug: "yes-yes-yvette-1927"
@@ -203,6 +203,10 @@ wikipedia:
   summary: "Yes, Yes, Yvette is a musical in three acts with lyrics by Irving Caesar and music by Philip Charig and Ben Jerome. James Montgomery and William Cary Duncan co-authored the musical's book which was based on  Montgomery's 1916 play Nothing But the Truth which was in turn based on Frederic S. Isham's 1914 novel Nothing But the Truth. Producer Harry Frazee envisioned the work as a follow-up to the 1925 hit musical No, No, Nanette, a work which he had brought to the stage, and the work was billed as a companion piece to Nanette. Many of the cast members from Nanette's successful Chicago production also starred in Yvette."
   plot: "Yes, Yes, Yvette takes place on Presidents' Day in Palm Beach, Florida."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

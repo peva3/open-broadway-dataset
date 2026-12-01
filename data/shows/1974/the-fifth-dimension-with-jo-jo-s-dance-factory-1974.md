@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321779"
 title: "The Fifth Dimension with Jo Jo's Dance Factory"
 slug: "the-fifth-dimension-with-jo-jo-s-dance-factory-1974"
@@ -109,6 +109,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323300"
 title: "Kennedy's Children"
 slug: "kennedy-s-children-1975"
@@ -182,6 +182,10 @@ wikipedia:
   summary: "Kennedy's Children is a 1973 play written by Robert Patrick. It originally opened on Broadway on November 3, 1975, and closed on January 4, 1976."
   plot: "Five people in a dive bar on the Lower East Side of Manhattan contemplate their life ten years after John F. Kennedy's assassination."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1976-actress-featured-role-play-00"
     award: "tony"

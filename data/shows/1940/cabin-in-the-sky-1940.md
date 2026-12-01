@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3770"
 title: "Cabin in the Sky"
 slug: "cabin-in-the-sky-1940"
@@ -604,6 +604,10 @@ wikipedia:
   summary: "Cabin in the Sky is a musical with music by Vernon Duke,  book by Lynn Root, and lyrics by John Latouche. The musical opened on Broadway in 1940. The show is described as a \"parable of Southern Negro Life with echoes of Ferenc Molnár's Liliom (which would be turned into the musical Carousel) and Marc Connelly's The Green Pastures.\" Several songs from the Broadway musical were released as a 3-record shellac set under the title \"The Music of Cabin in the Sky featuring Ethel Waters\" in 1940."
   plot: "Act I\nLittle Joe is dying. Lucifer Jr prepares to bring his soul to hell (Little Papa Satan). Little Joe protests, and his wife Petunia’s praying causes the Lawd's General to appear (The General's Entrance). The General proclaims that Heaven will grant Little Joe six more months of life, and if he can redeem himself during that time, he will be let into heaven (The Man Upstairs). Little Joe becomes conscious again and Petunia rejoices (Taking a Chance on Love). During Joe's recovery, Lucifer Jr attempts to ruin Petunia and Little Joe by claiming that Little Joe owes him a large amount of money in gambling debts. Petunia says she will gamble with him to pay back the debt. She accuses him of cheating and chases him away. Little Joe comes out of the house, and for the first time is kind to Petunia. Petunia is ecstatic (Cabin in the Sky). The Pastor welcomes Little Joe back to the Church (Holy Unto the Lord/Dem Bones). In Hell, Lucifer Jr comes up with a plan to tempt Little Joe and delivers a broadcast to the other members of Hell (Do What You Wanna Do). He gives Little Joe a sweepstakes ticket, which Petunia lets Joe keep (Finale Act I).\nAct II\nThe Act begins with a prologue with the Lawd’s General describing the nature of temptation (Fugue). Little Joe and Petunia are very happy and dream of moving far away where they can be alone (My Old Virginia Home on the Nile). Lucifer Jr sends Little Joe a dream featuring the alluring Queen of Sheba (Vision Ballet). The Lawd’s General tells Little Joe to throw away the ticket (It's Not So Bad to Be Good). Joe's former lover, Georgia Brown, shows up and vamps him (Love Me Tomorrow). Petunia walks in on this and throws Little Joe out (Love Turned the Light Out). Little Joe flees to a Cafe (Cafe Dance: Lazy Steps and Boogy Woogy). Georgia Brown follows him (Honey in the Honeycomb). Petunia also shows up and, in an attempt to win Joe back, demands $1000 and says she is leaving for \"Savannah\". In the resulting tumult, Petunia and Little Joe are killed. Both are let into Heaven as their deaths caused Georgia Brown to reform and join the church (Finale Act II)."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

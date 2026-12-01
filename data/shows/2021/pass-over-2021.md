@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-passover-2021-08-08"
 title: "Pass Over"
 slug: "pass-over-2021"
@@ -257,6 +257,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A riff on Beckett’s Waiting for Godot following two black men killing time on a street corner when a white man enters their space."
+  source: "playbill"
+  url: "https://playbill.com/production/pass-overaugust-wilson-theatre-2021-2022"
 awards:
   - id: "playbill-pb-passover-2021-08-08-2022-outstanding-scenic-design-for-a-play-00"
     award: "Outstanding Scenic Design for a Play"
@@ -283,7 +287,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -447,12 +450,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A riff on Beckett’s Waiting for Godot following two black men killing time on a street corner when a white man enters their space.
+
+*Synopsis from [Playbill](https://playbill.com/production/pass-overaugust-wilson-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -463,5 +467,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/pass-overaugust-wilson-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

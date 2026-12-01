@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329892"
 title: "The House of Blue Leaves"
 slug: "the-house-of-blue-leaves-2011"
@@ -434,6 +434,10 @@ wikipedia:
   summary: "The House of Blue Leaves is a play by American playwright John Guare which premiered Off-Broadway in 1971, and was revived in 1986, both Off-Broadway and on Broadway, and was again revived on Broadway in 2011. The play won the Drama Critics' Circle Award for Best American Play and the Obie Award for Best American Play in 1971. The play is set in 1965, when Pope Paul VI visited New York City."
   plot: null
   awards_text: "New York Drama Critics' Circle Award for Best American Play (winner)\nObie Award for Best American Play (winner)\nClarence Derwent Award, Katherine Helmond (winner)\n\nTony Award for Best Play (nomination)\nTony Award Best Direction of a Play, Jerry Zaks (winner)\nTony Award Best Featured Actor in a Play, John Mahoney (winner)\nTony Award Best Featured Actress in a Play\nSwoosie Kurtz (winner)\nStockard Channing (nominee)\nTony Award Best Scenic Design, Tony Walton (winner)\nTony Award Best Costume Design, Ann Roth (nominee)\nTony Award Best Lighting Design, Paul Gallo (nominee)\nTheatre World Award, Julie Hagerty (winner)\nDrama Desk Award for Outstanding Revival (winner)\nDrama Desk, Outstanding Set Design, Tony Walton (winner)\nDrama Desk, Outstanding Director, Jarry Zaks (winner)\nObie Award, Best Performance, Swoosie Kurtz (winner)\nClarence Derwent Award, John Mahoney (winner)\nHenry Hewes Design Award, Tony Walton (winner)\n\nTony Award Best Featured Actress in a Play – Edie Falco (nominee)"
+synopsis:
+  text: "On the day in 1965 that the Pope visits New York and masses of people line the streets in adulation, Artie, a zookeeper living in Sunnyside, Queens, thinks its time for his life to be blessed, too. He desperately wants to escape his lower middle-class existence and become a popular singer and songwriter, but his life is complicated by an ambitious mistress, a crazy wife and a bomb-making son."
+  source: "playbill"
+  url: "https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722"
 awards:
   - id: "tony-2011-actress-featured-role-play-01"
     award: "tony"
@@ -510,7 +514,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722"
-  - id: "playbill-329892-2011-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-329892-2011-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2011
     category: "Outstanding Featured Actress in a Play"
@@ -548,7 +552,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -768,12 +771,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On the day in 1965 that the Pope visits New York and masses of people line the streets in adulation, Artie, a zookeeper living in Sunnyside, Queens, thinks its time for his life to be blessed, too. He desperately wants to escape his lower middle-class existence and become a popular singer and songwriter, but his life is complicated by an ambitious mistress, a crazy wife and a bomb-making son.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -781,6 +785,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

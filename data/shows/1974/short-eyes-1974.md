@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323278"
 title: "Short Eyes"
 slug: "short-eyes-1974"
@@ -295,6 +295,10 @@ wikipedia:
   summary: "Short Eyes is a 1974 drama written by playwright Miguel Piñero. The play premiered at the Theater of the Riverside Church, was then produced off-Broadway at the Joseph Papp Public Theater on February 28, 1974, and transferred after 54 performances to the Vivian Beaumont Theater on Broadway on May 23, 1974. Short Eyes, prison slang for a child molester, was written for a prisoners' writing workshop during Piñero's incarceration for armed robbery."
   plot: "The play is set in an unnamed House of Detention in New York City, the inmates of which are predominantly black or Latino. One day, a new prisoner is brought in: Clark Davis, a young, middle-class white man accused of raping a young girl. His fellow prisoners immediately turn on him — child molesters are considered the lowest form of prison life — except for Juan, one of the institution's older prisoners, who treats him with dignity. While Davis insists he doesn't remember raping the girl, he admits that he has molested several other children.\nIt is eventually revealed that the police's case against Davis is weak, and he will likely be released. This puts Juan in a difficult position: on one hand, he feels a grudging pity for Davis, and \"snitching\" on another prisoner, even one as despised as Davis, could get him killed; on the other, there is no doubt in his mind that Davis will \"scar up some more little girls' minds\" if released. Before he can decide what to do, however, Davis is attacked and killed by the other prisoners.\nThe play also revolves around other features of prison life, such as the day-to-day attempts to accumulate privileges from the guards and \"rap sessions\" in which prisoners joke, flirt, and threaten each other."
   awards_text: "Awards\n1974 New York Drama Critics' Circle Award for Best American Play\n1974 Obie Award Best American Play\nNominations\n1975 Tony Award for Best Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-play-03"
     award: "tony"

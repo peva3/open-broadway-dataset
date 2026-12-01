@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312480"
 title: "Teibele and Her Demon"
 slug: "teibele-and-her-demon-1979"
@@ -225,6 +225,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-312480-1980-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

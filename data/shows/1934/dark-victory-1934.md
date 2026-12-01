@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314098"
 title: "Dark Victory"
 slug: "dark-victory-1934"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "Dark Victory is a 1934 Broadway play written by George Brewer Jr. and Bertram Bloch starring Tallulah Bankhead. It premiered on November 9 at the Plymouth Theatre and ran until December 19."
   plot: "Judith Traherne is a Long Island socialite whose life is spent in frivolous, hedonistic pastimes. She indulges in alcohol and cigarettes, and enjoys horse riding. She experiences dizziness and headaches, and after an uncharacteristic riding accident, she is referred to a specialist, Dr. Frederick Steele. Steele is in the midst of closing his New York City office in preparation of a move to Brattleboro, Vermont, where he plans to devote his time to brain cell research. He reluctantly agrees to see Judith, who is initially antagonistic towards him. She shows signs of short-term memory loss, but dismisses these and other symptoms. Steele convinces her the ailments she is experiencing are serious and potentially life-threatening, and puts his career plans on hold to tend to her. Steele finds that she has an inoperable brain tumor, and predicts she has only a year to live. Shortly after becoming blind, she will die. Judith falls in love with the idealistic doctor, and they enjoy a brief respite in the Vermont countryside before she faces imminent death. She comes to the realization that their relationship has brought meaning to the life she had been leading."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

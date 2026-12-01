@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324720"
 title: "The Miracle Worker"
 slug: "the-miracle-worker-2010"
@@ -471,6 +471,10 @@ wikipedia:
   summary: "The Miracle Worker is a three-act play by William Gibson adapted from his 1957 Playhouse 90 teleplay of the same name. It was based on Helen Keller's 1903 autobiography The Story of My Life.\nThe play's title was inspired by a Mark Twain quote: \"Helen is a miracle, and Miss Sullivan is the miracle worker\"."
   plot: "In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and consequently mute (deaf-mute). Pitied and badly spoiled by her parents, Helen is taught no discipline and, by the age of six, grows into a wild, angry, tantrum-throwing child in control of the household. Desperate, the Kellers hire Annie Sullivan to serve as governess and teacher for their daughter. After several fierce battles with Helen, Annie convinces the Kellers that she needs two weeks alone with Helen in order to achieve any progress in the girl's education. In this time, Annie teaches Helen discipline through persistence and consistency, and language through hand signals, a double breakthrough that changes Helen's life and has a direct effect on the lives of everyone in the family."
   awards_text: null
+synopsis:
+  text: "This family drama is based on the true story of a young deaf and blind girl, Helen Keller, and her dedicated teacher Annie Sullivan, who struggles to reach into Helen's isolation and bring her into contact with the outside world."
+  source: "playbill"
+  url: "https://playbill.com/production/the-miracle-worker-circle-in-the-square-theatre-vault-0000003214"
 awards: []
 source_material:
   work: null
@@ -720,4 +724,5 @@ In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and c
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miracle Worker (play)](https://en.wikipedia.org/wiki/The_Miracle_Worker_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-miracle-worker-circle-in-the-square-theatre-vault-0000003214): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

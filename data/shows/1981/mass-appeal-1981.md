@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323771"
 title: "Mass Appeal"
 slug: "mass-appeal-1981"
@@ -206,6 +206,10 @@ wikipedia:
   summary: "Mass Appeal is a two-character play by Bill C. Davis. The comedy-drama focuses on the conflict between a complacent Roman Catholic pastor and an idealistic young deacon who is assigned to his affluent, suburban parish."
   plot: "Father Tim Farley is highly popular with his parishioners due to his charm, wit, easy-going manner, and entertaining (but unchallenging) sermons. One Sunday, seminarian Mark Dolson interrupts Farley's sermon to challenge his stance on the ordination of women. The pastor is outraged yet intrigued by the young man, and asks to have him assigned to work with him.\nDolson is a firebrand eager to change the Church. He enjoys attacking Farley's \"song and dance theology\" and questioning why he drinks so much. Dolson feels it is his job to shake parishioners out of their complacency. Farley likes Dolson, but sees that he will never succeed as a priest if all he does is irritate people and make enemies. Each man has something to teach the other about how to perform his priestly duties."
   awards_text: "Tony Award for Best Performance by a Leading Actor in a Play (Milo O'Shea, nominee)\nTony Award for Best Direction of a Play (Geraldine Fitzergald, nominee)\nTheatre World Award (Michael O'Keefe, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (O'Shea, nominee)\nDrama Desk Award for Outstanding Director of a Play (Fitzgerald, nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actor-play-02"
     award: "tony"

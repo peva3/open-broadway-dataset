@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-newyorknewyork-2023-03-26"
 title: "New York, New York"
 slug: "new-york-new-york-2023"
@@ -842,6 +842,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It is 1946, the war is over, and a resurgent New York is beginning to rebuild. As steel beams swing overhead, a collection of artists has dreams as big and diverse as the city itself. But do these singers, dancers, musicians and makers have what it takes to survive this place, let alone to succeed? If they can make it there, they can make it anywhere."
+  source: "playbill"
+  url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
 awards:
   - id: "tony-2023-best-musical-02"
     award: "tony"
@@ -1158,7 +1162,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-distinguished-performance-00"
+  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -1323,7 +1327,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-00"
+  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-02"
     award: "Outstanding Orchestrations"
     year: 2023
     category: "Outstanding Orchestrations"
@@ -1338,7 +1342,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-01"
+  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-orchestrations-03"
     award: "Outstanding Orchestrations"
     year: 2023
     category: "Outstanding Orchestrations"
@@ -1368,7 +1372,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-choreography-00"
+  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2023
     category: "Outstanding Choreography"
@@ -1428,7 +1432,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023"
-  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lead-performer-in-a-broadway-musical-00"
+  - id: "playbill-pb-newyorknewyork-2023-03-26-2023-outstanding-lead-performer-in-a-broadway-musical-01"
     award: "Outstanding Lead Performer in a Broadway Musical"
     year: 2023
     category: "Outstanding Lead Performer in a Broadway Musical"
@@ -1498,7 +1502,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1803,12 +1806,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It is 1946, the war is over, and a resurgent New York is beginning to rebuild. As steel beams swing overhead, a collection of artists has dreams as big and diverse as the city itself. But do these singers, dancers, musicians and makers have what it takes to survive this place, let alone to succeed? If they can make it there, they can make it anywhere.
+
+*Synopsis from [Playbill](https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1819,6 +1823,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/new-york-new-york-broadway-st-james-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

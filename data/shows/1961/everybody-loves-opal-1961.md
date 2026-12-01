@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323048"
 title: "Everybody Loves Opal"
 slug: "everybody-loves-opal-1961"
@@ -230,6 +230,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323048-1962-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321244"
 title: "The Heavenly Twins"
 slug: "the-heavenly-twins-1955"
@@ -164,6 +164,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-costume-designer-03"
     award: "tony"

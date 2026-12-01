@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323018"
 title: "Duel of Angels"
 slug: "duel-of-angels-1960"
@@ -310,6 +310,10 @@ wikipedia:
   summary: "Duel of Angels  (1963) is an English-language adaptation by Christopher Fry of the play Pour Lucrèce (1944) by French dramatist Jean Giraudoux. The play is based on the story of Lucretia, the virtuous Roman housewife who was raped and, finding no support from her husband and his friends, is driven to suicide.  This is the same legend that was used by Shakespeare in The Rape of Lucrece. Giraudoux gives the Roman legend a new locale, setting his drama in nineteenth-century Aix-en-Provence in southern France."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-scenic-design-play-01"
     award: "tony"

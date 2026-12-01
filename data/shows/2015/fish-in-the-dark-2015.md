@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331101"
 title: "Fish In the Dark"
 slug: "fish-in-the-dark-2015"
@@ -650,6 +650,10 @@ wikipedia:
   summary: "Fish in the Dark is a play by Larry David that focuses on fifteen characters as they deal with a death in the family. The play premiered on Broadway in 2015."
   plot: "The play opens in a hospital waiting room.  Sidney Drexel, the family patriarch, is dying and assorted family members are coming to pay their last respects—and squabble over everything from which son will have to take care of Mom to who gets Dad's Rolex watch. Brothers Norman Drexel and Arthur Drexel are visiting their father in the hospital, along with Norman's wife Brenda and Arthur's girlfriend Michelle. Brenda is upset because she fears that her mother-in-law Gloria will live with them should the ill father die."
   awards_text: null
+synopsis:
+  text: "Larry David makes his Broadway debut as an actor and playwright with his first play Fish in the Dark, inspired by the death of a friend's father."
+  source: "playbill"
+  url: "https://playbill.com/production/fish-in-the-dark-cort-theatre-vault-0000014078"
 awards: []
 source_material:
   work: null
@@ -886,4 +890,5 @@ The play opens in a hospital waiting room.  Sidney Drexel, the family patriarch,
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fish in the Dark](https://en.wikipedia.org/wiki/Fish_in_the_Dark) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fish-in-the-dark-cort-theatre-vault-0000014078): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

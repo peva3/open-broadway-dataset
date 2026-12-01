@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323869"
 title: "The Flying Karamazov Brothers \"Juggling and Cheap Theatrics\""
 slug: "the-flying-karamazov-brothers-juggling-and-cheap-theatrics-1986"
@@ -155,6 +155,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

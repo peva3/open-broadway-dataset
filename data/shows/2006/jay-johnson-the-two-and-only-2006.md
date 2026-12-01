@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11377"
 title: "Jay Johnson: The Two and Only"
 slug: "jay-johnson-the-two-and-only-2006"
@@ -224,6 +224,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11377-2007-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

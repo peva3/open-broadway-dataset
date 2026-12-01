@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7588"
 title: "The Who's Tommy"
 slug: "the-who-s-tommy-1993"
@@ -1611,6 +1611,10 @@ wikipedia:
   summary: "The Who's Tommy is a rock musical with music and lyrics by Pete Townshend and a book by Townshend and Des McAnuff. It is based on the 1969 rock opera Tommy by the Who."
   plot: "Note that there are several plot differences between the album, the film, and the stage production, though the general storyline is largely the same."
   awards_text: null
+synopsis:
+  text: "Myth and spectacle combine in a fresh reinvention of The Who’s exhilarating 1969 rock concept album, Tommy —including the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior."
+  source: "playbill"
+  url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
 awards:
   - id: "tony-1993-actor-featured-role-musical-01"
     award: "tony"
@@ -1897,7 +1901,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
-  - id: "playbill-7588-1993-outstanding-set-design-00"
+  - id: "playbill-7588-1993-outstanding-set-design-02"
     award: "Outstanding Set Design"
     year: 1993
     category: "Outstanding Set Design"
@@ -1927,7 +1931,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
-  - id: "playbill-7588-1993-outstanding-lighting-design-00"
+  - id: "playbill-7588-1993-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1993
     category: "Outstanding Lighting Design"
@@ -1972,7 +1976,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
-  - id: "playbill-7588-1993-outstanding-director-of-a-musical-00"
+  - id: "playbill-7588-1993-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1993
     category: "Outstanding Director of a Musical"
@@ -2408,6 +2412,7 @@ Note that there are several plot differences between the album, the film, and th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Who's Tommy](https://en.wikipedia.org/wiki/The_Who%27s_Tommy) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

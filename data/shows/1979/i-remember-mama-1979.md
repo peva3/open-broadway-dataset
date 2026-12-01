@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5187"
 title: "I Remember Mama"
 slug: "i-remember-mama-1979"
@@ -478,6 +478,10 @@ wikipedia:
   summary: "I Remember Mama is a musical with a book by Thomas Meehan, lyrics by Martin Charnin and Raymond Jessel, and music by Richard Rodgers. The musical ran on Broadway in 1979."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

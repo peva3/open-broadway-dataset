@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7125"
 title: "Shogun: The Musical"
 slug: "shogun-the-musical-1990"
@@ -677,6 +677,10 @@ wikipedia:
   summary: "Shōgun: The Musical is a musical with a book and lyrics by John Driver and music by Paul Chihara.\nBased on James Clavell's 1975 novel and the 1980 television mini-series of the same name, the musical centers on shipwrecked English sea captain John Blackthorne, who finds himself drawn into a political power play while involved in an illicit affair with a married noblewoman in 17th-century Japan. Clavell's novel was itself originally inspired by the true story of English navigator William Adams."
   plot: null
   awards_text: "Tony Award for Best Actress in a Musical (June Angela, nominee)\nTony Award for Best Costume Design (Patricia Zipprodt, nominee)\nDrama Desk Award for Outstanding Actress in a Musical (June Angela, nominee)\nDrama Desk Award for Outstanding Costumes (Patricia Zipprodt, winner)\nTheatre World Award (Francis Ruivivar, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actress-musical-01"
     award: "tony"

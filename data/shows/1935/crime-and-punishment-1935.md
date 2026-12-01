@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317881"
 title: "Crime and Punishment"
 slug: "crime-and-punishment-1935"
@@ -237,6 +237,10 @@ wikipedia:
   summary: "Crime and Punishment is a stage adaptation of Fyodor Dostoevsky's classic 1866 novel Crime and Punishment. The authors, Marilyn Campbell and Curt Columbus, created a 90-minute, three-person play, with each character playing multiple roles.\nThe play was performed at 59E59 St Theater with Writers' Theatre in 2007 in New York City. The New York Times, in its positive review of the play, rhetorically asked, \"Who would have thought that the novel no high school student has ever finished reading would make such engrossing theater?\" before promising that the Campbell and Columbus' stage adaptation would \"banish any bad memories you might have of trying to struggle through Dostoyevsky's book.\" The show received positive reviews in The Washington Post, The (Cleveland) Plain Dealer and The Seattle Times, as well.\nThe play was performed by the Arden Theatre Company in Philadelphia in 2006 and the Round House Theatre in Bethesda, Md., in 2007. In 2009, it was staged by Seattle's Intiman Theatre, the Cleveland Play House, and the Berkeley Repertory Theatre, and by the Kentucky Repertory Theatre in November 2010. It will be performed by the Boulder Ensemble Theatre Company in early …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

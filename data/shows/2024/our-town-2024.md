@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-ourtown-2024-09-22"
 title: "Our Town"
 slug: "our-town-2024"
@@ -397,6 +397,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "May 7, 1901. Life has begun in Grover’s Corners, New Hampshire. Milk is being delivered. Breakfast is on the stove. We meet the town gossips, the boys who play baseball and the choirmaster with a secret sorrow. And soon teenagers George Gibbs and Emily Webb will go from friends to puppy love to wedding day and beyond—two families forever joined together. And as they come to terms with the meaning of their lives, this Pulitzer Prize-winning American classic beautifully celebrates our own shared humanity."
+  source: "playbill"
+  url: "https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024"
 awards:
   - id: "tony-2025-best-revival-of-a-play-01"
     award: "tony"
@@ -456,7 +460,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -630,14 +633,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+May 7, 1901. Life has begun in Grover’s Corners, New Hampshire. Milk is being delivered. Breakfast is on the stove. We meet the town gossips, the boys who play baseball and the choirmaster with a secret sorrow. And soon teenagers George Gibbs and Emily Webb will go from friends to puppy love to wedding day and beyond—two families forever joined together. And as they come to terms with the meaning of their lives, this Pulitzer Prize-winning American classic beautifully celebrates our own shared humanity.
+
+*Synopsis from [Playbill](https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -648,6 +652,7 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

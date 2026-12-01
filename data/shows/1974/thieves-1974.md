@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323276"
 title: "Thieves"
 slug: "thieves-1974"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "Thieves is a play by Herb Gardner."
   plot: "Its focus is on Martin and Sally Cramer, whose twelve-year marriage is slowly disintegrating. He has become the stuffy headmaster of a fashionable Manhattan private school, while she clings to her dedication to the underprivileged and continues to teach in a ghetto public school. For him, their new high-rise apartment is a sign of their steady upward mobility; she is so unhappy with his need to earn and spend she moves all the antique furniture he has purchased to their first apartment on the Lower East Side. The growing chasm between them isn't helped by individual one-night stands, an unwanted pregnancy and consequent contemplation of abortion, an attempted mugging, and her racist cab driver father Joe Kaminsky."
   awards_text: null
+synopsis:
+  text: "Herb Gardner's New York-set comedy looks at panhandling in the streets and troubled marriages and affairs in the luxury apartments of the Upper East Side."
+  source: "playbill"
+  url: "https://playbill.com/production/thieves-broadhurst-theatre-vault-0000002028"
 awards: []
 source_material:
   work: null
@@ -512,3 +516,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thieves (play)](https://en.wikipedia.org/wiki/Thieves_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/thieves-broadhurst-theatre-vault-0000002028): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323402"
 title: "Murder at the Howard Johnson's"
 slug: "murder-at-the-howard-johnson-s-1979"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Murder at the Howard Johnson's is a 1979 play in two acts by American playwrights Ron Clark and Sam Bobrick. The production officially opened on Broadway at the John Golden Theatre after 10 preview performances on May 17, 1979; closing just three days later after only four more performances. The production was directed by Marshall W. Mason and starred Bob Dishy as Paul Miller, Tony Roberts as Mitchell Lovell, and Joyce Van Patten as Arlene Miller."
   plot: "The play is a dark comedy about a love triangle between a woman and two men who try to murder each other."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

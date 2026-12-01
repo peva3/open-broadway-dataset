@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321101"
 title: "Cry of the Peacock"
 slug: "cry-of-the-peacock-1950"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Cry of the Peacock or Cry of the Peacocks may refer to:\n\nCry of the Peacock (novel), a novel by Gina B. Nahai\nCry of the Peacock, the English title of Ardèle ou la Marguerite, a 1948 play by Jean Anouilh\nCry of the Peacocks, a 1967 book of poetry by Naomi Lazard"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315124"
 title: "The Great Lover"
 slug: "the-great-lover-1932"
@@ -225,6 +225,10 @@ wikipedia:
   summary: "The Great Lover may refer to:\n\nnickname of actor Rudolph Valentino\nnickname of John Gilbert\nThe Great Lover (play), a 1915 Broadway play\nThe Great Lover (1920 film), an American film directed by Frank Lloyd\nThe Great Lover (1931 film), an American film featuring Adolphe Menjou and Irene Dunne\nThe Great Lover (1949 film), an American comedy film starring Bob Hope and Rhonda Fleming\n\"The Great Lover\", a poem by Rupert Brooke\nThe Great Lover (novel), a novel by Jill Dawson inspired by the Brooke poem"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

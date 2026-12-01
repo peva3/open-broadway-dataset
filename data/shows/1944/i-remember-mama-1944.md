@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322673"
 title: "I Remember Mama"
 slug: "i-remember-mama-1944"
@@ -284,6 +284,10 @@ wikipedia:
   summary: "I Remember Mama is a play by John Van Druten based on Kathryn Forbes' novel Mama's Bank Account, loosely based on her childhood. It is a study of family life centered on a Norwegian immigrant family in San Francisco early in the 20th century. The play premiered on Broadway on October 19, 1944, at the Music Box Theatre in New York City, where it ran for 713 performances; it was produced by Richard Rodgers and Oscar Hammerstein II. The cast included Mady Christians, Oscar Homolka, and Joan Tetzel. Marlon Brando played a minor role, making his Broadway debut as Nels."
   plot: "The play revolves around the life of the Hansons, a loving Norwegian immigrant family, living on Steiner Street in San Francisco at the turn of the 20th century. Told through the nostalgic eye of Katrin, one of three daughters, it is the story of a working-class family trying to live the American dream. Papa Hanson is a blue-collar worker; he and Mama attempt to raise their four children so that they understand the difference between right and wrong, between selfishness and selflessness. They are assisted by Mama's uncle, Uncle Chris, whose gruff exterior hides his inner charm and generosity.\nMama and Papa (Marta and Lars) believe in hard work and a good education. They struggle to put their son Nels through high school as each member of the family makes sacrifices in order to accomplish this goal. They are warm and affectionate to each other, but very frugal in their use of funds. The three aunts, Jenny, Sigrid and Trina, offer a counterpoint as the first two are usually selfish and petty, and Aunt Trina is mostly kind.\nThrough their hard work, wise financial decisions, and creative common sense, Mama and Papa manage to raise and educate their children."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

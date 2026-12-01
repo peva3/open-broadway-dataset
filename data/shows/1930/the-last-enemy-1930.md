@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314653"
 title: "The Last Enemy"
 slug: "the-last-enemy-1930"
@@ -155,6 +155,10 @@ wikipedia:
   summary: "The Last Enemy is a 1929 play by actor-writer Frank Harvey. It was initially produced by Tom Walls and ran for 12 weeks. Laurence Olivier was in the cast.\nIt opened on Broadway at the Schubert Theatre on 30 October 1930, with O.B. Clarence from the London cast. The production, directed by Nicholas Hannen, closed after four performances.\nIt had a run in Sydney in November 1930 and again in 1947."
   plot: "Two explorers die in the Antarctic but live on as spiritual guides to their children."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

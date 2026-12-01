@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322899"
 title: "The Dark Is Light Enough"
 slug: "the-dark-is-light-enough-1955"
@@ -221,6 +221,10 @@ wikipedia:
   summary: "The Dark Is Light Enough is a 1954 verse play by Christopher Fry, which he wrote for Dame Edith Evans and set during the Hungarian Revolution of 1848. It is formally a comedy, but Fry subtitled the play 'A Winter Comedy' to signal its tragic qualities.\nThe play, directed by Peter Brook, premiered at the Aldwych Theatre in London in May 1954."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322899-1955-theatre-world-award-00"
     award: "Theatre World Award"

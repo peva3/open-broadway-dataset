@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323910"
 title: "Sweet Sue"
 slug: "sweet-sue-1988"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Sweet Sue is a play by A. R. Gurney. It premiered at the Williamstown Theatre Festival and later enjoyed a Broadway production at the Music Box Theatre during the 1986-87 season."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

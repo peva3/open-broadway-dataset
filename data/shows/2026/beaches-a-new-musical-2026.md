@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-beachesanewmusical-2026-03-29"
 title: "Beaches, A New Musical"
 slug: "beaches-a-new-musical-2026"
@@ -508,6 +508,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Beaches, A New Musical follows two extraordinary friends through 30 years of camaraderie, laughter, sorrow and love. Vivacious, outlandish Cee Cee and beautiful, privileged Bertie meet as children and become fast friends. From pen-pals to roommates to romantic rivals, Cee Cee and Bertie’s oil-and-water friendship perseveres through even the most tragic trials. With a touching vulnerability, Beaches, A New Musical exemplifies the triumph of the human spirit and the bonds of sisterhood."
+  source: "playbill"
+  url: "https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026"
 awards:
   - id: "playbill-pb-beachesanewmusical-2026-03-29-2026-outstanding-production-of-a-musical-00"
     award: "Outstanding Production of a Musical"
@@ -594,7 +598,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -831,12 +834,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Beaches, A New Musical follows two extraordinary friends through 30 years of camaraderie, laughter, sorrow and love. Vivacious, outlandish Cee Cee and beautiful, privileged Bertie meet as children and become fast friends. From pen-pals to roommates to romantic rivals, Cee Cee and Bertie’s oil-and-water friendship perseveres through even the most tragic trials. With a touching vulnerability, Beaches, A New Musical exemplifies the triumph of the human spirit and the bonds of sisterhood.
+
+*Synopsis from [Playbill](https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -847,5 +851,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

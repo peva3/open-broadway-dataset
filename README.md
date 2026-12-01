@@ -10,8 +10,8 @@ chart-first, not a generic web app.
 (including undated never-opened projects), 182 runs discovered in weekly
 box-office reports since 2021, and 25 later runs folded back into seed records
 that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
-article (2,314 with a plot section), 1,425 have weekly box office, 2,191 have
-structured award records (Tony and other New York award bodies), and 7,064 carry cast credits (2,421 with
+article (2,314 with a plot section), a further 652 carry a Playbill
+synopsis, 1,425 have weekly box office, 2,191 have structured award records (Tony and other New York award bodies), and 7,064 carry cast credits (2,421 with
 understudies or swings).
 The front end comes after the dataset is populated.
 
@@ -55,7 +55,7 @@ The API is at `http://localhost:8000` (OpenAPI at `/docs`); the app is at
 
 ## What a data file contains
 
-YAML front matter (`schema_version: 3`) is the machine-readable contract. Every
+YAML front matter (`schema_version: 4`) is the machine-readable contract. Every
 field is present even when no source has supplied a value, so later passes can
 fill gaps without changing the schema:
 

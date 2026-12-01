@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324661"
 title: "Catch Me If You Can"
 slug: "catch-me-if-you-can-2011"
@@ -936,6 +936,10 @@ wikipedia:
   summary: "Catch Me If You Can is a musical drama with a libretto by Terrence McNally and a theatrical score by Marc Shaiman and Scott Wittman. It follows the story of a con artist named Frank Abagnale. A majority of the plot is borrowed from the 2002 film of the same name, which in turn was based on the 1980 autobiography of the same name by Abagnale and Stan Redding.\nAfter a tryout musical performance in Seattle in 2009, Catch Me If You Can opened at Broadway's Neil Simon Theatre in April 2011. The production received four Tony Awards nominations, including one for Best Musical, winning Best Actor in a Musical for Norbert Leo Butz."
   plot: "In the 1960s, Frank Abagnale Jr., a young con man, is cornered at the Miami International Airport by FBI Agent Carl Hanratty and his team. Hanratty asserts that there's no use in running, as his men are trained to shoot. Before his arrest, Frank pleads with Hanratty to allow him to inform the people in the airport why they're beating at him, though Hanratty only wants to know how he passed the bar exam in New Orleans to pose as a lawyer. Frank promises to tell him all his secrets if they allow him to tell his story (\"Live in Living Color\"). A reluctant Hanratty agrees.\nIn a home in New Rochelle, New York, Frank lives with his parents Frank Abagnale Sr. and Paula Abagnale. His parents met in Montrichard, France, during World War II. Paula was performing at a diner and noticed Frank Sr. among the soldiers in the audience (\"The Pinstripes Are All That They See\"), marrying him soon after. Due to money shortages, Frank is unable to attend private school, nonetheless wearing his school jacket to public school. He is taunted there as looking like a substitute teacher, which gives Frank an idea; a few days later, the principal informs his parents that Frank has been teaching French class at the school while their teacher is absent.\nOne day, Frank walks home from school to find his mother dancing with one of Frank Sr.'s friends. She pleads with him not to tell Frank Sr., but a distraught Frank is soon in court, with Paula and Frank Sr. fighting over custody of him. Frank decides to run away (\"Someone Else's Skin\"). He soon learns to create fake checks, cashing them at banks across the country and successfully conning millions of dollars.\nWhile entering a New York City hotel, Frank notices several attractive women, all of them stewardesses; he decides to become a pilot. After creating a fake ID card, he finds a co-pilot job at Pan American World Airways. The workers express the joys of a life in the skies (\"Jet Set\"). Hanratty finds several fake checks on his desk in Washington, D. C. He and Agents Branton, Dollar, and Cod are assigned to track down the writer of these fake checks (\"Live in Living Color [Reprise]\"). Hanratty gives a word of wisdom to whoever wrote the checks: \"Don't Break the Rules.\"\nFrank enjoys his pilot job, remembering how his dad always said that \"women love a man in uniform,\" as \"The Pinstripes Are All That They See.\" Feeling homesick, he visits Frank Sr., upset to find out that he had to close his store to save money. Frank offers him several checks to improve his financial situation, but Frank Sr. declines, believing that Frank should be happy with his success and not worry about him (\"Butter Outta Cream\"). Meanwhile, Hanratty sorts through leftover items from the hotel Frank had just stayed at, looking for (\"The Man Inside the Clues.\") Hanratty tracks Frank to a hotel room in Los Angeles, but Frank escapes after tricking Hanratty into believing that Frank is a Secret Service agent named Barry Allen.\nFrank attends a holiday party for the airport staff (\"Christmas Is My Favorite Time of Year\") but ultimately feels lonely, calling Hanratty on a pay phone for comfort. Hanratty, realizing the culprit is just a kid, reveals that he, too, has no one to spend Christmas with (\"My Favorite Time of Year\").\n\nFrank comes across another staff party, this time for a hospital. When asked what his job is by one of the doctors, Frank lies that he is a pediatrician at the Death Valley Children's Hospital, working with \"snot-nosed kids\" and calling himself \"Dr. Connors.\" Feeling sorry for him, the doctor finds him a job at the Atlanta General Hospital, surrounded by nurses who are ready to take the (\"Doctor's Orders\").\nHanratty is still searching for Frank, going through missing person reports (\"Live in Living Color (reprise)\"). He eventually finds the house of Paula and her new husband, questioning her on the whereabouts of Frank. She tells him not to worry, as does Frank Sr.  Both plead with Frank: (\"Don't Be a Stranger\"). …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2011-actor-musical-00"
     award: "tony"
@@ -1027,7 +1031,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
-  - id: "playbill-324661-2011-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-324661-2011-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2011
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1057,7 +1061,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
-  - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-01"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1072,7 +1076,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
-  - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-324661-2011-outstanding-female-dancer-in-a-broadway-show-02"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2011
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1222,7 +1226,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
-  - id: "playbill-324661-2011-outstanding-actor-in-a-musical-00"
+  - id: "playbill-324661-2011-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2011
     category: "Outstanding Actor in a Musical"
@@ -1252,7 +1256,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/catch-me-if-you-can-neil-simon-theatre-vault-0000013717"
-  - id: "playbill-324661-2011-outstanding-actor-in-a-musical-00"
+  - id: "playbill-324661-2011-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2011
     category: "Outstanding Actor in a Musical"

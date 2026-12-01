@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315153"
 title: "London Calling"
 slug: "london-calling-1930"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "London Calling is a comedy play in three acts, written by Geoffrey Kerr, produced by John Golden, and directed by Dan Jarratt. The play was first performed at Little Theatre, Rochester, New York, on October 18, 1930. The star of the original production was British-born thespian St. Clair Bayfield. Geoffrey Kerr had previously performed in The Stork (1925) and also wrote short stories on the side for Vanity Fair magazine."
   plot: "The comedy centres on two brothers Willie and George Craft, whose American mother and British father long have been divorced. Willie Craft has been raised in America by his mother, George by his father in London, England. When George appears for a surprise visit to Manhattan, he and Willie soon fall for a designing woman, Anne Hunter. Their mother decides she is not suitable and prevents her from seeing them, and in the process tries reconciling with their father."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7225"
 title: "So Long, 174th Street"
 slug: "so-long-174th-street-1976"
@@ -420,6 +420,10 @@ wikipedia:
   summary: "So Long, 174th Street is a musical with a book by Joseph Stein and lyrics and music by Stan Daniels.\nBased on Stein's play Enter Laughing, which had been adapted from the Carl Reiner book of the same name and served as the basis for a 1967 film, it focuses on the journey of David Kolowitz from factory helper to actor and from insecure adolescence to self-assured adulthood  in three whirlwind days in New York City in the late 1930s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

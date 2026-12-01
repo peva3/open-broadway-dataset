@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11348"
 title: "August: Osage County"
 slug: "august-osage-county-2007"
@@ -1039,6 +1039,10 @@ wikipedia:
   summary: "August: Osage County is a tragicomedy play by Tracy Letts. It was the recipient of the 2008 Pulitzer Prize for Drama. The play premiered at the Steppenwolf Theatre in Chicago on June 28, 2007, and closed on August 26, 2007. It had its Broadway debut at the Imperial Theater on December 4, 2007, and the production transferred to the Music Box Theatre on April 29, 2008. The Broadway show closed on June 28, 2009, after 648 performances and 18 previews.\nThe show made its UK debut at London's National Theatre in November 2008. A US national tour began on July 24, 2009, with its first performance at Denver's Buell Theatre.\nIn 2013, it was adapted and brought to the stage by the Greenray Theatre, a Taiwanese theater troupe. The story and characters remained unchanged, except the plot took place in a Taiwanese family."
   plot: "The action takes place over the course of several weeks in August inside the three-story home of Beverly and Violet Weston outside Pawhuska, Oklahoma."
   awards_text: "In 2009, Entertainment Weekly put it on its end-of-the-decade, \"best-of\" list, saying, \"Even with a run time of three and a half hours, Tracy Letts' 2007 drama of Southern-fried familial dysfunction went by in one lightning-fast jolt of pure theatrical electricity.\""
+synopsis:
+  text: "Meet the Weston family, a clan so embittered and embattled that dysfunctional would be a step up. Violet Weston is the pill-popping matriarch whose weary, alcoholic husband walks out the door one morning, never to return. His disappearance leads to a very dark, very funny family reunion full of revelations, resentments, and recriminations. A semi-autobiographical, Pulitzer Prize-winning comic drama in which the taunts and stings are both over-the-top and all too real"
+  source: "playbill"
+  url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
 awards:
   - id: "tony-2008-actress-play-00"
     award: "tony"
@@ -1190,7 +1194,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
-  - id: "playbill-11348-2009-outstanding-actress-in-a-play-00"
+  - id: "playbill-11348-2009-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2009
     category: "Outstanding Actress in a Play"
@@ -1310,7 +1314,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
-  - id: "playbill-11348-2008-outstanding-director-of-a-play-00"
+  - id: "playbill-11348-2008-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2008
     category: "Outstanding Director of a Play"
@@ -1340,7 +1344,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
-  - id: "playbill-11348-2008-outstanding-new-broadway-play-00"
+  - id: "playbill-11348-2008-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2008
     category: "Outstanding New Broadway Play"
@@ -1674,6 +1678,7 @@ The action takes place over the course of several weeks in August inside the thr
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [August: Osage County](https://en.wikipedia.org/wiki/August%3A_Osage_County) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

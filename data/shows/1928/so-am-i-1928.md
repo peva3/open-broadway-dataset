@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317974"
 title: "So Am I"
 slug: "so-am-i-1928"
@@ -134,6 +134,10 @@ wikipedia:
   summary: "So Am I may refer to:\n\n\"So Am I\" (Ava Max song), 2019\n\"So Am I\" (Ty Dolla Sign song), 2017\n\"So Am I\", 1924 song written by Ira Gershwin and composed by George Gershwin, first heard in Lady, Be Good (musical)\n\"So Am I\", 1994 song by Alison Moyet from Essex\n\"So Am I\", 2006 song by Trent Willmon from A Little More Livin'"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

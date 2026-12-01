@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323354"
 title: "Miss Margarida's Way"
 slug: "miss-margarida-s-way-1977"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Miss Margarida's Way (Portuguese: Apareceu a Margarida) is a satirical play written by Brazilian playwright Roberto Athayde in 1971 as a satire on abuse of power based on the dictatorship in his country, Brazil. It was first performed in the United States at the American Contemporary Theatre in San Francisco on 4 March 1975. It became well known when Estelle Parsons played in the performance on Broadway in 1977/8.\nThe play is set in what looks like a school classroom. The play's cast typically consists of only two people: Miss Margarida, a school teacher, and a male student. This \"student\" often sits among the audience members, whom the \"teacher\" addresses and treats as if they were real school children.\nIn many productions, the audience is encouraged to behave like a group of naughty, unruly 13- to 14-year-old students in a classroom. Frequently, there is a blackboard on stage, along with chalk that audience members can use to write or draw whatever they wish. The actress playing Miss Margarida has a great deal of power to improvise, and can deliver jokes or rants inspired by audience members.\nPlaywright Athayde intended Miss Margarida to represent power: the power of government, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actress-play-03"
     award: "tony"

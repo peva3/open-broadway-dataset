@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2445"
 title: "Laffing Room Only"
 slug: "laffing-room-only-1944"
@@ -1128,6 +1128,10 @@ wikipedia:
   summary: "Laffing Room Only is a vaudeville revue in two acts by Ole Olsen, Chic Johnson, and Eugene Conrad, with music and lyrics by Burton Lane. This was the first show for which Burton Lane wrote both the words and the music. It was produced by the Shuberts (Lee and J.J.), Olsen, and Johnson at the Winter Garden Theatre, New York City, opening December 23, 1944.  Laffing Room Only was staged by John Murray Anderson, with comedy directed by Edward F. Cline, music directed by John McManus, dances by Robert Alton, settings by Stewart Chaney, and costumes by Billy Livingston. The production was supervised by Harry Kaufman. It ran for 232 performances, closing on July 14, 1945.\nIn addition to Olsen and Johnson, the cast of 44 headlined Frank Libuse, Betty Garrett, and Willie, West and McGinty, and included Ethel Owen, Herbert Ross, and Fred Waring's Glee Club."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

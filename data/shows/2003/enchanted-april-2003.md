@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311610"
 title: "Enchanted April"
 slug: "enchanted-april-2003"
@@ -463,6 +463,10 @@ wikipedia:
   summary: "Enchanted April is a 2003 stage play by Matthew Barber, adapted from Elizabeth von Arnim's 1922 novel The Enchanted April.  The play opened on Broadway at the Belasco Theatre on April 29, 2003, in a production directed by Michael Wilson."
   plot: "Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-war society, two London housewives pool their savings to rent a villa in Italy for a ladies-only holiday away, reluctantly recruiting a pair of difficult upper-class women to share the cost and the experience.  Together under the Mediterranean sun, the four women clash — and then begin to bond and bloom — until men once again upset the balance."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2003-actress-play-01"
     award: "tony"
@@ -614,7 +618,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
-  - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2003
     category: "Outstanding Featured Actor in a Play"
@@ -629,7 +633,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
-  - id: "playbill-311610-2003-outstanding-actress-in-a-play-00"
+  - id: "playbill-311610-2003-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2003
     category: "Outstanding Actress in a Play"
@@ -659,7 +663,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
-  - id: "playbill-311610-2003-outstanding-costume-design-00"
+  - id: "playbill-311610-2003-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2003
     category: "Outstanding Costume Design"

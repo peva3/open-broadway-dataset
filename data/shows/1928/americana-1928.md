@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3174"
 title: "Americana"
 slug: "americana-1928"
@@ -206,6 +206,10 @@ wikipedia:
   summary: "Americana is a musical revue in two parts, with book and lyrics by J. P. McEvoy, and music by Con Conrad with additional numbers by George Gershwin, Ira Gershwin, Philip Charig, James Hanley, B. G. DeSylva, Morrie Ryskind, Arthur Schwartz, Theo Goodwin, Joe Young, and Sam Lewis. The show was presented by Richard Herndon at the Belmont Theatre (121 W. 48th Street, New York, NY), and, after many postponements, opened July 26, 1926.  The show was staged by Allan Dinehart with dance numbers by Larry Ceballos. The production was designed by John Held, Jr. It ran for 224 performances, closing in February 1927.  The cast headlined Lew Brice, Roy Atwell, Betty Compton, Charles Butterworth and the Eddie Elkins Orchestra. The New York Times review called it a \"witty, ingenious and sophisticated evening of fun-making, it made up in its abundant humor for more than it lacked in some other departments.\" The other departments referred to were lack of chorus girls and opulent settings.\nThe revue was revived on October 30, 1928, at Lew Fields’ Mansfield Theatre for 12 performances, closing November 3, 1928.  It had music by Roger Wolfe Kahn and lyrics by J. P. McEvoy and Irving Caesar.  The cast …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323422"
 title: "Clothes for a Summer Hotel"
 slug: "clothes-for-a-summer-hotel-1980"
@@ -369,6 +369,10 @@ wikipedia:
   summary: "Clothes for a Summer Hotel is a two-act play written in 1979–80 by Tennessee Williams concerning the relationship between novelist F. Scott Fitzgerald and his wife Zelda. A critical and commercial failure, it was Williams' last play to debut on Broadway during his lifetime. The play takes place over a one-day visit Scott pays the institutionalized Zelda at Highland Mental Hospital in Asheville, North Carolina, with a series of flashbacks to their marriage in the twenties. Williams began work in 1976 on what he envisioned as a \"long play\" about the Fitzgeralds (he eventually cut it down), and had Geraldine Page in mind to play Zelda from the start.\nWilliams biographer Donald Spoto has argued that Scott's visit to Zelda was a clear representation of the playwright's frequent visits to his mentally incapacitated sister, Rose, in mental hospitals. Williams himself admitted a close identification with Fitzgerald, saying, \"At one point I went through a deep depression and heavy drinking. And I, too, have gone through a period of eclipse in public favor....[The Fitzgeralds] embody concerns of my own, the tortures of the creative artist in a materialist society....They were so close to …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

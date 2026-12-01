@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5218"
 title: "Inside U.S.A."
 slug: "inside-u-s-a-1948"
@@ -852,6 +852,10 @@ wikipedia:
   summary: "Inside U.S.A. or Inside USA may refer to:\n\nInside U.S.A. (book), a 1947 book by John Gunther\nInside U.S.A. (musical), a 1948–1949 Broadway musical revue loosely based on the book\nInside U.S.A. with Chevrolet, a 1949–1950 American television program\nInside USA, a 2008 Al-Jazeera documentary series by filmmaker Avi Lewis\nInside USA, a version of the British reality show Inside"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-5218-1948-theatre-world-award-00"
     award: "Theatre World Award"
@@ -868,7 +872,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/inside-usa-new-century-theatre-vault-0000006185"
-  - id: "playbill-5218-1948-theatre-world-award-00"
+  - id: "playbill-5218-1948-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1948
     category: "Theatre World Award"

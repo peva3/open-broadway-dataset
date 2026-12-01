@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330860"
 title: "The Realistic Joneses"
 slug: "the-realistic-joneses-2014"
@@ -371,6 +371,10 @@ wikipedia:
   summary: "The Realistic Joneses is a play by Will Eno. It opened on Broadway in 2014 after premiering in 2012 at the Yale Repertory Theater."
   plot: null
   awards_text: "The Realistic Joneses was nominated for three 2014 Drama League Awards, for Outstanding Production Of A Broadway Or Off-Broadway Play, and Distinguished Performance Award (Michael C. Hall and Tracy Letts). In addition, the production was recognized twice for the 2014 Drama Desk Special Awards. The special awards are voted by the Drama Desk \"to recognize excellence and significant contributions to the theatre.\" Will Eno along with the cast of The Realistic Joneses were recognized."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-330860-2014-outstanding-ensemble-performance-00"
     award: "Outstanding Ensemble Performance"

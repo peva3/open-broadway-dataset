@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7905"
 title: "Woman of the Year"
 slug: "woman-of-the-year-1981"
@@ -645,6 +645,10 @@ wikipedia:
   summary: "Woman of the Year is a musical with a book by Peter Stone and score by John Kander and Fred Ebb.\nBased on the Ring Lardner Jr.-Michael Kanin written, Katharine Hepburn and Spencer Tracy starring 1942 film, the musical changes the newspaper reporters of the original to television personality Tess Harding and cartoonist Sam Craig, who experience difficulty merging their careers with their marriage. The musical premiered on Broadway in 1981 and starred Lauren Bacall."
   plot: "Just before Tess Harding, a nationally known television news personality, comes on stage to receive an award as \"Woman of the Year\", she reminisces about an on-air editorial that she gave denigrating newspaper comic strips.  The article offended the cartoonists who frequent the Ink Pot saloon and inspired syndicated cartoonist Sam Craig to publish a caricature depicting her as a snob in his strip Katz. Tess is annoyed, but when the handsome and charming Sam shows up at her office, she apologizes and invites him to dinner.  At the Ink Pot, she charms Sam and his colleagues by revealing her knowledge about comic art.\nTess and Sam begin a romance, move in together, and finally marry, but their busy careers leave little time for them to spend together, and their big egos pose problems in their marriage.  In one of his comics, Katz quips that marriage is a breeze - it's the living together that's so damned hard. Tess is offended, an argument ensues, and Sam announces he no longer can deal with the couple's fraying love life. The time moves forward to the present, and it's time for Tess to accept her award, just as she has lost the man she loves.\nSeveral weeks later, Tess is conflicted about her role as a powerful newswoman versus her role as a wife. She seeks advice from Russian ballet dancer Alexi Petrikov, whom she helped to defect. He tells her that he is returning to Russia, because the wife he left behind is more important than his career. Tess travels to visit first husband Larry Donovan and his wife Jan to discover why their marriage is a success. She decides to concentrate on her marriage and announces that she is resigning from her show.  But Sam tells her that he wants her to keep her career; he just wants to be involved in the decisions in their relationship.  They decide to work things out."
   awards_text: null
+synopsis:
+  text: "A television interviewer and a newspaper cartoonist get in a public battle over their respective professions, fall in love, marry and experience career conflicts. A musical adaptation of the 1942 film starring Katharine Hepburn and Spencer Tracy."
+  source: "playbill"
+  url: "https://playbill.com/production/woman-of-the-year-palace-theatre-vault-0000009149"
 awards:
   - id: "tony-1981-actress-musical-00"
     award: "tony"
@@ -1046,5 +1050,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Woman of the Year (musical)](https://en.wikipedia.org/wiki/Woman_of_the_Year_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/woman-of-the-year-palace-theatre-vault-0000009149): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

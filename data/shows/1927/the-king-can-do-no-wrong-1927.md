@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314716"
 title: "The King Can Do No Wrong"
 slug: "the-king-can-do-no-wrong-1927"
@@ -187,6 +187,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

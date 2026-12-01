@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320947"
 title: "Second Best Bed"
 slug: "second-best-bed-1946"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "Second Best Bed is a 1938 British comedy film directed by Tom Walls and starring Walls, Jane Baxter and Veronica Rose. The screenplay was by Ben Travers,  based on an earlier story of his, and concerns a newly married couple who soon run into domestic difficulties when the wife refuses to obey her husband's every order."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

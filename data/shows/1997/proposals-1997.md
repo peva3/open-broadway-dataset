@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311574"
 title: "Proposals"
 slug: "proposals-1997"
@@ -381,6 +381,10 @@ wikipedia:
   summary: "Proposals is a comedy-drama by Neil Simon, his 30th play. After running in Los Angeles and the Kennedy Center in 1997, the play opened on Broadway in 1997."
   plot: null
   awards_text: null
+synopsis:
+  text: "An elderly divorced man, his daughter and his housekeeper find romance with unexpected guests at a country house in the Poconos in Neil Simon's comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/proposals-broadhurst-theatre-vault-0000002001"
 awards: []
 source_material:
   work: null
@@ -390,7 +394,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -590,12 +593,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An elderly divorced man, his daughter and his housekeeper find romance with unexpected guests at a country house in the Poconos in Neil Simon's comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/proposals-broadhurst-theatre-vault-0000002001).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -604,4 +608,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Proposals (play)](https://en.wikipedia.org/wiki/Proposals_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/proposals-broadhurst-theatre-vault-0000002001): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

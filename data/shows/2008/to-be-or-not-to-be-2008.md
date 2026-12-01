@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311648"
 title: "To Be or Not To Be"
 slug: "to-be-or-not-to-be-2008"
@@ -466,6 +466,10 @@ wikipedia:
   summary: "To Be or Not to Be is a play written by Nick Whitby, based on the 1942 film To Be or Not to Be. The play, described as a \"black comedy\"  was produced by the Manhattan Theatre Club, and ran on Broadway in 2008."
   plot: "The time is 1939, the place is Warsaw, Poland. A theater troupe run by Josef and Maria Tura is involved in pre-war problems. Josef and Maria\nhelp catch a spy, with the aid of Stanislaw Sobinskya, a handsome fighter pilot. Stanislaw has a romantic yearning for Maria."
   awards_text: null
+synopsis:
+  text: "Based on Ernst Lubitsch's 1942 film, Nick Whitby's dark comedy follows a troupe of Polish actors who use their performance skills to outsmart the Nazis during Hitler's invasion."
+  source: "playbill"
+  url: "https://playbill.com/production/to-be-or-not-to-be-samuel-j-friedman-theatre-vault-0000001510"
 awards: []
 source_material:
   work: null
@@ -709,4 +713,5 @@ help catch a spy, with the aid of Stanislaw Sobinskya, a handsome fighter pilot.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Be or Not to Be (play)](https://en.wikipedia.org/wiki/To_Be_or_Not_to_Be_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/to-be-or-not-to-be-samuel-j-friedman-theatre-vault-0000001510): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

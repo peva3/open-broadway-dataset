@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7285"
 title: "Monty Python's Spamalot"
 slug: "monty-python-s-spamalot-2005"
@@ -2166,6 +2166,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Lovingly ripped from the film classic, Monty Python and the Holy Grail, Spamalot has everything that makes a great knight at the theatre, from flying cows to killer rabbits, British royalty to French taunters, dancing girls, rubbery shrubbery, and of course, the lady of the lake."
+  source: "playbill"
+  url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
 awards:
   - id: "tony-2005-actor-musical-01"
     award: "tony"
@@ -2392,7 +2396,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2005
     category: "Outstanding Featured Actor in a Musical"
@@ -2527,7 +2531,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2005
     category: "Outstanding Actor in a Musical"
@@ -2557,7 +2561,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
+  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2005
     category: "Outstanding Actor in a Musical"
@@ -2587,7 +2591,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-costume-design-00"
+  - id: "playbill-7285-2005-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2005
     category: "Outstanding Costume Design"
@@ -2617,7 +2621,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-choreography-00"
+  - id: "playbill-7285-2005-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2005
     category: "Outstanding Choreography"
@@ -2632,7 +2636,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
-  - id: "playbill-7285-2005-outstanding-director-of-a-musical-00"
+  - id: "playbill-7285-2005-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2005
     category: "Outstanding Director of a Musical"
@@ -2701,7 +2705,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -3113,12 +3116,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Lovingly ripped from the film classic, Monty Python and the Holy Grail, Spamalot has everything that makes a great knight at the theatre, from flying cows to killer rabbits, British royalty to French taunters, dancing girls, rubbery shrubbery, and of course, the lady of the lake.
+
+*Synopsis from [Playbill](https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -3127,6 +3131,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

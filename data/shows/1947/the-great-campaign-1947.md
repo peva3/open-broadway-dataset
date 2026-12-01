@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320991"
 title: "The Great Campaign"
 slug: "the-great-campaign-1947"
@@ -315,6 +315,10 @@ wikipedia:
   summary: "The Great Campaign is a 1947 play by Arnold Sundgaard.\nThe play tells the story of a farmer who runs for president of the United States because he objects to the other candidate, who was chosen by a phony politician. However, his son sabotages his campaign by turning his big speech over to his opponents, and the farmer is defeated.\nThe Great Campaign opened on Broadway at the Princess Theatre on March 30, 1947. It was produced by The Experimental Theatre, Inc. (formerly the Provincetown Players) and T. Edward Hambleton, supported by ANTA (The American National Theater and Academy, an entity chartered by the U.S. Congress to advance non-commercial theater in America).\nPlayers included Millard Mitchell as Sam Trellis (the farmer/candidate), Thomas Coley as his son, and John O'Shaughnessy and Robert P. Lieb. The director was Joseph Losey, and choreography was by Anna Sokolow.\nBillboard praised the music, dancing, acting, and direction, and particularly the innovative integration of music into the production, \"taking a leaf out of Hollywood's book\", but described the script as \"wordy [and] diffuse\" and stated \"the play fails mainly because the characters never become real\" because …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

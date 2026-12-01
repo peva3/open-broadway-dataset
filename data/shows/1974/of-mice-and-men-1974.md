@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322152"
 title: "Of Mice and Men"
 slug: "of-mice-and-men-1974"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same name. The play, which predates the Tony Awards and the Drama Desk Awards, earned the 1938 New York Drama Critics' Circle Best Play."
   plot: "George, an affable migrant farm worker, and Lennie, a towering simple-minded pleasantly humble young man, are the subjects. They are bound by George's devotion and Lennie's \"pathetic helplessness\". George's guardianship keeps Lennie out of trouble, but we soon see this is a slippery slope. Lennie's displays of love result in several deaths ranging from mice and puppies to a beautiful woman. Eventually, in the face of a lynch mob, George kills Lennie to put him out of his misery."
   awards_text: "The production was chosen as Best American Play of the 1937-1938 season by the New York Drama Critics' Circle. The 2014 production earned two Tony Award nominations at the 68th Tony Awards (O'Dowd—Leading Actor and Japhy Weideman—Lighting Design)."
+synopsis:
+  text: "Two migrant field hands, the average-looking but smart George and the strong but mentally challenged Lennie, find work on a farm in California during the Great Depression, seeing their dreams lead to tragedy when Lennie gets too close to the wife of the boss's son, in John Steinbeck's adaptation of his novel."
+  source: "playbill"
+  url: "https://playbill.com/production/of-mice-and-men-brooks-atkinson-theatre-vault-0000008034"
 awards: []
 source_material:
   work: null
@@ -344,3 +348,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/of-mice-and-men-brooks-atkinson-theatre-vault-0000008034): production synopsis.

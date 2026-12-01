@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320474"
 title: "Music Hath Charms"
 slug: "music-hath-charms-1934"
@@ -647,6 +647,10 @@ wikipedia:
   summary: "Music Hath Charms is a 1935 British musical comedy film directed by Thomas Bentley (supervising director), Walter Summers, Arthur B. Woods and Alexander Esway, and starring Henry Hall with the BBC Dance Orchestra, Carol Goodner and Arthur Margetson. It was written by L. du Garde Peach, with music and lyrics by Hall, Mabel Wayne, Desmond Carter and Collie Knox."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

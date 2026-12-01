@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5386"
 title: "Jubilee"
 slug: "jubilee-1935"
@@ -1107,6 +1107,10 @@ wikipedia:
   summary: "Jubilee is a musical comedy with a book by Moss Hart and music and lyrics by Cole Porter. It premiered on Broadway in 1935 to rapturous reviews. Inspired by the recent Silver Jubilee of George V of Great Britain, the story is of the royal family of a fictional European country. Several of its songs, especially \"Begin the Beguine\" and \"Just One of Those Things\", became independently popular and have become part of the American Songbook.\nThe musical opened on Broadway in October 1935, in the midst of the Great Depression.  It had strong reviews and was considered \"one of the great theatrical events of the 1930s.\" It ran for 169 performances. Although the original arrangements were lost after 1948, beginning in 1986 the musical was reconstructed. It has been produced by several companies in New York, London and elsewhere."
   plot: "Time: 1935\nPlace: In and Around London, England and Rockwell-On-Sea"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

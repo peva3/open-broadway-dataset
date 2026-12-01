@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315855"
 title: "Boy Meets Girl"
 slug: "boy-meets-girl-1935"
@@ -234,6 +234,10 @@ wikipedia:
   summary: "Boy Meets Girl is a three-act, seven-scene play, written by Bella and Samuel Spewack, staged and produced by George Abbott. It is a farce with a large cast, fast pacing, two settings and a film sequence. The action centers around two scenarists at the Royal Studios in Hollywood, their volatile producer, the fading western actor they write for, and a pregnant single waitress whose baby they turn into a film star. The play's title comes from a trope common to early film plots: Boy Meets Girl, Boy Loses Girl, Boy Gets Girl. Though not original to the play, the phrase received a boost in popular usage as a result.\nThe set designs were by Arne Lundborg. The show was a critical and popular success, winning the Dramatists Guild award for Best Comedy of the Season. It ran for twenty months on Broadway, closing after 669 performances. It was adapted for film in 1938, but had only two minor revivals on Broadway in later decades."
   plot: "\"The story is too crack-brained to be intelligibly recorded here\". --Brooks Atkinson"
   awards_text: null
+synopsis:
+  text: "Two Hollywood screenwriters scheme to cast the unborn child of a studio waitress in a new film, then scramble to cook up a scandal when they are bought out by the studio, in Sam and Bella Spewack's satire on the wiles of the film industry."
+  source: "playbill"
+  url: "https://playbill.com/production/boy-meets-girl-cort-theatre-vault-0000003613"
 awards: []
 source_material:
   work: null
@@ -407,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/boy-meets-girl-cort-theatre-vault-0000003613): production synopsis.

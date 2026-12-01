@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9985"
 title: "The Drunkard, or, The Fallen Saved"
 slug: "the-drunkard-or-the-fallen-saved"
@@ -57,6 +57,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

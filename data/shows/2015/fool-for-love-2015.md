@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331169"
 title: "Fool for Love"
 slug: "fool-for-love-2015"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "Fool for Love is a play written by American playwright and actor Sam Shepard. The play focuses on May and Eddie, former lovers who have met again in a motel in the desert. The play premiered in 1983 at the Magic Theatre in San Francisco, where Shepard was the playwright-in-residence. The play was a finalist for the 1984 Pulitzer Prize for Drama.\nThe play is part of a quintet which includes Shepard's Family Trilogy: Curse of the Starving Class (1977), Buried Child (1979), and True West (1980). The quintet concludes with Fool for Love and A Lie of the Mind (1985)."
   plot: "The \"fools\" in the play are battling lovers at a run-down Mojave Desert motel. May is staying at the motel when an old flame, Eddie, shows up. Eddie tries to convince May to come back to him and live in a trailer on a farm in Wyoming that Eddie has always wanted to buy and where he has always imagined living with May. May vehemently refuses. She says that she has absolutely no interest in living with Eddie under such circumstances, that she has a job and started a new life and knows that if she goes back to Eddie their relationship will repeat the same destructive cycle it has followed before. Throughout the play the character of the Old Man—apparently the father of both lovers—sits to the side and talks to May and Eddie and offers commentary on each character and about himself. It is revealed that the Old Man had led a double life, abandoning each family for different periods during each child's life. The two became lovers in their high school years and when their parents finally figured out what had occurred, Eddie's mother shot herself. May is afraid that Eddie has begun to emulate his father; taking to drinking and secretly seeing a woman May refers to as the Countess. The play centers around the drama of the confrontation rather than a plot with any rising and falling action. In the end Eddie appears to have left May, just as his father had left his mother, and May has packed her suitcase to go off somewhere unspecified. Eddie and May have not reconciled, the Old Man has begun to drift off in denial that Eddie's mother had been driven to suicide, and May's erstwhile date, Martin, is left on stage bewildered to observe it all."
   awards_text: "Fool for Love was a finalist for the 1984 Pulitzer Prize for Drama.\nThe play won the 1984 Obie Awards for: Direction (Sam Shepard), Best New American Play, and Performance: Ed Harris, Kathy Baker and Will Patton.\nIan Charleson was nominated for the 1984 Olivier Award, Actor of the Year in a New Play; Julie Walters was  nominated for the 1984 Olivier Award, Actress of the Year in a New Play."
+synopsis:
+  text: "Holed up in a seedy motel on the edge of the Mojave Desert, two former lovers unpack the deep secrets and dark desires of their tangled relationship, passionately tearing each other apart."
+  source: "playbill"
+  url: "https://playbill.com/productions/fool-for-love-samuel-j-friedman-theatre-vault-0000014113"
 awards:
   - id: "playbill-331169-2016-outstanding-revival-of-a-play-00"
     award: "Outstanding Revival of a Play"
@@ -548,5 +552,6 @@ The "fools" in the play are battling lovers at a run-down Mojave Desert motel. M
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool for Love (play)](https://en.wikipedia.org/wiki/Fool_for_Love_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/fool-for-love-samuel-j-friedman-theatre-vault-0000014113): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

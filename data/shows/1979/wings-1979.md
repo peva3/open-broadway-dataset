@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323384"
 title: "Wings"
 slug: "wings-1979"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "Wings is a 1978 play by American playwright Arthur Kopit.  Originating as a radio play, it was later adapted for stage and screen.\nIn 1976, Kopit was commissioned to write an original radio play by the NPR drama project Earplay. Just prior, his father had suffered a debilitating stroke, which inspired Kopit to write the play about the language disorder and psychological perspective of a stroke victim.  The female character of the play is an amalgam of two women who were both patients at the rehab center that cared for his father."
   plot: null
   awards_text: null
+synopsis:
+  text: "A woman who in her youth performed stunts on biplanes struggles to regain control of her mobility and her life after suffering a stroke."
+  source: "playbill"
+  url: "https://playbill.com/production/wings-lyceum-theatre-vault-0000007121"
 awards:
   - id: "tony-1979-actress-play-00"
     award: "tony"
@@ -333,7 +337,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -515,13 +518,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A woman who in her youth performed stunts on biplanes struggles to regain control of her mobility and her life after suffering a stroke.
+
+*Synopsis from [Playbill](https://playbill.com/production/wings-lyceum-theatre-vault-0000007121).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -531,5 +535,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wings (play)](https://en.wikipedia.org/wiki/Wings_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/wings-lyceum-theatre-vault-0000007121): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

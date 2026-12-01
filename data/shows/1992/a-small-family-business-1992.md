@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311779"
 title: "A Small Family Business"
 slug: "a-small-family-business-1992"
@@ -414,6 +414,10 @@ wikipedia:
   summary: "A Small Family Business is a play by Alan Ayckbourn about the eponymous business and dealing with the Thatcherism of the time. It premiered at the Olivier stage of the Royal National Theatre on 20 May 1987, where it won the Evening Standard Award for Best Play for that year. Its Broadway premiere occurred on 27 April 1992."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-scenic-designer-01"
     award: "tony"

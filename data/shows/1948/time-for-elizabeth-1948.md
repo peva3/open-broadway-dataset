@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321049"
 title: "Time for Elizabeth"
 slug: "time-for-elizabeth-1948"
@@ -191,6 +191,10 @@ wikipedia:
   summary: "Time for Elizabeth is a 1948 play written by Norman Krasna and Groucho Marx.\nKrasna and Marx were good friends and Krasna says writing it took 10 to 15 years. There is no character named Elizabeth in Time for Elizabeth; it refers to Elizabeth, New Jersey, where one of the characters will retire: \"It's time for Elizabeth.\"\nThe cast was studded with veteran stage and screen actors: Otto Kruger in the lead, Katherine Alexander as his wife, and Russell Hicks, Lela Bliss, Johnny Arthur, Leonard Mudie, and Harlan Briggs in support."
   plot: "Mr. MacPherson, longtime employee of the Snow-Drift Washing Machine Company, receives a gold watch upon his retirement and looks forward to an idyllic life of leisure in Elizabeth, New Jersey. Ed Davis, vice president of the company, is intrigued by Mr. MacPherson's plans. Davis becomes angry with company president Walter P. Schaeffer and quits his job. Davis retires to Florida with his wife Kay, and has to cope with boredom, new neighbors, and living on a retirement income. When Davis loses his nest egg, he can't stand his new life anymore. Fortunately his old boss Schaeffer begs him to come back to the company in New York, at a higher salary."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

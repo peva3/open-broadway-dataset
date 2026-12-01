@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322733"
 title: "Me and Molly"
 slug: "me-and-molly-1948"
@@ -277,6 +277,10 @@ wikipedia:
   summary: "Me and Molly is a three-act play with eight scenes by Gertrude Berg, based on Berg's long-running radio drama The Goldbergs. It has a large cast, one setting, and moderate pacing. It is a domestic situation comedy, bordering on soap opera, as Jake Goldberg tries to start his own business while his family adjusts to life in a new apartment.\nIt was originally produced by Herbert Kenwith at the Belasco Theatre during February 1948, with staging by Ezra Stone and starring Berg and Philip Loeb. After its run completed, the play was followed by a television series (1949) and a film (1950) that used some of the same characters and performers, but followed different storylines.\nThe drama critic of New York Daily News had selected the season's ten best plays every year since 1920. For the 1947–1948 season, John Chapman chose Me and Molly for the tenth spot, an unexpected honor for neophyte playwright Gertrude Berg."
   plot: "The year is 1919, and the Goldbergs have recently moved from \"downtown\" (a tenement) to \"uptown\" (a lower middle-class apartment). After the movers have finished bringing the Goldberg's possessions in, Molly is embarrassed when they ask her to sign the receipt. The play is a series of domestic situations like this, in which Molly and Jake try to fulfill their own aspirations while raising their children. Among other situations they encounter is helping Mr. Mendel and Vera Wertheimer get together as a couple, overcoming Jake's suspicion that Molly has pillaged their savings to buy Rosie a piano (a secret gift from Uncle David), and trying to persuade Cousin Simon to advance Jake the money to start his own business."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

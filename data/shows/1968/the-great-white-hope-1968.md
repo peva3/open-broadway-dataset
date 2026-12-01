@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323190"
 title: "The Great White Hope"
 slug: "the-great-white-hope-1968"
@@ -1096,6 +1096,10 @@ wikipedia:
   summary: "The Great White Hope is a 1967 play written by Howard Sackler, later adapted in 1970 for a film of the same title.\nThe play was first produced by Arena Stage in Washington, D.C., and debuted on Broadway at the Alvin Theatre in October 1968, directed by Edwin Sherin with James Earl Jones and Jane Alexander in the lead roles. The play won the 1969 Tony Award for Best Play and the 1969 Pulitzer Prize for Drama,  with the only singing role as Barbara Johnson Tucker. Subsequent touring companies of the play featured Brock Peters and Claudette Nevins in the lead roles.\nThe play is based on the true story of Jack Johnson (fictionalized under the character name \"Jack Jefferson\") and his fight against Jim Jeffries, and also covers the controversy over his marriage to first wife, Etta Terry Duryea, and Duryea's death by suicide in 1912."
   plot: null
   awards_text: "1969 Pulitzer Prize for Drama\n1969 Tony Award for Best Play (Winner)\n1969 Tony Award for Best Actor in a Play, James Earl Jones (Winner)\n1969 Tony Award for Actress, Supporting or Featured (Dramatic), Jane Alexander (Winner)\n1969 New York Drama Critics' Circle Award for Best Play (Winner)\n1969 Drama Desk Award for Outstanding Director, Edwin Sherin (Winner)\n1969 Drama Desk Award Outstanding Performance, James Earl Jones (Winner)\n1969 Drama Desk Award Outstanding Performance, Jane Alexander (Winner)\n1970 Grammy Award for Best Spoken Word Recording, James Earl Jones (Nominee)"
+synopsis:
+  text: "African-American boxing champion Jack Jefferson, who is loosely modeled on his real-life counterpart, Jack Johnson, suffers racism due to his success and his relationship with a white woman, in Howard Sackler's Pulitzer Prize-winning drama."
+  source: "playbill"
+  url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
 awards:
   - id: "tony-1969-actor-play-00"
     award: "tony"
@@ -1157,7 +1161,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
-  - id: "playbill-323190-1969-outstanding-performance-00"
+  - id: "playbill-323190-1969-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1969
     category: "Outstanding Performance"
@@ -1247,7 +1251,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886"
-  - id: "playbill-323190-1969-theatre-world-award-00"
+  - id: "playbill-323190-1969-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1969
     category: "Theatre World Award"
@@ -1273,7 +1277,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1587,14 +1590,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+African-American boxing champion Jack Jefferson, who is loosely modeled on his real-life counterpart, Jack Johnson, suffers racism due to his success and his relationship with a white woman, in Howard Sackler's Pulitzer Prize-winning drama.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1604,5 +1608,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great White Hope](https://en.wikipedia.org/wiki/The_Great_White_Hope) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-great-white-hope-alvin-theatre-vault-0000000886): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320578"
 title: "Billy Draws a Horse"
 slug: "billy-draws-a-horse-1939"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "Tony Draws a Horse is a comedy play by the British writer Lesley Storm. It was later adapted into a 1950 film of the same title.\nIt premiered at the Liverpool Playhouse before transferring to the West End where it ran for 363 performances between 26 January 1939 and 6 January 1940, initially at the Criterion Theatre before moving to the Strand Theatre and then the Comedy Theatre. Actors who appeared in the London version included Nigel Patrick, Cyril Raymond, Stewart Granger, James Harcourt, John Turnbull, Anthony Holles and Diana Churchill. It also ran for 13 performances as Billy Draws a Horse at the Playhouse Theatre on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

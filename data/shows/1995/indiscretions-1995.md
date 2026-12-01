@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312511"
 title: "Indiscretions"
 slug: "indiscretions-1995"
@@ -435,6 +435,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1995-actor-play-02"
     award: "tony"

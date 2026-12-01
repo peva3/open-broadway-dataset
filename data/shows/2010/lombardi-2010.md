@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329640"
 title: "Lombardi"
 slug: "lombardi-2010"
@@ -531,6 +531,10 @@ wikipedia:
   summary: "Lombardi is a play by Eric Simonson, based on the book When Pride Still Mattered: A Life of Vince Lombardi by Pulitzer Prize-winning author David Maraniss."
   plot: "The play follows Green Bay Packers coach Vince Lombardi through a week in the 1965 NFL season as he attempts to lead his team to the championship. (The Packers won the NFL championship that year, which would be the last season before the introduction of the Super Bowl.) A \"Look Magazine\" reporter, Michael McCormick, wants to \"find out what makes Lombardi win\". However, players on the team refuse to be interviewed, wary of giving up information. He goes instead to Lombardi's wife, Marie, for answers. Meanwhile, in a flashback, Lombardi frets over his lack of promotion and contemplates quitting football. His wife reveals that the family had an emotional move to Green Bay, Wisconsin when Lombardi joined the Packers.\nLombardi ends up yelling at Michael in front of the team, prompting both to storm off. Linebacker and place kicker Dave Robinson comforts Michael at a local bar, sharing stories about his initial impressions of the coach, the \"honor of being barked at\" by Lombardi, and the equality established on the team. After more positive insight from running back, option quarterback and kicker Paul Hornung and fullback Jim Taylor, Michael decides to attend the next game. As he narrates what happened at the game, the Packers win.\nAfter he writes his news story, Michael reveals to Lombardi that he is quitting \"Look Magazine\" to form his own publishing company. Lombardi congratulates him on his move to independence and celebrates the win with Michael and Marie. Michael realizes that Lombardi is \"the most imperfect, perfect man\" he ever met."
   awards_text: null
+synopsis:
+  text: "The play looks at the ideas and people who made the great Packers football coach Vince Lombardi the complex, charismatic and extraordinary icon he was."
+  source: "playbill"
+  url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
 awards:
   - id: "tony-2011-actress-featured-role-play-02"
     award: "tony"
@@ -857,6 +861,7 @@ After he writes his news story, Michael reveals to Lombardi that he is quitting 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

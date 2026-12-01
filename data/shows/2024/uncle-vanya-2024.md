@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-unclevanya-2024-04-07"
 title: "Uncle Vanya"
 slug: "uncle-vanya-2024"
@@ -299,6 +299,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Sonya and her uncle Vanya have devoted their lives to managing the family farm in isolation, but when her celebrated, ailing father and his charismatic wife move in, their lives are upended. In the heat of the summer, the wrong people fall in love, desires and resentments erupt, and the family is forced to reckon with the ghosts of their unlived lives."
+  source: "playbill"
+  url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
 awards:
   - id: "tony-2024-best-performance-by-an-actor-in-a-leading-role-in-a-play-01"
     award: "tony"
@@ -360,7 +364,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
-  - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-00"
+  - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -386,7 +390,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -575,13 +578,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Sonya and her uncle Vanya have devoted their lives to managing the family farm in isolation, but when her celebrated, ailing father and his charismatic wife move in, their lives are upended. In the heat of the summer, the wrong people fall in love, desires and resentments erupt, and the family is forced to reckon with the ghosts of their unlived lives.
+
+*Synopsis from [Playbill](https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -592,6 +596,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

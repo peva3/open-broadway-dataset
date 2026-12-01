@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322830"
 title: "Bernardine"
 slug: "bernardine-1952"
@@ -247,6 +247,10 @@ wikipedia:
   summary: "Bernardine is a play by Mary Chase. It premiered at the Playhouse Theatre on Broadway on October 16, 1952. It closed on February 28, 1953, after 157 performances. Actors John Kerr and Johnny Stewart won Theatre World Awards for their performances in the production. The play was later adapted into a 1957 film."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322830-1953-theatre-world-award-00"
     award: "Theatre World Award"
@@ -263,7 +267,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bernardine-playhouse-theatre-vault-0000009379"
-  - id: "playbill-322830-1953-theatre-world-award-00"
+  - id: "playbill-322830-1953-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1953
     category: "Theatre World Award"

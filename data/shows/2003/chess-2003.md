@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3953"
 title: "Chess"
 slug: "chess-2003"
@@ -1445,6 +1445,10 @@ wikipedia:
   summary: "Chess is a 1986 musical with music by Benny Andersson and Björn Ulvaeus of the pop group ABBA, lyrics by Ulvaeus and Tim Rice, and book by Rice. The story involves a politically charged, Cold War–era chess tournament between two grandmasters, one American and the other Soviet, and their fight over a woman who manages one and falls in love with the other. Although the protagonists were not intended to represent any real individuals, the character of the American grandmaster was loosely based on Bobby Fischer, while elements of the story may have been inspired by the chess careers of Russian grandmasters Viktor Korchnoi and Anatoly Karpov.\nChess allegorically reflected the Cold War tensions present in the 1980s. The musical has been referred to as a metaphor for the Cold War, with the insinuation that the Cold War is itself a manipulative game. Released and staged at the height of the strong anti-communist agenda that came to be known as the \"Reagan Doctrine\", Chess addressed and satirized the hostility of the international political atmosphere of the 1980s.\nAs with other productions such as Jesus Christ Superstar and Evita—both of which Rice developed with Andrew Lloyd Webber—a …"
   plot: "The musical's American incarnation has noticeably different settings, lyrics, song orders, and a completely different Act 2 from the British version. In particular, in the American Chess the entire show is about one chess match, not two. Act 1 involves the first part of the match, which is held in Bangkok, Thailand, while Act 2 handles the conclusion, and is set in Budapest, Hungary. Also, the incumbent champion is switched in the American version (that is, to Anatoly Sergievsky rather than Freddie Trumper) as is the winner of the Sergievsky–Trumper tournament."
   awards_text: null
+synopsis:
+  text: "American and Russian chess champions play a match against each other — and compete for the same woman — at the height of the Cold War."
+  source: "playbill"
+  url: "https://playbill.com/production/chessbroadway-new-amsterdam-theatre-2003"
 awards: []
 source_material:
   work: null
@@ -1830,3 +1834,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chess (musical)](https://en.wikipedia.org/wiki/Chess_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/chessbroadway-new-amsterdam-theatre-2003): production synopsis.

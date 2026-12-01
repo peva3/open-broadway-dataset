@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324326"
 title: "The Caine Mutiny Court-Martial"
 slug: "the-caine-mutiny-court-martial-1983"
@@ -360,6 +360,10 @@ wikipedia:
   summary: "The Caine Mutiny Court-Martial is a play dramatized for the stage by Herman Wouk, from his own 1951 novel, The Caine Mutiny. It was first staged in 1953, with Henry Fonda, John Hodiak, and Lloyd Nolan, directed by Charles Laughton and produced by Paul Gregory.\nWouk's novel covered a long stretch of time aboard United States Navy destroyer minesweeper USS Caine in the Pacific. It begins with Willis Keith's assignment to Caine, chronicles the mismanagement of the ship under Philip Francis Queeg, explains how Steve Maryk relieved Lt. Commander Philip Francis Queeg of command, gives an account of Maryk's court-martial, and describes the aftermath of the mutiny for all involved.\nThe play covers only the court-martial itself. Like jurors at a trial, the audience knows only what various witnesses tell of the events aboard Caine."
   plot: "The action takes place in The General Court-Martial Room of the Twelfth Naval District, San Francisco and in the banquet room of the Fairmont Hotel, San Francisco in February, 1945."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-revival-03"
     award: "tony"
@@ -421,7 +425,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-caine-mutiny-court-martial-circle-in-the-square-theatre-vault-0000003267"
-  - id: "playbill-324326-1983-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-324326-1983-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1983
     category: "Outstanding Featured Actor in a Play"

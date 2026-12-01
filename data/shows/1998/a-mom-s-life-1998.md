@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311800"
 title: "A Mom's Life"
 slug: "a-mom-s-life-1998"
@@ -96,6 +96,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Kathryn Grody, wife of Mandy Patinkin, gave three Broadway performances of A Mom's Life, which ran on Monday nights during Patinkin's run of Mamaloshen."
+  source: "playbill"
+  url: "https://playbill.com/production/a-moms-life-belasco-theatre-vault-0000010762"
 awards: []
 source_material:
   work: null
@@ -109,7 +113,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -241,14 +244,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Kathryn Grody, wife of Mandy Patinkin, gave three Broadway performances of A Mom's Life, which ran on Monday nights during Patinkin's run of Mamaloshen.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-moms-life-belasco-theatre-vault-0000010762).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -258,4 +262,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-moms-life-belasco-theatre-vault-0000010762): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

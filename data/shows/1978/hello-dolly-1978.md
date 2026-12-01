@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5057"
 title: "Hello, Dolly!"
 slug: "hello-dolly-1978"
@@ -620,6 +620,10 @@ wikipedia:
   summary: "Hello, Dolly! is a 1964 musical with lyrics and music by Jerry Herman and a book by Michael Stewart, based on Thornton Wilder's 1938 farce The Merchant of Yonkers, which Wilder revised and retitled The Matchmaker in 1954. The musical follows the story of Dolly Gallagher Levi, a strong-willed matchmaker, as she travels to Yonkers, New York, to find a match for the miserly \"well-known unmarried half-a-millionaire\" Horace Vandergelder.\nHello, Dolly! debuted at the Fisher Theater in Detroit on November 18, 1963, directed and choreographed by Gower Champion and produced by David Merrick. It starred stage performer Carol Channing as Dolly Gallagher Levi, a role theatrical audiences of the world would forever associate with her. The show moved to Broadway in 1964, winning 10 Tony Awards, including Best Musical and Best Actress in a Musical. The awards earned set a record which the play held for 37 years. The show album Hello, Dolly! An Original Cast Recording was inducted into the Grammy Hall of Fame in 2002. The album reached number one on the Billboard album chart on June 6, 1964, and was replaced the next week by Louis Armstrong's album Hello, Dolly! Louis Armstrong also was featured …"
   plot: "Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway"
   awards_text: null
+synopsis:
+  text: "A meddlesome matchmaker brings together the young clerk of a wealthy Yonkers merchant and his assistant with a widowed milliner and her assistant, while making sure she herself gets to marry the merchant, in Jerry Herman and Michael Stewart's musical adaptation of Thornton Wilder's The Matchmaker."
+  source: "playbill"
+  url: "https://playbill.com/production/hello-dolly-lunt-fontanne-theatre-vault-0000013057"
 awards:
   - id: "tony-1978-actor-musical-01"
     award: "tony"
@@ -918,5 +922,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-lunt-fontanne-theatre-vault-0000013057): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

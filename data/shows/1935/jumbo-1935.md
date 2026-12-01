@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5396"
 title: "Jumbo"
 slug: "jumbo-1935"
@@ -640,6 +640,10 @@ wikipedia:
   summary: "Jumbo is a musical produced by Billy Rose, with music and lyrics by Richard Rodgers and Lorenz Hart and book by Ben Hecht and Charles MacArthur."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

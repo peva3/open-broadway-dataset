@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11506"
 title: "A Day in the Death of Joe Egg"
 slug: "a-day-in-the-death-of-joe-egg-2003"
@@ -400,6 +400,10 @@ wikipedia:
   summary: "A Day in the Death of Joe Egg is a 1967 play by the English playwright Peter Nichols, first staged at the Citizens Theatre in Glasgow, Scotland, before transferring to the Comedy Theatre in London's West End."
   plot: "The play centres on a British couple, Bri and Sheila, who are struggling to save their marriage whilst trying to raise their only child, a small girl named Josephine, who has  cerebral palsy. She uses a wheelchair and is nonverbal, which her parents see as unable to communicate. Caring for her has occupied nearly every moment of her parents' lives since her birth, taking a heavy toll on their marriage. Sheila gives Josephine as much of a life as she can, while Bri wants the child institutionalised and has begun to entertain chilling fantasies of killing himself and Josephine."
   awards_text: "Awards\n1985 Drama Desk Award for Outstanding Revival\n1985 Outer Critics Circle Award for Best Revival\n1985 Tony Award for Best Revival of a Play\nNominations\n1968 Tony Award for Best Play\n2003 Tony Award for Best Revival of a Play\n2003 Drama Desk Award for Outstanding Revival of a Play"
+synopsis:
+  text: "A married couple struggle to deal with their disabled daughter, inventing conversations, characteristics and a full imaginary life for her as their own marriage falls apart."
+  source: "playbill"
+  url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
 awards:
   - id: "tony-2003-actor-play-02"
     award: "tony"
@@ -506,7 +510,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
-  - id: "playbill-11506-2003-outstanding-revival-of-a-play-00"
+  - id: "playbill-11506-2003-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2003
     category: "Outstanding Revival of a Play"
@@ -536,7 +540,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
-  - id: "playbill-11506-2003-outstanding-actor-in-a-play-00"
+  - id: "playbill-11506-2003-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2003
     category: "Outstanding Actor in a Play"
@@ -815,6 +819,7 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

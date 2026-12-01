@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314608"
 title: "There's Always Juliet"
 slug: "there-s-always-juliet-1932"
@@ -106,6 +106,10 @@ wikipedia:
   summary: "There's Always Juliet is a 1931 comedy play by the British writer John Van Druten about an American architect who falls in love with an Englishwoman.\nIt ran for 118 performances at the Apollo Theatre in London West End with a cast of Herbert Marshall, Edna Best, May Whitty and Cyril Raymond. It then transferred to Broadway's Empire Theatre with the same cast members. After a fairly lengthy run, however, producer Gilbert Miller was paid by a Hollywood studios to free Marshall for film work. He was eventually replaced by Roger Pryor, but the revived version was less successful.\nIt was adapted for Australian radio in 1940 starring Peter Finch.\nIn 1941, the play was updated into a loosely adapted film One Night in Lisbon starring Fred MacMurray, Madeleine Carroll and Patricia Morison. May Whitty reprised her role from the original play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323893"
 title: "The Musical Comedy Murders of 1940"
 slug: "the-musical-comedy-murders-of-1940-1987"
@@ -361,6 +361,10 @@ wikipedia:
   summary: "The Musical Comedy Murders of 1940 is a comedy by John Bishop. The play was first performed at the Circle Repertory Company in their theatre at 99 Seventh Avenue South in New York City, later moving to Broadway, opening on April 6, 1987, in The Longacre Theatre. Both productions were directed by the playwright and shared the same cast. The play is said to have been based on several 1940s mystery movies, including The Cat and the Canary, one of Bob Hope's first films."
   plot: "The play takes place in a mansion in Chappaqua, New York in December 1940, specifically, the library. The mansion is owned  by Elsa Von Grossenknueten, who is there with her maid, Helsa Wenzel.\nIn the opening scene, we see Helsa is killed by a masked figure. We also see Elsa talking to a police officer, Michael Kelly, about some sort of undercover scheme. Both are unaware of the maid's murder.\nThe next morning, we see Helsa again, and her personality seems to have changed. The guests Elsa has invited soon begin to arrive. They have been invited for a backer's audition to the Musical White House Merry-Go-Round.\nThe first of the invited guests is an Irish tenor named Patrick O'Reilly. He's quickly followed by a bombastic theatre director named Ken De La Maize, and a beautiful young singer/dancer named Nikki Crandall. Nikki is followed in by a young (and bad) comedian named Eddie McCuen, who takes an instant liking to Nikki.\nWhile talking with Nikki, Eddie realizes that everyone (including Marjorie Baverstock, the producer, and Roger Hopewell and Bernice Roth, the writers) were all part of the creative team that made Manhattan Holiday, in which The Stage Door Slasher murdered three women. Eddie instantly wants to leave, and tells Nikki that she should leave as well, but he decides to stay after Marjorie and Elsa enter and woo him into staying. Roger Hopewell and Bernice Roth arrive and meet the performers, and the group gets started with their work.\nAfter things get underway, Marjorie is murdered and the body of Helsa is discovered. After a series of dizzy conversations, multiple trips through secret doorways leading to a labyrinth of hidden passageways, a power outage in the mansion, multiple crimes, and criminals are revealed. Eventually after much murderous mayhem the Stage Door Slasher is revealed and captured through deciphering Bebe's coded notebook."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

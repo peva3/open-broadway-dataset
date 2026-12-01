@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323848"
 title: "The Real Thing"
 slug: "the-real-thing-1984"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "The Real Thing is a play by Tom Stoppard that was first performed in 1982. The play focuses on the relationship between Henry and Annie, an actress and member of a group fighting to free Brodie, a Scottish soldier imprisoned for burning a memorial wreath during a protest.\nThe Real Thing examines the nature of honesty and uses various constructs, including a play within a play, to explore the theme of reality versus appearance. It has been described as one of Stoppard's \"most popular, enduring and autobiographical plays.\""
   plot: "Setting: London in 1982"
   awards_text: "Awards\n1982 Evening Standard Award for Best Play\n1984 Drama Desk Award for Outstanding New Play\n1984 New York Drama Critics' Circle Award for Best Play\n1984 Tony Award for Best Play\n2000 Drama Desk Award for Outstanding Revival of a Play\n2000 Tony Award for Best Revival of a Play"
+synopsis:
+  text: "Playwright Henry and actress Annie fall in love while cheating on their spouses, then marry and cheat on each other, unable to let his intense intellect and her intense emotions keep them from appreciating their love."
+  source: "playbill"
+  url: "https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566"
 awards:
   - id: "tony-1984-actor-play-00"
     award: "tony"
@@ -816,5 +820,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

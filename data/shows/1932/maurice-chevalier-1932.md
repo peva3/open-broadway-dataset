@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2240"
 title: "Maurice Chevalier"
 slug: "maurice-chevalier-1932"
@@ -78,6 +78,10 @@ wikipedia:
   summary: "Maurice Auguste Chevalier (French: [mɔʁis ʃəvalje]; 12 September 1888 – 1 January 1972) was a French singer, actor, and entertainer. He is best known for his signature songs, including \"Livin' In The Sunlight\", \"Valentine\", \"Louise\", \"Mimi\", and \"Thank Heaven for Little Girls\", and for his films, including The Love Parade, The Big Pond, The Smiling Lieutenant, One Hour with You, and Love Me Tonight. His trademark attire was a boater hat and tuxedo.\nChevalier was born in Paris. He made his name as a star of musical comedy, appearing in public as a singer and dancer at an early age before working in menial jobs as a teenager. In 1909, he became the partner of the biggest female star in France at the time, Fréhel. Although their relationship was brief, she secured him his first major engagement, as a mimic and a singer in l'Alcazar in Marseille, for which he received critical acclaim by French theatre critics. In 1917, he discovered jazz and ragtime and went to London, where he found new success at the Palace Theatre.\nAfter this, he toured the United States, where he met the American composers George Gershwin and Irving Berlin and brought the operetta Dédé to Broadway in 1922. He …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

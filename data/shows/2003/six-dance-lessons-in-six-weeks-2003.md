@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11474"
 title: "Six Dance Lessons in Six Weeks"
 slug: "six-dance-lessons-in-six-weeks-2003"
@@ -271,6 +271,10 @@ wikipedia:
   summary: "Six Dance Lessons in Six Weeks is a 2001 play by American playwright Richard Alfieri.  It is a play with only two characters: Lily Harrison, the formidable widow of a Baptist minister, and Michael Minetti, a gay and acerbic dance instructor hired to give her dancing lessons.  It premiered at the Geffen Playhouse in Los Angeles (with Uta Hagen and David Hyde Pierce in its two roles) before moving to Broadway.  It has gone on to performances in 24 countries and been translated into 14 languages."
   plot: "Lily Harrison is a self-described \"tight-arsed old biddy\" living alone in St Petersburg Beach on the gulf coast of Florida. As the play opens, she is waiting for her first of six weekly in-home dance lessons.  Her tutor is Michael Minetti, an acerbic gay man who has been forced by circumstances to leave his life as a chorus boy on Broadway and to take work as a dance instructor.  Lily is Michael's first client, and their first lesson does not go well owing to his foul language and the fact that both are bitter. Each lies to the other, Lily claiming her husband is soon coming home (in fact, she is a widow whose life was cramped by her Southern Baptist Minister husband), and Michael claiming to be married, to hide both his homosexuality and the pain of his lover's death. As the lessons continue, an improbable friendship develops out of their shared testiness and solitude. It becomes clear that Lily did not need lessons but rather a dance partner, and the pair enjoy time together outside of their lessons. The friendship grows to the point where Lily is playing match-maker for Michael, and Michael is caring for Lily as her health deteriorates."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

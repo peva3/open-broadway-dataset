@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333347"
 title: "The Lehman Trilogy"
 slug: "the-lehman-trilogy-2020"
@@ -470,6 +470,10 @@ wikipedia:
   summary: "The Lehman Trilogy is a three-act play by Italian novelist and playwright Stefano Massini. It follows the lives of three immigrant brothers from when they arrived in America and founded an investment firm through the collapse of Lehman Brothers in 2008. It has been translated into 24 languages, staged by such directors as Luca Ronconi and Sam Mendes, and was later published as a novel in English. An English translation of the play by Mirella Cheeseman was produced at the National Theatre in 2018. The production, featuring three actors and one pianist, was directed by Sam Mendes and included the cast of Simon Russell Beale, Adam Godley and Ben Miles. It earned five Laurence Olivier Award nominations.\nThe production made its Broadway transfer in March 2020 and performed briefly before the COVID-19 pandemic. The play resumed performances in fall 2021 with Adrian Lester replacing Ben Miles. The production received universal critical acclaim and eight Tony Award nominations, winning five awards including for Best Play, Best Direction of a Play for Sam Mendes, and Best Actor in a Play for Simon Russell Beale.\nThe play has been criticized both for playing down the role of the Lehman …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Experience this epic tale of one family’s passionate pursuit of the American Dream and the piercing cost of greed, excess and unbridled power. On a cold September morning in 1844, a young man from Bavaria stands on a New York dockside dreaming of a new life. He is soon joined by his two brothers and an American epic begins with a small store in Alabama. One hundred and sixty-three years later, the firm they establish — Lehman Brothers — spectacularly collapses into bankruptcy and triggers the largest financial crisis in history. Told in three epic parts over one evening, The Lehman Trilogy is a modern theatrical classic."
+  source: "playbill"
+  url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
 awards:
   - id: "playbill-333347-2022-outstanding-production-of-a-play-00"
     award: "Outstanding Production of a Play"
@@ -621,7 +625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
-  - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
+  - id: "playbill-333347-2022-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2022
     category: "Outstanding Actor in a Play"
@@ -636,7 +640,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
-  - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
+  - id: "playbill-333347-2022-outstanding-actor-in-a-play-02"
     award: "Outstanding Actor in a Play"
     year: 2022
     category: "Outstanding Actor in a Play"
@@ -674,7 +678,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -899,12 +902,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Experience this epic tale of one family’s passionate pursuit of the American Dream and the piercing cost of greed, excess and unbridled power. On a cold September morning in 1844, a young man from Bavaria stands on a New York dockside dreaming of a new life. He is soon joined by his two brothers and an American epic begins with a small store in Alabama. One hundred and sixty-three years later, the firm they establish — Lehman Brothers — spectacularly collapses into bankruptcy and triggers the largest financial crisis in history. Told in three epic parts over one evening, The Lehman Trilogy is a modern theatrical classic.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -912,5 +916,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lehman Trilogy](https://en.wikipedia.org/wiki/The_Lehman_Trilogy) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

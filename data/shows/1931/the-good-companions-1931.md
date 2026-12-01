@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314618"
 title: "The Good Companions"
 slug: "the-good-companions-1931"
@@ -348,6 +348,10 @@ wikipedia:
   summary: "The Good Companions is a 1931 play by J.B. Priestley and Edward Knoblock, based on Priestley's 1929 novel of the same title about a touring concert party. The music was composed by Richard Addinsell.\nIt was first performed at the Princes of Wales's Theatre in Birmingham before beginning its West End run at His Majesty's Theatre before transferring to the Lyric. It lasted for 331 performances between 14 May 1931 and 27 February 1932. The cast included John Gielgud, Adele Dixon, Edward Chapman, Ellen Pollock, Edith Sharpe and Frank Pettingell. Several of the actors reprised their roles for the 1933 film adaptation, notably Gielgud.\nA New York production the same year staged by Julian Wylie lasted for 68 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

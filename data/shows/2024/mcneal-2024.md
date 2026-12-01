@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-mcneal-2024-09-08"
 title: "McNeal"
 slug: "mcneal-2024"
@@ -308,6 +308,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Good writers borrow, great writers steal. Jacob McNeal is a great writer, one of our greatest, a perpetual candidate for the Nobel Prize in Literature. But McNeal also has an estranged son, a new novel, old axes to grind and an unhealthy fascination with Artificial Intelligence. Pulitzer Prize-winner Ayad Akhtar’s new play is a startling and wickedly smart examination of the inescapable humanity – and increasing inhumanity – of the stories we tell."
+  source: "playbill"
+  url: "https://playbill.com/production/mcneal-broadway-vivian-beaumont-theater-2024"
 awards:
   - id: "playbill-pb-mcneal-2024-09-08-2025-outstanding-projection-and-video-design-00"
     award: "Outstanding Projection and Video Design"
@@ -350,7 +354,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -531,13 +534,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Good writers borrow, great writers steal. Jacob McNeal is a great writer, one of our greatest, a perpetual candidate for the Nobel Prize in Literature. But McNeal also has an estranged son, a new novel, old axes to grind and an unhealthy fascination with Artificial Intelligence. Pulitzer Prize-winner Ayad Akhtar’s new play is a startling and wickedly smart examination of the inescapable humanity – and increasing inhumanity – of the stories we tell.
+
+*Synopsis from [Playbill](https://playbill.com/production/mcneal-broadway-vivian-beaumont-theater-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -548,5 +552,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/mcneal-broadway-vivian-beaumont-theater-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7298"
 title: "St. Louis Woman"
 slug: "st-louis-woman-1946"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "St. Louis Woman is a 1946 American musical by Arna Bontemps and Countee Cullen with music by Harold Arlen and lyrics by Johnny Mercer. The musical opened at the Martin Beck Theatre in New York on March 30, 1946, and ran for 113 performances. The original cast included Robert Pope (Badfoot), Harold Nicholas (Little Augie), Fayard Nicholas (Barney), June Hawkins (Lilli), Pearl Bailey (Butterfly), Ruby Hill (Della Green), Rex Ingram (Biglow Brown), and Milton J. Williams (Mississippi). The production's scenic designer and costume designer was Lemuel Ayers. It is based upon the novel God Sends Sunday by African-American writer Arna Bontemps."
   plot: "The story is set in St. Louis in 1898. Little Augie, a jockey who is on a winning streak, is enamoured of Della Green, the belle of St Louis. Della, however, is the girlfriend of Biglow Brown, the proprietor of the local bar. Biglow is abusive toward Della and she decides to leave him. Brown's previous mistress, Lila, is still around which produces complications. And then there is the barmaid, Butterfly. She is in love with Barney, another jockey, but unlike Little Augie, Barney is older and not that lucky. But Butterfly doesn't want things to go too far with Barney until she gets that elusive wedding ring.\nIt's cakewalking time and Augie attracts the attention and admiration of Della with his virtuoso performance of the cakewalk. Things go so well between them that they agree to set up home together and prepare plans to marry. But, things are not destined to go smoothly. While Augie is off at the racetrack, Della gets an unwelcome visit from Biglow Brown. When she refuses to have anything more to do with him he beats her. It is at this point that Lila enters and begs Biglow to take her back. Augie returns and a shot is fired. Brown believing he has been shot by Augie swears a curse on him although it was, in fact, Lila who fired the gun.\nAlthough Augie is suspected by everyone that he killed Biglow Brown, it is at Brown's funeral that Lila confesses. However, the curse cast by Brown seems to be working. Augie's horses are no longer winning and Della blames herself for all the problems that have overcome them. She leaves, pretending that she wants a better life than that which can now be provided by Augie.\nDella's new friend, the new bar-owner, nonetheless tells Augie of Della's true feelings.\nAugie believes the curse to be so much mumbo-jumbo. He'll win his next race and he and Della can get back together again. He does - and they do!"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

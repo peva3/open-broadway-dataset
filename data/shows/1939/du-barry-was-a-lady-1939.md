@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4334"
 title: "Du Barry Was A Lady"
 slug: "du-barry-was-a-lady-1939"
@@ -921,6 +921,10 @@ wikipedia:
   summary: "Du Barry Was a Lady is a Broadway musical, with music and lyrics by Cole Porter, and the book by Herbert Fields and Buddy DeSylva. The musical starred Bert Lahr, Ethel Merman and Betty Grable, and the song \"Friendship\" was one of the highlights. The musical was made into the 1943 Technicolor film Du Barry Was a Lady, starring Red Skelton, Lucille Ball, Gene Kelly, and Tommy Dorsey and his orchestra."
   plot: "A washroom attendant, Louis Blore, has won a sweepstakes, and subsequently quits his job. He is in love with the nightclub singer May Daly, but she is in love with Alex Barton.  Alex is the brother of her friend Alice, who is in love with Harry Norton. Meanwhile, Alex is unhappily married to Ann. Charley, Louis's replacement, suggests that Louis slip Alex a Mickey Finn. While trying to do so, Louis inadvertently drinks the Mickey Finn, falls asleep, and dreams he is King Louis XV of France, and that May is Madame du Barry.\nIn his dream, Charley becomes the Dauphin (later Louis XVI) and Harry becomes the captain of the guard, with Ann as Du Barry's lady-in-waiting, and Alex as a peasant who wrote a rude song about The King and Du Barry (the title song: \"Du Barry Was a Lady\"). Eventually after various entanglements (including the Dauphin's shooting the King in the posterior with a bow and arrow), Louis wakes up and realizes that Alex is the man for May. He uses the last of his winnings to pay for Alex's divorce from Ann, and (with Charley having just quit his job) goes back to being a washroom attendant."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

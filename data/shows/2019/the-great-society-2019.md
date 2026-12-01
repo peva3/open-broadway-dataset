@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333223"
 title: "The Great Society"
 slug: "the-great-society-2019"
@@ -548,6 +548,10 @@ wikipedia:
   summary: "The Great Society may refer to: \n\nGreat Society, a program of domestic legislation initiated by U.S. President Lyndon B. Johnson\nThe Great Society (band), a 1960s rock band from San Francisco featuring Grace Slick, which took its name from Johnson's initiative\nThe Great Society (play) by Robert Schenkkan, a follow-up to All the Way (play), both about  Lyndon Johnson's presidency"
   plot: null
   awards_text: null
+synopsis:
+  text: "The successor to Schenkkan's Tony Award winning play All The Way. In the years from 1965 to 1968, LBJ struggles to fight a “war on poverty” even as his war in Vietnam spins out of control. Besieged by political opponents, Johnson marshals all his political wiles to try to pass some of the most important social programs in U.S. history, while the country descends into chaos over the war and backlash against civil rights."
+  source: "playbill"
+  url: "https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020"
 awards:
   - id: "playbill-333223-2020-outstanding-wig-and-hair-design-00"
     award: "Outstanding Wig and Hair Design"
@@ -572,7 +576,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -795,12 +798,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The successor to Schenkkan's Tony Award winning play All The Way. In the years from 1965 to 1968, LBJ struggles to fight a “war on poverty” even as his war in Vietnam spins out of control. Besieged by political opponents, Johnson marshals all his political wiles to try to pass some of the most important social programs in U.S. history, while the country descends into chaos over the war and backlash against civil rights.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -808,5 +812,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Society](https://en.wikipedia.org/wiki/The_Great_Society) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

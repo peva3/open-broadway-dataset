@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321807"
 title: "Natalie Cole"
 slug: "natalie-cole-1976"
@@ -68,6 +68,10 @@ wikipedia:
   summary: "Natalie Maria Cole (February 6, 1950 – December 31, 2015) was an American singer, songwriter, and actress. She was the daughter of singer and jazz pianist Nat King Cole. She rose to prominence in the mid-1970s, with the release of her debut album Inseparable (1975), along with the song \"This Will Be (An Everlasting Love)\", and the album's title track. Its success led to her receiving the Grammy Award for Best New Artist at the 18th Annual Grammy Awards, for which she became the first African-American recipient as well as the first R&B act to win the award. The singles \"Sophisticated Lady\" (1976), \"I've Got Love on My Mind\", and \"Our Love\" (1977) followed.\nAfter releasing several albums, she departed from her R&B sound and returned as a pop singer on the 1987 album Everlasting, along with her cover of Bruce Springsteen's \"Pink Cadillac\". In the 1990s, she sang traditional pop by her father, resulting in her biggest success, Unforgettable... with Love, which was certified 7× platinum by the Recording Industry Association of America (RIAA). Unforgettable... with Love won the Grammy Award for Album of the Year, for which Cole became the first African-American woman to win the …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5404"
 title: "Kat and the Kings"
 slug: "kat-and-the-kings-1999"
@@ -441,6 +441,10 @@ wikipedia:
   summary: "Kat and the Kings is a South African musical with a book and lyrics by David Kramer and music by Taliep Petersen.\nSet in late-1950s South Africa, it focuses on teenager Kat Diamond, who believes he's the best singer and dancer in District Six, a multi-racial slum in Cape Town. With his friends Ballie, Magoo, Bingo, and Lucy, he forms the a cappella group the Cavalla Kings, and the quintet - emulating the American doo wop and rock and roll they adore - becomes a sensation, graduating from street corners to \"whites only\" nightclubs (where the dictates of apartheid force them to use the rear entrance) and a recording contract.\nThe show was inspired by the memories of Salie Daniels, the real-life Kat who appeared as the narrator in the original production. After touring South Africa, the show was invited to the Tricycle Theatre in Kilburn in November 1997, and returned to that venue prior to its opening in the West End.  Directed by Kramer and choreographed by Loukmaan Adams and Jody Abrahams, it opened on March 23, 1998 at the Vaudeville Theatre, where it ran for slightly more than four months. In addition to Daniels, the cast included Abrahams as the young Kat, Adams as Bingo, …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A mixed-race doo-wop singing group becomes successful and then grows apart in 1950s South Africa."
+  source: "playbill"
+  url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
 awards:
   - id: "playbill-5404-2000-outstanding-orchestrations-00"
     award: "Outstanding Orchestrations"
@@ -524,7 +528,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -753,11 +756,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A mixed-race doo-wop singing group becomes successful and then grows apart in 1950s South Africa.
+
+*Synopsis from [Playbill](https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -765,5 +769,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kat and the Kings](https://en.wikipedia.org/wiki/Kat_and_the_Kings) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

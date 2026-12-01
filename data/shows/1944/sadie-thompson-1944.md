@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2453"
 title: "Sadie Thompson"
 slug: "sadie-thompson-1944"
@@ -506,6 +506,10 @@ wikipedia:
   summary: "Sadie Thompson refers to the main character from \"Rain\" by W. Somerset Maugham (1921). Several adaptations of that story exist with that title:\n\nMiss Sadie Thompson, a 1953 film starring Rita Hayworth as Sadie Thompson\nSadie Thompson (film), a 1928 silent film starring Gloria Swanson as Sadie Thompson\nSadie Thompson (musical), a 1944 musical starring June Havoc as Sadie Thompson\nSadie Thompson (opera), a 1997 opera by composer Richard Owen\nSadie Thompson Inn, a historical inn in American Samoa named after Maugham's Sadie Thompson"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

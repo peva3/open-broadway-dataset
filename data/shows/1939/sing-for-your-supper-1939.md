@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2372"
 title: "Sing for Your Supper"
 slug: "sing-for-your-supper-1939"
@@ -941,6 +941,10 @@ wikipedia:
   summary: "Sing for Your Supper is a musical revue in two acts and twenty scences with music by Lee Wainer and Ned Lehac, lyrics by Robert Sour, and a book co-written by Harold Hecht, David Lesan, Turner Bullock, Charlotte Kent, and John La Touche. Mounted by the Federal Theatre Project, it opened on Broadway at the Adelphi Theatre on April 24, 1939. It ran there for 44 performances; closing on June 30, 1939. One of the notable songs in the show was \"Ballad for Americans\" (originally titled \"Ballad for Uncle Sam\"). The show was choreographed by Anna Sokolow. Some of the performers in the cast included Paula Laurence and Edwin Cooper among many others."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

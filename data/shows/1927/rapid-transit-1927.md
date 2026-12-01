@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317060"
 title: "Rapid Transit"
 slug: "rapid-transit-1927"
@@ -305,6 +305,10 @@ wikipedia:
   summary: "Rapid Transit was a play by Lajos Egri that premiered at the Provincetown Playhouse, New York, in April 1927 and closed before the end of the month after 20 performances. Horace Liveright had bought and produced this work. Egri's expressionist play was translated from his original Hungarian by Gustav Davidson and Francis Edwards Faragoh, and adapted by Charles Recht.\nEgri pictured a world in which all of life is compressed into twenty-four hours. Through the play, Egri wanted to convey a sense of the hectic pace of the machine age of his times. Children grow to maturity in a few minutes; meals are eaten in split seconds; tabloid newspapers are issued at intervals of a second or two, and the loss of half a minute is a serious matter.\nRealizing that this notion alone was not quite sufficient to carry a play, Egri broadened his vision to afford a comprehensive view of the world's front page. Wars and justice, taxes and public opinion: all of these Egri incorporated in a manner that was a hallmark of expressionistic drama. Rapid Transit had a prologue and six scenes. There were almost seventy cast members. The sets conveyed an impression of cogwheels, greasy steel pistons, chains, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

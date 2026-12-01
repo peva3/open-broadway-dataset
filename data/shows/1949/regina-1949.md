@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6853"
 title: "Regina"
 slug: "regina-1949"
@@ -432,6 +432,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1950-conductor-and-musical-director-00"
     award: "tony"

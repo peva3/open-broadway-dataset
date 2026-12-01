@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322697"
 title: "Born Yesterday"
 slug: "born-yesterday-1946"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Born Yesterday is a play written by Garson Kanin which premiered on Broadway in 1946, starring Judy Holliday as Billie Dawn. The play was adapted into\na successful 1950 film of the same name."
   plot: "An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress Billie Dawn with him to Washington, D.C. When Billie's ignorance becomes a liability to Brock's business dealings, he hires a journalist, Paul Verrall, to educate his girlfriend. In the process of learning, Billie Dawn realizes how corrupt Harry is and begins interfering with his plans to bribe a Congressman into passing legislation that would allow Brock's business to make more money."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322697-1946-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11388"
 title: "Come Back, Little Sheba"
 slug: "come-back-little-sheba-2008"
@@ -409,6 +409,10 @@ wikipedia:
   summary: "Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. Inge wrote the play while he was a teacher at Washington University in St. Louis."
   plot: "Set in the Midwestern house of Lola and Doc Delaney, the plot centers on how their life is disrupted by the presence of a boarder, Marie, a college art student who has a keen interest in the young men around her.\nMiddle-aged Lola engages in mild flirtations with the milkman and the mailman. She sees in Marie a younger version of herself and encourages her pursuit of her hometown boyfriend, the wealthy Bruce, but also her classmate, the athletic Turk.\nDoc, a chiropractor, abandoned a different career in medicine when he married a pregnant Lola, who subsequently lost the baby.\nA recovering alcoholic, Doc maintains a precarious sobriety. To him, Marie represents youth and opportunities long gone; seeing her with Turk brings out resentments against Lola for ruining his life. Ultimately these feelings cause him to fall off the wagon, and act violently toward Lola. Frightened, she calls Doc's Alcoholics Anonymous sponsor, who comes to collect Doc and take him to a state asylum where he can be sobered up.  When he comes back four days later, Marie has married Bruce and left, and he and Lola reconcile.\nThe title refers to Lola's missing dog, who disappeared before the play's opening and remains gone throughout the story. Lola hopes for the puppy's return throughout the play by calling \"Come back, little Sheba\" daily from the front door, but eventually faces reality and gives up on Sheba's return."
   awards_text: null
+synopsis:
+  text: "Marie, an attractive young boarder, gives new meaning to the lives of Doc and Lola Delaney, married for 20 years and grindingly unhappy. For Lola, Marie is the child she never had. Doc, a recovering alcoholic, has less than paternal feelings."
+  source: "playbill"
+  url: "https://playbill.com/production/come-back-little-sheba-biltmore-theatre-vault-0000001512"
 awards:
   - id: "tony-2008-actress-play-04"
     award: "tony"
@@ -717,6 +721,7 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/come-back-little-sheba-biltmore-theatre-vault-0000001512): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

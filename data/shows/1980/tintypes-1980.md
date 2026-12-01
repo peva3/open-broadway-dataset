@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2869"
 title: "Tintypes"
 slug: "tintypes-1980"
@@ -311,6 +311,10 @@ wikipedia:
   summary: "Tintypes is a musical revue conceived by Mary Kyte with Mel Marvin and Gary Pearle. The score, featuring works by George M. Cohan, John Philip Sousa, Joseph E. Howard, Scott Joplin, and Victor Herbert, among others, is a blend of the patriotic songs, romantic tunes, and ragtime popular during the era between 1897 and 1914. The show features five actors representing various historical characters of the period, including Emma Goldman, Theodore Roosevelt, and Anna Held.\nThe revue originally was produced by the Arena Stage in Washington, D.C. An off-Broadway production opened on April 17, 1980 at the York Theatre, where it ran for 137 performances. After eleven previews, the Broadway production, directed by Pearle and choreographed by Kyte, opened on October 23, 1980 at the John Golden Theatre, where it ran for 93 performances.\nAn original cast recording was released by DRG, and the play was staged for television in 1982 with the original principals."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-actress-featured-role-musical-03"
     award: "tony"
@@ -417,7 +421,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
-  - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1980
     category: "Outstanding Featured Actress in a Musical"

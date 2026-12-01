@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2228"
 title: "The Cat and the Fiddle"
 slug: "the-cat-and-the-fiddle-1931"
@@ -460,6 +460,10 @@ wikipedia:
   summary: "The Cat and the Fiddle is a musical with music by Jerome Kern and book and lyrics by Otto Harbach. The story is about love and conflict between an American popular music composer and a European classical composer. Hit numbers from the show included \"Try to Forget\", \"She Didn't Say Yes\", \"The Breeze Kissed Your Hair\" and \"The Night Was Made for Love.\"\nThe original Broadway production opened on October 15, 1931, and ran for 395 performances, a long run for the time period. A 1932 London production followed at the Palace Theatre. A 1934 film adaptation with a substantially altered storyline starred Jeanette MacDonald and Ramon Novarro."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323421"
 title: "Heartaches of a Pussycat"
 slug: "heartaches-of-a-pussycat-1980"
@@ -287,6 +287,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323421-1980-outstanding-costume-design-00"
     award: "Outstanding Costume Design"

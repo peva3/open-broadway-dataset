@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11441"
 title: "Latinologues"
 slug: "latinologues-2005"
@@ -289,6 +289,10 @@ wikipedia:
   summary: "Latinologues is a play written by Rick Najera and directed by Cheech Marin. It is structured as a series of monologues that highlights stereotypes about. The long running play has performed throughout the US, including Los Angeles,\nSan Diego, Denver, Miami and Chicago.  Its cast has included Esai Morales, María Conchita Alonso, Fernando Carrillo, Jacob Vargas, and soap actress Cynthia Klitbo.\nIt opened on Broadway at the Helen Hayes Theatre on October 13, 2005.\nThe opening night cast consisted of Eugenio Derbez, Rene Lavan, Rick Najera and Shirley A. Rumierk. Lighting design by Kevin Adams, assisted by Aaron Sporer. Costume Design by Santiago, assisted by Jonathan Solari. The Stage Manager was Arabella Powell.\nLatinologues closed on Broadway on December 31, 2005, after 93 performances and 34 previews."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

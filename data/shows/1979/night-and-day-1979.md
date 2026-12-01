@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323418"
 title: "Night and Day"
 slug: "night-and-day-1979"
@@ -262,6 +262,10 @@ wikipedia:
   summary: "Night and Day is a 1978 play by Tom Stoppard. The sets and costumes were designed by Carl Toms and it ran for two years at the Phoenix Theatre in central London, UK. The lead roles of Richard Wagner and Ruth Carson were created by John Thaw and Diana Rigg, respectively.  Stoppard was a friend of journalist and popular historian Paul Johnson, and dedicated the play to him."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-actress-play-02"
     award: "tony"

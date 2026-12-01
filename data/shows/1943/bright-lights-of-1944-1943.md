@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3707"
 title: "Bright Lights of 1944"
 slug: "bright-lights-of-1944-1943"
@@ -362,6 +362,10 @@ wikipedia:
   summary: "Bright Lights of 1944 was a 1943 Broadway musical revue with music composed by Jerry Livingston and lyrics by Mack David. \nIt opened at the Forrest Theatre where it played for a total of four performances. The cast featured James Barton, Buddy Clark, and the vaudeville team Smith and Dale.\nAct one is set in Sardi's, a New York City Theater District restaurant, where two producers are planning a show. Renee Carroll, an actual hat check girl at Sardi's, played herself in the musical. Smith and Dale played waiters. The second half of the revue is the show the producers were planning in act one, and included the Smith and Dale sketch \"Doctor Kronkite\". \nMusic was provided by John Kirby and his orchestra.\nBright Lights of 1944, which cost $72,000 to produce, brought $5,200 in receipts. Writing for The New York Times,  Lewis Nichols called the first half of the show \"quite bad, being both dull and tedious.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

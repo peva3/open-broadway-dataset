@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11391"
 title: "A Catered Affair"
 slug: "a-catered-affair-2008"
@@ -653,6 +653,10 @@ wikipedia:
   summary: "The article is about the stage musical. For the 1956 film, see The Catered Affair.\n\nA Catered Affair is a musical with a book by Harvey Fierstein and music and lyrics by John Bucchino. It is based on both the 1956 film The Catered Affair written by Gore Vidal and the original 1955 teleplay from Goodyear Television Playhouse by Paddy Chayefsky, set in 1953 in the Bronx. This is the first of Bucchino's scores produced on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: "Jane and Ralph decide to marry in a simple City Hall ceremony. But Jane's mother, bereaved from her son's death in the Korean War, envisions a lavish affair and strains family relationships and finances to plan the wedding she has always wanted."
+  source: "playbill"
+  url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
 awards:
   - id: "tony-2008-actor-musical-04"
     award: "tony"
@@ -924,7 +928,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034"
-  - id: "playbill-11391-2008-outstanding-new-broadway-musical-00"
+  - id: "playbill-11391-2008-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2008
     category: "Outstanding New Broadway Musical"
@@ -946,7 +950,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1248,11 +1251,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jane and Ralph decide to marry in a simple City Hall ceremony. But Jane's mother, bereaved from her son's death in the Korean War, envisions a lavish affair and strains family relationships and finances to plan the wedding she has always wanted.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1260,6 +1264,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Catered Affair](https://en.wikipedia.org/wiki/A_Catered_Affair) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-catered-affair-walter-kerr-theatre-vault-0000010034): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

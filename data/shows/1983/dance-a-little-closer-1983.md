@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4171"
 title: "Dance a Little Closer"
 slug: "dance-a-little-closer-1983"
@@ -506,6 +506,10 @@ wikipedia:
   summary: "Dance a Little Closer is a musical with a book and lyrics by Alan Jay Lerner and music by Charles Strouse. The story is an updated version of Robert E. Sherwood's 1936 antiwar comedy Idiot's Delight."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314202"
 title: "Women Go On Forever"
 slug: "women-go-on-forever-1927"
@@ -196,6 +196,10 @@ wikipedia:
   summary: "Women Go on Forever is a 1931 American pre-Code drama film directed by Walter Lang and starring Clara Kimball Young. It was written by Daniel Nathan Rubin, adapted from the 1927 play of the same name starring Mary Boland and James Cagney."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

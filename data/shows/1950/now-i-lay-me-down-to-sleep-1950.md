@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321099"
 title: "Now I Lay Me Down to Sleep"
 slug: "now-i-lay-me-down-to-sleep-1950"
@@ -442,6 +442,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321099-1950-theatre-world-award-00"
     award: "Theatre World Award"

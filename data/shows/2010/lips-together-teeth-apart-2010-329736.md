@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329736"
 title: "Lips Together, Teeth Apart"
 slug: "lips-together-teeth-apart-2010"
@@ -56,6 +56,10 @@ wikipedia:
   summary: "Lips Together, Teeth Apart is a 1991 American play written by Terrence McNally. The play which premiered Off-Broadway, concerns two straight couples who spend a weekend in a gay community."
   plot: "A gay community in Fire Island provides an unlikely setting for two straight couples spending the Fourth of July weekend in a house inherited by Sally from her brother who died of AIDS. Through monologues unheard by the others, the characters reveal a desperate sense of individual isolation. The only people these four characters find more alien are the unseen gay men partying in the houses on either side of them. \"As they divert themselves from their own mortality with food, cocktails, the New York Times crossword puzzle, fireworks, charades, and biting jabs at each other and the boys next door, the two couples find little to celebrate about themselves or their country on its birthday.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

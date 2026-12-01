@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322100"
 title: "Cock-A-Doodle Dandy"
 slug: "cock-a-doodle-dandy-1969"
@@ -213,6 +213,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

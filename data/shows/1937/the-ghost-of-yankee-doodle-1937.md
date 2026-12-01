@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318258"
 title: "The Ghost of Yankee Doodle"
 slug: "the-ghost-of-yankee-doodle-1937"
@@ -223,6 +223,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

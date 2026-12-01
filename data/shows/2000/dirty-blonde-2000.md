@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4246"
 title: "Dirty Blonde"
 slug: "dirty-blonde-2000"
@@ -529,6 +529,10 @@ wikipedia:
   summary: "Dirty Blonde is a play by Claudia Shear. The play ran Off-Broadway and on Broadway in 2000. It involves two fans of Mae West who discover their shared passion for her, and for each other."
   plot: null
   awards_text: null
+synopsis:
+  text: "Mae West material courtesy of the Estate of Mae West by the Roger Richman Agency."
+  source: "playbill"
+  url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
 awards:
   - id: "tony-2000-actress-play-04"
     award: "tony"
@@ -687,7 +691,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -921,11 +924,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Mae West material courtesy of the Estate of Mae West by the Roger Richman Agency.
+
+*Synopsis from [Playbill](https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -933,6 +937,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dirty Blonde (play)](https://en.wikipedia.org/wiki/Dirty_Blonde_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3565"
 title: "Bless You All"
 slug: "bless-you-all-1950"
@@ -963,6 +963,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1951-costume-designer-00"
     award: "tony"

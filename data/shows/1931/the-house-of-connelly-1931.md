@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314136"
 title: "The House of Connelly"
 slug: "the-house-of-connelly-1931"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "The House of Connelly is a 1931 Broadway two-act drama written by \nPaul Green, produced by the Group Theatre in association with The Theatre Guild and staged by Lee Strasberg and Cheryl Crawford. It ran for 91 performances from September 28, 1931 to November 14, 1931 at the Martin Beck Theatre and then from November 16, 1931 to \nJanuary 2, 1932 at the Mansfield Theatre. It was the inaugural production of the Group Theatre.\nIt was adapted into the 1934 film Carolina directed by Henry King and starring Janet Gaynor, \nLionel Barrymore and Robert Young."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

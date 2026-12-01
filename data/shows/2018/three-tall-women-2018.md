@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332100"
 title: "Three Tall Women"
 slug: "three-tall-women-2018"
@@ -396,6 +396,10 @@ wikipedia:
   summary: "Three Tall Women is a two-act play by Edward Albee that premiered at Vienna's English Theatre in 1991. The three unnamed women, one in her 90s, one in her 50s, and one in her 20s, are referred to in the script as A, B, and C. The character of A, the oldest woman, is based in part on Albee's mother. In the first act, B is the caretaker and C is the lawyer for A, while in the second act they become personifications of A from earlier in her life.\nAn off-Broadway production of Three Tall Women in 1994 won numerous awards, including the Pulitzer Prize for Drama, Albee's third Pulitzer. Critics widely considered the play a return to form for Albee, after a string of critically derided plays in the 1980s. Three Tall Women premiered on Broadway in 2018, again earning significant acclaim, including star Glenda Jackson winning the Tony Award for Best Actress."
   plot: "The play opens with the three major characters together in A's bedroom. Throughout the scene, A does most of the talking, frequently reminiscing and telling stories about her life. B humors her, while helping her do everyday things that have become difficult to do alone (sitting down, going to the bathroom, getting into bed). C, while getting a rare word in edgewise about the duties she is there to accomplish, is most often deterred by A's slipping into long-winded storytelling. C often challenges A's contradictory and nonsensical statements, but she is discouraged by B, who is clearly used to A and her habits. Act 1 ends when A, in the middle of one of her stories, has a stroke.\n\nThe play picks up with a mannequin of A lying in a bed. A, B, and C are no longer the separate entities of Act 1, but represent A at different times in her life (their ages corresponding to those of A, B, and C in Act 1). Since A, B, and C in this act are all very coherent (unlike the senile A of Act 1), the audience gets a much clearer insight into the woman's past.\nAt one point, the son comes in to sit by the mannequin. A and B (who are invisible to him) are not happy to see him, because of the rift between them. C (also unseen by the son) is none the wiser, because she is from a period in the woman's life before her marriage. He says nothing throughout, and leaves before the end of the play.\nThe play ends with A, B, and C debating about the happiest moment in their life. A has the last word, saying, \"That's the happiest moment. When it's all done. When we stop. When we can stop.\""
   awards_text: null
+synopsis:
+  text: "Three women of different ages talk about their lives and their relationships with their families. Gradually it emerges that they may all be the same woman."
+  source: "playbill"
+  url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
 awards:
   - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"
@@ -472,7 +476,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
-  - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
+  - id: "playbill-332100-2018-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2018
     category: "Outstanding Actress in a Play"
@@ -547,7 +551,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
-  - id: "playbill-332100-2018-distinguished-performance-00"
+  - id: "playbill-332100-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -577,7 +581,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
-  - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
+  - id: "playbill-332100-2018-outstanding-actress-in-a-play-02"
     award: "Outstanding Actress in a Play"
     year: 2018
     category: "Outstanding Actress in a Play"
@@ -607,7 +611,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
-  - id: "playbill-332100-2018-outstanding-director-of-a-play-00"
+  - id: "playbill-332100-2018-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2018
     category: "Outstanding Director of a Play"
@@ -622,7 +626,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
-  - id: "playbill-332100-2018-outstanding-revival-of-a-play-00"
+  - id: "playbill-332100-2018-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2018
     category: "Outstanding Revival of a Play"
@@ -859,5 +863,6 @@ The play ends with A, B, and C debating about the happiest moment in their life.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Tall Women](https://en.wikipedia.org/wiki/Three_Tall_Women) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

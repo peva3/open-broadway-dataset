@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318280"
 title: "Prelude to Exile"
 slug: "prelude-to-exile-1936"
@@ -171,6 +171,10 @@ wikipedia:
   summary: "Prelude to Exile is a 1936 American play by William J. McNally."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322966"
 title: "The World of Suzie Wong"
 slug: "the-world-of-suzie-wong-1958"
@@ -498,6 +498,10 @@ wikipedia:
   summary: "The World of Suzie Wong is a 1958-premiered stage play, adapted from the eponymous 1957 novel by Richard Mason, The World of Suzie Wong. The play was in turn adapted into the 1960 Hollywood British-American feature film The World of Suzie Wong. The novel was adapted into a play by playwright Paul Osborn. It is one of the major elements of the Suzie Wong franchise."
   plot: "The play dramatizes the story of the eponymous Richard Mason novel, The World of Suzie Wong, upon which it is based."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-costume-designer-02"
     award: "tony"
@@ -529,7 +533,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-world-of-suzie-wong-broadhurst-theatre-vault-0000002068"
-  - id: "playbill-322966-1959-theatre-world-award-00"
+  - id: "playbill-322966-1959-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1959
     category: "Theatre World Award"

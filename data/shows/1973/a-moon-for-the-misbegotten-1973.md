@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323540"
 title: "A Moon for the Misbegotten"
 slug: "a-moon-for-the-misbegotten-1973"
@@ -204,6 +204,10 @@ wikipedia:
   summary: "A Moon for the Misbegotten is a play in four acts by Eugene O'Neill. The play is a sequel to O'Neill's Long Day's Journey into Night, with the Jim Tyrone character as an older version of Jamie Tyrone. He began drafting the play late in 1941, set it aside after a few months and returned to it a year later, completing the text in 1943 – his final work, as his failing health made it physically impossible for him to write. The play premiered on Broadway in 1957 and has had four Broadway revivals, plus a West End engagement."
   plot: "Set in a dilapidated Connecticut house in early September 1923, the play focuses on three characters: Josie, a domineering Irish woman with a quick tongue and a ruined reputation, her conniving father, tenant farmer  and bullying widower Phil Hogan, and James Tyrone, Jr., Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother.\nThe play begins with Mike, the last of Hogan's three sons, leaving the farm. As a joke during one of their drunken bouts, Tyrone threatens to sell his land to his hated neighbor, T. Steadman Harder, and evict Hogan. Hogan creates a scheme in which Josie will get Tyrone drunk, seduce him, and blackmail him. Josie and Tyrone court in the moonlight.\nThe scheme falls through when Josie finds out that Tyrone isn't going to sell the land to Harder after all. Tyrone tells Josie the story of how, after his mother died, he traveled back East on the train, and hired a blonde prostitute for $50 a night to overcome his grief.\nThe four-act play ends with James Tyrone leaving for New York to handle his mother's estate, apparently to die soon of complications from alcoholism."
   awards_text: "2007\nBest Actress in a Play, Eve Best (nominee)\n2000\nTony Award, Best Revival of a Play (nominee)\nTony Award, Best Actor in Play, Byrne (nominee)\nTony Award, Best Actress in a Play, Jones (nominee)\nTony Award, Best Featured Actor in a Play, Dotrice (winner)\n1984\nTony Award, Best Actress in a Play, Nelligan (nominee)\nTony Award, Best Lighting Design, Marc B. Weiss (nominee)\nTony Award, Best Direction of a Play (nominee)\nTony Award, Best Reproduction (nominee)\n1973\nAcademy Playhouse, Lake Forest, Illinois, Producers Marshall Migatz and William T. Gardner\n1974\nTony Award, Best Actor in Play, Robards (nominee)\nTony Award, Best Actress in a Play, Dewhurst (winner)\nTony Award, Best Featured Actor in a Play, Flanders (winner)\nTony Award, Best Lighting Design, Ben Edwards (nominee)\nTony Award, Best Direction of a Play, Quintero (winner)\nTony Award, Special Award, Elliot Martin (recipient)\nTony Award, Special Award, Lester Osterman Productions (recipient)\n1958\nTony Award, Best Actress in a Play, Hiller (nominee)"
+synopsis:
+  text: "Set in a dilapidated Connecticut farmhouse in 1923, this American classic centers on Josie, a towering Irish woman with a quick tongue and a ruined reputation; her conniving father, Phil Hogan; and Jim Tyrone, Hogan's landlord and drinking companion, a cynical alcoholic haunted by the death of his mother."
+  source: "playbill"
+  url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
 awards:
   - id: "tony-1974-actor-play-02"
     award: "tony"
@@ -295,7 +299,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
-  - id: "playbill-323540-1974-outstanding-performance-00"
+  - id: "playbill-323540-1974-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1974
     category: "Outstanding Performance"
@@ -310,7 +314,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396"
-  - id: "playbill-323540-1974-outstanding-performance-00"
+  - id: "playbill-323540-1974-outstanding-performance-02"
     award: "Outstanding Performance"
     year: 1974
     category: "Outstanding Performance"
@@ -550,5 +554,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

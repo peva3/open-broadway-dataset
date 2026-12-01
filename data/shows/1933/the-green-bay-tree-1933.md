@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317417"
 title: "The Green Bay Tree"
 slug: "the-green-bay-tree-1933"
@@ -115,6 +115,10 @@ wikipedia:
   summary: "The Green Bay Tree is a 1933 three-act drama written by Mordaunt Shairp that explores a \"half-suggested homosexual relationship\" between a man and his protégé or, in the words of one critic \"a rich hot-house sybarite\" and someone \"he adopted at a tender age and has reared in emasculating luxury\". It was included in Burns Mantle's The Best Plays of 1933-1934.\nThe play premiered at St Martin's Theatre in London's West End on 25 January 1933 and had a highly successful run of 217 performances, closing on 19 August 1933. It was directed by Marguerite Rea and the cast included Hugh Williams (the author's stepson) as Julian, Catherine Lacey as Leonora, Frank Vosper as Mr. Dulcimer, Herbert Lomas as Mr. Owen and Henry Hewitt as Trump.\nIts Broadway premiere was produced and staged by Jed Harris with scenic design by Robert Edmond Jones. The play was a hit, running for 166 performances from 20 October 1933 to March 1934 at the Cort Theatre. Laurence Olivier appeared as Julian, Jill Esmond as Leonora, James Dale as Mr. Dulcimer, O. P. Heggie as Mr Owen and Leo G. Carroll as Trump. It was Heggie's final Broadway role. Harris's direction was lauded for its subtlety. Decades later, Olivier …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

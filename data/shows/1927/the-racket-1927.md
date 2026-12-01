@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317515"
 title: "The Racket"
 slug: "the-racket-1927"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "The Racket is a 1927 Broadway three-act drama written by Bartlett Cormack\nand produced by Alexander McKaig. It ran for 119 performances from November 22, 1927, to March 1928 at the \nAmbassador Theatre. Edward G. Robinson had a major role as a \nsnarling gangster, which led to his being cast in similar film roles. It was included in Burns Mantle's \nThe Best Plays of 1927-1928.\nIt was adapted as a silent feature film also titled The Racket in 1928 and\nthe 1951 film noir remake The Racket, starring Robert Mitchum."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

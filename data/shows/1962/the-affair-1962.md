@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321425"
 title: "The Affair"
 slug: "the-affair-1962"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "The Affair is a 1962 play by Ronald Millar based on the novel by C. P. Snow.\nThis novel was also adapted for Australian TV in 1965."
   plot: "A group of professors at Cambridge University try to hire an old colleague back even though they all don't like him, they all agree he was dismissed unfairly."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

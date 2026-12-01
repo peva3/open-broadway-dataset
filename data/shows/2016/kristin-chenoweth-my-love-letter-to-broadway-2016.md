@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331634"
 title: "Kristin Chenoweth: My Love Letter to Broadway"
 slug: "kristin-chenoweth-my-love-letter-to-broadway-2016"
@@ -157,6 +157,10 @@ wikipedia:
   summary: "Kristin Chenoweth: My Love Letter to Broadway is a 2016 musical revue-style concert, written for and starring American singer and actress Kristin Chenoweth. The show was directed by Richard Jay-Alexander, with musical direction by Mary Mitchell Campbell, and produced by James L. Nederlander. The show was a limited engagement of 12 performances at Broadway's Lunt-Fontanne Theatre from November 2 through 13, 2016."
   plot: null
   awards_text: null
+synopsis:
+  text: "An intimate evening of romance, glamour and laughter, this must-see performance will remind you why you first fell head-over-heels for Broadway… and its most enchanting star! Kristin Chenoweth will perform a handpicked selection of musical theater favorites, including songs from her upcoming album The Art of Elegance, her first album of American Songbook classics."
+  source: "playbill"
+  url: "https://playbill.com/production/kristin-chenoweth-my-love-letter-to-broadway-lunt-fontanne-theatre-2016-2017"
 awards: []
 source_material:
   work: null
@@ -168,7 +172,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -325,13 +328,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An intimate evening of romance, glamour and laughter, this must-see performance will remind you why you first fell head-over-heels for Broadway… and its most enchanting star! Kristin Chenoweth will perform a handpicked selection of musical theater favorites, including songs from her upcoming album The Art of Elegance, her first album of American Songbook classics.
+
+*Synopsis from [Playbill](https://playbill.com/production/kristin-chenoweth-my-love-letter-to-broadway-lunt-fontanne-theatre-2016-2017).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -342,4 +346,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kristin Chenoweth: My Love Letter to Broadway](https://en.wikipedia.org/wiki/Kristin_Chenoweth%3A_My_Love_Letter_to_Broadway) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/kristin-chenoweth-my-love-letter-to-broadway-lunt-fontanne-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

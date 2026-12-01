@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321275"
 title: "Night of the Auk"
 slug: "night-of-the-auk-1956"
@@ -134,6 +134,10 @@ wikipedia:
   summary: "Night of the Auk is a 1956 Broadway drama in three acts written by Arch Oboler. It is a science fiction drama in blank verse about space travelers returning to Earth after the first Moon landing. The play was based on Oboler's radio play Rocket from Manhattan, which aired as part of Arch Oboler's Plays in September 1945. Night of the Auk was published in book form in 1958."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

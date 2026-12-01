@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-littlebearridgeroad-2025-10-12"
 title: "Little Bear Ridge Road"
 slug: "little-bear-ridge-road-2025"
@@ -228,6 +228,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Set on the remote edge of a small Idaho town, LITTLE BEAR RIDGE ROAD centers on a razor-tongued aunt and her long-estranged nephew who find themselves suddenly back in each other’s lives—two lonely souls with a crumbling house to sell and a tangled history to unravel. Bitingly funny and quietly explosive, LITTLE BEAR RIDGE ROAD lays bare our messy, human need to reach across voids for one another, even when it shakes us to the bone."
+  source: "playbill"
+  url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
 awards:
   - id: "tony-2026-best-play-03"
     award: "tony"
@@ -315,7 +319,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -485,13 +488,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Set on the remote edge of a small Idaho town, LITTLE BEAR RIDGE ROAD centers on a razor-tongued aunt and her long-estranged nephew who find themselves suddenly back in each other’s lives—two lonely souls with a crumbling house to sell and a tangled history to unravel. Bitingly funny and quietly explosive, LITTLE BEAR RIDGE ROAD lays bare our messy, human need to reach across voids for one another, even when it shakes us to the bone.
+
+*Synopsis from [Playbill](https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -502,6 +506,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

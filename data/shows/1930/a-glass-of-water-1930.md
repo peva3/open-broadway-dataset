@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317484"
 title: "A Glass of Water"
 slug: "a-glass-of-water-1930"
@@ -146,6 +146,10 @@ wikipedia:
   summary: "A Glass of Water may refer to:\n\nA Glass of Water (play), an 1842 play by the French writer Eugene Scribe\nA Glass of Water (1923 film), a 1923 German film\nA Glass of Water (1960 film), a 1960 German film\nA Glass of Water (1979 film), a 1979 Russian film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332129"
 title: "Head Over Heels"
 slug: "head-over-heels-2018"
@@ -792,6 +792,10 @@ wikipedia:
   summary: "Head Over Heels is a jukebox musical comedy with music and lyrics from the catalog of The Go-Go's and its lead singer and most successful solo artist, Belinda Carlisle. Jeff Whitty conceived the show and wrote the original book, which was then adapted by James Magruder after Whitty left the show due to conflict with incoming director Michael Mayer. The plot of the show is adapted from The Countess of Pembroke's Arcadia written by Sir Philip Sidney in the 16th century. Head Over Heels opened at the Oregon Shakespeare Festival in June 2015, running for five months in their outdoor theater. Three years later, after Whitty's departure, Head Over Heels opened on Broadway on July 26, 2018, at the Hudson Theatre; its final Broadway performance was January 6, 2019. Licensing rights for future productions were acquired by Broadway Licensing in 2018. A cast album was released on October 12, 2018."
   plot: null
   awards_text: null
+synopsis:
+  text: "A mash-up of posh and punk, Head Over Heels is an unpredictable, Elizabethan romp about a royal family that must prevent an oracle's prophecy of doom. In order to save their beloved kingdom, the family embarks on an extravagant journey wrought with mistaken identities, jealous lovers, sexual awakening, scandal and self-discovery, where everything (and everyone) is not quite what it seems."
+  source: "playbill"
+  url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
 awards:
   - id: "playbill-332129-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
     award: "Outstanding Production of a Broadway or Off-Broadway Musical"
@@ -936,7 +940,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1196,12 +1199,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A mash-up of posh and punk, Head Over Heels is an unpredictable, Elizabethan romp about a royal family that must prevent an oracle's prophecy of doom. In order to save their beloved kingdom, the family embarks on an extravagant journey wrought with mistaken identities, jealous lovers, sexual awakening, scandal and self-discovery, where everything (and everyone) is not quite what it seems.
+
+*Synopsis from [Playbill](https://playbill.com/production/head-over-heelshudson-theatre-2018-2019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1209,5 +1213,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Head over Heels (musical)](https://en.wikipedia.org/wiki/Head_over_Heels_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/head-over-heelshudson-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

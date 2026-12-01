@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321558"
 title: "The Killing of Sister George"
 slug: "the-killing-of-sister-george-1966"
@@ -154,6 +154,10 @@ wikipedia:
   summary: "The Killing of Sister George is a 1964 play by Frank Marcus that was later adapted into a 1968 film directed by Robert Aldrich."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1967-actress-play-00"
     award: "tony"

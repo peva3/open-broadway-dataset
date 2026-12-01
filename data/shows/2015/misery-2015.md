@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331274"
 title: "Misery"
 slug: "misery-2015"
@@ -325,6 +325,10 @@ wikipedia:
   summary: "Stephen King's 1987 novel Misery has been adapted as a play several times, notably by Simon Moore and William Goldman, who also wrote the 1990 film."
   plot: null
   awards_text: null
+synopsis:
+  text: "Successful romance novelist Paul Sheldon is rescued from a car crash by his 'Number One Fan,' Annie Wilkes, and wakes up captive in her secluded home. While Paul is convalescing, Annie reads the manuscript to his newest novel and becomes enraged when she discovers the author has killed off her favorite character, Misery Chastain. Annie forces Paul to write a new 'Misery' novel, and he quickly realizes Annie has no intention of letting him go anywhere. This nail biting cat-and-mouse-game will have you at the edge of your seat."
+  source: "playbill"
+  url: "https://playbill.com/productions/misery-broadhurst-theatre-vault-0000014136"
 awards:
   - id: "tony-2016-actress-play-01"
     award: "tony"
@@ -364,7 +368,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -566,12 +569,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Successful romance novelist Paul Sheldon is rescued from a car crash by his 'Number One Fan,' Annie Wilkes, and wakes up captive in her secluded home. While Paul is convalescing, Annie reads the manuscript to his newest novel and becomes enraged when she discovers the author has killed off her favorite character, Misery Chastain. Annie forces Paul to write a new 'Misery' novel, and he quickly realizes Annie has no intention of letting him go anywhere. This nail biting cat-and-mouse-game will have you at the edge of your seat.
+
+*Synopsis from [Playbill](https://playbill.com/productions/misery-broadhurst-theatre-vault-0000014136).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -579,6 +583,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Misery (play)](https://en.wikipedia.org/wiki/Misery_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/misery-broadhurst-theatre-vault-0000014136): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

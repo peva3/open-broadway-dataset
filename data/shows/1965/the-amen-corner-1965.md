@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321520"
 title: "The Amen Corner"
 slug: "the-amen-corner-1965"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "The Amen Corner is a three-act play by James Baldwin. It was Baldwin's first work for the stage following the success of his novel Go Tell It on the Mountain. The drama was first published in 1954, and inspired a short-lived 1983 Broadway musical adaptation with the slightly truncated title, Amen Corner. In the UK, Anton Philips's production of the play at the Tricycle Theatre in 1987 was the first black-produced and directed play to transfer to the West End of London, staged at the Lyric Theatre in Shaftesbury Avenue (12 March – 30 May 1987). Phillips directed a revival of the play, again at The Tricycle, in 1999. The play was revived at the National Theatre in London in the summer of 2013.\nActress Juanita Moore was a friend of both Marlon Brando and Baldwin. She asked Brando to lend Baldwin $75 to write The Amen Corner. The Original Cambridge Players took a Los Angeles premiere of James Baldwin's The Amen Corner to Broadway at the Ethel Barrymore Theater in April 1965. Produced by Maria Cole, the production was directed by Frank Silvera, with Scenic Design by Vantile Whitfield.\nInternet Broadway Database(IBDB) Broadway Cast: Art Evans, Gertude Jeanette, Amentha Dymally, Whitman …"
   plot: "The play addresses themes of the role of a church in an African-American family and the effect of a poverty born of racial prejudice on an African-American community.\nThe Amen Corner takes place in two settings: a \"corner\" church in Harlem and the apartment dwelling of Margaret Alexander, the church pastor, and of her son, David, and sister Odessa. After giving a fiery Sunday morning sermon, Margaret is confronted by the unexpected arrival of her long-estranged husband, Luke, who collapses from illness shortly thereafter. Their son, David, along with several elders of the congregation, learn from Luke that, while Margaret had led everyone to believe that he had abandoned her with their son years ago, it was in fact Margaret who had left a dysfunctional Luke and pursued a religious life. This information precipitates confrontations between Margaret and her son, her congregation, and her estranged husband, regarding what they perceive as the hypocritical nature of her religious convictions, and the breakup of her family.\nAfter an important conversation with his dying father, David informs Margaret that he is leaving home to pursue his calling as a jazz musician. On his deathbed, Luke declares to Margaret that he has always loved her, and that she should not have left him. Finally, Margaret’s congregation decides to oust her, based on their perception that she unjustly ruined her own family in the name of religion. Only after losing her son, her husband, and her congregation, does Margaret finally realize that she should not have used religion as an excuse to escape the struggles of life and love, but that \"To love the Lord is to love all His children—all of them, everyone!—and suffer with them and rejoice with them and never count the cost!\""
   awards_text: null
+synopsis:
+  text: "In a small, God-fearing church on a street corner in Harlem, devout pastor Margaret Anderson is confronted with her complicated past. Her estranged husband returns provoking conflict in her family putting their son at a crossroads. Will Margaret find forgiveness? Will the congregation accept the complexities of life? Or will both remain unyielding in their religious convictions? James Baldwin’s scalding and exultant masterpiece of the modern American theatre, proves it is faith and the love we have for our community that sees us through."
+  source: "playbill"
+  url: "https://playbill.com/productions/the-amen-cornerbroadway-ethel-barrymore-theatre-1965"
 awards:
   - id: "tony-1965-actress-play-02"
     award: "tony"
@@ -471,5 +475,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Amen Corner](https://en.wikipedia.org/wiki/The_Amen_Corner) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/the-amen-cornerbroadway-ethel-barrymore-theatre-1965): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

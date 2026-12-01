@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323646"
 title: "Love Letters"
 slug: "love-letters-1989"
@@ -326,6 +326,10 @@ wikipedia:
   summary: "Love Letters is a play by A. R. Gurney that was a finalist for the Pulitzer Prize for Drama. The play centers on two characters, Melissa Gardner and Andrew Makepeace Ladd III. Using the epistolary form sometimes found in novels, they sit side by side at tables and read the notes, letters and cards – in which over nearly 50 years, they discuss their hopes and ambitions, dreams and disappointments, victories and defeats – that have passed between them throughout their separated lives.\nThe play is a performance favorite for busy name actors, for it requires little preparation, and lines need not be memorized. It was first performed by the playwright himself with Holland Taylor at the New York Public Library, then opened in 1988 at the Long Wharf Theatre in New Haven, Connecticut, with Joanna Gleason and John Rubinstein."
   plot: null
   awards_text: null
+synopsis:
+  text: "Told through a lifetime of letters, we meet Melissa Gardner and Andrew Makepeace Ladd III who have been writing to each other since childhood. For more than 50 years, they’ve grown together, confiding their hopes, dreams, triumphs, and disappointments in one another. They share a deep closeness that is at once charmingly funny and a poignant portrait of human connection."
+  source: "playbill"
+  url: "https://playbill.com/production/love-letters-edison-theatre-vault-0000013329"
 awards: []
 source_material:
   work: null
@@ -338,7 +342,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -517,14 +520,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Told through a lifetime of letters, we meet Melissa Gardner and Andrew Makepeace Ladd III who have been writing to each other since childhood. For more than 50 years, they’ve grown together, confiding their hopes, dreams, triumphs, and disappointments in one another. They share a deep closeness that is at once charmingly funny and a poignant portrait of human connection.
+
+*Synopsis from [Playbill](https://playbill.com/production/love-letters-edison-theatre-vault-0000013329).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -535,4 +539,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Letters (play)](https://en.wikipedia.org/wiki/Love_Letters_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/love-letters-edison-theatre-vault-0000013329): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

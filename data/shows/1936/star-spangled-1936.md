@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317401"
 title: "Star Spangled"
 slug: "star-spangled-1936"
@@ -150,6 +150,10 @@ wikipedia:
   summary: "Star Spangled is a 1936 comedic play by Robert Ardrey. It was his first play produced on Broadway and resulted in Ardrey being awarded a Guggenheim fellowship."
   plot: "Brooks Atkinson, writing for The New York Times, gave this description of the play:\n\nSomewhere in the northwest side of Chicago in the Polish district live the Dzieszienewskis, the mother being an immigrant, the children being assimilated Americans and ambitious. She is an unprincipled strumpet whose blood boils in the Spring. Taking America as they have learned it from notorious Americans, her children are versatile nincompoops. One son is a melancholy baseball player in the Texas League, another is studying to be a cheap politician, a third is president of the Killers Club in the State penitentiary, and the daughter is a chorus girl who dreams of Hollywood.\nThe plot of the play revolves around the imprisoned son, who has escaped for a weekend in order to see his family, and incidentally, to kill the Polish politician who set him up eight years earlier. He plans on returning to prison before he is known to be missing."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

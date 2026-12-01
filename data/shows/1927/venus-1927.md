@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318439"
 title: "Venus"
 slug: "venus-1927"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Venus is a 1996 play written by American playwright Suzan-Lori Parks about the life of Khoekhoe woman Sarah Baartman. Set during the 19th century, the play opens in South Africa where Baartman was born, before transitioning to Europe as Baartman begins to perform in freak shows in London. The play then transitions to Paris where she continues her freak show act before dying in 1815 after being under the study of a group of French scientists led by Georges Cuvier. Her deceased body becomes the subject of a pseudoscientific autopsy that focuses on Baartman's steatopygia– a condition which Cuvier (who appears as the Baron Docteur in Venus), uses to his academic advantage. Parks' work is not intended to be historically accurate, but rather uses the concept of Baartman's career to explore colonialism, racialization, and the historical sexualization of Black women; as Parks explains, \"most of it's fabricated... It's questioning the history of history... It embraces the unrecorded truth.\" Venus won 2 OBIE Awards in 1995–1996."
   plot: null
   awards_text: "1995–1996 OBIE Award for Playwriting for Suzan-Lori Parks\n1995–1996 OBIE Award for Distinguished Performance by an Actress for Adina Porter"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

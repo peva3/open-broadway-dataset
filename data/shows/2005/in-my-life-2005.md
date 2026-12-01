@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9902"
 title: "In My Life"
 slug: "in-my-life-2005"
@@ -538,6 +538,10 @@ wikipedia:
   summary: "In My Life was a 2005 Broadway musical with music, lyrics, and book by Joseph Brooks.\nDescribed by Playbill as being \"generally regarded\" to be \"one of the strangest shows ever to have graced a Broadway stage\", it told the story of a romance between a journalist with obsessive–compulsive disorder (OCD) and a singer-songwriter with Tourette's syndrome and later a brain tumor; as they fall in love, they are observed by an angel in Heaven who decides that their story would make a great \"reality opera\". Also involved in the tale are the songwriter's dead mother and sister, as well as God himself.\nWritten entirely by Brooks, the show opened on Broadway on October 20, 2005, in a production also directed by Brooks; after receiving uniformly negative reviews, it closed on December 11, 2005, after 61 performances and 23 previews. No cast recording was made of the show's songs, and the libretto has never been published."
   plot: "The story centers around a love story between two people: Jenny, who works at the Village Voice processing personal ads, and who has obsessive–compulsive disorder (OCD), and J.T., a singer-songwriter with Tourette's syndrome who also shouts the word \"lemon\" whenever he is happy. As they meet and connect, they are observed from Heaven by an angel, Winston, who decides that their story would make a great \"reality opera\" – and since opera is often tragic, Winston decides to increase the drama by giving J.T. a brain tumor. They are also overseen by J.T.'s mother, Liz, and his little sister Vera, who were both killed in a car crash by a drunk driver who is also in Heaven; and by the Lord himself, who wants a vacation from his work as God and goes by the name \"Al\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

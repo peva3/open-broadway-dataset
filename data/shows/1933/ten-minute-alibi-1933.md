@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318314"
 title: "Ten Minute Alibi"
 slug: "ten-minute-alibi-1933"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Ten Minute Alibi is a 1933 crime thriller play by the British author Anthony Armstrong. It premiered at the Embassy Theatre in Swiss Cottage on 2 January 1933, before transferring to London's West End. It ran for 857 performances between 8 February 1933 and 26 January 1935, initially at the Haymarket Theatre before switching to the Phoenix Theatre. The London cast included Anthony Ireland, Robert Douglas, Bernard Lee, George Merritt, Charles Hickman, Celia Johnson, Jessica Tandy, Gillian Maude and Aileen Marson. It was directed by Sinclair Hill. A Broadway version at the Ethel Barrymore Theatre ran for 89 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

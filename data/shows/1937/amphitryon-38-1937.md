@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317384"
 title: "Amphitryon 38"
 slug: "amphitryon-38-1937"
@@ -195,6 +195,10 @@ wikipedia:
   summary: "Amphitryon 38  is a play written in 1929 by the French dramatist Jean Giraudoux, the number in the title being Giraudoux's whimsical approximation of how many times the story had been told on stage previously."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

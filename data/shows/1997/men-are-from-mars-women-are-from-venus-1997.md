@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324065"
 title: "Men are from Mars, Women are From Venus"
 slug: "men-are-from-mars-women-are-from-venus-1997"
@@ -109,6 +109,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

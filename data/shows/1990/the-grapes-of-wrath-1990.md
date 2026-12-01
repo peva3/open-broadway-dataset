@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323955"
 title: "The Grapes of Wrath"
 slug: "the-grapes-of-wrath-1990"
@@ -637,6 +637,10 @@ wikipedia:
   summary: "The Grapes of Wrath is a 1988 play adapted by Frank Galati from the classic 1939 John Steinbeck novel of the same name, with incidental music by Michael Smith. The play debuted at the Steppenwolf Theatre in Chicago, followed by a May 1989 production at the La Jolla Playhouse in San Diego and a June 1989 production at the Royal National Theatre in London. After eleven previews, the Broadway production, directed by Galati, opened on March 22, 1990 at the Cort Theatre, where it ran for 188 performances. The cast included Gary Sinise, Kathryn Erbe, Terry Kinney, Jeff Perry, Lois Smith, Sally Murphy, Francis Guinan, and Stephen Bogardus. The play was adapted for television in 1990 for the PBS series American Playhouse.\nA new production opened on 25 July 2024 at the Lyttleton Theatre, part of the National Theatre.  The cast included Harry Treadaway, Cherry Jones, Greg Hicks, Natey Jones and Maimuna Memon."
   plot: null
   awards_text: "Awards\n\n1990 Tony Award for Best Play\n2005 2nd in the Nation for High School Productions"
+synopsis:
+  text: "The Joads, a family of sharecroppers in Oklahoma, are driven west by the Depression and the drought of the Dust Bowl, in Frank Galati's adaptation of the John Steinbeck novel."
+  source: "playbill"
+  url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
 awards:
   - id: "tony-1990-actor-featured-role-play-02"
     award: "tony"
@@ -848,7 +852,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488"
-  - id: "playbill-323955-1990-outstanding-actor-in-a-play-00"
+  - id: "playbill-323955-1990-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1990
     category: "Outstanding Actor in a Play"
@@ -917,7 +921,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1176,12 +1179,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Joads, a family of sharecroppers in Oklahoma, are driven west by the Depression and the drought of the Dust Bowl, in Frank Galati's adaptation of the John Steinbeck novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488).*
 
 ## Data Gaps
 
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1191,5 +1195,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grapes of Wrath (play)](https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

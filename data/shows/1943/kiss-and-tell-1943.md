@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322650"
 title: "Kiss and Tell"
 slug: "kiss-and-tell-1943"
@@ -281,6 +281,10 @@ wikipedia:
   summary: "Kiss and Tell is a 1943 Broadway play by F. Hugh Herbert.\nKiss and Tell starred Joan Caulfield as Corliss Archer and Judith Parrish as her friend Mildred Pringle.  The play's great success led to offers from Hollywood for Caulfield, who left the production almost one year to the day from when it opened, and was replaced in her role by her sister Betty Caulfield."
   plot: "Two teenage girls become interested in boys, and the girls' parents are making more problems rather than solving them."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

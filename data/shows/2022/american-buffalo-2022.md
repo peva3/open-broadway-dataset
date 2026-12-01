@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333388"
 title: "American Buffalo"
 slug: "american-buffalo-2022"
@@ -343,6 +343,10 @@ wikipedia:
   summary: "American Buffalo is a 1975 play by American playwright David Mamet that had its premiere in a showcase production at the Goodman Theatre, Chicago. After two additional showcase productions, it opened on Broadway in 1977."
   plot: "Act I takes place at about 11 a.m. Don, who owns the junk shop where the entire play takes place, has sold a buffalo nickel to a customer for $90 but now suspects it is worth considerably more. He and his young gofer, Bob (sometimes called Bobby), plan to steal the coin back. Bob has been keeping watch on the customer's house and reports that he has left for the weekend with a suitcase. Teach, a poker buddy of Don's, arrives and learns of the scheme. He persuades Don that Bob is too inexperienced and untrustworthy for the burglary, and proposes himself as Bob's replacement. Teach suggests they steal the whole coin collection and more. Don insists on their poker buddy Fletcher going with Teach. Teach continues to argue that he can do the job without Fletcher.\nAct II takes place a little before midnight on the same day. Teach and Don make final preparations for the burglary while waiting for Fletcher, who is late. Teach tells Don that Fletcher is a liar and a cheater at cards, and prepares to go commit the burglary on his own. Don tries to persuade him not to take his gun with him when Bob appears at the store. He attempts to sell Don a buffalo nickel, similar to the one Don had sold the customer. When asked where he got the coin, Bob is evasive. Teach suspects that Bob and Fletcher have organized and completed their own burglary behind Don and Teach's backs. He asks Bob where Fletcher is. Bob tells him that Fletcher was mugged by \"some Mexicans\" and is in a hospital, but when Don calls the hospital, they have no record of his admission. Bob claims that he must have been mistaken about the name of the hospital, but the suspicious Teach strikes him on the head with a metal object. Another friend calls, corroborating Bob's story and naming the correct hospital. Don calls the hospital and confirms that Fletcher has been admitted with a broken jaw. Bob confesses that he made up the story about the customer leaving with a suitcase, and that he bought the second nickel from a coin dealer in order to make up with Don for his failure to keep tabs on the customer. Don admonishes Teach for wounding Bob and orders him to get his car so they can take him to the hospital."
   awards_text: null
+synopsis:
+  text: "A bunch of third-rate crooks plot to steal a valuable coin collection."
+  source: "playbill"
+  url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-revival-of-a-play-01"
     award: "tony"
@@ -660,6 +664,7 @@ Flags: `return-engagement`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

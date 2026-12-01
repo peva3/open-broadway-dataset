@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-wanted-2026-10-18"
 title: "Wanted"
 slug: "wanted-2026"
@@ -714,6 +714,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Texas, 1893 — Twin sisters Mary and Martha Clarke are on the run. As Black women who pass for white and hide in plain sight, they straddle a dangerous line between two Americas. When powerful forces close in to keep their family from claiming a future of their own, Mary and Martha are driven to desperate measures to save their mother and their family’s legacy. Forced to do the unthinkable in order to survive, the sisters fight for self-determination, dignity, and an inheritance long denied. Through it all, the Kinfolk, a vibrant chorus of ancestors, guide Mary and Martha forward on an odyssey of sisterhood, rebellion, and freedom. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm and 7:30pm, Thursday @7pm, Friday @7:30pm, Saturday @2pm and 8pm, Sunday @3pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Friday @7:30pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -726,7 +730,6 @@ flags:
 gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -949,13 +952,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Texas, 1893 — Twin sisters Mary and Martha Clarke are on the run. As Black women who pass for white and hide in plain sight, they straddle a dangerous line between two Americas. When powerful forces close in to keep their family from claiming a future of their own, Mary and Martha are driven to desperate measures to save their mother and their family’s legacy. Forced to do the unthinkable in order to survive, the sisters fight for self-determination, dignity, and an inheritance long denied. Through it all, the Kinfolk, a vibrant chorus of ancestors, guide Mary and Martha forward on an odyssey of sisterhood, rebellion, and freedom. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm and 7:30pm, Thursday @7pm, Friday @7:30pm, Saturday @2pm and 8pm, Sunday @3pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Friday @7:30pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 8pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -966,4 +970,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

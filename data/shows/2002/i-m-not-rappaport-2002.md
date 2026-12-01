@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11492"
 title: "I'm Not Rappaport"
 slug: "i-m-not-rappaport-2002"
@@ -373,6 +373,10 @@ wikipedia:
   summary: "I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in 1985."
   plot: "Inspired by two elderly men Gardner met in New York City's Central Park, the play focuses on Nat Moyer, a feisty Jew, and Midge Carter, a cantankerous African-American, who spend their days sitting on a bench. They both mask the realities of aging, sharing tall tales that Nat spins. The play touches on several issues, including society's treatment of the aging, the difficulties dealing with adult children who think they know what's best for their parents, and the dangers that lurk in urban areas.\nIts title comes from an old vaudeville joke, a variation of which evolved into dialogue between the two protagonists:\n\nNat: Hey, Rappaport! I haven't seen you in ages. How have you been?\nMidge: I'm not Rappaport.\nNat: Rappaport, what happened to you? You used to be a short fat guy, and now you're a tall skinny guy.\nMidge: I'm not Rappaport.\nNat: Rappaport, you used to be a young guy with a beard, and now you're an old guy with a mustache.\nMidge: I'm not Rappaport.\nNat: Rappaport, how has this happened? You used to be a cowardly little white guy, and now you're a big imposing black guy.\nMidge: I'm not Rappaport.\nNat: And you changed your name, too!"
   awards_text: "Source: PlaybillVault\n\n1986 Tony Award for Best Play – winner\n1986 Tony Award, Actor in a Play (Hirsch) – winner\n1986 Tony Award, Lighting Design (Play or Musical) (Pat Collins) – winner\n1986 Outer Critics Circle Award, John Gassner Award (Gardner) – winner\n1986 Outer Critics Circle Award, Outstanding Actor in a Play (Hirsch) – winner\n1986 Outer Critics Circle Award, Outstanding New Broadway Play – winner"
+synopsis:
+  text: "A lifelong radical and world-class kibitzer, retiree Nat Moyer spends his afternoons spinning outrageous yarns that both intrigue and infuriate fellow octogenarian Midge Carter, the half-blind building superintendent with whom Nat shares his Central Park bench."
+  source: "playbill"
+  url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000001665"
 awards: []
 source_material:
   work: null
@@ -604,4 +608,5 @@ Nat: And you changed your name, too!
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000001665): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7165"
 title: "Silk Stockings"
 slug: "silk-stockings-1955"
@@ -613,6 +613,10 @@ wikipedia:
   summary: "Silk Stockings is a musical with a book by George S. Kaufman, Leueen MacGrath, and Abe Burrows and music and lyrics by Cole Porter. The musical is loosely based on the Melchior Lengyel story Ninotchka and the 1939 film adaptation it inspired. It ran on Broadway in 1955. This was the last musical that Porter wrote for the stage."
   plot: "Special envoy Nina Yaschenko (Ninotchka) is dispatched from the Soviet Union to rescue three foolish commissars from the pleasures of Paris. Romanced by theatrical agent Steven Canfield, she eventually comes to recognize the virtues of capitalist indulgence. Meanwhile, Peter Boroff, Russia's greatest composer, is being wooed by Janice Dayton, America's swimming sweetheart, to write the score for her first non-aquatic picture, a musical adaptation of War and Peace."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-7165-1955-special-award-00"
     award: "Special Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6327"
 title: "Oh, Captain!"
 slug: "oh-captain-1958"
@@ -781,6 +781,10 @@ wikipedia:
   summary: "Oh, Captain! is a musical comedy based on the 1953 film The Captain's Paradise with music and lyrics by Jay Livingston and Ray Evans and the book by Al Morgan and José Ferrer. The basis of the musical was the 1953 film The Captain's Paradise, which had been written by Alec Coppel and Nicholas Phipps.\nThe musical updated the film's Gibraltar and Algiers setting to London and Paris. The production was dismissed by the critics as a \"tired businessman's show\", but the cast and choreography were much praised.\nA 5-minute dance sequence between Tony Randall (in the title role) and prima ballerina Alexandra Danilova is called \"the best five minutes in the show\" by Ken Mandelbaum."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actor-musical-03"
     award: "tony"

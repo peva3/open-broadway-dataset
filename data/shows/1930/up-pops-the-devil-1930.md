@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318398"
 title: "Up Pops the Devil"
 slug: "up-pops-the-devil-1930"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Up Pops the Devil is a 1931 American pre-Code comedy drama film directed by A. Edward Sutherland. The screenplay concerns an advertising man (Norman Foster) who quits his job to become a novelist, upsetting his wife (Carole Lombard) and straining their marriage.  The film was released by Paramount Pictures. The screenplay is based on a 3-act play of the same name written by Albert Hackett and Frances Goodrich; the play ran on Broadway for 148 performances from September 1930 to January 1931 at the Theatre Masque."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

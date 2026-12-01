@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-lifeofpi-2023-03-12"
 title: "Life of Pi"
 slug: "life-of-pi-2023"
@@ -590,6 +590,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "After a cargo ship sinks in the middle of the vast Pacific Ocean, a sixteen-year-old boy name Pi is stranded on a lifeboat with four other survivors – a hyena, a zebra, an orangutan, and a 450-pound Royal Bengal tiger. Time is against them, nature is harsh, who will survive?"
+  source: "playbill"
+  url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
 awards:
   - id: "tony-2023-best-scenic-design-of-a-play-00"
     award: "tony"
@@ -816,7 +820,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
-  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-00"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-01"
     award: "Outstanding Projection and Video Design"
     year: 2023
     category: "Outstanding Projection and Video Design"
@@ -886,7 +890,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1124,12 +1127,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After a cargo ship sinks in the middle of the vast Pacific Ocean, a sixteen-year-old boy name Pi is stranded on a lifeboat with four other survivors – a hyena, a zebra, an orangutan, and a 450-pound Royal Bengal tiger. Time is against them, nature is harsh, who will survive?
+
+*Synopsis from [Playbill](https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1140,6 +1144,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

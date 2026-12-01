@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2894"
 title: "Rock 'N' Roll! The First 5,000 Years"
 slug: "rock-n-roll-the-first-5-000-years-1982"
@@ -399,6 +399,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

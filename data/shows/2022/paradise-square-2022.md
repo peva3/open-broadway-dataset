@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-paradisesquare-2022-03-20"
 title: "Paradise Square"
 slug: "paradise-square-2022"
@@ -910,6 +910,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s 1863 and in a 20-block area of Manhattan known as the Five Points, Black and Irish Americans live side by side, work together, marry, and for a brief period realize racial harmony. However, the intensifying Civil War soon results in the first-ever Federal draft, leading to riots as Whites are called to enlist while Blacks are barred from serving. Will the hard-won bonds of friendship, community, and family in the Five Points prevail or be severed forever?"
+  source: "playbill"
+  url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-musical-04"
     award: "tony"
@@ -1091,7 +1095,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2022
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1361,7 +1365,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-00"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-05"
     award: "Outstanding Choreography"
     year: 2022
     category: "Outstanding Choreography"
@@ -1376,7 +1380,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-01"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-06"
     award: "Outstanding Choreography"
     year: 2022
     category: "Outstanding Choreography"
@@ -1391,7 +1395,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-02"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-07"
     award: "Outstanding Choreography"
     year: 2022
     category: "Outstanding Choreography"
@@ -1406,7 +1410,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-03"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-08"
     award: "Outstanding Choreography"
     year: 2022
     category: "Outstanding Choreography"
@@ -1436,7 +1440,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
-  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-00"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2022
     category: "Outstanding Actress in a Musical"
@@ -1476,7 +1480,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1794,12 +1797,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s 1863 and in a 20-block area of Manhattan known as the Five Points, Black and Irish Americans live side by side, work together, marry, and for a brief period realize racial harmony. However, the intensifying Civil War soon results in the first-ever Federal draft, leading to riots as Whites are called to enlist while Blacks are barred from serving. Will the hard-won bonds of friendship, community, and family in the Five Points prevail or be severed forever?
+
+*Synopsis from [Playbill](https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1810,6 +1814,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

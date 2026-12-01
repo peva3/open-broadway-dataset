@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311583"
 title: "The Invention Of Love"
 slug: "the-invention-of-love-2001"
@@ -559,6 +559,10 @@ wikipedia:
   summary: "The Invention of Love is a 1997 British play by Tom Stoppard portraying the life of poet A. E. Housman, focusing specifically on his personal life and love for a college classmate. The play is written from the viewpoint of Housman, dealing with his memories at the end of his life, and contains many classical allusions. The Invention of Love won both the Evening Standard Award (U.K.) and the New York Drama Critics Circle Award (U.S.) \nConsidered by many to be Stoppard's finest play, it has been called \"esoteric\". In fact, to demystify the play's many historical and academic references, the New York production team provided the audiences with a 30-page booklet on the political and artistic history of the late-Victorian period. Harold Bloom, a scholar of Walter Pater, contended that the character of Housman and those in his circle are fabulated for dramatic effect, and the play's difficulties are not historical but its own. This clarified, he cited it in 2003 as Stoppard's \"masterpiece to date\"."
   plot: "The play begins with A. E. Housman, dead at age 77, standing on the bank of the river Styx.  About to board the ferry to the afterlife – captained by a petulant Charon – Housman begins to remember moments from his life, starting with his matriculation at Oxford University, where he studied Classics.  The play unfolds in short scenes that trace, primarily, Housman's relationship with Moses Jackson, for whom he harboured a lifelong unrequited love.  The scenes also explore late-Victorian artistic ideals, and  Housman's intellectual growth into a preeminent Latin textual scholar.  Throughout the play, the older Housman comments on and occasionally talks to the characters, including his younger self."
   awards_text: "1997 Evening Standard Award for Best Play\n1998 Laurence Olivier Award for Best New Play (Nominated)\n2001 New York Drama Critics Circle Award for Best Play\n2001 Tony Award for Best Play (Nominated)"
+synopsis:
+  text: "Tom Stoppard’s masterpiece of love, lost and remembered, follows poet and scholar A.E. Housman on his final journey across the River Styx. As the nineteenth century explodes into the twentieth, with Oscar Wilde redefining possibilities in art and sexuality, Housman keeps his love for his best friend hidden. But on this final night of Housman’s life, will he finally give in to the love that dares not speak its name?"
+  source: "playbill"
+  url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
 awards:
   - id: "tony-2001-actor-play-00"
     award: "tony"
@@ -740,7 +744,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
-  - id: "playbill-311583-2001-outstanding-actor-in-a-play-00"
+  - id: "playbill-311583-2001-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2001
     category: "Outstanding Actor in a Play"
@@ -755,7 +759,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
-  - id: "playbill-311583-2001-outstanding-lighting-design-00"
+  - id: "playbill-311583-2001-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2001
     category: "Outstanding Lighting Design"
@@ -770,7 +774,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094"
-  - id: "playbill-311583-2001-outstanding-director-of-a-play-00"
+  - id: "playbill-311583-2001-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2001
     category: "Outstanding Director of a Play"
@@ -1103,6 +1107,7 @@ The play begins with A. E. Housman, dead at age 77, standing on the bank of the 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Invention of Love](https://en.wikipedia.org/wiki/The_Invention_of_Love) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

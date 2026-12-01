@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7305"
 title: "Starlight Express"
 slug: "starlight-express-1987"
@@ -1408,6 +1408,10 @@ wikipedia:
   summary: "Starlight Express is a 1984 musical with music by Andrew Lloyd Webber and lyrics by Richard Stilgoe. It tells the story of a young but obsolete steam engine, Rusty, that races in a championship against modern locomotives of diesel and electric engines in the hope of impressing a first-class/observation car, Pearl. The actors perform on roller skates.\nRunning for 7,409 performances in London, Starlight Express is the tenth-longest-running West End show. It is the most successful musical in Germany, where it has been performed in a purpose-built theatre since 1988, holding the Guinness World Record for most visitors to a musical in a single theatre."
   plot: "Starlight Express has been revised many times since it was first produced. These revisions range from tweaks to lyrics to adding or removing entire songs, characters and subplots. The fundamental story, however, has stayed the same.\nThis synopsis reflects the show as it was first produced, in the West End in 1984."
   awards_text: "Original London production\n\nOriginal Broadway production\n\nWembley/London Revival (2024)"
+synopsis:
+  text: "Little steam engine Rusty enters a cross-country race against the flashier trains Greaseball and Electra, hoping to impress pretty sidecar Pearl, in this musical look at a fantasy train world from Andrew Lloyd Webber and Richard Stilgoe."
+  source: "playbill"
+  url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
 awards:
   - id: "tony-1987-actor-featured-role-musical-03"
     award: "tony"
@@ -1931,6 +1935,7 @@ This synopsis reflects the show as it was first produced, in the West End in 198
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Starlight Express](https://en.wikipedia.org/wiki/Starlight_Express) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

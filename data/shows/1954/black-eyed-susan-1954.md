@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321225"
 title: "Black-Eyed Susan"
 slug: "black-eyed-susan-1954"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Black-Eyed Susan; or, All in the Downs is a comic play in three acts by Douglas Jerrold.  The story concerns a heroic sailor, William, who has been away from Britain for three years fighting in the Napoleonic Wars.  Meanwhile, his wife, Susan, has fallen on hard times and is being harassed by her crooked landlord uncle. A smuggler named Hatchet offers to pay her debts because he wants her for himself; he tries to persuade her that William is dead. Soon after William returns to solve this problem, his drunken, dastardly captain tries to seduce Susan. William, not recognising his captain from behind, strikes him with his cutlass. He is court-martialled for attacking a senior officer and sentenced to be hanged. But it turns out that he had been discharged from the navy before he struck his captain, so all ends well. Much of the humour in the piece centers on the sailor's nautical dialect, combined with his noble character. The play is a nautical melodrama (with all its stock characters) that praises the patriotic British tar (sailor) while critiquing authoritarianism in the British Navy. Aspects of the story were later parodied in H.M.S. Pinafore (1878).\nThe play was Jerrold's first …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

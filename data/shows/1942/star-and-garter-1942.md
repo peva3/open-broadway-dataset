@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2419"
 title: "Star and Garter"
 slug: "star-and-garter-1942"
@@ -795,6 +795,10 @@ wikipedia:
   summary: "Star and Garter may refer to:\n\nRoyal Star & Garter, a charitable trust in Richmond, London\nRoyal Star and Garter Home, Richmond, a former home for ex-servicemen run by the charity\nStar and Garter Hotel, Richmond, a former hotel on the same site\nStar and Garter (musical), a 1942 American musical revue\nStar and Garter, Manchester, a listed pub in Greater Manchester, England\nStar and Garter, Stockport, a listed pub in Greater Manchester, England\nStar and Garter, a burlesque theatre opened in 1908 in Chicago by the Columbia Amusement Company"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

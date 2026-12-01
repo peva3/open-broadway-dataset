@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320859"
 title: "The Visitor"
 slug: "the-visitor-1944"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "The Visitor is a 1993 play written by French-Belgian author Eric-Emmanuel Schmitt, first published in France. It consists of seventeen acts of varying length. The play is set in Vienna in 1938, when the Nazis were beginning to take control of the city (in the Anschluss). It explores the inner conflicts within Sigmund Freud as this occurs."
   plot: "Source:"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

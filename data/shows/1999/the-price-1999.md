@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311866"
 title: "The Price"
 slug: "the-price-1999"
@@ -307,6 +307,10 @@ wikipedia:
   summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
   plot: null
   awards_text: null
+synopsis:
+  text: "When the Great Depression cost his family their fortune, Victor Franz gave up his dream of an education to support his father. Three decades later, Victor has returned to his childhood home to sell the remainder of his parents’ estate. His wife, his estranged brother, and the wily furniture dealer hired to appraise their possessions all arrive with their own agendas, forcing Victor to confront a question, long-stifled, about the value of his sacrifice."
+  source: "playbill"
+  url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
 awards:
   - id: "tony-2000-revival-play-03"
     award: "tony"
@@ -368,7 +372,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
-  - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2000
     category: "Outstanding Featured Actor in a Play"
@@ -391,7 +395,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -586,12 +589,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When the Great Depression cost his family their fortune, Victor Franz gave up his dream of an education to support his father. Three decades later, Victor has returned to his childhood home to sell the remainder of his parents’ estate. His wife, his estranged brother, and the wily furniture dealer hired to appraise their possessions all arrive with their own agendas, forcing Victor to confront a question, long-stifled, about the value of his sacrifice.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-price-royale-theatre-vault-0000010188).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -599,6 +603,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-price-royale-theatre-vault-0000010188): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321439"
 title: "The Milk Train Doesn't Stop Here Anymore"
 slug: "the-milk-train-doesn-t-stop-here-anymore-1963"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "The Milk Train Doesn't Stop Here Anymore (1963) is a play in a prologue and six scenes, written by Tennessee Williams. He told John Gruen in 1965 that it was \"the play that I worked on longest,\" and he premiered a version of it at the Festival dei Due Mondi in Spoleto, Italy, in July 1962."
   plot: "The play is set in Italy and centers on an elderly, wealthy, oft-married woman, Mrs. Flora Goforth, who lives in a remote villa with her stenographer, Catherine \"Blackie\" Black, a recently widowed Vassar graduate whom she dictates her memoirs to; a sadistic bodyguard, Rudy, who keeps a pack of vicious watch dogs; and a retinue of servants. Informed by a doctor that she has Cancer, Mrs. Goforth is dying, but refuses to face the reality of her condition. A young man, Christopher Flanders, is caught trespassing on Mrs. Goforth's estate, his clothes torn by Rudy's guard dogs. Christopher, a once promising poet who has not written in years and now spends his time assembling mobiles instead, recalls meeting Mrs. Goforth at a charity event years earlier, but she claims not to remember him. Regardless, Mrs. Goforth is sexually attracted to Christopher and lets him remain with her at the villa. Mrs. Goforth is visited by her frenemy, the Witch of Capri, who informs her that Christopher is known to people in society as the \"Angel of Death\", as, according to her, he is a sort of hustler who preys on lonely, elderly patrons that die shortly after taking him up. On Mrs. Goforth's deathbed, Christopher tells her that after spending time in India, he decided that he would dedicate his life to helping people come to terms with their own mortality. Ultimately, Mrs. Goforth dies after Christopher helps her accept her own death. The play ends with a somewhat brusque Christopher toasting Blackie, leaving the audience or reader to question whether he was actually a genuine mystic, or a cynical con-artist."
   awards_text: null
+synopsis:
+  text: "An eccentric, much-married widow settles down to write her memoirs but is rejuvenated when a young poet enters her life."
+  source: "playbill"
+  url: "https://playbill.com/production/the-milk-train-doesnt-stop-here-anymore-morosco-theatre-vault-0000002421"
 awards:
   - id: "tony-1963-actress-play-01"
     award: "tony"
@@ -379,4 +383,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Milk Train Doesn't Stop Here Anymore](https://en.wikipedia.org/wiki/The_Milk_Train_Doesn%27t_Stop_Here_Anymore) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-milk-train-doesnt-stop-here-anymore-morosco-theatre-vault-0000002421): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

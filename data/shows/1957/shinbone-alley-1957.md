@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7118"
 title: "Shinbone Alley"
 slug: "shinbone-alley-1957"
@@ -588,6 +588,10 @@ wikipedia:
   summary: "Shinbone Alley (sometimes performed as archy & mehitabel) is a musical with a book by Joe Darion and Mel Brooks, lyrics by Darion, and music by George Kleinsinger. Based on the album Archy and Mehitabel: A Back-Alley Opera, which in turn was based on archy and mehitabel,  a series of New York Tribune columns by Don Marquis (illustrated by Krazy Kat author George Herriman), it focuses on poetic cockroach Archy (who wasn't strong enough to depress the typewriter's shift-key), alley cat Mehitabel, and her relationships with theatrical cat Tyrone T. Tattersall and tomcat Big Bill, under the watchful eye of the newspaperman, the voice-over narrator and only human being in the show."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-costume-designer-02"
     award: "tony"

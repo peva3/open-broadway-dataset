@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320326"
 title: "The Stronger"
 slug: "the-stronger-1927"
@@ -92,6 +92,10 @@ wikipedia:
   summary: "The Stronger (Swedish: Den starkare) is an 1889 Swedish play by August Strindberg. The play consists of only one scene. The characters are two women of which only one speaks; an example of a dramatic monologue. The importance of the silent character in a situational plot is also described as a monodrama."
   plot: "Two actresses, one married and one not, meet accidentally at a café.  The audience witnesses many reactions and imply meaning through the verbal recitation of the married character combined with the silent reaction and physical activity of the unmarried character.  The relationship between the two involves an unseen character; the husband.  The play is semi-autobiographical."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

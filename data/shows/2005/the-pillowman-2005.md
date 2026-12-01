@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11445"
 title: "The Pillowman"
 slug: "the-pillowman-2005"
@@ -479,6 +479,10 @@ wikipedia:
   summary: "The Pillowman is a 2003 play by Martin McDonagh. It received its first public reading in an early version at the Finborough Theatre, London, in 1995, also a final and completed version of the play was publicly read in 1998 and then finished and released as a book in some places in 1999. Production started in 2000 for the eventual 2003 performance. It tells the tale of Katurian, a fiction writer living in a police state, who is interrogated about the gruesome content of his short stories and their similarities to a number of bizarre child murders occurring in his town. The play received the 2004 Olivier Award for Best New Play, the 2004-5 New York Drama Critics' Circle Award for Best New Foreign Play, and two Tony Awards for production. It was nominated for the 2004 Evening Standard Award for Best New Play."
   plot: "Ariel and Tupolski interrogate Katurian in a police room, adopting a good cop/bad cop routine with Ariel happily playing the bad cop. At first Katurian does not know why he is being questioned, and thinks he is under suspicion of running political messages against the totalitarian dictatorship through his stories. The detectives and Katurian discuss grisly stories involving children. Ariel leaves the room, and soon after Michal is heard screaming in the next room. Ariel returns, his hand covered in blood from apparently torturing Michal, and tells Katurian that Michal has just confessed to killing three children, in association with Katurian. The first two children were murdered according to the patterns of the stories \"The Little Apple Men\" and \"The Tale of the Town on the River.\" Katurian denies the allegations, stating that although his stories are gruesome it is the job of a storyteller to tell a story.\nIn his own narrative, Katurian describes being raised by loving parents who encouraged him to write, and for many years he wrote very happy stories. However, at night he began to hear sounds of torture from the next room, and as a result he began to write more disturbing stories. One night, a note is slipped under the door, claiming that Katurian's brother has been tortured nightly for seven years as part of an artistic experiment to get Katurian to become a great writer. Katurian breaks down the door, only to find his parents, who were playing a trick on him, pretending to be torturing a child. However, when Katurian returns years later, he discovers his brother's dead body hidden under the mattress, clutching the manuscript of a beautiful story, better than any of Katurian's, which Katurian burns. Katurian interrupts his narrative to say that this ending was fabricated when he wrote the story: when he broke down the door, he found Michal still alive. Katurian smothered his parents with a pillow that very night in vengeance for his disabled brother and the abuse he suffered.\n\nKaturian and Michal are together in a cell, Katurian just having been tortured. Michal reveals that he had not been tortured, but rather cooperated entirely with Ariel, even screaming when Ariel asked him to. At Michal's request, Katurian tells him the story of \"The Pillowman\", about a man made of pillows who convinces children to kill themselves so they can be spared a horrible future. Michal admits to having killed the children, claiming that Katurian told him to do it through his stories. Michal says that he murdered the third child after hearing Katurian's story \"The Little Jesus\", one of his most violent. Michal tells Katurian that he had read the written version of \"The Writer and the Writer's Brother\", and resented the changes from their lives, wishing that Katurian had written a happy ending for the two brothers. Katurian lulls Michal to sleep by telling him one of his happier stories, \"The Little Green Pig\", then smothers him to save him the pain of being executed. Katurian calls to the detectives, announcing his intention to confess to the crimes on the condition that his stories are preserved.\nKaturian tells the others the story of \"The Little Jesus\", which was thought to inspire the third murder. A young girl believes that she is the second coming of Jesus, and blesses unsavory characters, to the dismay of her parents and annoyance of others. When her parents are killed in a horrific accident, she is sent to live with abusive foster parents. Annoyed by her pretensions, the foster parents crucify her and bury her alive so that she might rise again in three days, but she does not.\n\nKaturian writes out a false confession and adds the names of his mother and father to the list of people he has killed. When Katurian sees how eager Ariel is to torture him, he guesses that Ariel was sexually abused by his father. Before Ariel can begin the torture, Tupolski tells them that the third child might still be alive and Ariel leaves to find her. When …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2005-actor-play-02"
     award: "tony"
@@ -600,7 +604,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
-  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2005
     category: "Outstanding Featured Actor in a Play"
@@ -705,7 +709,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
-  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-02"
     award: "Outstanding Featured Actor in a Play"
     year: 2005
     category: "Outstanding Featured Actor in a Play"

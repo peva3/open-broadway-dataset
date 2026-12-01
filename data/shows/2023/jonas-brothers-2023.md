@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-jonasbrothers-2023-03-19"
 title: "Jonas Brothers"
 slug: "jonas-brothers-2023"
@@ -151,6 +151,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The Grammy-nominated band The Jonas Brothers will set up shop March 14–18, with each night of their residency dedicated to one of their six albums, including Jonas Brothers; A Little Bit Longer; Lines, Vines, and Trying Times; Happiness Begins; and their forthcoming release, The Album."
+  source: "playbill"
+  url: "https://playbill.com/production/jonas-brothers-broadway-marquis-theatre-2023"
 awards: []
 source_material:
   work: null
@@ -164,7 +168,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -308,13 +311,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Grammy-nominated band The Jonas Brothers will set up shop March 14–18, with each night of their residency dedicated to one of their six albums, including Jonas Brothers; A Little Bit Longer; Lines, Vines, and Trying Times; Happiness Begins; and their forthcoming release, The Album.
+
+*Synopsis from [Playbill](https://playbill.com/production/jonas-brothers-broadway-marquis-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -326,4 +330,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/jonas-brothers-broadway-marquis-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

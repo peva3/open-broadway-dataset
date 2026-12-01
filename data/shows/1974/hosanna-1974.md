@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321765"
 title: "Hosanna"
 slug: "hosanna-1974"
@@ -106,6 +106,10 @@ wikipedia:
   summary: "Hosanna is a 1973 play by French-Canadian writer Michel Tremblay. The story takes place in the Montreal, Quebec, apartment of Hosanna, a drag queen dressed as Elizabeth Taylor's Cleopatra, and centres on the relationship between her and Cuirette, an aging \"stud\" and gay biker, after they have returned from a Halloween party. It became the first Canadian play about and starring a drag queen when it was performed at Théâtre de Quat'Sous in Montreal in 1973.\nThe play deals with several issues including gender identity, sexual identity, the ignorance and acceptance of ageing, and social expressions of homosexuality. Hosanna discusses her relationship with her mother and shows her anxieties over her knowledge of who she really is.  The scholar and activist Viviane Namaste has criticized Hosanna, which ends with its protagonist identifying as a gay man after a series of humiliations, as reinforcing a patriarchal, transphobic ideology in which a \"reliance on the ideas of illusion, deception, and betrayal presupposes that we as transgendered people do not know who we are. [...] It is through such a violently anti-transgendered discourse that Tremblay enables gay male …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321765-1975-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

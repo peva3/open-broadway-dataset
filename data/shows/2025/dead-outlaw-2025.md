@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-deadoutlaw-2025-04-13"
 title: "Dead Outlaw"
 slug: "dead-outlaw-2025"
@@ -461,6 +461,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "DEAD OUTLAW is the darkly hilarious and wildly inventive musical about the bizarre true story of outlaw-turned-corpse-turned-celebrity Elmer McCurdy. As Elmer’s body finds even more outlandish adventures in death than it could have ever hoped for in life, the show explores fame, failure, and the meaning—or, utter meaninglessness—of legacy. Dying is no reason to stop living life to its fullest."
+  source: "playbill"
+  url: "https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025"
 awards:
   - id: "tony-2025-best-musical-02"
     award: "tony"
@@ -637,7 +641,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -851,12 +854,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+DEAD OUTLAW is the darkly hilarious and wildly inventive musical about the bizarre true story of outlaw-turned-corpse-turned-celebrity Elmer McCurdy. As Elmer’s body finds even more outlandish adventures in death than it could have ever hoped for in life, the show explores fame, failure, and the meaning—or, utter meaninglessness—of legacy. Dying is no reason to stop living life to its fullest.
+
+*Synopsis from [Playbill](https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -867,6 +871,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/dead-outlaw-broadway-longacre-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

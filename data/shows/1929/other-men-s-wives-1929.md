@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314167"
 title: "Other Men's Wives"
 slug: "other-men-s-wives-1929"
@@ -128,6 +128,10 @@ wikipedia:
   summary: "Other Men's Wives is a 1928 comedy play by the British-American writer Walter Hackett set in a French hotel.\nAfter premiering at the Theatre Royal in Brighton it transferred to the West End where it ran for 143 performances between 9 April and 11 August 1928, initially at Wyndham's Theatre before moving to the St Martin's Theatre. The original London cast included Fay Compton, Leslie Banks, Dino Galvani, Bruce Belfrage and Marion Lorne. The following year it appeared at the Times Square Theatre on Broadway, running for twenty three performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

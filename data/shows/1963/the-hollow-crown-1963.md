@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2641"
 title: "The Hollow Crown"
 slug: "the-hollow-crown-1963"
@@ -183,6 +183,10 @@ wikipedia:
   summary: "The Hollow Crown may refer to:\n\na passage in Shakespeare's play Richard II\nThe Hollow Crown (anthology), a 1961 work by John Barton\nThe Hollow Crown (TV series), a 2012–2016 BBC adaptation of Shakespeare's history plays\n\"The Hollow Crown\" (Armchair Theatre), a 1956 British TV play\n\"The Hollow Crown\" (Primal), a 2026 TV episode\nHollow Crown, a 2009 album by Architects\nThe Hollow Crown: Ethnohistory of an Indian Kingdom, a 1988 book by Nicholas Dirks\nThe Hollow Crown: The Wars of the Roses and the Rise of the Tudors, a 2014 book by Dan Jones"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

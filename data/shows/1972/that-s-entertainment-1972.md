@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2763"
 title: "That's Entertainment"
 slug: "that-s-entertainment-1972"
@@ -243,6 +243,10 @@ wikipedia:
   summary: "That's Entertainment is a 1972 musical revue featuring the music of songwriting team Howard Dietz and Arthur Schwartz that uses orchestrations and arrangements by Luther Henderson. The show's book was crafted by uncredited writers. Historian Howard Dietz stated that the show's authors \"created character names for all the singers and utilized snatches of dialogue in an awkward attempt to place the songs in a fabricated story context.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323859"
 title: "The Marriage of Figaro"
 slug: "the-marriage-of-figaro-1985"
@@ -395,6 +395,10 @@ wikipedia:
   summary: "The Marriage of Figaro (French: La Folle Journée, ou Le Mariage de Figaro (\"The Mad Day, or The Marriage of Figaro\")) is a comedy in five acts, written in 1778 by Pierre-Augustin de Beaumarchais.  This play is the second in the Figaro trilogy, preceded by The Barber of Seville and followed by The Guilty Mother.\nIn the first play, The Barber, the story begins with a simple love triangle in which a Spanish count has fallen in love with a girl called Rosine. He disguises himself to ensure that she will love him back for his character, not his wealth. But this is all foiled when Rosine's guardian, Doctor Bartholo, who wants her hand in marriage, confines her to the house. The Count runs into an ex-servant of his (now a barber), Figaro, and pressures him into setting up a meeting between the Count and Rosine. He succeeds and the lovers are married to end the first part of the trilogy.\nThe Marriage was written as a sequel to The Barber. In his preface to the play, Beaumarchais says that Louis François, Prince of Conti, had requested it. The play's denunciation of aristocratic privilege has been characterised as foreshadowing the French Revolution. The revolutionary leader Georges Danton …"
   plot: "The play is set at the castle of Aguas Frescas, three leagues from Seville."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-costume-designer-02"
     award: "tony"

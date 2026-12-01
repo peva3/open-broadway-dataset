@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316979"
 title: "Joy of Living"
 slug: "joy-of-living-1931"
@@ -106,6 +106,10 @@ wikipedia:
   summary: "Joy of Living is a 1938 American musical comedy film directed by Tay Garnett and starring Irene Dunne and Douglas Fairbanks Jr. with supporting performances from Alice Brady, Guy Kibbee, Jean Dixon, Eric Blore and Lucille Ball. It features the hit song \"You Couldn't Be Cuter,\" written by Jerome Kern and Dorothy Fields."
   plot: "Margaret \"Maggie\" Garret is the star of a new musical show, Glamour, having come up the hard way, following the family tradition of stage performance. She now earns a large salary but is devastated to learn that she is deeply in debt. She has worked extremely hard to make the show a success, but spends huge sums on a palatial home, and supporting her parents Dennis and Minerva, her sister Salina (also her understudy) and Salina's work-shy husband, Bert Pine.\nAfter the show one night, she forces her way through her adoring fans and is accosted by Dan Webster, who latches on to her and won't be put off. Taking him as a \"masher\", she drives to the police station, but Dan charmingly talks his way out of the charge. When it happens again, Dan is forced to appear in court and demands that Maggie appear as a witness. The judge finds the charge proved and sentences Dan to six months in prison. Maggie, who is slowly taking a liking to Dan's debonair manner, begs the Judge to commute the sentence to a suspended one. He agrees, but appoints Maggie the \"probation officer\", to whom Dan must report twice-weekly.\nDan, now revealed as an easy-going pleasure-seeker from a rich banking family, claims to own an island in the South Pacific, bought with family money. He continues to pursue the hard-working Maggie, attempting to convince her to take time off and have fun - as he does.\nEventually, they fall in love and marry. Dan wants to immediately board his boat and sail to his island, which he calls \"Paradise\", but Maggie has a show to do. She must make a choice.\nMaggie returns to the family home and confronts her sponging family. She tells her parents, who have spent a fortune on acquiring antiques, to go into the antiques business. She tells her sister that this is her big chance - tonight she will take the stage and (perhaps) make her name.\nMaggie and Dan sail off to Paradise."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

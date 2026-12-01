@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11395"
 title: "The 24 Hour Plays 2007"
 slug: "the-24-hour-plays-2007-2007"
@@ -448,6 +448,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

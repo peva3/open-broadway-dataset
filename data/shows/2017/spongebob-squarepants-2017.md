@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332149"
 title: "SpongeBob SquarePants"
 slug: "spongebob-squarepants-2017"
@@ -595,6 +595,10 @@ wikipedia:
   summary: "SpongeBob SquarePants: The Broadway Musical (originally titled The SpongeBob Musical, later retitled for the national tour) is a musical, co-conceived and directed by Tina Landau with songs by various artists and a book by Kyle Jarrow. It is based on the Nickelodeon animated television series SpongeBob SquarePants and made its world premiere in June 2016 at the Oriental Theatre in Chicago. Following a month of previews, the musical opened on Broadway at the Palace Theatre in December 2017.\nThe musical follows SpongeBob SquarePants’ attempts to avert a volcanic eruption that could potentially wipe out all life in Bikini Bottom.\nThe show was produced by Nickelodeon, The Araca Group, Sony Music Masterworks and Kelp on the Road.\nThe musical opened to critical acclaim. With twelve Tony Award nominations, it tied with Mean Girls for the most-nominated production at the 72nd Tony Awards in 2018. The show closed at the Palace Theatre on September 16, 2018, due to theatre renovations. At the time of its closing, it had played 29 previews and 327 regular performances. A non-Equity North American tour opened on September 22, 2019, at Proctors Theatre in Schenectady, New York. On December 7, …"
   plot: "Patchy the Pirate, SpongeBob's number one fan, and President of the SpongeBob fan club, sits on the stage after the audience has taken their seats. He reveals he has traveled from Encino, California, to record the musical on his phone and make a \"pirate copy\". Two security guards tell Patchy to leave, as the show is about to begin. Patchy objects but gets kicked out as he claims he is a victim of pirate discrimination and sings a protest chant, \"Yo ho, we won't go\". One of the guards apologizes, reminds the audience to put away their phones (pointing out one member of the audience), then tells the audience to enjoy the show. In the television special, this prologue is replaced by an animated segment about theatre etiquette.\n\nSpongeBob SquarePants awakens and welcomes the day with his pet sea snail, Gary (\"Bikini Bottom Day\"). He greets various friends in his hometown of Bikini Bottom—including his best friend Patrick Star, his neighbor Squidward Tentacles, and his friend Sandy Cheeks—as he walks to the Krusty Krab restaurant. At work, his boss Mr. Krabs tells his daughter Pearl Krabs that she will manage the restaurant one day. With Pearl uninterested, SpongeBob hints at his desire to become the manager. Mr. Krabs laughs at the idea, telling SpongeBob he is \"just a simple sponge\" (\"Bikini Bottom Day\" (Reprise 1)). Then, a violent tremor suddenly rocks the entire town.\nNews reporter Perch Perkins reveals that the tremor was caused by the nearby Mount Humongous, a volcano that will soon erupt, throwing the town into a panic (\"No Control\"). SpongeBob cheers up an upset Patrick by reiterating that they are best friends forever (\"BFF\"). With the town in a panic over the impending doom, married villains Plankton and Karen try to convince the citizens to enter an escape pod that ensures safety—a cover-up for their secret scheme to hypnotize the citizens in the pod into liking the chum that they serve at their restaurant, the Chum Bucket (\"When the Going Gets Tough\"). The townspeople, unknowingly, support this idea and decide to hold a last-minute music concert to raise enough money to build the pod. Squidward's idea of his one-man show is immediately shut down. Instead, Pearl suggests that a famous rock band, the Electric Skates, play at the concert. Everyone agrees and Squidward is named manager of the event. Despite Sandy's pleas that science could help them solve the problem, the townsfolk ignore her for being a land mammal.\nSpongeBob, however, is against the idea of leaving town and believes the citizens should save Bikini Bottom. SpongeBob thinks back on Mr. Krabs' words from earlier and wonders if he could save the town (\"(Just a) Simple Sponge\"). He goes to Patrick and Sandy for help. Mr. Krabs sees the upcoming disaster as a money-making opportunity, holding an \"apocalypse sale\". Pearl worries about her father's greed, believing that it overshadows his care for her (\"Daddy Knows Best\").\nMeanwhile, SpongeBob convinces Patrick and Sandy to team up, climb the volcano, and stop it from erupting with a bubble device Sandy will build. The friends are determined to succeed (\"Hero Is My Middle Name\"). Before they start their plan, a group of cultist sardines appear. They found wisdom in Patrick's thoughts at the town meeting and decide to make him their new leader (\"Super Sea Star Savior\"). Patrick likes the idea and decides to back out of SpongeBob's plan so that he can bask in self-glory, angering SpongeBob. The two argue and end their \"BFF\" status. After Patrick leaves, Sandy reminds SpongeBob that things are bound to be okay. The entire company reveals their personal thoughts and feelings about the impending disaster (\"Tomorrow Is\").\n\nPatchy again sneaks onstage, telling the audience that pirates are persecuted by others because of stereotypes (\"Poor Pirates\"), supported in song by a group of pirates he met during the show's first act after wandering into a dive bar in the nearby Hell's Kitchen. (In the Chicago run, he stated he …"
   awards_text: "1 Tied with Bartlett Sher for My Fair Lady"
+synopsis:
+  text: "Stakes are higher than ever before as SpongeBob and all of Bikini Bottom face the total annihilation of their undersea world. Chaos erupts. Lives hang in the balance. And just when all hope seems lost, a most unexpected hero rises up and takes center stage."
+  source: "playbill"
+  url: "https://playbill.com/production/spongebobopening"
 awards:
   - id: "tony-2018-actor-musical-03"
     award: "tony"
@@ -1361,7 +1365,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
-  - id: "playbill-332149-2018-outstanding-actor-in-a-musical-00"
+  - id: "playbill-332149-2018-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2018
     category: "Outstanding Actor in a Musical"
@@ -1391,7 +1395,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
-  - id: "playbill-332149-2018-outstanding-book-of-a-musical-00"
+  - id: "playbill-332149-2018-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2018
     category: "Outstanding Book of a Musical"
@@ -1676,7 +1680,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
-  - id: "playbill-332149-2018-outstanding-director-of-a-musical-00"
+  - id: "playbill-332149-2018-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2018
     category: "Outstanding Director of a Musical"
@@ -1751,7 +1755,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
-  - id: "playbill-332149-2018-outstanding-orchestrations-00"
+  - id: "playbill-332149-2018-outstanding-orchestrations-01"
     award: "Outstanding Orchestrations"
     year: 2018
     category: "Outstanding Orchestrations"
@@ -1766,7 +1770,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/spongebobopening"
-  - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2018
     category: "Outstanding Featured Actor in a Musical"
@@ -2190,5 +2194,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/spongebobopening): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

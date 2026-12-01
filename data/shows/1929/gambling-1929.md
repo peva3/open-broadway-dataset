@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318400"
 title: "Gambling"
 slug: "gambling-1929"
@@ -402,6 +402,10 @@ wikipedia:
   summary: "Gambling is a 1929 play by George M. Cohan.\nAfter initial performances in Philadelphia, Atlantic City, New Jersey and Brooklyn, the play opened at the Fulton Theatre on Broadway from August 26, 1929 until January 1930, for 152 performances.   It was made into a movie in 1934."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

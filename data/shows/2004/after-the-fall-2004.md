@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11468"
 title: "After The Fall"
 slug: "after-the-fall-2004"
@@ -450,6 +450,10 @@ wikipedia:
   summary: "After the Fall is a play by the American dramatist Arthur Miller."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11468-2005-outstanding-set-design-for-a-play-00"
     award: "Outstanding Set Design for a Play"

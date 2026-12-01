@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316525"
 title: "Wall Street"
 slug: "wall-street-1927"
@@ -313,6 +313,10 @@ wikipedia:
   summary: "Wall Street is a street in the Financial District of Lower Manhattan in New York City. It runs eight city blocks between Broadway in the west and South Street and the East River in the east with a length of just under 2,000 feet. The term \"Wall Street\" has become a metonym for the New York Stock Exchange (NYSE) and its reports of NYSE-listed companies, financial markets of the United States, American financial services industry, New York-based financial interests, or the Financial District. Anchored by Wall Street, New York has been described as the world's principal fintech and financial center. \nThe street was originally known in Dutch as Het Cingel (\"the Belt\") when it was part of New Amsterdam during the 17th century. An actual city wall existed on the street from 1653 to 1699. During the 18th century, the location served as a slave market and securities trading site, and from 1703 onward, as the location of New York's city hall, which became Federal Hall. In the early 19th century, both residences and businesses occupied the area, but increasingly the latter predominated, and New York's financial industry became centered on Wall Street. During the 20th century, several early …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

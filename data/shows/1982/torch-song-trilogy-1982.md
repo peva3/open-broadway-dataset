@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323849"
 title: "Torch Song Trilogy"
 slug: "torch-song-trilogy-1982"
@@ -357,6 +357,10 @@ wikipedia:
   summary: "Torch Song Trilogy is a collection of three plays by Harvey Fierstein rendered in three acts: International Stud, Fugue in a Nursery, and Widows and Children First! The story centers on Arnold Beckoff, a Jewish homosexual, drag queen, and torch singer who lives in New York City in the late 1970s and early 1980s. The four-hour play begins with a soliloquy in which he explains his cynical disillusionment with love."
   plot: null
   awards_text: "1983 Drama Desk Award for Outstanding New Play\n1983 Drama Desk Award for Outstanding Actor in a Play (Harvey Fierstein)\n1983 Tony Award for Best Play (Harvey Fierstein)\n1983 Tony Award for Best Performance by a Leading Actor in a Play (Harvey Fierstein)\n\n1982 Drama Critics' Circle Award Runner-Up Best American Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actor-play-00"
     award: "tony"

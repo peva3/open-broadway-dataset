@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7463"
 title: "Take a Chance"
 slug: "take-a-chance-1932"
@@ -726,6 +726,10 @@ wikipedia:
   summary: "Take a Chance (1932) is a musical with lyrics by B. G. De Sylva and music by Nacio Herb Brown and Richard A. Whiting, with additional songs by Vincent Youmans, and book by De Sylva and Laurence Schwab."
   plot: "Two small-time gamblers, Duke Stanley and Louie Webb, leave their carnival circuit to seek greater fortunes in the legitimate theater. Their friend Toni Ray wants to be a singer and her Harvard-educated boyfriend, Kenneth Raleigh, also wants to enter show business. They meet a no-nonsense nightclub singer, Wanda Brill. Wanda performs a risque number in a New Orleans club in a red dress and black boa (\"Eadie Was a Lady\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315987"
 title: "The Cat and the Canary"
 slug: "the-cat-and-the-canary-1937"
@@ -156,6 +156,10 @@ wikipedia:
   summary: "The Cat and the Canary is a 1922 stage play by John Willard, adapted at least four times into feature films, in 1927, 1930, 1939, and again in 1979. The original stage play opened on Broadway February 7, 1922."
   plot: "The story concerns the death and inheritance of old Cyrus West, a rich eccentric.  He decrees that his will be read 20 years after his death, at which point his relatives converge at his old family home, now a spooky old haunted mansion.\nThe will reads that his most distant relative still bearing the name of West be sole heir, provided they are legally sane. The rest of the night spent in the house calls into question the sanity of Annabelle West, a fragile young woman who is legally Cyrus West's heir."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

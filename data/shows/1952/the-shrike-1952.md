@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322818"
 title: "The Shrike"
 slug: "the-shrike-1952"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "The Shrike is a play written by American dramatist Joseph Kramm. The play won the 1952 Pulitzer Prize for Drama."
   plot: "The play, set in the mental ward of a city hospital, revolves around a theatrical director named Jim Downs, who has been driven to the verge of insanity and suicide by his estranged wife Ann.\nTo outsiders, Ann seems to epitomize sweetness, kindness and graciousness. In reality, she is a bitter, manipulative shrew. Like the shrike, a small predatory bird that kills and impales its prey, Ann seems harmless but her coercion of Jim incapacitates his free will and traps him under her control.\nAnn married Jim in hopes that he eventually would gain wealth and stardom, and so his lack of success galls her. Her mockery and nagging led Jim to a suicide attempt when he swallowed a bottle of sleeping pills. The play opens with Jim's being admitted to the hospital, where doctors manage to save his life. Upon waking, Jim discovers that he is legally trapped in the hospital because the psychiatrists deem him a threat to himself and others and are unwilling to release him.\nAnn regularly visits Jim at the hospital, supposedly to provide comfort and love, but really to continue her hectoring and manipulation of him. She is able to charm the doctors, who usually accede to her wishes and follow her advice as to what is best for Jim.\nJim comes to realize that the only way to secure his freedom is by cooperating with Ann, who has exploited the situation to regain power over her husband. In the end, Jim is released into Ann's care, thus moving from one type of prison to another."
   awards_text: "Kramm received the 1952 Pulitzer Prize for Drama.\nJosé Ferrer won the 1952 Tony Award, Actor in a Play and Direction."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1952-actor-play-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4453"
 title: "A Family Affair"
 slug: "a-family-affair-1962"
@@ -610,6 +610,10 @@ wikipedia:
   summary: "A Family Affair is a musical with a book by James Goldman and William Goldman, lyrics by James Goldman and John Kander, and music by Kander.  This was Kander's first show and his only one written without Fred Ebb in Ebb's lifetime."
   plot: "In Chicago, Gerry Siegal and Sally Nathan, a young suburban Chicago couple, decide to marry.\nThe bride's Uncle Alfie (her guardian) wants an intimate wedding and wages a war of words with the groom's entire family. The groom's brassy Jewish mother Tillie commandeers the planning, steering it towards a large country club wedding (despite her husband's scolding her for taking over). Caterers, dressmakers, band leaders, rabbis, florists, photographers and a bossy wedding planner are pushed to the limit by the madcap preparations.\nThe bride and groom, who have retained their sanity, realize that their families have almost destroyed the wedding. They announce their intention to have a quiet family affair."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

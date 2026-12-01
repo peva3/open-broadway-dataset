@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331138"
 title: "Therese Raquin"
 slug: "therese-raquin-2015"
@@ -416,6 +416,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In this tale of love, lust, betrayal, and guilt, Thérèse has made peace with her loveless marriage to a weak man when her world is turned upside down by Laurent walking through the door. Unable to ignore their passion, the pair sets off on a violent path that may have far worse consequences for the perpetrators than for the victims."
+  source: "playbill"
+  url: "https://playbill.com/production/therese-raquin-studio-54-vault-0000014088"
 awards:
   - id: "tony-2016-scenic-design-play-01"
     award: "tony"
@@ -486,7 +490,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -695,12 +698,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In this tale of love, lust, betrayal, and guilt, Thérèse has made peace with her loveless marriage to a weak man when her world is turned upside down by Laurent walking through the door. Unable to ignore their passion, the pair sets off on a violent path that may have far worse consequences for the perpetrators than for the victims.
+
+*Synopsis from [Playbill](https://playbill.com/production/therese-raquin-studio-54-vault-0000014088).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -709,6 +713,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/therese-raquin-studio-54-vault-0000014088): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331722"
 title: "Marvin's Room"
 slug: "marvin-s-room-2017"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Marvin's Room is a play by the American writer Scott McPherson. It tells the story of Bessie and her estranged sister, Lee, who confront a family crisis."
   plot: "Bessie, a strong-willed woman, takes care of her bedridden father and eccentric Aunt Ruth. After Bessie is diagnosed with leukemia, her estranged sister, Lee, comes to visit and to be tested as a possible bone marrow donor for her sister. The reunion between the sisters is initially uncomfortable, aggravated by the difficult behavior of Lee's two sons. The two women eventually confront their shortcomings as sisters, reach out to each other, and arrive at an understanding about the importance of family."
   awards_text: "1991-1992 Obie Award for Distinguished Performance by an Actress - Laura Esterman (winner)\n1992 Drama Desk Award for Outstanding Play - (winner)\n1992 Drama Desk Award for Outstanding Actress in a Play - Laura Esterman (winner)\n1992 Drama Critics' Circle Award Runner-Up, Best American Play (nomination)"
+synopsis:
+  text: "Lee and Bessie could not be more different and, though sisters, have not seen each other for almost two decades. During that time Lee has been raising two challenging boys on her own. Bessie has been caring for their father, along with his soap opera-obsessed sister. Now the two are thrown together as Bessie has just been diagnosed with leukemia and needs a bone marrow transplant. Marvin’s Room is real, hopeful, compassionate, and absurdly funny—don’t miss it."
+  source: "playbill"
+  url: "https://playbill.com/production/marvins-room-american-airlines-theatre-2017-2018"
 awards: []
 source_material:
   work: null
@@ -559,4 +563,5 @@ Bessie, a strong-willed woman, takes care of her bedridden father and eccentric 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marvin's Room (play)](https://en.wikipedia.org/wiki/Marvin%27s_Room_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/marvins-room-american-airlines-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

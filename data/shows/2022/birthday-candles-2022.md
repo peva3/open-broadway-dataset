@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333148"
 title: "Birthday Candles"
 slug: "birthday-candles-2022"
@@ -336,6 +336,10 @@ wikipedia:
   summary: "Birthday Candles is a play by Noah Haidle following a woman recreating the same birthday cake every year from age 17 to 101. Originally scheduled to open on Broadway in 2020, it was delayed due to the COVID-19 pandemic, eventually running at the American Airlines Theatre March through May 2022. It has been performed internationally and was nominated for two Outer Critics Circle Awards."
   plot: "Ernestine Ashworth recreates the same birthday cake each year as she ages from 17 to 101 without any external signs of aging. The actress playing Ashworth is on stage for the entire show. It is 90 minutes long, with no intermission."
   awards_text: null
+synopsis:
+  text: "Ernestine Ashworth spends her 17th birthday agonizing over her insignificance in the universe. Soon enough, it’s her 18th birthday. Even sooner, her 41st. Her 70th. Her 101st. Five generations, dozens of goldfish, an infinity of dreams, one cake baked over a century. What makes a lifetime…into a life?"
+  source: "playbill"
+  url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
 awards:
   - id: "playbill-333148-2022-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"
@@ -382,7 +386,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
-  - id: "playbill-333148-2022-theatre-world-award-00"
+  - id: "playbill-333148-2022-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2022
     category: "Theatre World Award"
@@ -622,5 +626,6 @@ Flags: `return-engagement`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Birthday Candles](https://en.wikipedia.org/wiki/Birthday_Candles) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

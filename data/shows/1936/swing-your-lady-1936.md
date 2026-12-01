@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318278"
 title: "Swing Your Lady"
 slug: "swing-your-lady-1936"
@@ -237,6 +237,10 @@ wikipedia:
   summary: "Swing Your Lady is a 1938 American country musical comedy film starring an ensemble cast of Humphrey Bogart, Frank McHugh, Louise Fazenda, Nat Pendleton, Penny Singleton, and Alan Jenkins, with the Weaver Brothers and Elviry in support.  The Warner Bros. production was directed by Ray Enright"
   plot: "Promoter Ed Hatch arrives in the Ozarks with his slow-witted wrestler Joe Skopapoulos, whom he pits in a highly promoted bout to be held against a hillbilly Amazon blacksmith, Sadie Horn. Joe falls in love with Sadie and won't fight her, or, drunk in romantic rapture, anyone – at least not until Sadie's beau, Noah, shows up. Love triumphs, despite Ed's machinations, and after defeating Noah, Joe passes on a bout at Madison Square Garden to marry Sadie and take over the blacksmith's shop. Noah rides off with Ed and his crew."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

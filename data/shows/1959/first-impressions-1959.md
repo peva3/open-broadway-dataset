@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4540"
 title: "First Impressions"
 slug: "first-impressions-1959"
@@ -597,6 +597,10 @@ wikipedia:
   summary: "First Impressions is a Broadway musical with music and lyrics by George Weiss, Bo Goldman, and Glenn Paxton, and book by Abe Burrows, who also directed the musical. It is based on Helen Jerome's 1935 stage adaptation of Jane Austen's 1813 novel Pride and Prejudice."
   plot: "Like the novel, the musical is concerned primarily with the rocky courtship between Elizabeth Bennet, a poor gentleman's daughter with four sisters, and Mr. Fitzwilliam Darcy, a wealthy aristocrat who arrives in Miss Elizabeth's rural village in 1813.  The course of true love is hindered by minor character flaws on both sides—his pride and reserve, which look like arrogance to her, and her tendency to jump to erroneous conclusions based on little evidence, as well as her verbal assertiveness, which mildly scandalizes him. Both eventually realize that they have misjudged each other, however, and find that they are actually ideally suited for each other."
   awards_text: null
+synopsis:
+  text: "Strong-willed Elizabeth Bennett plans to defy her mother's blatant attempts to match her up with the wealthy Darcy, but the two fall for each other even as they spar and suffer complications, in this musical adaptation of Jane Austen's novel Pride and Prejudice."
+  source: "playbill"
+  url: "https://playbill.com/production/first-impressions-alvin-theatre-vault-0000000906"
 awards: []
 source_material:
   work: null
@@ -847,3 +851,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Impressions (musical)](https://en.wikipedia.org/wiki/First_Impressions_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/first-impressions-alvin-theatre-vault-0000000906): production synopsis.

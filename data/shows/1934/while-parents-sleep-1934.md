@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316014"
 title: "While Parents Sleep"
 slug: "while-parents-sleep-1934"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "While Parents Sleep is a comedy play by the British writer Anthony Kimmins, which was first staged in 1932. It ran for 492 performances during its initial West End run, first at the Royalty Theatre and then transferring to the Garrick. The original cast included Nigel Playfair, Hugh Williams, Jack Hawkins and Diana Beaumont. It was revived again in 1933 for a further 315 performances. Its 1934 Broadway run was much shorter, lasting for only 16 performances at the Playhouse Theatre."
   plot: "Two brothers invited their girlfriends over to their house, causing immense disruption to the lives of their parents."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

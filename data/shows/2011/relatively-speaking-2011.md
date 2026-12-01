@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329981"
 title: "Relatively Speaking"
 slug: "relatively-speaking-2011"
@@ -343,6 +343,10 @@ wikipedia:
   summary: "Relatively Speaking is a 1965 play by British playwright Alan Ayckbourn, originally titled Meet My Father, his first major success."
   plot: "The play opens in the flat of Greg and Ginny, a young co-habiting couple, Ginny being the more sexually experienced.  Greg finds a strange pair of slippers under the bed and is too besotted to believe they might have been left by another man (which would also explain the bunches of flowers and boxes of sweets filling Ginny's apartment).  Ginny goes off for a day in the country, supposedly to visit her parents but actually to break things off with her older married lover, Philip.  Greg decides to follow her.\nThe next scene is on the patio at the home of Philip and his befuddled wife Sheila, whose marriage is clearly under strain.  Greg shows up unannounced before Ginny, and wrongly assumes that they are her parents.  Greg asks for her hand from Philip, while Philip mistakenly believes that the strange young man is asking permission to marry Sheila. Once Ginny arrives, she convinces Philip to play the role of her father. Meanwhile, Greg still believes that Sheila is Ginny's mother. The situation becomes increasingly complicated and hilarious.\nAlthough it is basically a comedy of misunderstandings and mistaken identity, as plays of this genre go it has a very well-constructed plot, plus some developed characters and a slightly dark streak."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

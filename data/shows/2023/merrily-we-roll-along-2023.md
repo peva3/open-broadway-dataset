@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-merrilywerollalong-2023-09-24"
 title: "Merrily We Roll Along"
 slug: "merrily-we-roll-along-2023"
@@ -868,6 +868,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The story of how a composer's idealism and friendships were corrupted by success is told backwards, starting with the disillusioned present and ending with their optimistic college years, in Stephen Sondheim and George Furth's musical, which is suggested by the George S. Kaufman-Moss Hart play."
+  source: "playbill"
+  url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
 awards:
   - id: "tony-2024-best-revival-of-a-musical-00"
     award: "tony"
@@ -1019,7 +1023,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
-  - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-00"
+  - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -1034,7 +1038,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merrily-we-roll-along-broadway-2023"
-  - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-00"
+  - id: "playbill-pb-merrilywerollalong-2023-09-24-2024-distinguished-performance-02"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -1074,7 +1078,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1330,12 +1333,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The story of how a composer's idealism and friendships were corrupted by success is told backwards, starting with the disillusioned present and ending with their optimistic college years, in Stephen Sondheim and George Furth's musical, which is suggested by the George S. Kaufman-Moss Hart play.
+
+*Synopsis from [Playbill](https://playbill.com/production/merrily-we-roll-along-broadway-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1346,6 +1350,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/merrily-we-roll-along-broadway-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

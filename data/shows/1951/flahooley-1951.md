@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4556"
 title: "Flahooley"
 slug: "flahooley-1951"
@@ -710,6 +710,10 @@ wikipedia:
   summary: "Flahooley is a musical with a book by E. Y. Harburg and Fred Saidy, lyrics by Harburg, and music by Sammy Fain."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

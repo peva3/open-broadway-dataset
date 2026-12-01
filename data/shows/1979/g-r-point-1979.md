@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323395"
 title: "G. R. Point"
 slug: "g-r-point-1979"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "G. R. Point is a play about the Vietnam War by the American playwright and Vietnam war veteran David Berry.\nThe G.R. in the title stands for \"Graves Registration\", with the play focusing on soldiers whose task it is to package the dead in black plastic bags for shipment back to the United States.\nG. R. Point, Berry's first play, won an Obie Award for Distinguished Playwriting and a Drama Desk Nomination for Best New American Play in 1977."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

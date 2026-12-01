@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321730"
 title: "Look Away"
 slug: "look-away-1973"
@@ -118,6 +118,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-featured-role-play-01"
     award: "tony"

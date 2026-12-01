@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311719"
 title: "Years Ago"
 slug: "years-ago-1946"
@@ -167,6 +167,10 @@ wikipedia:
   summary: "Years Ago may refer to:\n\nYears Ago (album), a 1981 album by The Statler Brothers\n\"Years Ago\" (song), the title track from the album\n\"Years Ago\", a track from the 1975 Alice Cooper album Welcome To My Nightmare\nYears Ago, a 1946 play by Ruth Gordon later adapted into The Actress\nya, an abbreviation for \"years ago\" used in science"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1947-actor-play-01"
     award: "tony"

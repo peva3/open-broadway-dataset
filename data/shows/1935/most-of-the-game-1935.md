@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315078"
 title: "Most of the Game"
 slug: "most-of-the-game-1935"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Most of the Game is a 1935 comedy play by the British writer John Van Druten. Much of the play is set in New York where a British writer and his aristocratic wife have fallen out of love with each other, and started new relationships with a teacher's daughter and a Hollywood actor respectively. Complications ensue when the press gets hold of the story.\nThe play's Broadway run was at the Cort Theatre. The cast included Dorothy Hyson and Robert Douglas."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323592"
 title: "Dracula"
 slug: "dracula-1977"
@@ -340,6 +340,10 @@ wikipedia:
   summary: "Dracula is a stage play written by the Irish actor and playwright Hamilton Deane in 1924, then revised by  the American writer John L. Balderston in 1927. It was the first authorized adaptation of Bram Stoker's 1897 novel Dracula. After touring in England, the original version of the play appeared at London's Little Theatre in July 1927, where it was seen by the American producer Horace Liveright. Liveright asked Balderston to revise the play for a Broadway production that opened at the Fulton Theatre in October 1927. This production starred Bela Lugosi in his first major English-speaking role.\nIn the revised story, Abraham Van Helsing investigates the mysterious illness of a young woman, Lucy Seward, with the help of her father and fiancé. He discovers she is the victim of Count Dracula, a powerful vampire who is feeding on her blood. The men follow one of Dracula's servants to the vampire's hiding place, where they kill him with a stake to the heart.\nThe revised version of the play went on a national tour of the United States and replaced the original version in London. It influenced many subsequent adaptations, including the popular 1931 film adaptation starring Lugosi. A 1977 …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Bram Stoker's classic novel about a charming Transylvanian count who is really a vampire out to seduce women for their blood is adapted for the stage by Hamilton Deane and John L. Balderston."
+  source: "playbill"
+  url: "https://playbill.com/production/dracula-martin-beck-theatre-vault-0000008232"
 awards:
   - id: "tony-1978-actor-play-02"
     award: "tony"
@@ -500,7 +504,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -716,12 +719,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Bram Stoker's classic novel about a charming Transylvanian count who is really a vampire out to seduce women for their blood is adapted for the stage by Hamilton Deane and John L. Balderston.
+
+*Synopsis from [Playbill](https://playbill.com/production/dracula-martin-beck-theatre-vault-0000008232).*
 
 ## Data Gaps
 
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -731,5 +735,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dracula (1924 play)](https://en.wikipedia.org/wiki/Dracula_%281924_play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dracula-martin-beck-theatre-vault-0000008232): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

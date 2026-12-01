@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324050"
 title: "Having Our Say"
 slug: "having-our-say-1995"
@@ -387,6 +387,10 @@ wikipedia:
   summary: "Having Our Say: The Delany Sisters' First 100 Years is a 1993 New York Times bestselling book that was compiled by Amy Hill Hearth and contains the oral history of Sarah \"Sadie\" L. Delany and A. Elizabeth \"Bessie\" Delany, two civil rights pioneers who were born in the late 19th century to a former slave. Their stories were largely unknown until The New York Times reporter Amy Hill Hearth interviewed them for a feature story in 1991, and the popular story was expanded into book form.\nPublished by Kodansha America in New York in September 1993, the book was on the New York Times bestseller lists for 105 weeks. In all editions combined, the book has sold more than five million copies, according to Hearth. The book went on to inspire a Broadway play in 1995 and a CBS television film in 1999.\nThe book has been translated into six languages. In 1995, the book was recognized as one of the \"Best Books of 1994\" by the American Library Association. The book was also presented with the Christopher Award for Literature and an American Booksellers Book of the Year (ABBY) Honor Award."
   plot: null
   awards_text: null
+synopsis:
+  text: "Adapted for the stage by Emily Mann, Having Our Say is an enthralling full-length play based on the bestselling book by Sarah (Sadie) Delany and Elizabeth (Bessie) Delany. This powerful production revolves around the remarkable lives of African-American sisters, Sadie and Bessie Delany, who both surpass the age of 100. Their extraordinary journey unfolds as they share their personal experiences, which include growing up as the daughters of a former slave who became a respected professor, establishing successful careers, and integrating a New York suburb. During its celebrated run on Broadway, Having Our Say captivated audiences and received a Tony Award nomination for Best Play. Through this powerful adaptation of the Delany sisters' book, audiences are invited to witness a compelling tale that transcends race and gender, offering a profound reflection on American history as seen through the eyes of two unforgettable women."
+  source: "playbill"
+  url: "https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675"
 awards:
   - id: "tony-1995-actress-play-01"
     award: "tony"
@@ -471,7 +475,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -665,12 +668,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Adapted for the stage by Emily Mann, Having Our Say is an enthralling full-length play based on the bestselling book by Sarah (Sadie) Delany and Elizabeth (Bessie) Delany. This powerful production revolves around the remarkable lives of African-American sisters, Sadie and Bessie Delany, who both surpass the age of 100. Their extraordinary journey unfolds as they share their personal experiences, which include growing up as the daughters of a former slave who became a respected professor, establishing successful careers, and integrating a New York suburb. During its celebrated run on Broadway, Having Our Say captivated audiences and received a Tony Award nomination for Best Play. Through this powerful adaptation of the Delany sisters' book, audiences are invited to witness a compelling tale that transcends race and gender, offering a profound reflection on American history as seen through the eyes of two unforgettable women.
+
+*Synopsis from [Playbill](https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -678,6 +682,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Having Our Say: The Delany Sisters' First 100 Years](https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

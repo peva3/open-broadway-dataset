@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2235"
 title: "George White's Music Hall Varieties [1932]"
 slug: "george-white-s-music-hall-varieties-1932-1932"
@@ -637,6 +637,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

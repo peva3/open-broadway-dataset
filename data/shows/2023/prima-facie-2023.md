@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-primafacie-2023-04-16"
 title: "Prima Facie"
 slug: "prima-facie-2023"
@@ -236,6 +236,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Tessa is a thoroughbred. A young, brilliant barrister. She has worked her way up from working class origins to be at the top of her game; prosecuting; cross examining and winning. An unexpected event forces her to confront the lines where the patriarchal power of the law, burden of proof and morals diverge."
+  source: "playbill"
+  url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
 awards:
   - id: "tony-2023-best-performance-by-an-actress-in-a-leading-role-in-a-play-00"
     award: "tony"
@@ -387,7 +391,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023"
-  - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-solo-performance-00"
+  - id: "playbill-pb-primafacie-2023-04-16-2023-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2023
     category: "Outstanding Solo Performance"
@@ -427,7 +431,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -606,12 +609,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Tessa is a thoroughbred. A young, brilliant barrister. She has worked her way up from working class origins to be at the top of her game; prosecuting; cross examining and winning. An unexpected event forces her to confront the lines where the patriarchal power of the law, burden of proof and morals diverge.
+
+*Synopsis from [Playbill](https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -622,6 +626,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/prima-facie-broadway-john-golden-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

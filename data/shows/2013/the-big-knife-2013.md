@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330340"
 title: "The Big Knife"
 slug: "the-big-knife-2013"
@@ -366,6 +366,10 @@ wikipedia:
   summary: "The Big Knife is an American play by Clifford Odets. The original production was directed by Lee Strasberg, who had worked with Odets at the Group Theatre, and starring fellow Group Theatre alumnus John Garfield. The play debuted at Broadway's National Theatre on 24 February 1949 before closing on May 28 after 109 performances. The Big Knife marked the return of Odets to Broadway after a six-year hiatus in which he toiled in Hollywood as a screenwriter and motion picture director. The play concerns the disillusionment of a movie star with Hollywood's studio system and disgust with himself, as he has lost his idealism in the pursuit of success."
   plot: "Garfield played major movie star Charlie Castle, whose idealistic wife Marion has left him. She has warned him not to sign a new contract with studio boss Marcus Hoff, or she will not return to him. Hoff has covered up a fatal hit-and-run committed by Castle, and he threatens Castle with the revelation of his secret if he does not sign the contract. Castle signs the contract, but subsequently commits suicide with the knowledge that he can never reclaim his lost idealism that he had sacrificed for success."
   awards_text: null
+synopsis:
+  text: "A movie studio uses blackmail and other dastardly actions to keep its latest star under long-term contract, though he would rather get out of town."
+  source: "playbill"
+  url: "https://playbill.com/production/the-big-knife-american-airlines-theatre-vault-0000013951"
 awards:
   - id: "tony-2013-actor-featured-role-play-02"
     award: "tony"
@@ -397,7 +401,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-big-knife-american-airlines-theatre-vault-0000013951"
-  - id: "playbill-330340-2013-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-330340-2013-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2013
     category: "Outstanding Featured Actor in a Play"
@@ -639,6 +643,7 @@ Garfield played major movie star Charlie Castle, whose idealistic wife Marion ha
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Big Knife (play)](https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-big-knife-american-airlines-theatre-vault-0000013951): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

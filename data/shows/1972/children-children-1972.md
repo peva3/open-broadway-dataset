@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323249"
 title: "Children! Children!"
 slug: "children-children-1972"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "Children! Children! is a play written by Jack Horrigan and directed on Broadway by Joseph Hardy. It starred Gwen Verdon in her first non-musical role with Dennis Patrick, Elizabeth Hubbard, Josef Sommer, and Johnny Doran in his Broadway debut.\nIt was performed at the Ritz Theatre on March 7, 1972, after thirteen previews beginning on February 24, 1972."
   plot: "The setting is the apartment of the Collins family in the Gramercy Park neighborhood of New York City, two hours before New Year's Eve.\nPhilip and Evelyn Collins, parents of preteens Mark, Bobby and Susan, attend a new year's party with Dr. Yaeger and his wife Peg. The new babysitter Helen Giles, having just recovered from a nervous breakdown, is subjected to the children's devious and sadistic abuse, sexual passes, and a fall down the stairs. The returning parents believe the sitter is still mentally unsound, after which the parent's own viciousness is revealed to be the source of the children's behavior."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329762"
 title: "Time Stands Still"
 slug: "time-stands-still-2010"
@@ -414,6 +414,10 @@ wikipedia:
   summary: "Time Stands Still is a play written by  Donald Margulies and directed by Daniel J. Sullivan. It was nominated for two Tony Awards for Best Play and Best Performance by a Leading Actress in a Play for Laura Linney."
   plot: "Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journalist who has returned from covering the Iraq war after being injured by a roadside bomb, and her reporter boyfriend James who is swamped by guilt after leaving Sarah alone in Iraq. They receive a visit from their friend Richard, a photo editor, who introduces them to his new girlfriend Mandy, who is much younger than he. The play focuses on their relationships and Sarah and James' prospects at a more conventional life."
   awards_text: null
+synopsis:
+  text: "Sidelined by a serious injury while covering the Iraq war, photojournalist Sarah Goodwin questions her personal and professional lives and her place in the world. This production transferred from a non-profit run to a commercial run. The commercial run's official opening night was October 7, 2010."
+  source: "playbill"
+  url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
 awards:
   - id: "tony-2010-actress-play-03"
     award: "tony"
@@ -490,7 +494,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
-  - id: "playbill-329762-2010-outstanding-actress-in-a-play-00"
+  - id: "playbill-329762-2010-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2010
     category: "Outstanding Actress in a Play"
@@ -749,6 +753,7 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

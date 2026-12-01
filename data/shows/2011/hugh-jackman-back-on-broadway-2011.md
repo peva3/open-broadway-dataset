@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330064"
 title: "Hugh Jackman, Back on Broadway"
 slug: "hugh-jackman-back-on-broadway-2011"
@@ -377,6 +377,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Tony-winning actor Hugh Jackman performs an evening of song and dance featuring his favorite selections of Broadway and pop hits."
+  source: "playbill"
+  url: "https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768"
 awards:
   - id: "playbill-330064-2012-outstanding-male-dancer-in-a-broadway-show-00"
     award: "Outstanding Male Dancer in a Broadway Show"
@@ -403,7 +407,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -594,12 +597,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Tony-winning actor Hugh Jackman performs an evening of song and dance featuring his favorite selections of Broadway and pop hits.
+
+*Synopsis from [Playbill](https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -608,5 +612,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

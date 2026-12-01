@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322646"
 title: "The Doughgirls"
 slug: "the-doughgirls-1942"
@@ -393,6 +393,10 @@ wikipedia:
   summary: "The Doughgirls is a three-act play written by Joseph Fields. Producer Max Gordon staged it on Broadway, where it debuted at the Lyceum Theatre on December 30, 1942. The play is a comedy about three unmarried women sharing a room in an overcrowded hotel in Washington, D.C. during World War II. The Broadway production was a hit that ran for 671 performances and closed on July 29, 1944. It was adapted as a film of the same name in 1944."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

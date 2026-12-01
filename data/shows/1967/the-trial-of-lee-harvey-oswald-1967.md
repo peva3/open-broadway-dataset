@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321596"
 title: "The Trial of Lee Harvey Oswald"
 slug: "the-trial-of-lee-harvey-oswald-1967"
@@ -317,6 +317,10 @@ wikipedia:
   summary: "The Trial of Lee Harvey Oswald is a 1967 American play based on a fictionalized trial of John F. Kennedy's assassin. \nA troubled production chronicled in William Goldman's 1969 book The Season: A Candid Look at Broadway, the play premiered on Broadway on Sunday, November 5, 1967 and closed after nine performances. \nIt was the Broadway debut of actor Peter Masterson in the title role, who got good notices, better than that accorded the play as a whole. \nRobin Wagner designed the set."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

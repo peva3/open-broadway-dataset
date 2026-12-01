@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320698"
 title: "Clash by Night"
 slug: "clash-by-night-1941"
@@ -178,6 +178,10 @@ wikipedia:
   summary: "Clash by Night is a romantic triangle drama by Clifford Odets which premiered on Broadway in 1941 and was later adapted to film and television. The title derives from Matthew Arnold's poem \"Dover Beach\" (1867):\n\nAh, love, let us be true\nTo one another! for the world, which seems\nTo lie before us like a land of dreams,\nSo various, so beautiful, so new,\nHath really neither joy, nor love, nor light,\nNor certitude, nor peace, nor help for pain;\nAnd we are here as on a darkling plain\nSwept with confused alarms of struggle and flight,\nWhere ignorant armies clash by night."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

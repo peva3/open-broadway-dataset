@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4110"
 title: "Contact"
 slug: "contact-2000"
@@ -1319,6 +1319,10 @@ wikipedia:
   summary: "Contact is a musical \"dance play\"  that was developed by Susan Stroman and John Weidman, with its \"book\" by Weidman and both choreography and direction by Stroman. It ran both Off-Broadway and on Broadway in 1999–2002.  It consists of three separate one-act dance plays."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2000-actor-featured-role-musical-00"
     award: "tony"
@@ -1590,7 +1594,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
@@ -1605,7 +1609,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-lighting-design-00"
+  - id: "playbill-4110-2000-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2000
     category: "Outstanding Lighting Design"
@@ -1620,7 +1624,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-new-broadway-musical-00"
+  - id: "playbill-4110-2000-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2000
     category: "Outstanding New Broadway Musical"
@@ -1635,7 +1639,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"
@@ -1650,7 +1654,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
@@ -1665,7 +1669,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-choreography-00"
+  - id: "playbill-4110-2000-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2000
     category: "Outstanding Choreography"
@@ -1680,7 +1684,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
-  - id: "playbill-4110-2000-outstanding-director-of-a-musical-00"
+  - id: "playbill-4110-2000-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2000
     category: "Outstanding Director of a Musical"

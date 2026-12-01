@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-catsthejellicleball-2026-03-22"
 title: "Cats: The Jellicle Ball"
 slug: "cats-the-jellicle-ball-2026"
@@ -902,6 +902,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A radical reimagining of Andrew Lloyd Webber’s iconic dance musical based on T. S. Eliot’s Old Possum’s Book of Practical Cats. Inspired by the Ballroom culture that roared out of New York City over 50 years ago and still rages on runways around the world. Staged as a spectacularly immersive competition by Zhailon Levingston and Bill Rauch, with all new Ballroom and club beats, runway ready choreography, and an edgy eleganza makeover that moves the action from junkyard to runway. Come one, come all, and celebrate the joyous transformation of self at the heart of Cats and Ballroom culture itself."
+  source: "playbill"
+  url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
 awards:
   - id: "tony-2026-best-revival-of-a-musical-01"
     award: "tony"
@@ -1068,7 +1072,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
-  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -1083,7 +1087,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
-  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-02"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -1098,7 +1102,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
-  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-03"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -1113,7 +1117,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
-  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-04"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -1333,7 +1337,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1632,12 +1635,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A radical reimagining of Andrew Lloyd Webber’s iconic dance musical based on T. S. Eliot’s Old Possum’s Book of Practical Cats. Inspired by the Ballroom culture that roared out of New York City over 50 years ago and still rages on runways around the world. Staged as a spectacularly immersive competition by Zhailon Levingston and Bill Rauch, with all new Ballroom and club beats, runway ready choreography, and an edgy eleganza makeover that moves the action from junkyard to runway. Come one, come all, and celebrate the joyous transformation of self at the heart of Cats and Ballroom culture itself.
+
+*Synopsis from [Playbill](https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1648,6 +1652,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

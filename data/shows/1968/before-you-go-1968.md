@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321607"
 title: "Before You Go"
 slug: "before-you-go-1968"
@@ -141,6 +141,10 @@ wikipedia:
   summary: "Before You Go is a 1968 comedy play by Lawrence Holofcener about the relationship between an actress and a sculptor.\nThe original Broadway production starred Marian Seldes and Gene Troobnick."
   plot: "A sculptor is invited to a room by an actress."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

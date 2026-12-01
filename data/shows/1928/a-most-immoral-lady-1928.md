@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317014"
 title: "A Most Immoral Lady"
 slug: "a-most-immoral-lady-1928"
@@ -217,6 +217,10 @@ wikipedia:
   summary: "A Most Immoral Lady is a 1929 American sound (All-Talking) drama film directed by John Griffith Wray and written by Forrest Halsey. It is based on the 1928 play A Most Immoral Lady by Townsend Martin. The film stars Leatrice Joy, Walter Pidgeon, Sidney Blackmer, Montagu Love, Josephine Dunn, and Robert Edeson. The film was released by Warner Bros. Pictures on September 22, 1929."
   plot: "Laura Sergeant, a sophisticated and enigmatic woman, receives a stock market tip from a wealthy admirer. Ostensibly, she uses the tip to help her husband, the scheming and weak-willed Humphrey Sergeant, pay off a loan from financier Bradford-Fish. But the tip turns out to be a setup, and Humphrey loses everything in the market crash.\nContrite and desperate, Laura is persuaded by Humphrey to join him in a blackmail scheme. Their first target is John Williams, a wealthy and influential man who falls for Laura's carefully crafted charm.\nHowever, things become complicated when Laura meets and genuinely falls in love with John's nephew, the earnest and idealistic Tony Williams. Though she initially \"plays\" Tony as she has other men in the past, her affection for him becomes real. When Humphrey plots to entrap Tony in yet another scheme, Laura turns against her husband in an effort to save the young man she truly loves.\nHer attempt comes too late—Tony, discovering Laura in a compromising situation orchestrated by Humphrey, believes he has been deceived. Worse still, when Tony's uncle John arrives and exposes the blackmail ring, Tony realizes he's just the latest in a string of men who've been manipulated by Laura and Humphrey. Disillusioned and hurt, Tony angrily breaks off with Laura and impulsively marries Joan Porter, a socialite who has long pursued him.\nHeartbroken and alone, Laura leaves Humphrey for good and travels to Paris to get a divorce. There, she finds work as a singer at the Muscovite Café, attempting to rebuild her life. Months later, Laura is stunned when Tony and Joan unexpectedly visit the café where she is performing—alongside Joan's current companion, the gigolo Pedro.\nLaura soon learns that Tony has seen through Joan's façade and is planning to divorce her. He now understands the truth about Laura and realizes that her feelings were always sincere. With Humphrey and Joan out of the picture, and their emotional wounds beginning to heal, Laura and Tony's love finally has a chance—offering a glimmer of hope and redemption for them both."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

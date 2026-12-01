@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2364"
 title: "The Hot Mikado"
 slug: "the-hot-mikado-1939"
@@ -802,6 +802,10 @@ wikipedia:
   summary: "The Hot Mikado may refer to:\n\nThe Hot Mikado (1939 production)\nHot Mikado, a 1986 musical"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

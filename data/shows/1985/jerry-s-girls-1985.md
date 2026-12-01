@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5318"
 title: "Jerry's Girls"
 slug: "jerry-s-girls-1985"
@@ -294,6 +294,10 @@ wikipedia:
   summary: "Jerry's Girls is a musical revue based on the songs of composer/lyricist Jerry Herman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-actress-musical-03"
     award: "tony"

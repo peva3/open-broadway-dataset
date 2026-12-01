@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330909"
 title: "Noises Off"
 slug: "noises-off-2016"
@@ -375,6 +375,10 @@ wikipedia:
   summary: "Noises Off is a 1982 farce by the English playwright Michael Frayn.\nFrayn conceived the idea in 1970 while watching from the wings a performance of The Two of Us, a farce that he had written for Lynn Redgrave. He said, \"It was funnier from behind than in front, and I thought that one day I must write a farce from behind.\" The prototype, a short-lived one-act play called Exits, was written and performed in 1977. At the request of his associate, Michael Codron, Frayn expanded this into what would become Noises Off. \nIt takes its title from the theatrical stage direction indicating sounds coming from offstage."
   plot: "Each of the three acts of Noises Off contains a performance of the first act of a play within a play, a sex farce called Nothing On. The three acts of Noises Off are each named \"Act One\" on the contents page of the script, though they are labelled normally in the body of the script, and the programme for Noises Off will include, provided by the author, a comprehensive programme for the Weston-super-Mare run of Nothing On, including spoof advertisements (for sardines) and acknowledgments to the providers of mysterious props that do not actually appear (e.g. stethoscope, hospital trolley, and straitjacket). Nothing is seen of the rest of Nothing On except for the ending of its Act 2.\nNothing On is the type of farce in which young women run about in their underwear, men drop their trousers, and many doors continually bang open and shut. It is set in \"a delightful 16th-century posset mill\", modernised by the current owners and available to let while they are abroad; the fictional playwright is appropriately named Robin Housemonger.\nAct One is set at the dress rehearsal at the (fictional) Grand Theatre in Weston-super-Mare. It is midnight, the night before the first performance and the cast are hopelessly unready. Baffled by entrances and exits, missed cues, missed lines, and bothersome props, including several plates of sardines, they drive Lloyd, their director, into a seething rage and back several times during the run.\nAct Two shows a Wednesday matinée performance one month later, at the Theatre Royal in Ashton-under-Lyne. (Designed by Frank Matcham in 1891, the Theatre Royal, Ashton-under-Lyne was demolished in 1963.) In this act, the play is seen from backstage, providing a view that emphasises the deteriorating relationships between the cast. Romantic rivalries, lovers' tiffs and personal quarrels lead to offstage shenanigans, onstage bedlam and the occasional attack with a fire axe.\nAct Three depicts a performance near the end of the ten-week run, at the (fictional) Municipal Theatre in Stockton-on-Tees. Relationships between the cast have soured considerably, the set is breaking down and props are winding up in the wrong hands, on the floor, and in the way. The actors remain determined at all costs to cover up the mounting chaos, but it is not long before the plot has to be abandoned entirely and the more coherent characters are obliged to take a lead in ad-libbing towards some sort of end.\nMuch of the comedy emerges from the subtle variations in each version as character flaws play off each other off-stage to undermine on-stage performance, with a great deal of slapstick. The contrast between players' on-stage and off-stage personalities is also a source of comic dissonance."
   awards_text: null
+synopsis:
+  text: "This play-within-a-play captures a touring theatre troupe’s production of \"Nothing On\" in three stages: dress rehearsal, the opening performance, and a performance towards the end of a debilitating run. Progressing from flubbed lines and missed cues in the dress rehearsal to mounting friction between cast members, slamming doors, falling trousers, and flying sardines in their final performances, audiences are treated to a hilarious behind-the-scenes peek that truly challenges the age-old saying “The show must go on.”"
+  source: "playbill"
+  url: "https://playbill.com/production/noises-off-american-airlines-theatre-vault-0000014090"
 awards:
   - id: "tony-2016-actor-featured-role-play-02"
     award: "tony"
@@ -739,6 +743,7 @@ Much of the comedy emerges from the subtle variations in each version as charact
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/noises-off-american-airlines-theatre-vault-0000014090): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

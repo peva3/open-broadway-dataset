@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324657"
 title: "Burn the Floor"
 slug: "burn-the-floor-2009"
@@ -777,6 +777,10 @@ wikipedia:
   summary: "Burn the Floor is a live dance show which has performed around the world, including on Broadway in New York City and the West End in London. Since 1997, Burn the Floor has performed in over 130 countries worldwide. The show has also featured several alumni of various international versions of Strictly Come Dancing and So You Think You Can Dance."
   plot: null
   awards_text: null
+synopsis:
+  text: "Burn the Floor takes a modern look at ballroom dancing, blended with Latin dance and updated with jive, tango, swing, and samba."
+  source: "playbill"
+  url: "https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848"
 awards:
   - id: "playbill-324657-2010-outstanding-male-dancer-in-a-broadway-show-00"
     award: "Outstanding Male Dancer in a Broadway Show"
@@ -802,7 +806,6 @@ flags:
   - "no-understudies"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1056,12 +1059,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Burn the Floor takes a modern look at ballroom dancing, blended with Latin dance and updated with jive, tango, swing, and samba.
+
+*Synopsis from [Playbill](https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1071,5 +1075,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn the Floor](https://en.wikipedia.org/wiki/Burn_the_Floor) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

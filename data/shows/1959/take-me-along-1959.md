@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7467"
 title: "Take Me Along"
 slug: "take-me-along-1959"
@@ -772,6 +772,10 @@ wikipedia:
   summary: "Take Me Along is a 1959 musical based on the 1933 Eugene O'Neill play Ah, Wilderness!, with music and lyrics by Bob Merrill and book by Joseph Stein and Robert Russell."
   plot: "In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle class New England family with teenage children who are coming of age, falling in love, and desperately trying to stay out of trouble. Bob Merrill's score includes \"Staying Young,\" \"That's How It Starts,\" \"Promise Me A Rose,\" and the title song."
   awards_text: null
+synopsis:
+  text: "In Bob Merrill, Joseph Stein and Robert Russell's musical version of Eugene O'Neill's Ah, Wilderness!, Richard Miller comes of age while attempting to woo Muriel Macomber, while his drink-loving Uncle Sid attempts to reform his ways to win Richard's aunt Lilly."
+  source: "playbill"
+  url: "https://playbill.com/production/take-me-along-shubert-theatre-vault-0000010493"
 awards:
   - id: "tony-1960-actor-musical-00"
     award: "tony"
@@ -1226,4 +1230,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/take-me-along-shubert-theatre-vault-0000010493): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

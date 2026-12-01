@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7964"
 title: "The Young Abe Lincoln"
 slug: "the-young-abe-lincoln-1961"
@@ -246,6 +246,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Abraham Lincoln's years in New Salem, Illinois, in which he was introduced to politics and romance, are musicalized by Victor Ziskin, Joan Javits, Richard N. Bernstein, John Allen and Arnold Sundgaard."
+  source: "playbill"
+  url: "https://playbill.com/production/the-young-abe-lincoln-eugene-oneill-theatre-vault-0000004739"
 awards: []
 source_material:
   work: null
@@ -259,7 +263,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -402,14 +405,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Abraham Lincoln's years in New Salem, Illinois, in which he was introduced to politics and romance, are musicalized by Victor Ziskin, Joan Javits, Richard N. Bernstein, John Allen and Arnold Sundgaard.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-young-abe-lincoln-eugene-oneill-theatre-vault-0000004739).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -419,3 +423,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-young-abe-lincoln-eugene-oneill-theatre-vault-0000004739): production synopsis.

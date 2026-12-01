@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314549"
 title: "Night Must Fall"
 slug: "night-must-fall-1936"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "Night Must Fall is a play, a psychological thriller, by Emlyn Williams, first performed in 1935. There have been four filmed adaptations: Night Must Fall (1937); a 1954 adaptation on the television anthology series Ponds Theater starring Terry Kilburn, Una O'Connor, and Evelyn Varden; a 1957 British television version; and Night Must Fall (1964)."
   plot: null
   awards_text: null
+synopsis:
+  text: "A disturbed bellboy charms — and murders — several women at an English country house, carrying the head of one of his victims around with him, in Emlyn Williams, thriller, which is based on a real-life case."
+  source: "playbill"
+  url: "https://playbill.com/production/night-must-fall-ethel-barrymore-theatre-vault-0000004429"
 awards: []
 source_material:
   work: null
@@ -160,7 +164,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -285,7 +288,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A disturbed bellboy charms — and murders — several women at an English country house, carrying the head of one of his victims around with him, in Emlyn Williams, thriller, which is based on a real-life case.
+
+*Synopsis from [Playbill](https://playbill.com/production/night-must-fall-ethel-barrymore-theatre-vault-0000004429).*
 
 ## Data Gaps
 
@@ -294,7 +299,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -305,3 +309,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Must Fall](https://en.wikipedia.org/wiki/Night_Must_Fall) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/night-must-fall-ethel-barrymore-theatre-vault-0000004429): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thewhostommy-2024-03-10"
 title: "The Who's Tommy"
 slug: "the-who-s-tommy-2024"
@@ -795,6 +795,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Myth and spectacle combine in a fresh reinvention of The Who’s exhilarating 1969 rock concept album, Tommy —including the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior."
+  source: "playbill"
+  url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
 awards:
   - id: "tony-2024-best-revival-of-a-musical-03"
     award: "tony"
@@ -886,7 +890,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
-  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-00"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2024
     category: "Outstanding Revival of a Musical"
@@ -1001,7 +1005,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1281,12 +1284,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Myth and spectacle combine in a fresh reinvention of The Who’s exhilarating 1969 rock concept album, Tommy —including the unforgettable anthems “I’m Free,” “See Me, Feel Me,” “Sensation” and “Pinball Wizard.” After witnessing his father shoot his rival, the young Tommy Walker is lost in the universe, endlessly and obsessively staring into the mirror. An innate knack for pinball catapults him from reticent adolescent to celebrity savior.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1297,6 +1301,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

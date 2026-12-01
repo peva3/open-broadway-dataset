@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331139"
 title: "Wolf Hall: Parts 1 & 2"
 slug: "wolf-hall-parts-1-2-2015"
@@ -706,6 +706,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Wolf Hall: Parts 1 & 2 are adapted by Mike Poulton from Hilary Mantel’s Man Booker Prize-winning novels, Wolf Hall and Bring Up the Bodies. The plays are based on the deceit, betrayal, and intrigue of the court of Henry VIII."
+  source: "playbill"
+  url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
 awards:
   - id: "playbill-331139-2015-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"
@@ -812,7 +816,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-distinguished-performance-00"
+  - id: "playbill-331139-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -857,7 +861,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-outstanding-costume-design-00"
+  - id: "playbill-331139-2015-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2015
     category: "Outstanding Costume Design"
@@ -872,7 +876,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-outstanding-actor-in-a-play-00"
+  - id: "playbill-331139-2015-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2015
     category: "Outstanding Actor in a Play"
@@ -902,7 +906,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-331139-2015-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2015
     category: "Outstanding Featured Actor in a Play"
@@ -917,7 +921,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331139-2015-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2015
     category: "Outstanding Featured Actress in a Play"
@@ -932,7 +936,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083"
-  - id: "playbill-331139-2015-outstanding-director-of-a-play-00"
+  - id: "playbill-331139-2015-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2015
     category: "Outstanding Director of a Play"
@@ -956,7 +960,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1204,12 +1207,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Wolf Hall: Parts 1 & 2 are adapted by Mike Poulton from Hilary Mantel’s Man Booker Prize-winning novels, Wolf Hall and Bring Up the Bodies. The plays are based on the deceit, betrayal, and intrigue of the court of Henry VIII.
+
+*Synopsis from [Playbill](https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1218,5 +1222,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

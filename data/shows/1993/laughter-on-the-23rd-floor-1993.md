@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324028"
 title: "Laughter on the 23rd Floor"
 slug: "laughter-on-the-23rd-floor-1993"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "Laughter on the 23rd Floor is a 1993 play by Neil Simon. It focuses on the star and writers of a TV comedy-variety show in the 1950s, inspired by Simon's own early career experience as a junior writer (along with his brother Danny) for Your Show of Shows and Caesar's Hour."
   plot: null
   awards_text: null
+synopsis:
+  text: "In the writers’ room of The Max Prince Show, zingers are the name of the game; the harried staff scrambles to top each other with gags while competing for the attention of their star madman. Inspired by Neil Simon’s experience as a young staff writer on Sid Caesar’s Your Show of Shows, this comedy about comedy features a hysterical performance from Judge Reinhold, in his Rep debut."
+  source: "playbill"
+  url: "https://playbill.com/production/laughter-on-the-23rd-floor-richard-rodgers-theatre-vault-0000003079"
 awards: []
 source_material:
   work: null
@@ -506,7 +510,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -693,12 +696,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the writers’ room of The Max Prince Show, zingers are the name of the game; the harried staff scrambles to top each other with gags while competing for the attention of their star madman. Inspired by Neil Simon’s experience as a young staff writer on Sid Caesar’s Your Show of Shows, this comedy about comedy features a hysterical performance from Judge Reinhold, in his Rep debut.
+
+*Synopsis from [Playbill](https://playbill.com/production/laughter-on-the-23rd-floor-richard-rodgers-theatre-vault-0000003079).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -707,4 +711,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Laughter on the 23rd Floor](https://en.wikipedia.org/wiki/Laughter_on_the_23rd_Floor) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/laughter-on-the-23rd-floor-richard-rodgers-theatre-vault-0000003079): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

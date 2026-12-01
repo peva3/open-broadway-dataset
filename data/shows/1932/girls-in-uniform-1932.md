@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318334"
 title: "Girls in Uniform"
 slug: "girls-in-uniform-1932"
@@ -425,6 +425,10 @@ wikipedia:
   summary: "Girls in Uniform may refer to:\n\nMädchen in Uniform, 1931 film\nGirls in Uniform (1951 film), a Mexican drama film\nMädchen in Uniform (1958 film), a German drama film\n\"Girls in Uniform\", a 1967 episode of Play of the Month\n\"Girls in Uniform\", a song by Beady Eye from BE"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

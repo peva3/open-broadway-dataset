@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321700"
 title: "Narrow Road to the Deep North"
 slug: "narrow-road-to-the-deep-north-1972"
@@ -376,6 +376,10 @@ wikipedia:
   summary: "Narrow Road to the Deep North is a 1968 satirical play on the British Empire by the English playwright Edward Bond.\nIt is a political parable set in Japan in the Edo period. It deals with the poet Basho and the changing political landscape over about 35 years.\nThe play won Bond the John Whiting Award for 1968."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

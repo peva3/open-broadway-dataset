@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317514"
 title: "Escape"
 slug: "escape-1927"
@@ -244,6 +244,10 @@ wikipedia:
   summary: "Escape is a play in nine episodes by the British writer John Galsworthy. The world premiere was on August 12, 1926 at the Ambassadors Theatre in London's West End, produced by Leon M. Lion.  The play ran until March of the following year, when it went on tour of England with Gerald Ames in the lead role.\nSubsequently, the play transferred to Broadway where it was produced and staged by Winthrop Ames  (no relation of Gerald Ames). The American production ran for 173 performances from 26 October 1927 to March 1928 at the Booth Theatre, New York City. It was included in Burns Mantle's The Best Plays of 1927–1928.\nThe play was made into a film in 1930."
   plot: "Former World War I British Army Captain Matt Denant protects a poor prostitute from an over-persistent plainclothes police detective. In a scuffle Denant hits the officer who as a result falls, striking his head, and dies. Denant gets sentenced to Dartmoor Prison for manslaughter and escapes from a work detail. The plot is a series of episodes where Denant meets people who will either abet or obstruct his escape thus becoming a study in class structure and ethos according to Galsworthy's interpretation of 1920s British society."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

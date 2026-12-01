@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3122"
 title: "Alive and Kicking"
 slug: "alive-and-kicking-1950"
@@ -724,6 +724,10 @@ wikipedia:
   summary: "Alive and Kicking is a musical revue with sketches by Ray Golden, I.A.L. Diamond, Henry Morgan, Jerome Chodorov, Joseph Stein, Will Glickman, John Murray, and Michael Stewart; music by Hal Borne, Irma Jurist, Sammy Fain, Hoagy Carmichael, Harold Rome, Sonny Burke, Leo Schumer, and Ray Golden; and lyrics by Paul Francis Webster, Ray Golden, Harold J. Rome, Leonard Gershe, Sid Kuller, and Michael Stewart."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

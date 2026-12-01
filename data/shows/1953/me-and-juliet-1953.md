@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5948"
 title: "Me And Juliet"
 slug: "me-and-juliet-1953"
@@ -755,6 +755,10 @@ wikipedia:
   summary: "Me and Juliet is a musical with music by Richard Rodgers, and lyrics and book by Oscar Hammerstein II. The sixth stage collaboration by Rodgers & Hammerstein, it tells a story of romance backstage at a long-running musical: assistant stage manager Larry woos chorus girl Jeanie behind the back of her electrician boyfriend, Bob. Me and Juliet premiered in 1953 and was considered a modest success — it ran for much of a year on Broadway and had a limited run in Chicago (altogether nearly 500 performances), and returned a small profit to its backers.\nRodgers had long wanted to write a musical comedy about the cast and crew backstage at a theatre. After Rodgers and Hammerstein had another hit with The King and I in 1951, Rodgers proposed the backstage project to his partner. Hammerstein was unenthusiastic, thinking the subject matter trivial, but agreed to do the project. The play required complex machinery, designed by Jo Mielziner, so that the audience could view action not only on the stage of the theatre where the show-within-the-show (also named Me and Juliet) takes place, but in the wings and on the light bridge (high above the stage, from which the lighting technicians train …"
   plot: "For theatrical terminology, see Stage (theatre).\nThe entire action of the show takes place in and close to a Broadway theatre in which the long-running musical Me and Juliet  (the \"show-within-the-show\") is playing. The setting is the early 1950s."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

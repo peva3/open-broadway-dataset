@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321734"
 title: "The Jockey Club Stakes"
 slug: "the-jockey-club-stakes-1973"
@@ -253,6 +253,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actor-play-02"
     award: "tony"

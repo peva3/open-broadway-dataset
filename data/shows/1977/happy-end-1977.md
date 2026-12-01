@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2820"
 title: "Happy End"
 slug: "happy-end-1977"
@@ -374,6 +374,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-book-musical-01"
     award: "tony"

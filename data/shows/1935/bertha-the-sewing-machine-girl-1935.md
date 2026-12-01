@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314567"
 title: "Bertha, the Sewing Machine Girl"
 slug: "bertha-the-sewing-machine-girl-1935"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "Bertha, the Sewing Machine Girl is a 1926 American drama film directed by Irving Cummings and written by Gertrude Orr. It is based on the 1906 play Bertha, the Sewing Machine Girl by Theodore Kremer. The film stars Madge Bellamy, Allan Simpson, Sally Phipps, Paul Nicholson, Anita Garvin and J. Farrell MacDonald. The film was released on December 19, 1926, by Fox Film Corporation."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

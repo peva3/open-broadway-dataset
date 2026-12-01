@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316103"
 title: "Baby Mine"
 slug: "baby-mine-1927"
@@ -137,6 +137,10 @@ wikipedia:
   summary: "Baby Mine is a farce comedy play in three acts by Margaret Mayo that made its Broadway debut at Daly's Theatre on August 23, 1910. The piece was produced by William A. Brady and remained at Daly's for nearly an entire season. Closing on April 1, 1911, Baby Mine then transferred to Brooklyn's Majestic Theatre for a three-week run which was followed by a brief stand at the Lyric Theatre in Manhattan before closing with a combined total from all three venues of 227 performances.\nMayo's comedy was made into two silent films,  Baby Mine (1917),  Madge Kennedy's debut film, and Baby Mine (1928), starring Charlotte Greenwood, Karl Dane and George K. Arthur.  Mon bébé, a July 10, 1967, episode of The French television series Au théâtre ce soir was based on Mayo's play."
   plot: "Baby Mine is a farce comedy about young newlyweds, Zoie and Alfred Hardy, who have separated after months of bickering. One issue that divides the couple is children—Alfred was eager to be a parent, Zoie less so. After several months apart pass, Zoie consults her friend Aggie on how she could lure her estranged husband back. Aggie suggests she procure an unwanted baby and tell her husband that the foundling is theirs. Jimmy Jinks, Aggie's husband, locates a desperate mother willing to give up her newborn and soon word is sent to Alfred. The ploy begins to unravel though when shortly before Alfred is due to return, overjoyed with the news, the baby's mother has a change of heart. A scramble ensues to find another child before Alfred's homecoming."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

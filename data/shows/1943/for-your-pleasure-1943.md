@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320763"
 title: "For Your Pleasure"
 slug: "for-your-pleasure-1943"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "For Your Pleasure is the second studio album by the English rock band Roxy Music, released on 23 March 1973 by Island Records. It was their last to feature synthesiser player Brian Eno. The album expanded on the experimental nature of their self-titled debut, featuring a more elaborate production and experimentation.\nThe album was commercially more successful than their debut, peaking at number four in the UK Album Charts and eventually attaining certified gold status from the British Phonographic Industry. It also yielded one single, \"Do the Strand\", released outside of the UK in July 1973. The album received positive reviews from critics, who place it as Roxy Music's best album and regard it as one of the greatest glam rock albums of all time."
   plot: null
   awards_text: "Both NME and Rolling Stone included For Your Pleasure in their lists of the \"500 Greatest Albums of All Time\". Pitchfork placed it among the \"Top 100 Albums of the 1970s\", while Q magazine gave it a spot on the list of the \"100 Greatest British Albums Ever\". Classic Rock named it as one of the \"10 glam rock albums you should definitely own\"."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

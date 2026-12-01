@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321226"
 title: "The Flowering Peach"
 slug: "the-flowering-peach-1954"
@@ -224,6 +224,10 @@ wikipedia:
   summary: "The Flowering Peach is a 1954 dramatic play by American playwright Clifford Odets with music by Alan Hovhaness. The plot is a modern take on the Bible stories of Noah and Noah's Ark.\nIt was the last original play by Odets produced in his lifetime. The play was revived in 1994. While rarely produced in stock and regional theatres, a musical version titled Two by Two was produced on Broadway in 1970 by Richard Rodgers, Martin Charnin and Peter Stone. It starred Danny Kaye and ran for a year on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

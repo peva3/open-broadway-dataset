@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321379"
 title: "The Hostage"
 slug: "the-hostage-1960"
@@ -246,6 +246,10 @@ wikipedia:
   summary: "The Hostage is a 1958 English-language play, with songs, by Irish playwright Brendan Behan.  It consists of a much longer text, with songs, expanded from a one-act Irish language play An Giall also by Behan."
   plot: "The Hostage depicts the events leading up to the planned execution of an 18-year-old IRA member in a Belfast jail, accused of killing a Royal Ulster Constabulary policeman. Like the protagonist of The Quare Fellow, the audience never sees him. The action of the play is set in a very odd house of ill-repute on Nelson Street, Dublin, owned by a former IRA commandant. The hostage of the title is Leslie Williams, a young and innocent Cockney British Army soldier taken hostage at the border with Northern Ireland and held in the brothel, brought among the vibrant but desperately unorthodox combination of prostitutes, revolutionaries and general low characters inhabiting the place.\nDuring the course of the play, a love story develops between Leslie and Teresa, a young girl, resident of the house. Both are orphans living foreign to the city they find themselves in, Teresa being from Ballymahon, County Longford. During this Teresa promises never to forget him.\nThe play ends with news of the hanging in Belfast and armed Gardaí raid the brothel. Leslie is killed in the ensuing gunfight, by Garda bullets. In the finale his corpse rises and sings \"The Bells of Hell Go Ting-a-ling-a-ling\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-director-play-02"
     award: "tony"

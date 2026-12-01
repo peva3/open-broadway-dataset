@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331964"
 title: "The Children"
 slug: "the-children-2017"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "The Children is a play written by Lucy Kirkwood which premiered in London in 2016 and then on Broadway in 2017."
   plot: "The play concerns two retired nuclear physicists, the married couple Hazel and Robin, who live in a remote cottage on the British coast. The world outside is dealing with a major disaster at a nuclear power station. They are visited by Rose, who is also a nuclear physicist.\nThe event that served as the inspiration for the play was the 2011 Fukushima nuclear explosion in Japan."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-331964-2018-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"

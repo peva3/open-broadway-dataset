@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323195"
 title: "A Cry of Players"
 slug: "a-cry-of-players-1968"
@@ -490,6 +490,10 @@ wikipedia:
   summary: "A Cry of Players  is a drama by William Gibson, first performed in 1968, that portrays the young adult life of William Shakespeare. The title comes from Hamlet, spoken by the aforementioned, Act 3, Scene 2: \"Would not this, sir, and a forest of feathers-- if the rest of my fortunes turn Turk with me--with two provincial roses on my razed shoes, get me a fellowship in a cry of players, sir?\""
   plot: "The plot is a fictionalized or dramatized version of William Shakespeare's young adult life."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323195-1969-outstanding-performance-00"
     award: "Outstanding Performance"

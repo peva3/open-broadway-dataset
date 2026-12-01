@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312017"
 title: "The Scarlet Pimpernel"
 slug: "the-scarlet-pimpernel-1997"
@@ -1445,6 +1445,10 @@ wikipedia:
   summary: "The Scarlet Pimpernel is a musical with music by Frank Wildhorn and lyrics & book by Nan Knighton, based on the 1905 novel of the same name by Baroness Orczy. The show is set in England and France during the Reign of Terror of the French Revolution. The story is a precursor to the spy fiction and the superhero genres, where a hero hides under a mild-mannered alias.\nThe musical ran on Broadway from October 1997 to May 1999 at the Minskoff Theatre, closed, toured, and reopened from September 1999 to January 2000 at the Neil Simon Theatre, in several versions. It also had a US National tour, and regional and international productions followed."
   plot: "The play opens at La Comédie Française, a theatre where Marguerite St. Just is performing in her final show (\"Storybook\"). As she announces to the crowd her marriage to wealthy English aristocrat Sir Percy Blakeney. Citizen Chauvelin, a fanatical agent of the French republican revolutionaries, closes the theatre before the performance is finished. Percy, Marguerite, and her brother, Armand, leave for England, and Chauvelin oversees the execution of the Marquis de St.-Cyr by guillotine in the miserable streets of Paris (\"Madame Guillotine\").\nPercy and Marguerite wed in England (\"Believe\"). However, on the night of their wedding, Percy learns that his wife betrayed the Marquis de St.-Cyr, his friend, to the revolutionary government (\"Wedding Dance\"). Heartbroken, Percy is torn between his love for Marguerite and the knowledge of what she has done (\"Prayer\"). The Blakeneys' marriage grows cold.\nPercy determines to make amends for his friend's death by saving other innocents from the guillotine. He takes on the identity of the Scarlet Pimpernel and convinces some of his friends (subsequently called \"bounders\") to join him in his daring rescue attempts; Armand, Marguerite's brother, insists on being included (\"Into the Fire\"). The band pretend to be inane fops, effectively throwing off any suspicions about the identity of the League of the Scarlet Pimpernel. Under Percy's strict orders, Marguerite is told nothing.\nOver the next five weeks, the League rescues many potential victims of the guillotine in Paris (\"The Rescue\"). The furious Robespierre orders Chauvelin to discover the identity of the Scarlet Pimpernel with the help of a Belgian spy named Grappin (Percy in disguise). Frustrated, Chauvelin vows to succeed (\"Falcon in the Dive\").\nBack in England, Marie, Marguerite's old costume designer and best friend, has come to the Blakeney estate and is painting Percy's portrait. The Blakeneys' maids gossip about the Scarlet Pimpernel with Percy, who continues his foppish act (\"Scarlet Pimpernel Transition\"). Marguerite cannot understand how Percy is so drastically different from the man whom she married (\"When I Look At You\").\nInformed that she has a visitor in the garden, Marguerite goes outside. Percy looks out at her in awe, yet remains confused about how he should act around her (\"When I Look At You (Reprise)\"). Marguerite's visitor turns out to be Chauvelin, who attempts to convince her to join him in his mission to unmask the Pimpernel, as the French believe he is a member of the Blakeney's circle. Percy joins the conversation and perplexes Chauvelin with his ridiculous ways. When Percy leaves, Chauvelin tries to remind Marguerite of the fiery passion they once shared for the Revolution and each other (\"Where's the Girl?\"). Marguerite rejects Chauvelin's advances and sends him away.\nArmand, just returned from a trip for the League, tells Marguerite that he is going on another trip, this time to France. She becomes upset because she believes that Armand is putting himself in danger—and because he is the only one whom Marguerite feels truly loves her. Marguerite begs Armand to stay, but after trying to comfort her, he leaves, taking Marie back to Paris with him to assist the League (\"You Are My Home\").\nPercy tells his remaining men that the Prince of Wales, suspicious of their trips to France, wants to meet with them. To allay the Prince's suspicions, Percy shows the League how it is a man's duty to dress elegantly and flamboyantly, and they all display the latest fashion (\"The Creation of Man\"). At the palace, the League convinces the Prince that they have nothing to do with the Pimpernel's activities.\nChauvelin arrives to meet with the Prince but is brushed aside so that the League can help the Prince select his attire for the royal ball that night. Having received a note from Chauvelin, Marguerite meets him at the palace, and Chauvelin once again enlists her aid. Armand has been captured in France, and Chauvelin threatens to …"
   awards_text: null
+synopsis:
+  text: "Foppish British nobleman Sir Percy Blakeney leads a double life as the swashbuckling Scarlet Pimpernel who saves French aristocrats from the revolutionaries' guillotine, in the Frank Wildhorn and Nan Knighton musical version of the Baroness Orczy novel."
+  source: "playbill"
+  url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
 awards:
   - id: "playbill-312017-1998-outstanding-music-00"
     award: "Outstanding Music"
@@ -1521,7 +1525,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333"
-  - id: "playbill-312017-1998-outstanding-actor-in-a-musical-00"
+  - id: "playbill-312017-1998-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1998
     category: "Outstanding Actor in a Musical"
@@ -1912,5 +1916,6 @@ Chauvelin arrives to meet with the Prince but is brushed aside so that the Leagu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Scarlet Pimpernel (musical)](https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

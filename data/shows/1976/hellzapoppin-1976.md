@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8211"
 title: "Hellzapoppin"
 slug: "hellzapoppin-1976"
@@ -384,6 +384,10 @@ wikipedia:
   summary: "Hellzapoppin is a musical revue written by the comedy team of Olsen and Johnson, consisting of John \"Ole\" Olsen and Harold \"Chic\" Johnson, with music and lyrics by Sammy Fain and Charles Tobias. The revue was a hit, running for over three years, and was at the time the longest-running Broadway musical, with 1,404 performances, making it one of only three plays to run more than 500 performances in the 1930s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

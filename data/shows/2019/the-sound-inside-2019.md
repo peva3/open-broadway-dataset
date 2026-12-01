@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333112"
 title: "The Sound Inside"
 slug: "the-sound-inside-2019"
@@ -370,6 +370,10 @@ wikipedia:
   summary: "The Sound Inside is a play written by Adam Rapp. The play premiered at the Williamstown Theatre Festival, running from June 27 to July 8, 2018. The production was directed by David Cromer and starred Mary-Louise Parker and Will Hochman. The play premiered on Broadway at Studio 54 with the same cast and creative team, premiering in previews on September 14, 2019 and officially on October 17. It closed on January 12, 2020. The play received six Tony Award nominations, including for Best Play; Parker won the Tony Award for Best Actress in a Play.\nInternational stagings include a 2025 production at Circa Theatre in Wellington New Zealand, directed by Stella Reid and starring Dulcie Smart and Kieran Charnock. Broadway World described the performances as a masterclass in subtlety and emotional precision. The production won in 5 categories at the 2025 Wellington Theatre Awards including Director of the Year for Stella Reid, Outstanding Performance for Dulcie Smart and Set Designer of the Year for Meg Rollandi."
   plot: null
   awards_text: null
+synopsis:
+  text: "Not everything is as it seems behind the ivy-covered walls of Yale, where an unlikely bond leads to an unthinkable favor. Writing professor Bella Baird is looking for answers, but a fateful encounter with a mysterious student could lead to life-changing consequences for both of them. Nominated for six Tony Awards, including Best Play, Pulitzer Prize finalist Adam Rapp’s haunting 90-minute thriller will leave you wondering who you can trust and remind you everyone has a story — the question is how it ends."
+  source: "playbill"
+  url: "https://playbill.com/production/the-sound-insidestudio-54-2019-2020"
 awards:
   - id: "tony-2020-best-play-04"
     award: "tony"
@@ -484,7 +488,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -675,12 +678,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Not everything is as it seems behind the ivy-covered walls of Yale, where an unlikely bond leads to an unthinkable favor. Writing professor Bella Baird is looking for answers, but a fateful encounter with a mysterious student could lead to life-changing consequences for both of them. Nominated for six Tony Awards, including Best Play, Pulitzer Prize finalist Adam Rapp’s haunting 90-minute thriller will leave you wondering who you can trust and remind you everyone has a story — the question is how it ends.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-sound-insidestudio-54-2019-2020).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -688,6 +692,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-sound-insidestudio-54-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

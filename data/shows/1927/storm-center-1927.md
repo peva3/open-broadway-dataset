@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314213"
 title: "Storm Center"
 slug: "storm-center-1927"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "Storm Center is a 1956 American dramatic film starring Bette Davis and directed by Daniel Taradash. The screenplay by Taradash and Elick Moll focuses on the controversial subjects of communism and censorship."
   plot: "Alicia Hull is a widowed small-town librarian dedicated to introducing children to the joy of reading. In exchange for fulfilling her request for a children's wing, the city council asks her to withdraw the book The Communist Dream from the library's collection. When she refuses to comply with their demand, she is fired and branded as a subversive. Freddie Slater, a boy with a deep love of books whom Alicia has closely mentored, is especially upset about her dismissal.\nJudge Robert Ellerbe feels that Alicia has been treated unfairly and calls a town meeting, hoping to rally support for her. However, ambitious attorney and aspiring politician Paul Duncan, who is dating assistant librarian Martha Lockridge, reveals Alicia's past associations with organizations that were discovered to be communist fronts. Alicia claims that she resigned from the groups as soon as she learned of their true nature, but because of Duncan's incendiary revelations, only a few people attend the meeting. Those who do attend express concern about being branded communists themselves if they stand with Alicia. Upon hearing their concerns, Alicia informs the meeting that she no longer wishes to fight the city council and wants to drop the matter. With no opposition to her removal mounted, most of the town eventually turns against Alicia.\nFreddie, convinced by the opinions of others, particularly his narrow-minded father, that Alicia is a bad person, becomes fearful of books themselves. In his rage and frustration, he sets fire to the library. His actions cause the residents to have a change of heart, and they ask Alicia to return and supervise the construction of a new building. Alicia agrees, lamenting her earlier decision not to fight and vowing never again to allow a book to be removed from the library."
   awards_text: "In 1957, Storm Center was awarded the Prix de Chevalier da la Barre at the Cannes Film Festival, where it was cited as \"this year's film which best helps freedom of expression and tolerance\"."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

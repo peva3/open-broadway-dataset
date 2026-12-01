@@ -50,6 +50,7 @@ def _slug(value: str) -> str:
 
 def parse_awards(page: str, show_id: str, show_title: str) -> list[dict]:
     rows: list[dict] = []
+    counters: dict[str, int] = {}
     for table in _TABLE.findall(page):
         head = _HEAD.search(table)
         body = _BODY.search(table) or re.search(r"(.*)", table, re.S)
@@ -70,8 +71,13 @@ def parse_awards(page: str, show_id: str, show_title: str) -> list[dict]:
                 for label, name in _ANCHOR.findall(cells.get("person", ""))
             ]
             base = f"playbill-{show_id}-{year}-{_slug(award_name)}"
-            if persons:
-                for index, person in enumerate(persons):
+            # The same award appears once per recipient, so the counter runs
+            # across rows as well as across the people listed in one row.
+            # Without it, three Theatre World winners would share one id.
+            for person in persons or [None]:
+                index = counters.get(base, 0)
+                counters[base] = index + 1
+                if person:
                     rows.append({
                         "id": f"{base}-{index:02d}",
                         "year": int(year), "award": award_name,
@@ -79,13 +85,13 @@ def parse_awards(page: str, show_id: str, show_title: str) -> list[dict]:
                         "recipient": person, "recipient_type": "person",
                         "productions": (show_title,),
                     })
-            else:
-                rows.append({
-                    "id": f"{base}-00", "year": int(year), "award": award_name,
-                    "category": award_name, "result": status,
-                    "recipient": show_title, "recipient_type": "show",
-                    "productions": (show_title,),
-                })
+                else:
+                    rows.append({
+                        "id": f"{base}-{index:02d}", "year": int(year), "award": award_name,
+                        "category": award_name, "result": status,
+                        "recipient": show_title, "recipient_type": "show",
+                        "productions": (show_title,),
+                    })
     return rows
 
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331923"
 title: "The Minutes"
 slug: "the-minutes-2022"
@@ -514,6 +514,10 @@ wikipedia:
   summary: "The Minutes is a comedic play written by Tracy Letts. It had its premiere at the Steppenwolf Theater in Chicago on November 9, 2017, and began previews at the James Earl Jones Theatre in New York City on February 25, 2020. It was scheduled to open on March 15, 2020, but due to the COVID-19 pandemic, production was suspended. The production ultimately opened on April 17, 2022, at Studio 54.\nIn 2018, Letts was nominated for the Pulitzer Prize for Drama, losing to Cost of Living by Martyna Majok. The play was also nominated for the 2022 Tony Award for Best Play, but lost to The Lehman Trilogy."
   plot: "The show takes place in November and shows the inner-workings of a city council meeting in the fictional town of Big Cherry."
   awards_text: null
+synopsis:
+  text: "A town’s proud history, the legend of a local hero, the coveted privilege of reserved parking: nothing is sacred during the town council meeting. This razor-sharp comedy turns from hilarious to chilling as petty policy matters give way to the truth roiling just beneath the surface of the town’s historical mythology."
+  source: "playbill"
+  url: "https://playbill.com/production/the-minutesstudio-54-2021-2022"
 awards:
   - id: "tony-2022-best-play-03"
     award: "tony"
@@ -888,6 +892,7 @@ Flags: `return-engagement`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Minutes (play)](https://en.wikipedia.org/wiki/The_Minutes_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-minutesstudio-54-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

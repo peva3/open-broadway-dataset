@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321883"
 title: "Run, Little Chillun"
 slug: "run-little-chillun-1943"
@@ -613,6 +613,10 @@ wikipedia:
   summary: "Run, Little Chillun or Run Little Chillun is a folk opera written by Hall Johnson. According to James Vernon Hatch and Leo Hamalian, it is one of the most successful musical dramas of the Harlem Renaissance. It was the first Broadway show directed by an African-American."
   plot: "The play contrasts pagan and Christian religious traditions among Blacks in the American South.\nRun Little Chillun’ recounts the story of Jim Jones, son of a minister of the New Hope Baptist church.  He is seduced by Sulamai, a beautiful woman from the New Day Pilgrims, an Afro-Caribbean \"cult\" that (in Johnson's words) finds God manifest through nature, defines sin as \"a sense of guilt inculcated through wrong education,\" and views the human body not as \"an object for shame or concealment,\" but as the \"branches of a beautiful, fruitful tree\". (Run Little Chillun’ 1939; Simpson 2008, 189,190).  Jones leaves his family and church to join the Pilgrims, but Christianity triumphs in the end; Sulamai is struck dead by lightning and Jones returns to the Baptist fold."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

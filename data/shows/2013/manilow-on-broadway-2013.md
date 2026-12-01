@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330573"
 title: "Manilow on Broadway"
 slug: "manilow-on-broadway-2013"
@@ -191,6 +191,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Barry Manilow makes his return to The Great White Way for the first time in more than two decades with Manilow on Broadway, a new concert series."
+  source: "playbill"
+  url: "https://playbill.com/production/manilow-on-broadway-st-james-theatre-vault-0000013988"
 awards: []
 source_material:
   work: null
@@ -202,7 +206,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -358,12 +361,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Barry Manilow makes his return to The Great White Way for the first time in more than two decades with Manilow on Broadway, a new concert series.
+
+*Synopsis from [Playbill](https://playbill.com/production/manilow-on-broadway-st-james-theatre-vault-0000013988).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -373,4 +377,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/manilow-on-broadway-st-james-theatre-vault-0000013988): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

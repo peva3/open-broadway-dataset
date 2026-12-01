@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324619"
 title: "Joe Turner's Come and Gone"
 slug: "joe-turner-s-come-and-gone-2009"
@@ -470,6 +470,10 @@ wikipedia:
   summary: "Joe Turner's Come and Gone is a play by American playwright August Wilson. It is the second installment of his decade-by-decade chronicle of the African-American experience, The Pittsburgh Cycle, also known as The American Century Cycle. The play was first workshopped in 1984 at the Eugene O'Neill Theater Center and opened on Broadway in 1988. It received Broadway revivals in 2009 and 2026."
   plot: null
   awards_text: null
+synopsis:
+  text: "Set in Pittsburgh in 1911 during a pivotal era of migration and transformation, Joe Turner’s Come and Gone centers on Seth and Bertha Holly who run a warm, orderly boardinghouse for those navigating uncertain paths. But when a mysterious man named Herald Loomis arrives with his young daughter, the stillness of the house begins to shift. This timeless American classic is a profoundly moving story of personal awakening, collective memory, and the quiet power of human connection."
+  source: "playbill"
+  url: "https://playbill.com/production/joe-turners-come-and-gone-belasco-theatre-vault-0000010748"
 awards:
   - id: "tony-2009-actor-featured-role-play-00"
     award: "tony"
@@ -584,7 +588,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -827,12 +830,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Set in Pittsburgh in 1911 during a pivotal era of migration and transformation, Joe Turner’s Come and Gone centers on Seth and Bertha Holly who run a warm, orderly boardinghouse for those navigating uncertain paths. But when a mysterious man named Herald Loomis arrives with his young daughter, the stillness of the house begins to shift. This timeless American classic is a profoundly moving story of personal awakening, collective memory, and the quiet power of human connection.
+
+*Synopsis from [Playbill](https://playbill.com/production/joe-turners-come-and-gone-belasco-theatre-vault-0000010748).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -840,6 +844,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/joe-turners-come-and-gone-belasco-theatre-vault-0000010748): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

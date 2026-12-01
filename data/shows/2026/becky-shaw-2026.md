@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-beckyshaw-2026-03-22"
 title: "Becky Shaw"
 slug: "becky-shaw-2026"
@@ -273,6 +273,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A newlywed couple fixes up two romantically challenged friends: wife’s best friend, meet husband’s sexy and strange new co-worker. When an evening calculated to bring happiness takes a dark turn, crisis and comedy ensue in this wickedly funny play that asks what we owe the people we love and the strangers who land on our doorstep."
+  source: "playbill"
+  url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
 awards:
   - id: "tony-2026-best-revival-of-a-play-01"
     award: "tony"
@@ -334,7 +338,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-01"
     award: "Outstanding Featured Performance in a Play"
     year: 2026
     category: "Outstanding Featured Performance in a Play"
@@ -364,7 +368,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2026
     category: "Outstanding Revival of a Play"
@@ -379,7 +383,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-01"
     award: "Outstanding Direction of a Play"
     year: 2026
     category: "Outstanding Direction of a Play"
@@ -424,7 +428,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2026
     category: "Outstanding Revival of a Play"
@@ -439,7 +443,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-02"
     award: "Outstanding Direction of a Play"
     year: 2026
     category: "Outstanding Direction of a Play"
@@ -469,7 +473,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
-  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-01"
     award: "Outstanding Broadway or Off-Broadway Debut Performance"
     year: 2026
     category: "Outstanding Broadway or Off-Broadway Debut Performance"
@@ -495,7 +499,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -684,13 +687,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A newlywed couple fixes up two romantically challenged friends: wife’s best friend, meet husband’s sexy and strange new co-worker. When an evening calculated to bring happiness takes a dark turn, crisis and comedy ensue in this wickedly funny play that asks what we owe the people we love and the strangers who land on our doorstep.
+
+*Synopsis from [Playbill](https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -701,6 +705,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

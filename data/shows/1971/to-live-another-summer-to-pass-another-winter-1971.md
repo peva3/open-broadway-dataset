@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2748"
 title: "To Live Another Summer, To Pass Another Winter"
 slug: "to-live-another-summer-to-pass-another-winter-1971"
@@ -360,6 +360,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

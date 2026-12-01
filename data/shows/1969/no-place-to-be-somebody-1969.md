@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318236"
 title: "No Place to Be Somebody"
 slug: "no-place-to-be-somebody-1969"
@@ -253,6 +253,10 @@ wikipedia:
   summary: "No Place to Be Somebody is a 1969 play written by American playwright Charles Gordone.\nIt was during his employment as a bartender in Greenwich Village that Gordone found the inspiration for his first major work, No Place to Be Somebody, for which he received the 1970 Pulitzer Prize for Drama.  Gordone's Pulitzer signified two \"firsts\": he was the first African American playwright to receive a Pulitzer, and No Place to Be Somebody was the first off-Broadway play to receive the award.\nWritten over the course of seven years, the play explores racial tensions in a Civil Rights-era story about a black bartender who tries to outsmart a white mobster syndicate. In his final speech, in June 1995, delivered at the Museum of the American West in Los Angeles, Gordone described the play as being \"about country folk who had migrated to the big city, seeking the urban myth of success, only to find disappointment, despair, and death.\" After an experimental production directed by Gordone, in November  1967, the play was produced in a showcase of three weekends at The Other Stage in Joe Papp's Public Theater in South Manhattan by director Edward Cornell. The play was then launched on May 4, 1969 …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A black bartender attempts to outwit a white mobster syndicate in Charles Gordone's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
 awards:
   - id: "playbill-318236-1969-outstanding-performance-00"
     award: "Outstanding Performance"
@@ -284,7 +288,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
-  - id: "playbill-318236-1969-outstanding-performance-00"
+  - id: "playbill-318236-1969-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1969
     category: "Outstanding Performance"
@@ -340,7 +344,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -503,14 +506,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A black bartender attempts to outwit a white mobster syndicate in Charles Gordone's Pulitzer Prize-winning play.
+
+*Synopsis from [Playbill](https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -520,4 +524,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Place to Be Somebody](https://en.wikipedia.org/wiki/No_Place_to_Be_Somebody) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

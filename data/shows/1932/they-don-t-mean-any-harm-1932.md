@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317446"
 title: "They Don't Mean Any Harm"
 slug: "they-don-t-mean-any-harm-1932"
@@ -142,6 +142,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

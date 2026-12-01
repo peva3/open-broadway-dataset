@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322976"
 title: "The Gazebo"
 slug: "the-gazebo-1958"
@@ -263,6 +263,10 @@ wikipedia:
   summary: "The Gazebo is a play by Alec Coppel based on a story by Coppel and his wife Myra."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311920"
 title: "A Texas Trilogy: The Oldest Living Graduate"
 slug: "a-texas-trilogy-the-oldest-living-graduate-1976"
@@ -272,6 +272,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311920-1977-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

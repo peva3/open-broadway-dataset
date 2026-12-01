@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7092"
 title: "Shangri-La"
 slug: "shangri-la-1956"
@@ -441,6 +441,10 @@ wikipedia:
   summary: "Shangri-La is a musical with a book and lyrics by James Hilton, Jerome Lawrence, and Robert E. Lee and music by Harry Warren."
   plot: "Based on Hilton's classic 1933 novel Lost Horizon, it focuses on Hugh Conway, a veteran member of the British diplomatic service, who stumbles across a utopian lamasery high in the Himalayas in Tibet after surviving a plane crash in the mountainous terrain. When the dying High Lama asks him to take charge after his death, Conway must decide between embracing the inner peace, love, and sense of purpose he has discovered in this mysterious world or attempt to return to civilization as he knows it."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-costume-designer-04"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311572"
 title: "Brighton Beach Memoirs"
 slug: "brighton-beach-memoirs-1983"
@@ -551,6 +551,10 @@ wikipedia:
   summary: "Brighton Beach Memoirs is a semi-autobiographical play by Neil Simon. The play is a coming of age comedy focused on the main character of Eugene Morris Jerome, a Jewish teenager from a Polish immigrant family. It is set in September 1937 in the Brighton Beach section of Brooklyn, New York, during the Great Depression. According to Simon, the play tells its story \"through the eyes of a 15-year-old boy who is writing his memoirs—which is what I did when I was 15\".\nBrighton Beach Memoirs premiered in December 1982. In 1983, it received the New York Drama Critics' Circle Award for Best Play and was nominated for the Drama Desk Award for Outstanding New Play. Brighton Beach Memoirs is the first play in what is known as Simon's Eugene trilogy, and was followed by Biloxi Blues (1984) and Broadway Bound (1986). The play was adapted into a film of the same name in 1986."
   plot: null
   awards_text: "Tony Award for Best Performance by a Featured Actor in a Play (Broderick, winner; Ivanek, nominee)\nTony Award for Best Performance by a Featured Actress in a Play (Franz, nominee)\nTony Award for Best Direction of a Play (Saks, winner)\nTheatre World Award (Broderick, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (Broderick, nominee)\nNew York Drama Critics' Circle Award for Best Play (winner)"
+synopsis:
+  text: "Neil Simon's semi-autobiographical comedy follows Depression-era teenager Eugene Jerome as he pursues his dreams of becoming a successful comedy writer and deals with the conflicts of his squabbling family."
+  source: "playbill"
+  url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
 awards:
   - id: "tony-1983-actor-featured-role-play-00"
     award: "tony"
@@ -695,7 +699,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -950,12 +953,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Neil Simon's semi-autobiographical comedy follows Depression-era teenager Eugene Jerome as he pursues his dreams of becoming a successful comedy writer and deals with the conflicts of his squabbling family.
+
+*Synopsis from [Playbill](https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -963,6 +967,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

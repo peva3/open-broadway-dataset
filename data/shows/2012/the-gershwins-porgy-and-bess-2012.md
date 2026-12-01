@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329992"
 title: "The Gershwins' Porgy and Bess"
 slug: "the-gershwins-porgy-and-bess-2012"
@@ -303,6 +303,10 @@ wikipedia:
   summary: "Porgy and Bess (2006), first studio cast recording directly based on the original 1935 production of George Gershwin's opera Porgy and Bess. The music used for this was compiled through research by John Mauceri who also conducted the musical forces for the recording. \nThis studio recording originated as several semi-staged performances which took place on February 24 and 25, 2006 at the Tennessee Performing Arts Center in Nashville, with Alvy Powell as Porgy, Marquita Lister as Bess, Nicole Cabell as Clara and Robert Mack as Sportin' Life. The Nashville Symphony Orchestra was conducted by Mauceri. The recording incorporates changes Gershwin made to his original score after its first publication, which were not discovered until 1987."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2012-actor-musical-03"
     award: "tony"

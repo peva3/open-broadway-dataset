@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331159"
 title: "Living on Love"
 slug: "living-on-love-2015"
@@ -310,6 +310,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When Vito, celebrated diva Raquel De Angelis's larger-than-life maestro husband, becomes enamored with the lovely young lady hired to ghostwrite his largely fictional autobiography, Raquel retaliates by hiring her own handsome, young scribe to chronicle her life as an opera star. Sparks fly, silverware is thrown, and romance blossoms in the most unexpected ways in this brand new hilarious comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097"
 awards:
   - id: "playbill-331159-2015-distinguished-performance-00"
     award: "Distinguished Performance"
@@ -326,7 +330,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097"
-  - id: "playbill-331159-2015-distinguished-performance-00"
+  - id: "playbill-331159-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -350,7 +354,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -534,12 +537,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When Vito, celebrated diva Raquel De Angelis's larger-than-life maestro husband, becomes enamored with the lovely young lady hired to ghostwrite his largely fictional autobiography, Raquel retaliates by hiring her own handsome, young scribe to chronicle her life as an opera star. Sparks fly, silverware is thrown, and romance blossoms in the most unexpected ways in this brand new hilarious comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -548,5 +552,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/living-on-love-longacre-theatre-vault-0000014097): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5015"
 title: "Happy Town"
 slug: "happy-town-1959"
@@ -657,6 +657,10 @@ wikipedia:
   summary: "Happy Town may refer to:\n\nHappy Town (TV series), a 2010 television series on ABC\nHappy Town (album), a 1997 album by Jill Sobule\nHappy Town (musical), a 1959 Broadway musical\nHappy Town (game), a 2019 video game"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-choreographer-03"
     award: "tony"

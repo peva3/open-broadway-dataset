@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314524"
 title: "Gloriana"
 slug: "gloriana-1938"
@@ -363,6 +363,10 @@ wikipedia:
   summary: "Gloriana; Or, The Court of Augustus Caesar is 1676 tragedy by the English writer Nathaniel Lee. It was first performed by the King's Company at the Theatre Royal, Drury Lane in London.\nThe original cast included Michael Mohun as Augustus Caesar, Charles Hart as Caesario, Edward Kynaston as Marcellus, Edward Lydall as Tiberius, William Cartwright as Agrippa, Philip Griffin as Mecaenas, Thomas Clark as  Ovid, Martin Powell as  Leander, Rebecca Marshall as Gloriana, Elizabeth James as Julia and Mary Corbett as Narcissa. The published play was dedicated to the Duchess of Portsmouth, mistress of Charles II.\nThe play is set in the Roman Empire during the reign of the first Roman Emperor Augustus. Amongst other things it portrays the Emperor's banishment of the poet Ovid from Rome."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

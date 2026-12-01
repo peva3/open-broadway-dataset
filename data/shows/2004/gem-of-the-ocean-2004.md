@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11458"
 title: "Gem of the Ocean"
 slug: "gem-of-the-ocean-2004"
@@ -395,6 +395,10 @@ wikipedia:
   summary: "Gem of the Ocean (2003) is a play by American playwright August Wilson. Although the ninth play produced, chronologically it is the first installment of his decade-by-decade, ten-play chronicle, The Pittsburgh Cycle, dramatizing the African-American experience in the twentieth century. At the time, only the 1990s remained unrepresented by a play."
   plot: "The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt Ester, the drama's 285-year-old fiery matriarch, welcomes into her home Solly Two Kings, who was born into slavery and scouted for the Union Army, and Citizen Barlow, a young man from Alabama searching for a new life and in search of redemption. Aunt Ester is not too old to practice healing; she guides Barlow on a soaring, lyrical journey of spiritual awakening to the City of Bones."
   awards_text: null
+synopsis:
+  text: "Pittsburgh, 1904: Amidst boiling racial tensions, Citizen Barlow arrives at the home of Aunt Ester, a 285-year-old healer, who helps him seek redemption from a mistake that’s cost another man his life. She sends Citizen on a powerful, mystical journey to the City of Bones in the middle of the Atlantic Ocean — where he must understand the past in order to forge his own future. Gem of the Ocean is the first chronological work in August Wilson’s 10-play, Pulitzer Prize-winning Pittsburgh Cycle, dramatizing African American life in the 20th century."
+  source: "playbill"
+  url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
 awards:
   - id: "tony-2005-actress-play-03"
     award: "tony"
@@ -486,7 +490,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
-  - id: "playbill-11458-2005-outstanding-lighting-design-00"
+  - id: "playbill-11458-2005-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2005
     category: "Outstanding Lighting Design"
@@ -762,6 +766,7 @@ The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gem of the Ocean](https://en.wikipedia.org/wiki/Gem_of_the_Ocean) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323999"
 title: "Lost in Yonkers"
 slug: "lost-in-yonkers-1991"
@@ -893,6 +893,10 @@ wikipedia:
   summary: "Lost in Yonkers is a play by Neil Simon. The play won the 1991 Pulitzer Prize for Drama."
   plot: "In Brooklyn in 1942, Evelyn Kurnitz has just died following a lengthy illness. Her husband, Eddie Kurnitz, needs to take a job as a traveling salesman to pay the medical bills incurred, so he decides to ask his stern and straight-talking mother (from whom he is slightly estranged) if his two early-teen sons, Jay and Arty (whom she insists on calling by their full given names, Jacob and Arthur, which she pronounces \"Yakob\" and \"Artur\"), can live with her and their Aunt Bella Kurnitz in Yonkers. She refuses. After a threat by Bella, she lets them stay without ever saying they could stay. Despite their grandmother owning and operating a candy store, Jay and Arty do not like their new living situation.  They are afraid of their grandmother and find it difficult to relate to their crazy Aunt Bella, whose slow mental state is manifested by perpetual excitability and a short attention span, which outwardly comes across as a childlike demeanor.\nInto their collective lives returns one of Eddie and Bella's other siblings, Louie Kurnitz, a henchman for some gangsters. He is hiding out from Hollywood Harry, who wants what Louie stole and is hiding in his small black bag. Jay and Arty's mission becomes how to make money fast so that they can help their father and move back in together, which may entail stealing the $15,000 their grandmother has hidden somewhere. Bella's mission is to find a way to tell the family that she wants to marry Johnny, her equally slow movie theater usher boyfriend; the two could also use $5,000 of Grandma's hidden money to open their dream restaurant. And Louie's mission is to survive the next couple of days."
   awards_text: "Source: Playbill Vault\n\nAwards\nDrama Desk Award for Outstanding Actress in a Play (Mercedes Ruehl)\nDrama Desk Award for Outstanding Featured Actor in a Play (Kevin Spacey)\nDrama Desk Award for Outstanding Featured Actress in a Play (Irene Worth)\nDrama Desk Award for Outstanding Play\nPulitzer Prize for Drama\nTony Award for Best Actress in a Play (Mercedes Ruehl)\nTony Award for Best Featured Actor in a Play (Kevin Spacey)\nTony Award for Best Featured Actress in a Play (Irene Worth)\nTony Award for Best Play\nNominations\nTony Award for Best Direction of a Play (Gene Saks)\nDrama Desk Award for Outstanding Costume Design (Santo Loquasto)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actress-play-00"
     award: "tony"
@@ -1074,7 +1078,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
-  - id: "playbill-323999-1991-outstanding-actress-in-a-play-00"
+  - id: "playbill-323999-1991-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1991
     category: "Outstanding Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2750"
 title: "Different Times"
 slug: "different-times-1972"
@@ -422,6 +422,10 @@ wikipedia:
   summary: "Different Times is a musical with music, lyrics, and book by Michael Brown. It was originally produced on Broadway in 1972. It opened on May 1, 1972 at the ANTA Playhouse and closed on May 20, 1972\tafter 24 performances."
   plot: "The show follows a Boston family from 1905 to 1970. It covers the decades and the issues like women's rights, both World Wars, anti-Semitism, and youth protest."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

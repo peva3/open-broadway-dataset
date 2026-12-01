@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324055"
 title: "Moon Over Buffalo"
 slug: "moon-over-buffalo-1995"
@@ -523,6 +523,10 @@ wikipedia:
   summary: "Moon Over Buffalo is a 1995 comic play by Ken Ludwig set in Buffalo, New York in 1953. This play marked the return, after a 30-year absence, of Carol Burnett to the Broadway stage."
   plot: null
   awards_text: null
+synopsis:
+  text: "George and Charlotte Hay, a husband-and-wife team of actors, struggle to perform Cyrano de Bergerac and Private Lives in repertory while dealing with family crises and the possibility of a Hollywood director's visit."
+  source: "playbill"
+  url: "https://playbill.com/production/moon-over-buffalo-martin-beck-theatre-vault-0000008215"
 awards:
   - id: "tony-1996-actor-play-01"
     award: "tony"
@@ -577,7 +581,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -785,12 +788,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+George and Charlotte Hay, a husband-and-wife team of actors, struggle to perform Cyrano de Bergerac and Private Lives in repertory while dealing with family crises and the possibility of a Hollywood director's visit.
+
+*Synopsis from [Playbill](https://playbill.com/production/moon-over-buffalo-martin-beck-theatre-vault-0000008215).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -798,6 +802,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moon Over Buffalo](https://en.wikipedia.org/wiki/Moon_Over_Buffalo) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/moon-over-buffalo-martin-beck-theatre-vault-0000008215): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

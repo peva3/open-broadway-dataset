@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332165"
 title: "To Kill A Mockingbird"
 slug: "to-kill-a-mockingbird-2018"
@@ -1259,6 +1259,10 @@ wikipedia:
   summary: "To Kill a Mockingbird is a 2018 play based on the 1960 novel of the same name by Harper Lee, adapted for the stage by Aaron Sorkin. It opened on Broadway at the Shubert Theatre on December 13, 2018. The play opened in London's West End at the Gielgud Theatre in March 2022. The show follows the story of Atticus Finch, a lawyer in 1930s Alabama, as he defends Tom Robinson, a black man falsely accused of rape. Varying from the book, the play has Atticus as the protagonist, not his daughter Scout, allowing his character to change throughout the show. During development the show was involved in two legal disputes, the first with the Lee estate over the faithfulness of the play to the original book, and the second was due to exclusivity to the rights with productions using an earlier script by Christopher Sergel. During opening week, the production garnered more than $1.5 million in box office sales and reviews by publications such as the New York Times, LA Times and AMNY were positive but not without criticism."
   plot: null
   awards_text: null
+synopsis:
+  text: "Atticus Finch, a lawyer in the Depression-era South, defends a black man against an undeserved rape charge, and his children against prejudice."
+  source: "playbill"
+  url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
     award: "tony"
@@ -1425,7 +1429,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
-  - id: "playbill-332165-2019-distinguished-performance-00"
+  - id: "playbill-332165-2019-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2019
     category: "Distinguished Performance"
@@ -1455,7 +1459,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
-  - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2019
     category: "Outstanding Featured Actress in a Play"
@@ -1522,7 +1526,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1814,11 +1817,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Atticus Finch, a lawyer in the Depression-era South, defends a black man against an undeserved rape charge, and his children against prejudice.
+
+*Synopsis from [Playbill](https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1826,6 +1830,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Kill a Mockingbird (2018 play)](https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_%282018_play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

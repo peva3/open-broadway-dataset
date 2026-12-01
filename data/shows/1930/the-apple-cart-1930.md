@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313055"
 title: "The Apple Cart"
 slug: "the-apple-cart-1930"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "The Apple Cart: A Political Extravaganza is a 1928 play by Bernard Shaw. It is a satirical comedy about several political philosophies which are expounded by the characters, often in lengthy monologues. The plot follows the fictional English King Magnus as he spars with, and ultimately outwits, his Prime Minister, Proteus, and his cabinet, who seek to strip the monarchy of its remaining political influence. Magnus opposes the corporation \"Breakages, Limited\", which controls politicians and impedes technical progress. Shaw's preface describes the play as:\n\nThe play was completed in December 1928 and first performed in Warsaw (in Polish) the following June. Its English première was at the first Malvern Drama Festival in August 1929."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

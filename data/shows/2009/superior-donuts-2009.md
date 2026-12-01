@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324668"
 title: "Superior Donuts"
 slug: "superior-donuts-2009"
@@ -493,6 +493,10 @@ wikipedia:
   summary: "Superior Donuts is a play by American playwright Tracy Letts. Its world premiere was staged by the Steppenwolf Theatre Company in Chicago in 2008. It premiered on Broadway in 2009."
   plot: "The play focuses on the relationship between despondent Arthur Przybyszewski, a former 1960s radical who owns a rundown donut shop in Chicago's Uptown, and Franco, his energetic but troubled young African American assistant, who wants to update the establishment with lively music and healthy menu options. Dialogue scenes are separated by soliloquies in which Arthur discusses his past and reminisces about the city as it was in his younger years."
   awards_text: null
+synopsis:
+  text: "The passive Arthur Przybyszewski owns a decrepit donut shop in the Uptown neighborhood of Chicago. The dynamic Franco Wicks, a black teenager who is his only employee, wants to improve the place."
+  source: "playbill"
+  url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
 awards:
   - id: "tony-2010-actor-featured-role-play-03"
     award: "tony"
@@ -798,6 +802,7 @@ The play focuses on the relationship between despondent Arthur Przybyszewski, a 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Superior Donuts](https://en.wikipedia.org/wiki/Superior_Donuts) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

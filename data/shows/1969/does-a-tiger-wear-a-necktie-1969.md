@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321642"
 title: "Does a Tiger Wear a Necktie?"
 slug: "does-a-tiger-wear-a-necktie-1969"
@@ -312,6 +312,10 @@ wikipedia:
   summary: "Does a Tiger Wear a Necktie? (1969) was written by American playwright and screenwriter Don Petersen and premiered at the Belasco Theatre in New York. It helped to launch the careers of actors Al Pacino, Roger Robinson and Ron Thompson."
   plot: "The story is a racially charged drama about teen drug addicts at a rehabilitation center, located on an island in a river bordering a large industrial city.\nAn English teacher tries to make a difference in his students' lives. He encounters barriers in trying to do this—the same barriers created by the system that hinders the addicts' development and keeps them coming back.\nOne addict, Bickham, is a tough white teenager who searched for his father and found him working in a seedy barber shop. Upon meeting his son, the barber shows him a dirty photograph.\nContrasting Bickham is Conrad, an African-American addict. Conrad wants to recover and marry his love Linda. During the play, his character leaves the rehabilitation group to live with his sister, who is also an addict.\nAside from the students, there are only four characters in the rehabilitation center – a teacher, a psychiatrist, a policeman, and the center's principal."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1969-actor-featured-role-play-00"
     award: "tony"
@@ -403,7 +407,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
-  - id: "playbill-321642-1969-theatre-world-award-00"
+  - id: "playbill-321642-1969-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1969
     category: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2876"
 title: "Jacques Brel Is Alive and Well and Living in Paris"
 slug: "jacques-brel-is-alive-and-well-and-living-in-paris-1981"
@@ -100,6 +100,10 @@ wikipedia:
   summary: "Jacques Brel Is Alive and Well and Living in Paris is a musical revue of the songs of Jacques Brel. Brel's songs were translated into English by Eric Blau and Mort Shuman, who also provided the story. The original 1968 Off-Broadway production ran for four years and spawned international and regional productions, as well as a West End production and Off-Broadway revival, among others. A film adaptation was released in 1975.\nIn 2003, David Bowie included the cast recording in a list of 25 of his favorite albums, \"Confessions of a Vinyl Junkie\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

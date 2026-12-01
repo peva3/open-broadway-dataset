@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320662"
 title: "They Walk Alone"
 slug: "they-walk-alone-1941"
@@ -136,6 +136,10 @@ wikipedia:
   summary: "They Walk Alone is a 1938 thriller play by the British writer Max Catto. After premiering at the Q Theatre in Kew Bridge, it transferred to London's West End where it ran for 156 performances between 19 January and 3 June 1939 initially at the Shaftesbury Theatre before switching to the Comedy Theatre. The cast included Beckett Bould, Jimmy Hanley, Rene Ray, Carol Goodner and Beatrix Lehmann. It was produced by Berthold Viertel. It also ran for 21 performances at the Shubert Theatre on Broadway in 1941."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

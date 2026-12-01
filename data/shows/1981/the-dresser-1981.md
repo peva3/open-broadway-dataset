@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323768"
 title: "The Dresser"
 slug: "the-dresser-1981"
@@ -291,6 +291,10 @@ wikipedia:
   summary: "The Dresser is a 1980 West End and Broadway play by Ronald Harwood, which tells the story of an aging actor's personal assistant, who struggles to keep his charge's life together.\nHarwood based the play on his experiences as dresser to English Shakespearean actor-manager Sir Donald Wolfit, who is the model for the character \"Sir\" in the play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actor-play-01"
     award: "tony"

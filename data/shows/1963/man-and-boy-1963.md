@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321465"
 title: "Man and Boy"
 slug: "man-and-boy-1963"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Man and Boy is a play by Terence Rattigan. It was first performed at The Queen's Theatre, London, and Brooks Atkinson Theatre, New York, in 1963, with Charles Boyer starring as Gregor Antonescu. It had a Broadway revival in 2011 with Frank Langella and Adam Driver."
   plot: "The play is a study of a ruthless, sociopathic businessman: his inability to love and the impact of this on others (notably, his son and his wife). The central character Gregor Antonescu was based on the lives of Ivar Kreuger, the Swedish Match King, and Samuel Insull the Anglo-American investor."
   awards_text: null
+synopsis:
+  text: "Jazz, Broadway and the Great Depression. In 1930s New York City, international financier Gregor Antonescu’s luck has finally run out. As news of a catastrophic business deal ripples across the world, he flees to the apartment of his estranged son Basil. Truths are uncovered and relationships are tested as Gregor gets down to business, to save his reputation and keep his empire from collapse."
+  source: "playbill"
+  url: "https://playbill.com/production/man-and-boy-brooks-atkinson-theatre-vault-0000008064"
 awards: []
 source_material:
   work: null
@@ -357,3 +361,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man and Boy (play)](https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/man-and-boy-brooks-atkinson-theatre-vault-0000008064): production synopsis.

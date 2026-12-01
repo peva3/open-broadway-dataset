@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6004"
 title: "Ovid's Metamorphoses"
 slug: "ovid-s-metamorphoses-1971"
@@ -221,6 +221,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6004-1971-outstanding-director-00"
     award: "Outstanding Director"

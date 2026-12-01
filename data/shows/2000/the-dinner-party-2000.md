@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311858"
 title: "The Dinner Party"
 slug: "the-dinner-party-2000"
@@ -502,6 +502,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311858-2001-theatre-world-award-00"
     award: "Theatre World Award"

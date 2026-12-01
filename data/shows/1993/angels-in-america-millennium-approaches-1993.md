@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311782"
 title: "Angels in America: Millennium Approaches"
 slug: "angels-in-america-millennium-approaches-1993"
@@ -509,6 +509,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In Tony Kushner's Pulitzer Prize-winning play, set in 1980s New York City, a gay man is abandoned by his lover when he contracts the AIDS virus, and a closeted Mormon lawyer's marriage to his pill-popping wife stalls. Other characters include the infamous McCarthy-ite lawyer Roy Cohn, Ethel Rosenberg, a former drag queen who works as a nurse, and an angel."
+  source: "playbill"
+  url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
 awards:
   - id: "tony-1993-actor-play-00"
     award: "tony"
@@ -720,7 +724,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
-  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
@@ -735,7 +739,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
-  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-02"
     award: "Outstanding Featured Actor in a Play"
     year: 1993
     category: "Outstanding Featured Actor in a Play"
@@ -765,7 +769,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
-  - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 1993
     category: "Outstanding Featured Actress in a Play"
@@ -855,7 +859,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
-  - id: "playbill-311782-1993-theatre-world-award-00"
+  - id: "playbill-311782-1993-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1993
     category: "Theatre World Award"
@@ -881,7 +885,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1118,13 +1121,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In Tony Kushner's Pulitzer Prize-winning play, set in 1980s New York City, a gay man is abandoned by his lover when he contracts the AIDS virus, and a closeted Mormon lawyer's marriage to his pill-popping wife stalls. Other characters include the infamous McCarthy-ite lawyer Roy Cohn, Ethel Rosenberg, a former drag queen who works as a nurse, and an angel.
+
+*Synopsis from [Playbill](https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1133,5 +1137,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

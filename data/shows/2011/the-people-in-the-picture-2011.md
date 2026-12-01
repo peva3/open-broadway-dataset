@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329875"
 title: "The People in the Picture"
 slug: "the-people-in-the-picture-2011"
@@ -761,6 +761,10 @@ wikipedia:
   summary: "The People in the Picture is a musical with book and lyrics by Iris Rainer Dart and music by Mike Stoller and Artie Butler. The musical is about a grandmother recalling her life in the Yiddish theater and the Holocaust."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2011-actress-musical-03"
     award: "tony"
@@ -852,7 +856,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-people-in-the-picture-studio-54-vault-0000013727"
-  - id: "playbill-329875-2011-outstanding-actress-in-a-musical-00"
+  - id: "playbill-329875-2011-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2011
     category: "Outstanding Actress in a Musical"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314718"
 title: "The Good Hope"
 slug: "the-good-hope-1927"
@@ -197,6 +197,10 @@ wikipedia:
   summary: "The Good Hope (from Dutch: Op hoop van zegen; more literally: Hoping for the best) is a Dutch play written by Herman Heijermans in 1900/1901.\nIt takes place in a fishing village, with the conflict between the fishermen and their employer ending in tragedy with the unsound boat setting out to sea and sinking with all hands and the owner pocketing the insurance money. \nThe play is still staged today, and remains the most popular play by Dutch dramatist Herman Heijermans. A socialist, Heijermans is considered to have meant the play as a criticism of the entire capitalist system, though some present-day productions downplay this radical approach.\nThe plat was translated in a new version for the Royal National Theatre in 2001, which relocated the action to the Yorkshire fishing community of Whitby in 1900, by Lee Hall."
   plot: "The play is set in a poor Dutch fishing village. The central character is Kniertje, an elderly widow whose husband and several sons have already been lost at sea. Despite her grief, she depends on her remaining sons to support the family.\nA fishing vessel called the Op Hoop van Zegen (“Hope of Blessing”) is due to sail. The ship is old, poorly maintained, and widely believed to be unsafe. The fishermen know it is dangerous, but they have little choice: refusing to sail means unemployment and starvation.\nThe wealthy shipowner, Bos, refuses to repair the vessel because doing so would cost money. His concern for profit outweighs any concern for the lives of his crew. The fishermen and their families are powerless against him.\nKniertje’s two remaining sons, Geert and Barend, join the crew despite their mother’s fears. Another young woman, Clementine, hopes to marry Geert, adding a thread of personal happiness that contrasts with the looming disaster.\nAs expected, the neglected ship is caught in a storm and sinks. Nearly everyone aboard is lost. Kniertje loses her last two sons, leaving her completely alone.\nIn the play’s famous final moments, rather than calling for revenge, Kniertje responds with quiet resignation. She reflects that the poor must simply endure their suffering, saying that one must not rebel against God’s will—even though the audience clearly sees that the true cause of the tragedy is human greed and social injustice."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

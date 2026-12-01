@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2708"
 title: "The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade"
 slug: "the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-1967"
@@ -283,6 +283,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The inmates of France's Charenton Asylum are instructed to perform a play detailing the events that led to the assassination of radical journalist Jean-Paul Marat during the French Revolution. The performance is directed by their fellow inmate, the Marquis de Sade, and has a revolutionary character of its own, intended to defy the hospital director and staff."
+  source: "playbill"
+  url: "https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837"
 awards:
   - id: "playbill-2708-1966-best-play-00"
     award: "Best Play"
@@ -313,7 +317,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -464,7 +467,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The inmates of France's Charenton Asylum are instructed to perform a play detailing the events that led to the assassination of radical journalist Jean-Paul Marat during the French Revolution. The performance is directed by their fellow inmate, the Marquis de Sade, and has a revolutionary character of its own, intended to defy the hospital director and staff.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837).*
 
 ## Data Gaps
 
@@ -472,7 +477,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -481,4 +485,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314208"
 title: "Take My Advice"
 slug: "take-my-advice-1927"
@@ -137,6 +137,10 @@ wikipedia:
   summary: "Not to be confused woth the 1927 play by J. C. Nugent and Elliott Nugent\n\n\"Take My Advice\" is a song by American singer and songwriter Kym Sims, co-written and produced by Steve \"Silk\" Hurley. It is the follow-up to her successful 1991 debut, \"Too Blind to See It\", and was released in March 1992 by Atco and East West Records as the second single from her album by the same name (1992). It became a club hit, peaking at number 13 on the UK Singles Chart and number five on the US Billboard Hot Dance Club Songs chart. On the Eurochart Hot 100, it reached number 42. In 2015, Sims released new remixes, as \"Take My Advice\" (The 2015 Remixes) part 1 and 2."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

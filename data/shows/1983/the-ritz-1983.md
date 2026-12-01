@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311553"
 title: "The Ritz"
 slug: "the-ritz-1983"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production starred Rita Moreno, who won a Tony Award for her performance as Googie Gomez. Moreno and the original cast reprised their roles for the 1976 film adaptation directed by Richard Lester."
   plot: "The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman Gaetano Proclo, a heterosexual, has taken refuge from his homicidal brother-in-law Carmine Vespucci, a mobster. Gaetano stumbles across an assortment of oddball characters, including a rabid chubby chaser, go-go boys, a squeaky-voiced detective, and Googie Gomez, a third-rate entertainer with visions of Broadway glory who mistakes him for a famous producer and whom he mistakes for a man in drag. Further complications arise when Gaetano's wife, Vivian, tracks him down and jumps to all the wrong conclusions about his sexual orientation."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

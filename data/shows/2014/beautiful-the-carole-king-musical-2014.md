@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330673"
 title: "Beautiful: The Carole King Musical"
 slug: "beautiful-the-carole-king-musical-2014"
@@ -2472,6 +2472,10 @@ wikipedia:
   summary: "Beautiful: The Carole King Musical is a jukebox musical with a book by Douglas McGrath with songs by Carole King with Gerry Goffin, Barry Mann with Cynthia Weil, and others. The musical is a biographical piece depicting King’s songwriting career from her hiring at Aldon Music in 1958 to her debut performance in 1971, including her marriage to Goffin and their friendships with Mann and Weil. \nThe original production of Beautiful received its world premiere at the Curran Theatre, San Francisco, in October 2013, with direction by Marc Bruni and choreography by Josh Prince, and starring Jessie Mueller in a Tony Award-winning performance as Carole King and Jake Epstein as Gerry Goffin. It made its Broadway debut at the Stephen Sondheim Theatre in January 2014. A West End production starring Katie Brayben as Carole began in February 2015. In March 2022, a new version of the production was launched for a UK tour from the Leicester Curve."
   plot: "From the Beautiful: The Carole King Musical cast recording booklet"
   awards_text: null
+synopsis:
+  text: "The inspiring true story of Carole King’s remarkable journey from a teenage songwriter to the Rock & Roll Hall of Fame! From the pop classics King wrote for singers from Aretha Franklin to James Taylor, to her own chart-busting success as a solo artist, Beautiful - The Carole King Musical takes you on the ride of a lifetime. Featuring over two dozen hits, including “One Fine Day,” “Will You Love Me Tomorrow,” and “Natural Woman,” this Broadway celebration is filled with the songs you remember and a story you’ll never forget!"
+  source: "playbill"
+  url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
 awards:
   - id: "tony-2014-actress-musical-00"
     award: "tony"
@@ -2698,7 +2702,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
-  - id: "playbill-330673-2014-outstanding-actress-in-a-musical-00"
+  - id: "playbill-330673-2014-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2014
     category: "Outstanding Actress in a Musical"
@@ -2728,7 +2732,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
-  - id: "playbill-330673-2014-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-330673-2014-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2014
     category: "Outstanding Featured Actress in a Musical"
@@ -2758,7 +2762,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036"
-  - id: "playbill-330673-2014-outstanding-book-of-a-musical-00"
+  - id: "playbill-330673-2014-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2014
     category: "Outstanding Book of a Musical"
@@ -3161,6 +3165,7 @@ From the Beautiful: The Carole King Musical cast recording booklet
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beautiful: The Carole King Musical](https://en.wikipedia.org/wiki/Beautiful%3A_The_Carole_King_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

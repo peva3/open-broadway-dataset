@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323812"
 title: "Passion"
 slug: "passion-1983"
@@ -300,6 +300,10 @@ wikipedia:
   summary: "Passion Play is a 1981 play by British playwright Peter Nichols dealing with adultery and betrayal, unusual in that the two leading characters are each portrayed by two actors for public speech and private thoughts.\nIt was originally intended to open the Royal Shakespeare Company's new Barbican Theatre but was produced by them at the London's Aldwych Theatre in 1981.\nIt was revived at the Leicester Haymarket Theatre in 1984 before transferring to Wyndham's Theatre, at the Donmar Warehouse in 2000 before transferring to the Comedy Theatre, and at the Duke of York's Theatre in 2013."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actress-featured-role-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5584"
 title: "The Life"
 slug: "the-life-1997"
@@ -1015,6 +1015,10 @@ wikipedia:
   summary: "The Life is a musical with a book by David Newman, Ira Gasman and Cy Coleman, music by Coleman, and lyrics by Gasman.\nBased on an original idea by Gasman, the show explores the underbelly of Times Square's 42nd Street, inhabited by pimps and prostitutes, druggies and dealers, and runaways and street people in the era prior to its Disneyfication."
   plot: "The Life depicts the pulsating life on the Times Square streets in the 1980s, where everything had a price, especially sex—the garish topless bars, the transvestite joints, the hookers who worked the side walks at the bidding of their pimps (\"Check It Out!\").\nJojo, an opportunistic, conniving white hustler in the thick of the action, has a bare knuckled plan for feeding his ambition (\"Use What You Got\"). But among these unsavoury characters there are appealing people who have been caught in the web of these sordid surroundings. Sonja, a veteran hooker who has seen better days, befriends Queen who is on the street because her man, Fleetwood, a displaced Vietnam veteran, needs her support. She has saved her money and on this day plans to get away with Fleetwood and leave the life for good, enjoying, with Sonja (\"A Lovely Day to Be Out of Jail\"). Returning to her hotel room, Queen discovers that Fleetwood has spent half of her savings to pay off his drug debts and feed his habit.\nFleetwood has an unrealistic dream of attaining power and money (\"A Piece of the Action\"). Jojo tells him he'll never amount to anything as a pimp as long as he's romantically involved with the woman he's selling. Jojo takes him to the Port Authority where they find Mary, just off the bus from Minnesota, a girl with the mien of an angel but, as we eventually find out, she's no angel. Jojo grabs at her suitcase so that Fleetwood can rescue it and become her hero.\nThe demi-monde hangs out at a bar owned by Lacy, who has seen it all but has certain affection for his clientele. In the company of her sister whores, Sonja bemoans the wear and tear of her life (\"The Oldest Profession\"). When Fleetwood and Mary arrive, Memphis, the \"biggest businessman on the block\" comments on the professionalism of his trade and soon zeroes in on the newcomer (\"Don't Take Much\").\nReluctantly, Queen takes Mary to the room she shares with Fleetwood and tries to persuade her to go home (\"Go Home\"). Later, as prostitutes eye potential customers, a gospel group parades by (\"You Can't Get to Heaven\"). The girls defiantly stand up for themselves (\"My Body\"), while the pimps complain about the harassment of the police (\"Why Don't They Leave Us Alone?\").\nJojo cajoles Mary into taking a turn as a go-go dancer. A smashing success, she celebrates her good fortune with Fleetwood and Jojo, who has her in mind for his \"mentor\" Lou, a gaudy Los Angeles producer of \"motion pictures\" of the triple X genre, who's looking for fresh corn-fed talent (\"Easy Money\").\nOnce again in jail, Queen reflects on her attachment to Fleetwood (\"He's No Good\"); while, enticed by Mary, Jojo and Fleetwood spend the night with her in a threesome. As Fleetwood turns his attentions toward Mary, Memphis makes his move to put \"Queen in his deck\". Queen discovers what's been going on between Fleetwood and Mary, and decides she's finally had enough (\"I'm Leaving You\"). As everyone parties at The Hookers' Ball, Lou makes off with Mary, while Queen, shunning Fleetwood, attaches herself to Memphis (\"The Hooker's Ball\").\n\nOver a game of Three-card Monte (\"Step Right Up\"), Jojo and the pimps discuss their \"silent partner\", Mr. Greed (\"Mr. Greed\"). In Memphis' spacious apartment, Queen thanks him for getting her out of jail and for the beautiful dress he gave her to wear to the Hookers' Ball; but Memphis makes it very clear that the dress was a $6,000 loan that she must repay with her earnings (\"My Way or the Highway\"). He warns Queen that she better not leave town \"cause you'll be coming back real soon for a funeral – Fleetwood's; followed shortly by your own\".\nQueen tells Sonja that she must find Fleetwood and warn him about Memphis' threat. She asks Jojo to tell Fleetwood to meet her the next morning at Lacy's. Meanwhile, Mary, with Lou, toasts her acceptance of his offer of a movie career (\"People Magazine\").\nThe next morning Jojo double crosses Queen and comes to Lacy's with Memphis, who brutally flogs the terrified …"
   awards_text: null
+synopsis:
+  text: "Cy Coleman, Ira Gasman and David Newman musicalize the lives of 1980s Times Square prostitutes, including Queen, who is hoping to escape; the cynical Sonia; and their menacing pimp, Memphis."
+  source: "playbill"
+  url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
 awards:
   - id: "tony-1997-actress-musical-01"
     award: "tony"
@@ -1421,7 +1425,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-director-of-a-musical-00"
+  - id: "playbill-5584-1997-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1997
     category: "Outstanding Director of a Musical"
@@ -1436,7 +1440,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
@@ -1451,7 +1455,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 1997
     category: "Outstanding Featured Actor in a Musical"
@@ -1466,7 +1470,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1997
     category: "Outstanding Featured Actress in a Musical"
@@ -1481,7 +1485,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5584-1997-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1997
     category: "Outstanding Actress in a Musical"
@@ -1496,7 +1500,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
-  - id: "playbill-5584-1997-outstanding-new-broadway-musical-00"
+  - id: "playbill-5584-1997-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 1997
     category: "Outstanding New Broadway Musical"
@@ -1882,6 +1886,7 @@ The next morning Jojo double crosses Queen and comes to Lacy's with Memphis, who
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life (musical)](https://en.wikipedia.org/wiki/The_Life_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

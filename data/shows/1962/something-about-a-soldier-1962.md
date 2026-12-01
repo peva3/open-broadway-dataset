@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321415"
 title: "Something About a Soldier"
 slug: "something-about-a-soldier-1962"
@@ -243,6 +243,10 @@ wikipedia:
   summary: "Something About a Soldier, subtitled \"A Comedy-drama in Three Acts\", was a play written by Emmy-winning writer Ernest Kinoy. It premiered on Broadway at the Ambassador Theatre in New York on January 4, 1962, after a preview the night before. In all, the show ran for 12 performances, closing on January 13, 1962."
   plot: "The play is based on a 1957 novel by Mark Harris and deals with the experiences of an idealistic young soldier in a Georgia-based Army training camp during World War II and the Army captain who, by hospitalizing him, saves him from the war."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

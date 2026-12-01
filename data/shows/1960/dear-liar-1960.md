@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321372"
 title: "Dear Liar"
 slug: "dear-liar-1960"
@@ -137,6 +137,10 @@ wikipedia:
   summary: "Dear Liar, full title Dear Liar: A Comedy of Letters is a play by American actor, director, and playwright Jerome Kilty. It was first staged in 1957 and published in 1960. A television adaptation was made in 1964, directed by David Gardner for National Educational Television. Two film adaptations were later created, one in English by director Gordon Rigsby in 1981 and another in French as Cher menteur (meaning Dear liar) in 1982 by French director Alexandre Tarta."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

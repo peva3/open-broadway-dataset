@@ -19,6 +19,7 @@ from .grosses import BoxOffice
 from .obd import GuestAppearance, Person, Show, Theatre
 from .roles import DEPARTMENTS, department
 from .tony import Award
+from .playbill_synopsis import Synopsis
 from .wikipedia import WikiMatch
 
 NEW_YORK_CITIES = {"new york", "new york city", "nyc", "manhattan"}
@@ -62,13 +63,16 @@ def render_show(
     wiki: WikiMatch | None = None,
     box_office: BoxOffice | None = None,
     awards: list[Award] | None = None,
+    synopsis: Synopsis | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
     broadway, pre_broadway = _venues(show, theatre)
     cast, understudies, replacements, other = _split_credits(show)
     flags = _flags(show, theatre, broadway, cast, understudies, other, box_office, wiki)
-    gaps = _gaps(show, theatre, broadway, cast, understudies, other, box_office, wiki, awards)
+    gaps = _gaps(
+        show, theatre, broadway, cast, understudies, other, box_office, wiki, awards, synopsis
+    )
     lines: list[str] = []
 
     lines.extend(
@@ -87,6 +91,7 @@ def render_show(
             box_office,
             people,
             awards,
+            synopsis,
         )
     )
     lines.append(f"# {show.title}")
@@ -108,9 +113,9 @@ def render_show(
     lines.extend(_box_office_section(box_office))
     lines.extend(_awards_section(awards))
     lines.extend(_adaptations_section())
-    lines.extend(_plot_section(wiki))
+    lines.extend(_plot_section(wiki, synopsis))
     lines.extend(_gaps_section(gaps, flags))
-    lines.extend(_sources_section(show, wiki, box_office, awards))
+    lines.extend(_sources_section(show, wiki, box_office, awards, synopsis))
     return "\n".join(lines).rstrip() + "\n"
 
 
@@ -190,9 +195,10 @@ def _front_matter(
     box_office: BoxOffice | None,
     people: dict[str, Person],
     awards: list[Award],
+    synopsis: Synopsis | None = None,
 ) -> list[str]:
     data = {
-        "schema_version": 3,
+        "schema_version": 4,
         "id": _public_id(show.id),
         "title": show.title,
         "slug": file_slug(show),
@@ -290,6 +296,11 @@ def _front_matter(
             "summary": wiki.summary if wiki else None,
             "plot": wiki.plot if wiki else None,
             "awards_text": wiki.awards if wiki else None,
+        },
+        "synopsis": {
+            "text": synopsis.text if synopsis else None,
+            "source": synopsis.source if synopsis else None,
+            "url": synopsis.url if synopsis else None,
         },
         "awards": [
             {
@@ -668,13 +679,20 @@ def _adaptations_section() -> list[str]:
     ]
 
 
-def _plot_section(wiki: WikiMatch | None) -> list[str]:
+def _plot_section(wiki: WikiMatch | None, synopsis: Synopsis | None = None) -> list[str]:
     lines = ["## Plot", ""]
-    if not wiki or not wiki.plot:
-        lines.append("No plot summary recorded.")
+    if wiki and wiki.plot:
+        lines.append(_paragraph(wiki.plot))
         lines.append("")
         return lines
-    lines.append(_paragraph(wiki.plot))
+    if synopsis and synopsis.text:
+        lines.append(_paragraph(synopsis.text))
+        lines.append("")
+        source = f"[Playbill]({synopsis.url})" if synopsis.url else "Playbill"
+        lines.append(f"*Synopsis from {source}.*")
+        lines.append("")
+        return lines
+    lines.append("No plot summary recorded.")
     lines.append("")
     return lines
 
@@ -694,6 +712,7 @@ def _sources_section(
     wiki: WikiMatch | None,
     box_office: BoxOffice | None,
     awards: list[Award],
+    synopsis: Synopsis | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -708,6 +727,11 @@ def _sources_section(
         )
     if wiki:
         lines.append(f"- `wikipedia` — [{wiki.title}]({wiki.url}) (CC BY-SA).")
+    if synopsis and synopsis.text:
+        lines.append(
+            f"- `playbill` — [Playbill production page]({synopsis.url or 'https://playbill.com/'}): "
+            "production synopsis."
+        )
     if box_office:
         if box_office.source not in ("playbill-weekly",):
             lines.append(
@@ -776,6 +800,7 @@ def _gaps(
     box_office: BoxOffice | None,
     wiki: WikiMatch | None,
     awards: list[Award],
+    synopsis: Synopsis | None = None,
 ) -> list[str]:
     gaps: list[str] = []
     if not show.opening_date:
@@ -801,8 +826,9 @@ def _gaps(
     if not box_office:
         gaps.append("No weekly grosses, ticket prices or attendance recorded.")
     if not wiki:
-        gaps.append("No Wikipedia article matched, so no summary or plot is recorded.")
-    elif not wiki.plot:
+        if not (synopsis and synopsis.text):
+            gaps.append("No Wikipedia article matched, so no summary or plot is recorded.")
+    elif not wiki.plot and not (synopsis and synopsis.text):
         gaps.append("No plot section found in the matched article.")
     gaps.append("Casting-change dates and replacement timelines are not recorded.")
     gaps.append("Source material, adaptations and recordings are not imported yet.")

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7654"
 title: "Two By Two"
 slug: "two-by-two-1970"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "Two By Two is a Broadway musical with a book by Peter Stone, lyrics by Martin Charnin, and music by Richard Rodgers.\nBased on Clifford Odets' play The Flowering Peach, it tells the story of Noah's preparations for the Great Flood and its aftermath.\nDirected by Joe Layton, the production opened on November 10, 1970 at the Imperial Theatre, where it ran for ten months. The opening night cast included Danny Kaye, Marilyn Cooper, Joan Copeland, Harry Goz, Madeline Kahn, \nMichael Karm, Tricia O'Neil, and Walter Willison."
   plot: null
   awards_text: "Kaye's lack of professionalism and Rodgers' public grousing about the liberties he took with the script allegedly ruined Kaye's chances for a Tony Award nomination. Willison was nominated for a Tony Award for Best Featured Actor in a Musical, and he and O'Neil received Theatre World Awards for their performances."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-actor-featured-role-musical-02"
     award: "tony"
@@ -328,7 +332,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/two-by-two-imperial-theatre-vault-0000006047"
-  - id: "playbill-7654-1971-theatre-world-award-00"
+  - id: "playbill-7654-1971-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1971
     category: "Theatre World Award"

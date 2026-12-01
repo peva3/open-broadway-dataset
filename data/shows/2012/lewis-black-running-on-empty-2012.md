@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330438"
 title: "Lewis Black: Running on Empty"
 slug: "lewis-black-running-on-empty-2012"
@@ -78,6 +78,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321598"
 title: "Halfway Up the Tree"
 slug: "halfway-up-the-tree-1967"
@@ -245,6 +245,10 @@ wikipedia:
   summary: "Halfway Up the Tree is a comedy play about a British general who pretends to be a hippie. It was originally a stage vehicle for Robert Morley.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

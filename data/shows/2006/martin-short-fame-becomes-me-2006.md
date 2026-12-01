@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11227"
 title: "Martin Short: Fame Becomes Me"
 slug: "martin-short-fame-becomes-me-2006"
@@ -595,6 +595,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In order to give the people what they want, Martin Short alters his somewhat tame musical autobiography mid-show to interject some struggle, pain and scandal."
+  source: "playbill"
+  url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
 awards:
   - id: "tony-2007-actor-featured-role-musical-01"
     award: "tony"
@@ -710,7 +714,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -967,12 +970,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In order to give the people what they want, Martin Short alters his somewhat tame musical autobiography mid-show to interject some struggle, pain and scandal.
+
+*Synopsis from [Playbill](https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -981,6 +985,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2115"
 title: "Rainbow"
 slug: "rainbow-1928"
@@ -826,6 +826,10 @@ wikipedia:
   summary: "Rainbow is a musical in two acts with music by Vincent Youmans, lyrics by Oscar Hammerstein II, and a book co-authored by Laurence Stallings and Hammerstein. After flopping on Broadway in 1928, it was adapted by Warner Bros. into the 1930 Western musical film Song of the West."
   plot: "Set in the years 1849–1851, the plot follows the soldier Harry Stanton who is stationed at Fort Independence in Missouri and is in love with Virginia, the daughter of his commanding officer. He is dishonorably discharged and sentenced to prison after killing Major Davolo, a troublemaker, in self-defense. He escapes and flees to California with Virginia during the 1849 Gold Rush. The couple marry along the journey, and eventually arrive in the mining town of Red Dog, California. When finding gold leads to naught, the couple relocate to Sacramento, California where Harry establishes a gambling house much to the chagrin of Virginia. There marriage begins to fall apart. After other misadventures, Harry and Virginia reconcile in San Francisco had Harry's good name and military record are cleared when he is exonerated from his murder conviction."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

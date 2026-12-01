@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11531"
 title: "Copenhagen"
 slug: "copenhagen-2000"
@@ -446,6 +446,10 @@ wikipedia:
   summary: "Copenhagen is a play by Michael Frayn, based on an event that occurred in Copenhagen in 1941, a meeting between the physicists Niels Bohr and Werner Heisenberg, who had been Bohr's student. It premiered in London in 1998, at the National Theatre, running for more than 300 performances, starring David Burke (Niels Bohr), Sara Kestelman (Margrethe Bohr), and Matthew Marsh (Werner Heisenberg).\nIt opened on Broadway at the Royale Theatre on 11 April 2000 and ran for 326 performances. Directed by Michael Blakemore, it starred Philip Bosco (Niels Bohr), Michael Cumpsty (Werner Heisenberg), and Blair Brown (Margrethe Bohr). It won the Tony Award for Best Play, Best Featured Actress in a Play, Blair Brown, and Best Direction of a Play (Michael Blakemore).\nIn 2002, the play was adapted as a film by Howard Davies, produced by the BBC and presented on the Public Broadcasting Service (PBS) in the United States."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Royal National Theatre production was presented in London by Michael Codron and Lee Dean"
+  source: "playbill"
+  url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
 awards:
   - id: "tony-2000-actress-featured-role-play-00"
     award: "tony"
@@ -567,7 +571,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
-  - id: "playbill-11531-2000-outstanding-director-of-a-play-00"
+  - id: "playbill-11531-2000-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2000
     category: "Outstanding Director of a Play"
@@ -582,7 +586,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
-  - id: "playbill-11531-2000-outstanding-new-broadway-play-00"
+  - id: "playbill-11531-2000-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2000
     category: "Outstanding New Broadway Play"
@@ -605,7 +609,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -801,12 +804,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Royal National Theatre production was presented in London by Michael Codron and Lee Dean
+
+*Synopsis from [Playbill](https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -814,6 +818,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Copenhagen (play)](https://en.wikipedia.org/wiki/Copenhagen_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

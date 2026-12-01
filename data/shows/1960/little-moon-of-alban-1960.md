@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323031"
 title: "Little Moon of Alban"
 slug: "little-moon-of-alban-1960"
@@ -357,6 +357,10 @@ wikipedia:
   summary: "Little Moon of Alban may refer to:\n\nLittle Moon of Alban (Hallmark Hall of Fame), a 1958 American television play\nLittle Moon of Alban (1964 film), an American television play"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

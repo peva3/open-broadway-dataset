@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321917"
 title: "He Who Gets Slapped"
 slug: "he-who-gets-slapped-1946"
@@ -362,6 +362,10 @@ wikipedia:
   summary: "He Who Gets Slapped (Russian: Тот, кто получает пощёчины, romanized: Tot, kto poluchayet poshchochiny) is a play in four acts by Russian dramatist Leonid Andreyev; completed in August 1915 and first produced in that same year at the Moscow Art Theatre on October 27, 1915. Immensely popular with Russian audiences, the work received numerous stagings throughout the Russian-speaking world in the two decades after its premiere, and then later enjoyed a resurgence of popularity in the 1970s and 1980s in Russian theaters. The work is still part of the dramatic repertory in Russian-speaking countries. While well-liked by the public, critical reaction to the work was initially negative in Russia. It was later reevaluated as a masterwork of Russian drama, and is regarded as Andreyev's finest achievement among his 25 plays.\nThe play is representative of Andreyev's \"panpsyche theatre\" in which the plot focuses on developing the internal, psychological and intellectual aspects of characters over external action. Set inside a circus within a French city, the play's main character is a mysterious 39-year-old stranger (referred to as \"He\"; Russian тот, tot, \"that one\") whose name is never …"
   plot: "The action takes place within a circus in a large city in France. In the opening scene a mysterious man, \"He\", approaches the circus performers and requests to join the troupe as a clown. Uncertain, the circus members recognize that the man is well educated and cultured by his speech and manner, but believe he may be an alcoholic. To win their approval, \"He\" suggests that his part in the circus act could be receiving slaps from the other clowns, and that his circus name could be \"He Who Gets Slapped\". Andreyev's script keeps the audience guessing over the identity of \"He\", and information is divulged piecemeal over the course of the play's four acts. This construct keeps the psychological aspects of the play at the center, as the audience is constantly trying to figure out what is motivating the central character."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

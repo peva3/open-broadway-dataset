@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323240"
 title: "Abelard and Heloise"
 slug: "abelard-and-heloise-1971"
@@ -337,6 +337,10 @@ wikipedia:
   summary: "Abelard and Heloise generally refers to the famous 12th-century Parisian love affair between Peter Abelard and Héloïse d’Argenteuil.\nIt may also refer to artistic works based on their story:\n\nAbelard and Heloise (album), 1970, by the Third Ear Band\nAbelard and Heloise, a 1970 play by Ronald Millar\nAbelard and Heloise, a book by Constant Mews"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-actress-play-02"
     award: "tony"

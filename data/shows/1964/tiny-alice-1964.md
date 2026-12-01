@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323127"
 title: "Tiny Alice"
 slug: "tiny-alice-1964"
@@ -210,6 +210,10 @@ wikipedia:
   summary: "Tiny Alice is a three-act play written by Edward Albee that premiered on Broadway at the Billy Rose Theatre in 1964."
   plot: "Powerful widow Miss Alice and her lawyer offer a generous grant to the church on the condition that the cardinal's naïve secretary be used as a liaison. The play is Edward Albee's look at the corruption involved in mixing religion and money. Julian is the lay brother who is sent to live with \"Miss Alice\".\nMiss Alice, her lawyer, and her butler are \"representatives of the unseen Tiny Alice, who resides in an altar-like 18-foot model of Miss Alice's baronial mansion.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actor-play-01"
     award: "tony"

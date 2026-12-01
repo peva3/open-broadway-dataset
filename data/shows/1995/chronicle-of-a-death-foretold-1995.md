@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4002"
 title: "Chronicle of a Death Foretold"
 slug: "chronicle-of-a-death-foretold-1995"
@@ -540,6 +540,10 @@ wikipedia:
   summary: "Chronicle of a Death Foretold is a musical with a book and lyrics by Graciela Daniele and Jim Lewis (and additional material by Michael John LaChiusa) and music by Bob Telson.  It is  based on Gabriel García Márquez's 1981 novella of the same name."
   plot: "In a small town in South America, Bayardo San Roman, a newly married man rejects Angela Vicario, his young bride when he discovers that she is not a virgin. She returns to her family home, where they make her reveal her lover. She names Santiago, the best friend of her brothers, who is innocent. They are determined to avenge the family honor by killing their best friend: a \"death foretold.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1996-book-musical-03"
     award: "tony"

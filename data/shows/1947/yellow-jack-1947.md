@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321951"
 title: "Yellow Jack"
 slug: "yellow-jack-1947"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "Yellow Jack is a 1934 docudrama play starring James Stewart and produced by Guthrie McClintic that was later adapted into a 1938 Hollywood movie by the same title. Both were co-written by Sidney Howard and Paul de Kruif (the former a Pulitzer- and Oscar-winning playwright and screenwriter; the latter a well-known microbiologist and author). The play is based on a chapter in Paul de Kruif's 1927 book Microbe Hunters.\nJames Stewart in his first dramatic role stars as Pvt. John O'Hara, a role reprised by Robert Montgomery in the 1938 film. Stewart later stated this role convinced him to continue his acting career during a time he recalled that \"From 1932 through 1934. ... I'd only worked three months. Every play I got into folded.\" The experience led him to stay with acting and he first entered movies later that year in The Murder Man. Caricaturist Al Hirschfeld while covering the play for the New York Herald Tribune drew his first of 13 drawings (and only one from a play) he made over the course of Stewart's career.\nThe play opened at the opulent Martin Beck Theatre on March 6, 1934, and ran for 79 performances. The Martin Beck was renamed in 2003 for Al Hirschfeld, who drew the …"
   plot: "After the Spanish–American War, in which more U. S. soldiers were killed by yellow fever (known as Yellow Jack) than in battle, the War Department sent a medical commission to Cuba to find, if possible, the cause and cure of this deadly tropical disease. The commission was headed by Dr. Walter Reed. With him was Dr. James Carroll. In Cuba they found Dr. Jesse Lazear, European-trained microbiologist, and Cuban Dr. Aristides Agramonte.\nLimited in its experiments by the fact that animals are immune to Yellow Jack and embroiled in government interference, Reed decides that the only way to test the theory is to expose his own men to the disease. O'Hara volunteers to allow Dr. Reed to experiment on him."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

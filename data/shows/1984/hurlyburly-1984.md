@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323851"
 title: "Hurlyburly"
 slug: "hurlyburly-1984"
@@ -337,6 +337,10 @@ wikipedia:
   summary: "Hurlyburly is a dark comedy play by David Rabe, first staged in 1984. The title refers to dialogue from Shakespeare's Macbeth."
   plot: "Hurlyburly depicts the intersecting lives of several low-to-mid-level Hollywood players in the 1980s. Fueled by large quantities of drugs, they attempt to find meaning in their isolated, empty lives."
   awards_text: null
+synopsis:
+  text: "Two Hollywood casting directors, their actor and screenwriter friends, and their various girlfriends and hangers-on engage in cocaine-fueled, misogynistic mind games in David Rabe's black satire of Tinseltown corruption."
+  source: "playbill"
+  url: "https://playbill.com/production/hurlyburly-ethel-barrymore-theatre-vault-0000004315"
 awards:
   - id: "tony-1985-actor-featured-role-play-02"
     award: "tony"
@@ -634,5 +638,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hurlyburly](https://en.wikipedia.org/wiki/Hurlyburly) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hurlyburly-ethel-barrymore-theatre-vault-0000004315): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

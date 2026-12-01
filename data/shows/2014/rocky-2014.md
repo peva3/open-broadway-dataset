@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6929"
 title: "Rocky"
 slug: "rocky-2014"
@@ -1000,6 +1000,10 @@ wikipedia:
   summary: "Rocky the Musical (originally Rocky: Das Musical)  is a 2012 musical with music by Stephen Flaherty, lyrics by Lynn Ahrens, and a book by Thomas Meehan and Sylvester Stallone, based on the 1976 film of the same name written by Stallone. The show held its world premiere in Hamburg in 2012 and opened on Broadway in 2014 at the Winter Garden Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: "From the Academy Award® winner for Best Picture, Rocky has entered the ring again in this hard-hitting yet tender musical adaptation. Rocky Balboa is a small-time Philadelphia boxer who is chosen to take on the reigning world heavyweight champion, Apollo Creed, when the undefeated fighter's scheduled opponent is injured. As he diligently trains for the fight, Rocky begins a relationship with Adrian, a wallflower who is tired of being pushed around by her brother. As their love grows, Rocky and Adrian each find their inner strength and bring out the best in each other. With equal parts grit and heart, Rocky is about the triumph of spirit, strength, and love."
+  source: "playbill"
+  url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
 awards:
   - id: "tony-2014-actor-musical-02"
     award: "tony"
@@ -1241,7 +1245,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
-  - id: "playbill-6929-2014-outstanding-actor-in-a-musical-00"
+  - id: "playbill-6929-2014-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2014
     category: "Outstanding Actor in a Musical"
@@ -1301,7 +1305,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
-  - id: "playbill-6929-2014-outstanding-set-design-00"
+  - id: "playbill-6929-2014-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 2014
     category: "Outstanding Set Design"
@@ -1316,7 +1320,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010"
-  - id: "playbill-6929-2014-outstanding-director-of-a-musical-00"
+  - id: "playbill-6929-2014-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2014
     category: "Outstanding Director of a Musical"
@@ -1369,7 +1373,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1708,12 +1711,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+From the Academy Award® winner for Best Picture, Rocky has entered the ring again in this hard-hitting yet tender musical adaptation. Rocky Balboa is a small-time Philadelphia boxer who is chosen to take on the reigning world heavyweight champion, Apollo Creed, when the undefeated fighter's scheduled opponent is injured. As he diligently trains for the fight, Rocky begins a relationship with Adrian, a wallflower who is tired of being pushed around by her brother. As their love grows, Rocky and Adrian each find their inner strength and bring out the best in each other. With equal parts grit and heart, Rocky is about the triumph of spirit, strength, and love.
+
+*Synopsis from [Playbill](https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1721,6 +1725,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rocky the Musical](https://en.wikipedia.org/wiki/Rocky_the_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

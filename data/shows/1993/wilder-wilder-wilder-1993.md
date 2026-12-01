@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329653"
 title: "Wilder, Wilder, Wilder"
 slug: "wilder-wilder-wilder-1993"
@@ -105,6 +105,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-revival-03"
     award: "tony"

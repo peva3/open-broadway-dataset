@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6220"
 title: "Leonard Sillman's New Faces of 1952"
 slug: "leonard-sillman-s-new-faces-of-1952-1952"
@@ -448,6 +448,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6220-1952-theatre-world-award-00"
     award: "Theatre World Award"
@@ -464,7 +468,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/leonard-sillmans-new-faces-of-1952-royale-theatre-vault-0000010255"
-  - id: "playbill-6220-1952-theatre-world-award-00"
+  - id: "playbill-6220-1952-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1952
     category: "Theatre World Award"

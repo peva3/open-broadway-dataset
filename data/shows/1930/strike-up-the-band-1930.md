@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7344"
 title: "Strike Up the Band"
 slug: "strike-up-the-band-1930"
@@ -278,6 +278,10 @@ wikipedia:
   summary: "Strike Up the Band is a 1927 musical with a book by Morrie Ryskind, lyrics by Ira Gershwin and music by George Gershwin. It first ran as a satirical show in Philadelphia that year, unsuccessfully, and on Broadway in 1930 after the original book by George S. Kaufman was revised by Ryskind. The show concerned a cheese manufacturer who sponsors a war against Switzerland because it will be named after him. Much of the satire of the 1927 version was replaced in the new version by silliness, leading Ryskind to recall, \"What I had to do, in a sense, was to rewrite War and Peace for the Three Stooges.\" In the 1930 version the opening of Act I of the musical was reset from a cheese factory to a chocolate factory, and much of the work was re-imagined as occurring during a dream sequence.\nAside from the title tune, the 1940 Judy Garland-Mickey Rooney musical film Strike Up the Band had no relation to the stage production.\nThe overture is often performed as a stand-alone concert work."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

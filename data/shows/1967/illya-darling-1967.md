@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2706"
 title: "Illya Darling"
 slug: "illya-darling-1967"
@@ -711,6 +711,10 @@ wikipedia:
   summary: "Illya Darling is a musical with a book by Jules Dassin, music by Manos Hadjidakis, and lyrics by Joe Darion, based on Dassin's 1960 film Never on Sunday."
   plot: "Illya, a carefree prostitute, plies her trade in the port town of Piraeus outside Athens. With no set rates, no pimp, and an inclination to sleep only with men she likes, she differs dramatically from the other local ladies-of-the-evening.  Their pimp, Garbage, works for the mysterious No Face, who charges the girls exorbitant rents.  Into her life comes Homer Thrace, a priggish American in search of the glories of Ancient Greece.  Attracted by Illya's physical charms, he decides to teach her about the classics and to help her become a cultured lady, while she in turn introduces him to sensual pleasures.  Homer's lesson plan is to separate her from her friends and the virile Tonio.  Neither ends up happier."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-musical-02"
     award: "tony"

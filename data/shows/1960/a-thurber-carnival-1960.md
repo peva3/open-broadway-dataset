@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7559"
 title: "A Thurber Carnival"
 slug: "a-thurber-carnival-1960"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "A Thurber Carnival is a revue by James Thurber, adapted by the author from his stories, cartoons and casuals (humorous short pieces), nearly all of which originally appeared in The New Yorker. It was directed by Burgess Meredith with James Starbuck serving as associate director. Following a six city tryout, during which Thurber continued to rewrite the show, it premiered on Broadway on February 26, 1960, and ran for 223 performances, with a break from June 25 to September 5. It closed on November 26, 1960. The title is similar to that of The Thurber Carnival (1945), Thurber's most successful collection of stories and drawings."
   plot: null
   awards_text: "James Thurber (writer) and Burgess Meredith (director) won a 1960 Tony Awards Special Award for A Thurber Carnival."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

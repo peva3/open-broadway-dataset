@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5954"
 title: "The Me Nobody Knows"
 slug: "the-me-nobody-knows-1970"
@@ -338,6 +338,10 @@ wikipedia:
   summary: "The Me Nobody Knows is a musical with music by Gary William Friedman and lyrics by Will Holt. It debuted off-Broadway in 1970 and then transferred to Broadway, making it one of the earliest rock musicals to play on Broadway, and the first Broadway hit to give voice to the sentiments of inner-city American youth. It received the Obie Award and the Drama Desk Award for best New Musical, and Five Tony Award nominations, including Best Musical."
   plot: "There is no plot, but the theme is children in low-income neighborhoods of New York City, who are \"complex, introspective characters. Each 'I' is an authentic voice saying attention must be paid.\" The children are self-assertive in the face of difficult lives. Various stories are told through song by the cast of 8 black and 4 white children. One story is about a 13-year-old boy taking heroin for the first time. Another involves a child shocked to hear a white boy order \"milk and a nigger\". Another boy watches as a drunk black man is taken away in an ambulance after an accident. In the musical number \"If I Had a Million Dollars\", the ghetto children ponder what they would do with the money and express \"tightwad selfishness to outrageous spending sprees.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-book-musical-01"
     award: "tony"

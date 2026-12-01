@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6124"
 title: "Music in the Air"
 slug: "music-in-the-air-1932"
@@ -1025,6 +1025,10 @@ wikipedia:
   summary: "Music in the Air is a musical written by Oscar Hammerstein II (lyrics and book) and Jerome Kern (music). It introduced songs such as \"The Song Is You\", \"In Egern on the Tegern See\" and \"I've Told Ev'ry Little Star\". The musical premiered on Broadway in 1932, and followed the team's success with the musical Show Boat from 1927."
   plot: "The musical takes place in Bavaria during the 1930s but some contemporary productions have modified it to present day.\nIn the simple mountain town of Edendorff in Bavaria, music teacher Dr. Walther Lessing has a beautiful daughter Sieglinde. She is in love with Karl Reder, the local schoolmaster. Karl and Sieglinde travel to the sophisticated city of Munich and try to get a song written by Walther and Karl published. Karl becomes enamored of glamorous operetta diva Frieda Hatzfeld while Sieglinde is smitten by Bruno Mahler, an operetta librettist with whom Frieda lives. Mahler wants Sieglinde to appear in his new work \"Tingle-Tangle\". Frieda moves out of Mahler's apartment and moves to an hotel where she can see Karl on a regular basis.\nBruno takes Sieglinde to the Munich zoo where Sieglinde is warned by Cornelius, a bird-seller, that as she and Karl are country people, it is not wise to stay in the big city. Sieglinde spurns an unwanted pass from Bruno while Frieda finds Karl equally unresponsive. Frieda plans to leave for Berlin to star in a new film. Before she leaves, she warns Karl that Bruno will cast Sieglinde aside as soon as he has used her. It is up to Karl to tell the producer of the show that Frieda has left. Bruno insists, to Karl's chagrin, that Sieglinde can take over the leading role in the operetta. Resulting from machinations of her father, and a somewhat chaotic dress rehearsal it becomes evident that Sieglinde is far too inexperienced to take on a leading role. As a result, Bruno's affections vanish. Walther and Sieglinde are told in no uncertain terms that the theatre is no place for amateurs and they should return to their home, and they do.\nFrieda meanwhile has returned to take up the leading role and is an overwhelming success. Karl returns to Edendorff and to Sieglinde, both having learned a valuable lesson."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

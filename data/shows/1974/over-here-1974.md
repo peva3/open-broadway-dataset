@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2780"
 title: "Over Here!"
 slug: "over-here-1974"
@@ -601,6 +601,10 @@ wikipedia:
   summary: "Over Here! is a musical with a score by Richard M. Sherman and Robert B. Sherman and book by Will Holt. The original Broadway production was directed by Tom Moore and choreographed by Patricia Birch, with scenic design by Douglas W. Schmidt and costumes by Carrie F. Robbins.\nOver Here! was a follow-up to the Sherman brothers' World War II musical Victory Canteen, an off-Broadway production that featured 1940s icon Patty Andrews. The setting is a cross-country train trip in the United States during World War II (hence the name of the play, in contrast to the popular patriotic war anthem entitled Over There). The show begins as a nostalgic look at 1940s America (where fashion, music, big bands and swing dance dominates) but,  quickly evolves into a social commentary about the fear of dying in battle, prejudice, and discrimination."
   plot: null
   awards_text: null
+synopsis:
+  text: "Two sisters who entertain by singing at the Stage Door Canteen during World War II find a third singer, which allows them to form a trio. However, the third singer turns out to be a Nazi spy."
+  source: "playbill"
+  url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
 awards:
   - id: "tony-1974-actress-featured-role-musical-00"
     award: "tony"
@@ -722,7 +726,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
-  - id: "playbill-2780-1974-outstanding-actress-in-a-musical-00"
+  - id: "playbill-2780-1974-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1974
     category: "Outstanding Actress in a Musical"
@@ -752,7 +756,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
-  - id: "playbill-2780-1974-theatre-world-award-00"
+  - id: "playbill-2780-1974-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1974
     category: "Theatre World Award"
@@ -767,7 +771,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
-  - id: "playbill-2780-1974-theatre-world-award-00"
+  - id: "playbill-2780-1974-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1974
     category: "Theatre World Award"
@@ -792,7 +796,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1058,13 +1061,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Two sisters who entertain by singing at the Stage Door Canteen during World War II find a third singer, which allows them to form a trio. However, the third singer turns out to be a Nazi spy.
+
+*Synopsis from [Playbill](https://playbill.com/production/over-here-shubert-theatre-vault-0000010472).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1074,5 +1078,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Over Here!](https://en.wikipedia.org/wiki/Over_Here%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/over-here-shubert-theatre-vault-0000010472): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

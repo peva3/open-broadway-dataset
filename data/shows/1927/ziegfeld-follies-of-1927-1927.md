@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2090"
 title: "Ziegfeld Follies of 1927"
 slug: "ziegfeld-follies-of-1927-1927"
@@ -1069,6 +1069,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

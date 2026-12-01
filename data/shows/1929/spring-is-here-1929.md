@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2157"
 title: "Spring is Here"
 slug: "spring-is-here-1929"
@@ -222,6 +222,10 @@ wikipedia:
   summary: "\"Spring Is Here\" is a 1938 popular song composed by Richard Rodgers with lyrics by Lorenz Hart for the musical I Married an Angel (1938), where it was introduced by Dennis King and Vivienne Segal.\nRodgers and Hart had previously written a song entitled \"Spring Is Here in Person\", which served as the title song for a 1929 Broadway production (cinematized in 1930; see Spring Is Here). \n\nTheatrical producer Josh Logan, a longtime associate of Rodgers & Hart, would opine that \"the most touching [of Hart's lyrics] are those about unrequited love [with the 1938 song] 'Spring is Here' [being] one of the greatest examples\". Hart had had a romantic interest in I Married an Angel leading lady Vivienne Segal who turned down more than one marriage proposal from him. Logan believed that Hart's lyrics for \"Spring Is Here\" evoked the composer's disappointment over Segal's failure to reciprocate his interest."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

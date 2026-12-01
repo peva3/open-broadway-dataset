@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314119"
 title: "Clear All Wires"
 slug: "clear-all-wires-1932"
@@ -283,6 +283,10 @@ wikipedia:
   summary: "Clear All Wires! is a 1933 American pre-Code comedy film directed by George Hill and written by Bella and Samuel Spewack (from their 1932 play of the same name) and Delmer Daves. The film stars Lee Tracy, Benita Hume, Una Merkel, James Gleason, Alan Edwards and Eugene Sigaloff. The film was released on February 24, 1933, by Metro-Goldwyn-Mayer."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

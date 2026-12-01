@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3558"
 title: "Blackbirds of 1928"
 slug: "blackbirds-of-1928-1928"
@@ -384,6 +384,10 @@ wikipedia:
   summary: "Blackbirds of 1928 was a hit Broadway musical revue that starred Adelaide Hall, Bill Bojangles Robinson, Tim Moore and Aida Ward, with music by Jimmy McHugh and lyrics by Dorothy Fields. It contained the hit songs \"Diga Diga Do\", the duo's  first hit, \"I Can't Give You Anything But Love\", \"Bandanna Babies\" and \"I Must Have That Man\" all sung by Hall."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

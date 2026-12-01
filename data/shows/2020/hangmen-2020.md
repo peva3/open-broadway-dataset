@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333480"
 title: "Hangmen"
 slug: "hangmen-2020"
@@ -418,6 +418,10 @@ wikipedia:
   summary: "Hangmen is a play by Martin McDonagh. It received its world premiere at the Royal Court Theatre, London, in September 2015, before transferring to the West End's Wyndham's Theatre. \nThe play was directed by Matthew Dunster, designed by Anna Fleischle, and featured David Morrissey and Reece Shearsmith among others. It was universally acclaimed by theatre critics, and was nominated for numerous awards including the Olivier Awards, Critics' Circle Theatre Awards and the Evening Standard Theatre Awards. For its U.S. premiere in 2018 at Off-Broadway's Atlantic Theater Company, Hangmen won the New York Drama Critics' Circle Award for Best Foreign Play."
   plot: "After a 1963 prologue showing British executioner Harry Wade at work, hanging a man, Hennessy, who goes to his grave proclaiming his innocence and pronouncing a curse on Harry, Hangmen flashes forward to 1965 in a town in northern England. The action centres around Harry, who we discover is the second-best hangman in the land. Harry owns a pub that he also lives above with his wife, Alice, and his fifteen-year-old daughter, Shirley. Harry is contending with the abolition of hanging in Britain while the pub is filled with cronies and sycophants, as well as a journalist who is trying to interview Harry about the abolition. Despite continually protesting that he has nothing to say on the record, Harry eventually takes the journalist upstairs and gives him an extensive interview, complete with disparaging remarks about the number-one hangman in England, named Pierrepoint. A smiling but menacing stranger named Mooney comes to the pub and stirs up some trouble, causing consternation among Harry and his cronies. Mooney inquires if there are any rooms about to let, and Alice offers him a room upstairs. But when Alice tries to call his references, Mooney explodes. Mooney also creepily flirts with Harry's daughter, Shirley, who later appears to go missing.\nOver the next day or so, Mooney toys with Harry and leads him and his wife to believe that Mooney has kidnapped their daughter, Shirley. We learn that Mooney is in cahoots with Syd, one of the men in the bar and Harry's assistant hangman whom Harry has always treated with contempt. Syd is conspiring with Mooney to take Harry down a peg, but it becomes clear that Mooney may have more on his mind than just scaring Harry. Mooney's taunting eventually pushes Harry and his cronies to put a noose around his neck and stand him on a chair to force him to reveal Shirley's whereabouts. Suddenly, Pierrepoint, the best hangman in England, storms into the bar to confront Harry about the disparaging remarks Harry made about Pierrepoint in the paper. This forces Harry and his crew to hide the now choking Mooney behind a curtain. When Pierrepoint eventually leaves, Harry and company discover Mooney has been hanged behind the curtain, which was apparently Mooney's goal all along. Shirley returns to the bar, completely unharmed. The play ends with Harry and his friends soberly reflecting on what they have done, while Harry is also forced to deal with the justification of the hanging he performed at the very beginning of the play."
   awards_text: null
+synopsis:
+  text: "England 1965 – What is Britain’s (second most) famous executioner to do now that hanging has been abolished? The simple answer is a lot more than he bargained for. In his small pub in the northern English town of Oldham, Harry is something of a local celebrity and the cub reporters and pub regulars are dying to hear Harry’s reaction to the news, while his old assistant Syd and the mysterious Mooney lurk with very different motives for their visit. Because of the coronavirus pandemic, all Broadway performances were suspended March 12, 2020 and this production closed during previews. Opening date was scheduled for March 19, 2020."
+  source: "playbill"
+  url: "https://playbill.com/production/hangmenjohn-golden-theatre"
 awards: []
 source_material:
   work: null
@@ -627,4 +631,5 @@ Over the next day or so, Mooney toys with Harry and leads him and his wife to be
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hangmen (play)](https://en.wikipedia.org/wiki/Hangmen_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/hangmenjohn-golden-theatre): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

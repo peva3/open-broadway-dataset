@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4696"
 title: "Funny Girl"
 slug: "funny-girl-2002"
@@ -1012,6 +1012,10 @@ wikipedia:
   summary: "Funny Girl is a musical with score by Jule Styne, lyrics by Bob Merrill, and book by Isobel Lennart, that first opened on Broadway in 1964. The semi-biographical plot is based on the life and career of comedian and Broadway star Fanny Brice, featuring her stormy relationship with entrepreneur and gambler Nicky Arnstein.\nBarbra Streisand starred in the original Broadway musical, produced by Brice's son-in-law Ray Stark. The production received eight nominations at the 18th Tony Awards. The original cast recording of Funny Girl was inducted into the Grammy Hall of Fame in 2004.\nA Broadway revival opened April 24, 2022, starring Beanie Feldstein as Brice and Ramin Karimloo as Arnstein. Lea Michele stepped into the lead role that September, with rave reviews prompting a new Broadway cast recording two months later."
   plot: "The musical is set in and around New York City just before and following World War I. Ziegfeld Follies star Fanny Brice, awaiting the return of her husband Nicky Arnstein from prison, reflects on their life together, and their story is told as a flashback."
   awards_text: null
+synopsis:
+  text: "Jule Styne, Bob Merrill and Isobel Lennart musicalize the life of Fanny Brice, who rose from the ranks of Brooklyn vaudeville to headline the Ziegfeld Follies, but found unhappiness in her marriage to gambler Nick Arnstein."
+  source: "playbill"
+  url: "https://playbill.com/production/funny-girl-new-amsterdam-theatre-vault-0000008873"
 awards: []
 source_material:
   work: null
@@ -1322,3 +1326,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Funny Girl (musical)](https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/funny-girl-new-amsterdam-theatre-vault-0000008873): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2535"
 title: "Michael Todd's Peep Show"
 slug: "michael-todd-s-peep-show-1950"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "Michael Todd's Peep Show was a 1950 American musical revue produced by Mike Todd, with music by, among others, Jule Styne, Raymond Scott and Bhumibol Adulyadej, the King of Thailand. The book was by comedian Bobby Clark, who did not perform in the show. Peep Show, which opened at Broadway's Winter Garden Theatre on 28 June 1950, was a success, closing on 25 February 1951 after 278 performances. The production was choreographed by James Starbuck.\nAfter the opening performances of Peep Show, the New York City Commissioner of Licenses called a meeting with Todd which led to changes in how the women were presented. In Art Cohn's posthumous biography of Todd, The Nine Lives of Mike Todd, it is revealed that the naked girls featured in the show's mermaid sequence had difficulty getting the blue dye used in the water, out of their pubic hair. \nCritic George Jean Nathan wrote that Peep Show emphasized \"sex, ferociously\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

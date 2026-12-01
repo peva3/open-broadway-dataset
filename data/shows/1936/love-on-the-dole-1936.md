@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315996"
 title: "Love on the Dole"
 slug: "love-on-the-dole-1936"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "Love on the Dole is a 1933 novel by Walter Greenwood, about working-class poverty in 1930s Northern England. It has been made into both a play and a film."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

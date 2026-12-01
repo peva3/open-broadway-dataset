@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323030"
 title: "All the Way Home"
 slug: "all-the-way-home-1960"
@@ -365,6 +365,10 @@ wikipedia:
   summary: "All the Way Home is a play written by the American playwright Tad Mosel, adapted from the 1957 James Agee novel A Death in the Family. Each author received the Pulitzer Prize for their separate works."
   plot: "The play takes place in summer 1915 in Knoxville, Tennessee, where the extended families of the Folletts and the Lynches live. Jay Follet and his pregnant wife Mary have a six-year-old son named Rufus, who takes great joy in being with his father. Jay's brother, Ralph, is an undertaker. Ralph appears to have a drinking problem and mistreats his wife Sally. Mary's parents are Joel Lynch and Catherine Lynch, and her brother is Andrew. The play unfolds over a period of four days.\nDuring the first act, the Folletts leave Jay and Mary's home to visit their 104-year-old great-great-grandmother and Aunt Sadie Follet. Returning later that evening, Jay receives a frantic call from his brother Ralph that their father Jim-Wilson is in declining health. After Mary warns Jay about driving too fast, Jay leaves to find out what happened.\nIn the second act, it is revealed that Jay is killed in an automobile accident. The remainder of the play deals with the family coming to terms with his death. It becomes uncertain if Jay had been driving drunk or if it had been a suicide.\nThe third act takes place on the day of Jay's funeral. Mary tells Rufus, for the first time, that she is pregnant and that he may have a little brother or sister on the way."
   awards_text: "Tony Award\n1961 Featured Actress in a Play (Colleen Dewhurst), winner\n1961 Costume Design of a Play (Raymond Sovey), nominee\n1961 Direction of a Play (Arthur Penn), nominee\n1961 Play, nominee\n1961 Scenic Design of a Play, (David Hays) nominee\nNew York Drama Critics' Circle\n1961 Best American Play (Tad Mosel), winner\n1961 Pulitzer Prize for Drama"
+synopsis:
+  text: "The sudden death of a Southern husband and father and its effect on his family is the subject of Tad Mosel's Pulitzer Prize-winning adaptation of James Agee's Pulitzer Prize-winning novel A Death in the Family."
+  source: "playbill"
+  url: "https://playbill.com/production/all-the-way-home-belasco-theatre-vault-0000010812"
 awards:
   - id: "tony-1961-actress-featured-role-play-00"
     award: "tony"
@@ -698,5 +702,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All the Way Home (play)](https://en.wikipedia.org/wiki/All_the_Way_Home_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/all-the-way-home-belasco-theatre-vault-0000010812): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

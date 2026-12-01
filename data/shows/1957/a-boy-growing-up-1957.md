@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321301"
 title: "A Boy Growing Up"
 slug: "a-boy-growing-up-1957"
@@ -83,6 +83,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actor-play-06"
     award: "tony"

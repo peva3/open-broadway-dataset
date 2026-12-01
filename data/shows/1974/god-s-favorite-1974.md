@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323285"
 title: "God's Favorite"
 slug: "god-s-favorite-1974"
@@ -281,6 +281,10 @@ wikipedia:
   summary: "God's Favorite is a play by Neil Simon, loosely based on the Biblical Book of Job. It was produced on Broadway in 1974."
   plot: null
   awards_text: null
+synopsis:
+  text: "Neil Simon's comedy casts the Biblical story of Job in a contemporary setting."
+  source: "playbill"
+  url: "https://playbill.com/production/gods-favorite-eugene-oneill-theatre-vault-0000004722"
 awards:
   - id: "tony-1975-scenic-designer-03"
     award: "tony"
@@ -322,7 +326,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -511,13 +514,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Neil Simon's comedy casts the Biblical story of Job in a contemporary setting.
+
+*Synopsis from [Playbill](https://playbill.com/production/gods-favorite-eugene-oneill-theatre-vault-0000004722).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -527,5 +531,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [God's Favorite](https://en.wikipedia.org/wiki/God%27s_Favorite) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/gods-favorite-eugene-oneill-theatre-vault-0000004722): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

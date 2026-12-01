@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6247"
 title: "A Night in Spain"
 slug: "a-night-in-spain-1927"
@@ -679,6 +679,10 @@ wikipedia:
   summary: "A Night in Spain is a musical revue with a book by Harold R. Atteridge, music by Jean Schwartz and lyrics by Al Bryan.  Additional music and lyrics were contributed by Phil Baker, Sid Silvers and Ted Healy.  The revue was presented on Broadway in 1927 for a total of 174 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

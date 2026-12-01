@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4901"
 title: "Grease"
 slug: "grease-1972"
@@ -753,6 +753,10 @@ wikipedia:
   summary: "Grease is a 1971 musical with music, lyrics, and a book by Jim Jacobs and Warren Casey. Named after the 1950s United States working-class youth subculture known as greasers and set in 1959 at the fictional Rydell High School in Northwest Chicago (based on Taft High School in Chicago, Illinois, and named after the rock singer Bobby Rydell), the musical follows ten working-class teenagers as they navigate the complexities of peer pressure, politics, personal core values, and love.\nThe score borrows heavily from the sounds of early rock and roll. In its original production in Chicago, Grease was a raunchy, raw, aggressive, vulgar show. Subsequent productions toned down the more risqué content. The show mentions social issues such as teenage pregnancy, peer pressure, and gang violence; its themes include love, friendship, teenage rebellion, and sexual exploration during adolescence. Jacobs described the show's basic plot as a subversion of common tropes of 1950s cinema, since the female lead, who in many 1950s films transformed the alpha male into a more sensitive and sympathetic character, is instead drawn into the man's influence and transforms into his wild, roguish fantasy.\nSince …"
   plot: "Because of changes to the musical that have been made since the 1978 film adaptation, several variants exist. In the event two songs are listed at any given point, the first is from the 1972 Off-Broadway version, and the second is from revivals that use the film music, such as the 2007 version."
   awards_text: null
+synopsis:
+  text: "Here is Rydell High's senior class of 1959: duck-tailed, hot-rodding \"Burger Palace Boys\" and their gum-snapping, hip-shaking \"Pink Ladies\" in bobby sox and pedal pushers, evoking the look and sound of the 1950s in this rollicking musical. Head \"greaser\" Danny Zuko and new (good) girl Sandy Dumbrowski try to relive the high romance of their \"Summer Nights\" as the rest of the gang sings and dances its way through such songs as \"Greased Lightnin',\" \"It's Raining on Prom Night,\" \"Alone at the Drive-In Movie\" recalling the music of Buddy Holly, Little Richard, and Elvis Presley that became the soundtrack of a generation. An eight-year run on Broadway and two subsequent revivals, along with innumerable school and community productions place Grease among the world's most popular musicals."
+  source: "playbill"
+  url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
 awards:
   - id: "tony-1972-actor-musical-02"
     award: "tony"
@@ -1231,5 +1235,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/grease-eden-theatre-vault-0000002031): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

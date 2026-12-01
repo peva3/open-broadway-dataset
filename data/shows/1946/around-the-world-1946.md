@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3280"
 title: "Around the World"
 slug: "around-the-world-1946"
@@ -793,6 +793,10 @@ wikipedia:
   summary: "Around the World is a musical based on the 1873 Jules Verne novel Around the World in Eighty Days, with a book by Orson Welles and music and lyrics by Cole Porter. It involves an around-the-world adventure by Phileas Fogg. The expensive musical extravaganza opened on Broadway in May 1946 but closed after 75 performances.\nAs he did with his unsuccessful 1938 stage production of Too Much Johnson, Welles shot film sequences that were integrated into Around the World. This footage is lost."
   plot: "Phileas Fogg bets that he can circumnavigate the world in 80 days, and sets out on the journey with his assistant, \"Pat\" Passepartout. They are pursued by the persistent but incompetent police officer Inspector Fix, who believes Fogg possesses stolen money."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

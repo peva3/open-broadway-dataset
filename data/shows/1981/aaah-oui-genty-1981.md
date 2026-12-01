@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10994"
 title: "Aaah Oui Genty!"
 slug: "aaah-oui-genty-1981"
@@ -108,6 +108,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-10994-1981-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

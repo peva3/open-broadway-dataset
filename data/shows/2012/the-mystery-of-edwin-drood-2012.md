@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330276"
 title: "The Mystery of Edwin Drood"
 slug: "the-mystery-of-edwin-drood-2012"
@@ -785,6 +785,10 @@ wikipedia:
   summary: "The Mystery of Edwin Drood is a mystery musical comedy written by Rupert Holmes based on the unfinished Charles Dickens novel of the same name. The show was the first Broadway musical with multiple endings (determined by audience vote). The show won five Tony Awards, including Best Musical, with Holmes awarded for Best Book of a Musical and Best Original Score.\nThe musical debuted at the New York Shakespeare Festival in August 1985 before transferring to Broadway, where it ran until May 1987, sometimes billed as Drood: The Music Hall Musical, followed by two national tours and a West End production. The Roundabout Theatre Company revived the musical in 2012."
   plot: "The following synopsis represents one particular version of the plot, though licensed variants of the show allow for  fewer or more songs and lines, songs in a different order, and fewer or more plot points."
   awards_text: null
+synopsis:
+  text: "In the musical adaptation of Charles Dickens's last, unfinished novel, the audience gets to decide who murdered the mysterious orphan Edwin Drood, with the musical presented in the style of a Victorian music hall, with a master of ceremonies, a woman playing Drood and other conventions of the period."
+  source: "playbill"
+  url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
 awards:
   - id: "tony-2013-actress-musical-01"
     award: "tony"
@@ -996,7 +1000,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
-  - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2013
     category: "Outstanding Featured Actor in a Musical"
@@ -1011,7 +1015,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
-  - id: "playbill-330276-2013-outstanding-revival-of-a-musical-00"
+  - id: "playbill-330276-2013-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2013
     category: "Outstanding Revival of a Musical"
@@ -1352,6 +1356,7 @@ The following synopsis represents one particular version of the plot, though lic
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

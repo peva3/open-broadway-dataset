@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2497"
 title: "The Telephone"
 slug: "the-telephone-1947"
@@ -83,6 +83,10 @@ wikipedia:
   summary: "The Telephone may refer to:\n\nThe Telephone (opera), a 1947 English-language comic opera by Gian Carlo Menotti\nThe Telephone (1910 film), an American silent black and white drama film\nThe Telephone (1956 film), an Australian television play\nThe Telephone (1988 film), a comedy-drama film starring Whoopi Goldberg"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

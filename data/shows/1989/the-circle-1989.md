@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324377"
 title: "The Circle"
 slug: "the-circle-1989"
@@ -229,6 +229,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1990-revival-02"
     award: "tony"

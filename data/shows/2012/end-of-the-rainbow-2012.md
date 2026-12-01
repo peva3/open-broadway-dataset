@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330040"
 title: "End of the Rainbow"
 slug: "end-of-the-rainbow-2012"
@@ -359,6 +359,10 @@ wikipedia:
   summary: "End of the Rainbow is a musical drama by Peter Quilter, which focuses on Judy Garland in the months leading up to her death in 1969. After a premiere in Sydney, Australia in 2005, the show has played on the West End in London and a Broadway production opened at the Belasco Theatre in 2012. The award-winning 2019 film Judy starring Renée Zellweger is a screen adaptation of the play for which Zellweger won the Academy Award for Best Actress."
   plot: "Judy Garland is staying in London, along with young new fiancé Mickey Deans and loyal friend and pianist Anthony, preparing for her five-week run of shows at The Talk of the Town. Garland hopes that her act will help her maintain her star profile, especially considering a recent string of bad press against her. However, she still struggles with both her drug addictions and her strained relationships with the men around her."
   awards_text: "4 Olivier Award nominations in London's West End in 2011 - Best New Play, Best Actress, Best Sound, and Best Supporting Actor."
+synopsis:
+  text: "London, 1968. At the legendary Talk of the Town, Judy Garland readies herself for a series of concerts that will both captivate and haunt. The world adores her, yet behind the glittering spotlight lies a fierce struggle for control, survival, and the relentless drive to perform at whatever the cost."
+  source: "playbill"
+  url: "https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763"
 awards:
   - id: "tony-2012-actress-play-01"
     award: "tony"
@@ -420,7 +424,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763"
-  - id: "playbill-330040-2012-outstanding-actress-in-a-play-00"
+  - id: "playbill-330040-2012-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2012
     category: "Outstanding Actress in a Play"
@@ -658,6 +662,7 @@ Judy Garland is staying in London, along with young new fiancé Mickey Deans and
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [End of the Rainbow](https://en.wikipedia.org/wiki/End_of_the_Rainbow) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

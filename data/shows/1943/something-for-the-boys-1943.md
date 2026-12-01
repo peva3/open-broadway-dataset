@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2433"
 title: "Something for the Boys"
 slug: "something-for-the-boys-1943"
@@ -809,6 +809,10 @@ wikipedia:
   summary: "Something for the Boys is a musical with music and lyrics by Cole Porter and a book by Herbert Fields and Dorothy Fields. Produced by Mike Todd, the show opened on Broadway in 1943 and starred Ethel Merman in her fifth Cole Porter musical."
   plot: "Three cousins inherit a Texas ranch that is next to a military base. Blossom Hart is a worker in the war department, Chiquita Hart is a nightclub dancer/singer, and Harry Hart is a carnival pitchman. Although none of the cousins knows each other, they join together to convert the ranch into a boarding house for soldiers' wives. However, Lieutenant Colonel Grubbs thinks the activities at the house are suspicious, and he tries to close it down. Meanwhile, Blossom and Rocky Fulton, a bandleader in the Army band, begin a romance, much to the displeasure of his fiancée, Melanie."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

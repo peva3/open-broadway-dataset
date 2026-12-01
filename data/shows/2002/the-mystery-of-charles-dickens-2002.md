@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311836"
 title: "The Mystery of Charles Dickens"
 slug: "the-mystery-of-charles-dickens-2002"
@@ -129,6 +129,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311836-2002-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

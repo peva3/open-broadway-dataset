@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316509"
 title: "The Outsider"
 slug: "the-outsider-1928"
@@ -142,6 +142,10 @@ wikipedia:
   summary: "The Outsider is a play by the British writer Dorothy Brandon. It portrays the struggle of an unorthodox medical practitioner to gain acceptance by the medical establishment. It was subsequently revised to show the unconventional triumphing over the conventional, whereas the play had originally had the opposite ending.\nIt premiered at the Pleasure Gardens Theatre in Folkestone in April 1923, before transferring to the St James's Theatre for a West End run lasting for 107 performances between May and September the same year. The cast included Leslie Faber, Charles Kenyon and Isobel Elsom. A New York run in 1924 played at the 49th Street Theatre, produced by William Harris Jr. The cast included Lionel Atwill as Anton, Katharine Cornell as Lalage, Fernanda Eliscu as Madame Klost, Whitford Kane as Frederick and Pat Somerset as Basil.\nIt has had a number of revivals. In 1931 a run at London's Apollo Theatre lasted for 66 performances. The cast featured Harold Huth in the title role along with Annie Esmond and Sebastian Shaw. Isobel Elsom reprised her role from the original production."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

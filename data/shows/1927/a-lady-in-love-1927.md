@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317546"
 title: "A Lady in Love"
 slug: "a-lady-in-love-1927"
@@ -183,6 +183,10 @@ wikipedia:
   summary: "A Lady in Love is a 1920 American silent drama film directed by Walter Edwards and written by Alice Eyton based upon a play of the same name by Harriet Ford and Caroline Duer. The film stars Ethel Clayton, Harrison Ford, Boyd Irwin, Clarence Geldart, Elsa Lorimer, and Ernest Joy. The film was released on May 30, 1920, by Paramount Pictures. It is not known whether the film currently survives."
   plot: "As described in a film magazine, Barbara elopes from covenant school with Barton Sedgewick, the rascally younger brother of her guardian George Sedgewick. She soon discovers that Barton has another wife and child living. He also fears arrest for some frauds in which he was involved and flees the country. Barbara goes to live with George and his wife Clara. The latter has a secret admirer in Gilbert Rhodes, who is also a secret partner in Barton's crooked schemes. Barbara finds herself in love with a fine upstanding lawyer named Brent. When Barbara learns that Clara is planning to run away with Gilbert, she follows the woman to Rhodes' rooms and discovers Barton hiding there. She obtains evidence freeing herself from the marriage vows, which paves the future with happiness for her and Brent."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

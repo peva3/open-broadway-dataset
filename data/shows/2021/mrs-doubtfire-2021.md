@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332845"
 title: "Mrs. Doubtfire"
 slug: "mrs-doubtfire-2021"
@@ -847,6 +847,10 @@ wikipedia:
   summary: "Mrs. Doubtfire is a musical based on the 1993 film Mrs. Doubtfire, which in turn is based on the 1987 novel Madame Doubtfire by Anne Fine, with music and lyrics by Karey and Wayne Kirkpatrick and a book by Karey Kirkpatrick and John O'Farrell. The musical is produced by Kevin McCollum and presented by special arrangement with Buena Vista Theatrical.\nAs with the film, the musical is set in the city of San Francisco, California. However, the timeframe has been updated to the 21st century. The stage musical has references to both technology and pop culture that did not exist in 1993 when the film was released."
   plot: null
   awards_text: null
+synopsis:
+  text: "After losing custody in a messy divorce, Daniel Hillard creates the kindly alter ego of Scottish nanny Euphegenia Doubtfire in a desperate attempt to stay in their lives. A hilarious and heartfelt story about holding onto your loved ones against all odds, Mrs. Doubtfire is the musical comedy we need right now — one that proves we’re better together."
+  source: "playbill"
+  url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-performance-by-an-actor-in-a-leading-role-in-a-musical-03"
     award: "tony"
@@ -938,7 +942,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
-  - id: "playbill-332845-2022-outstanding-actor-in-a-musical-00"
+  - id: "playbill-332845-2022-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2022
     category: "Outstanding Actor in a Musical"
@@ -1051,7 +1055,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1339,12 +1342,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+After losing custody in a messy divorce, Daniel Hillard creates the kindly alter ego of Scottish nanny Euphegenia Doubtfire in a desperate attempt to stay in their lives. A hilarious and heartfelt story about holding onto your loved ones against all odds, Mrs. Doubtfire is the musical comedy we need right now — one that proves we’re better together.
+
+*Synopsis from [Playbill](https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1352,6 +1356,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Doubtfire (musical)](https://en.wikipedia.org/wiki/Mrs._Doubtfire_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

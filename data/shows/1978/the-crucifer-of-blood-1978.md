@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323377"
 title: "The Crucifer of Blood"
 slug: "the-crucifer-of-blood-1978"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "The Crucifer of Blood is a play by Paul Giovanni that is adapted from the Arthur Conan Doyle novel The Sign of the Four. It depicts the character Irene St. Claire hiring the detective Sherlock Holmes to investigate the travails that her father and his three compatriots suffered over a pact made over a cursed treasure chest in colonial India during the Indian Rebellion of 1857."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-costume-designer-02"
     award: "tony"
@@ -430,7 +434,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-crucifer-of-blood-helen-hayes-theatre-vault-0000004470"
-  - id: "playbill-323377-1979-outstanding-set-design-00"
+  - id: "playbill-323377-1979-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1979
     category: "Outstanding Set Design"

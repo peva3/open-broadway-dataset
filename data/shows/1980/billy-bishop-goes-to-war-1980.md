@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2851"
 title: "Billy Bishop Goes to War"
 slug: "billy-bishop-goes-to-war-1980"
@@ -135,6 +135,10 @@ wikipedia:
   summary: "Billy Bishop Goes to War is a Canadian musical, written by John MacLachlan Gray in collaboration with the actor Eric Peterson. One of the most widely produced plays in Canadian theatre, the two-man play dramatizes the life of Canadian World War I fighter pilot Billy Bishop. One member of the cast plays the part of Bishop in word and song, although he is also called upon to dramatize 17 other parts; the second cast member provides all the accompaniment on the piano and also sings."
   plot: null
   awards_text: "The play won the Los Angeles Drama Critics' Award in 1981, the Floyd S. Chalmers Canadian Play Award in 1982 and the Governor General's Award for English Drama in 1982. An album recording of the play was a shortlisted Juno Award nominee for Best Comedy Album at the Juno Awards of 1980."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

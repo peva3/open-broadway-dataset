@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315199"
 title: "Rang Tang"
 slug: "rang-tang-1927"
@@ -258,6 +258,10 @@ wikipedia:
   summary: "Rang Tang is a musical that premiered July 12, 1927, on Broadway at the Royale Theater and ran for 119 performances, including a 14-week overrun, during which, the production moved September 12, 1927, to the Majestic – finishing October 24, 1927. It was acclaimed as one of the most successful black musical revues of the latter 1920s, and owed much to a star-laden cast headlined by Flournoy Miller and Aubrey Lyles. The book — in 2 acts and 12 scenes (2 scenes added later) — is by Kaj Gynt; the lyrics are by Joseph H. Trent; the music is composed by Ford Dabney, who tailored some of the songs for Mae Barnes and Evelyn Preer; the score and post-production music was published by Leo Feist; all copyrighted in 1927 and copyrights renewed in 1954."
   plot: "Sam Peck (Miller) and Steve Jenkins (Lyles) are two debt-ridden Jimtown barbers who flee their creditors, steal an airplane, and, in the spirit of Charles Lindbergh, embark on another, further, albeit non-solo, first transatlantic non-stop flight from America to Africa in search of treasure. Toward the end of their destination, however, while in flight, the plane begins to malfunction and the wings fall off. Following a safe emergency splash landing in the sea near Madagascar, they meet (i) the Queen of Sheba (Josephine Hall), (ii) the King of Madagascar (Daniel L. Haynes), and (iii) a Zulu tribe. Peck and Jenkins become involved in series of comedic misadventures with natives and fierce animals in the forests, jungles, and deserts – staged as a mythical, exotic, and, at times, terrifying native land. They find a buried treasure, return to the U.S., and arrive at a Harlem cabaret, where they celebrate in grand style their new status as two of the richest men in the world."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

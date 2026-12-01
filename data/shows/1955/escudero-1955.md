@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321230"
 title: "Escudero"
 slug: "escudero-1955"
@@ -67,6 +67,10 @@ wikipedia:
   summary: "Escudero is a Spanish surname meaning squire (lit. shield-bearer). Notable people with the surname include:\n\nAbraham Escudero Montoya (1940–2009), Roman Catholic bishop of the Roman Catholic Diocese of Palmira, Colombia\nAdrián Escudero (1927–2011), Spanish footballer\nAndy Escudero (born 1999), Spanish footballer plays as Hércules\nAngella Escudero (born 1996), Peruvian engineer, model, and beauty pageant titleholder\nAntonio Martín Escudero (1895-1937), Spanish anarchist and militiaman\nAl Escudero (born 1966), video game designer for computer games\nCarlos Escudero (born 1989), Chilean footballer\nCarlos León Escudero (born 1948), Spanish artist\nCharlotte Escudero (born 2000), France international rugby union player\nDaniel Escudero (1941–2021), Chilean footballer\nDamián Escudero (born 1987), Argentine professional footballer\nDavid Castedo Escudero (born 1974), Spanish footballer\nDette Escudero (born 1978), Filipino politician\nDon Escudero, Filipino movie writer, actor and director\nEfraín Escudero (born 1986), Mexican-American mixed martial artist\nEnrique Ruiz Escudero (born 1967), Spanish politician from in the People's Party of the Community of Madrid\nEsteban Escudero (1946–2025), …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

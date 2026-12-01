@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5833"
 title: "Make a Wish"
 slug: "make-a-wish-1951"
@@ -556,6 +556,10 @@ wikipedia:
   summary: "Make a Wish is a musical with a book by Preston Sturges and Abe Burrows, who was not credited, and music and lyrics by Hugh Martin.\nBased on Sturges' screenplay for the 1935 film The Good Fairy, which in turn is based on the 1930 play of the same name by Ferenc Molnár as translated by Jane Hinton, the musical focuses on Janette, who experiences various adventures, including love with young artist Paul Dumont, when she abandons her tour group during a visit to Paris.\nSturges' primary motivation for writing the book was financial, as he was deeply in debt at the time.\nThe musical opened on Broadway on April 18, 1951 at the Winter Garden Theatre where it ran for a total of 102 performances until it closed on July 14, 1951. The production was produced by Harry Rigby, Jule Styne and Alexander H. Cohen; staged by John C. Wilson; and choreographed by Gower Champion. Raoul Pène Du Bois designed the sets, lights, and costumes for the production. The original cast included Nanette Fabray as Janette, Harold Lang as Ricky, Melville Cooper as Marius Frigo, Stephen Douglass as Paul Dumont, Helen Gallagher as Poupette, Phil Leeds as Dr. Francel, Eda Heinemann as Dr. Didier, and Howard Wendell as …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5581"
 title: "Life Begins at 8:40"
 slug: "life-begins-at-8-40-1934"
@@ -1141,6 +1141,10 @@ wikipedia:
   summary: "Life Begins at 8:40 is a musical revue with music by Harold Arlen, lyrics by Ira Gershwin and E.Y. Harburg, and sketches by Gershwin, Harburg, David Freedman, H.I. Phillips, Alan Baxter, Henry Clapp Smith, and Frank Gabrielson.\nWhen Harburg and Vernon Duke parted ways after clashing over Ziegfeld Follies of 1934, the lyricist invited Arlen, with whom he had written the hit tune \"It's Only a Paper Moon,\" to collaborate on the revue. Arlen had been writing risqué numbers with Ted Koehler for The Cotton Club in Harlem and welcomed the opportunity to compose music for comedy songs in a mainstream production. The revue also proved to be a stepping stone in the career of Bert Lahr. The actor's unique voice inspired Arlen and Harburg to write songs satirizing romantic and operatic stage clichés and helped Lahr evolve from a bumbling buffoon into an adept comic performer. Arlen later maintained \"no one could write for him better than E.Y. and myself.\"\nThe original Broadway production opened at the Winter Garden Theatre on August 27, 1934 and closed on March 16, 1935 after a run of 237 performances. It was devised and staged by John Murray Anderson, choreographed by Robert Alton, and …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315887"
 title: "Reunion in Vienna"
 slug: "reunion-in-vienna-1931"
@@ -298,6 +298,10 @@ wikipedia:
   summary: "Reunion in Vienna is a 1933 American pre-Code romantic drama produced and distributed by MGM. Sidney Franklin served as director. The film is starring John Barrymore in a story taken from the 1931 stage play of the same name by Robert Emmet Sherwood."
   plot: "An archduke who had been banished from Austria returns to Vienna for a reunion of his old fellow aristocrats and meets up with the former love of his life, who is now married to a psychoanalyst."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

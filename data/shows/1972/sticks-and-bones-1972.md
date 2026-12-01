@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323248"
 title: "Sticks and Bones"
 slug: "sticks-and-bones-1972"
@@ -259,6 +259,10 @@ wikipedia:
   summary: "Sticks and Bones is a 1971 play by David Rabe. The black comedy focuses on David, a blind Vietnam War veteran who finds himself unable to come to terms with his actions on the battlefield and alienated from his family because they neither can accept his disability nor understand his wartime experience. Rabe explores the conflicted feelings of many civilians during the era by parodying the ideal American family as it was portrayed on the television sitcom The Adventures of Ozzie and Harriet. Beneath the perfect facade of the playwright's fictional Nelson family are layers of prejudice, bigotry, and self-hatred that are peeled away slowly as they interact with their physically and emotionally damaged son and brother."
   plot: null
   awards_text: "Awards\n1972 Tony Award for Best Play\n1972 Tony Award for Best Performance by a Featured Actress in a Play (Elizabeth Wilson)\n1972 Drama Desk Award for Outstanding Actor in a Play (Tom Aldredge)\n1972 Drama Desk Award for Outstanding Director of a Play (Jeff Bleckner)\n1972 Drama Desk Award for Outstanding Set Design (Santo Loquasto)\n1972 Outer Critics Circle Award for Best Play\nNominations\n1972 Tony Award for Best Direction of a Play (Jeff Bleckner)\n1972 Tony Award for Best Performance by a Leading Actor in a Play (Tom Aldredge)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actor-play-01"
     award: "tony"
@@ -350,7 +354,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
-  - id: "playbill-323248-1972-outstanding-set-design-00"
+  - id: "playbill-323248-1972-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1972
     category: "Outstanding Set Design"

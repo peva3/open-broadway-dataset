@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311793"
 title: "A Delicate Balance"
 slug: "a-delicate-balance-1996"
@@ -479,6 +479,10 @@ wikipedia:
   summary: "A Delicate Balance is a three-act play by Edward Albee, written in 1965 and 1966. Premiered in 1966, it won the Pulitzer Prize for Drama in 1967, the first of three he received for his work.\nThe uneasy existence of upper-middle-class suburbanites Agnes and Tobias and their permanent houseguest, Agnes's witty and alcoholic sister Claire, is disrupted by the sudden appearance of lifelong family friends Harry and Edna, fellow empty nesters with free-floating anxiety, who ask to stay with them to escape an unnamed terror. They soon are followed by Agnes and Tobias's bitter 36-year-old daughter Julia, who returns home following the collapse of her fourth marriage."
   plot: null
   awards_text: null
+synopsis:
+  text: "Suburban couple Agnes and Tobias, who live with Agnes's alcoholic sister Claire, must cope with the unexpected arrivals of their friends Harry and Edna and their daughter Julia, in Edward Albee's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
 awards:
   - id: "tony-1996-actor-play-00"
     award: "tony"
@@ -683,7 +687,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -915,12 +918,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Suburban couple Agnes and Tobias, who live with Agnes's alcoholic sister Claire, must cope with the unexpected arrivals of their friends Harry and Edna and their daughter Julia, in Edward Albee's Pulitzer Prize-winning play.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -928,6 +932,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

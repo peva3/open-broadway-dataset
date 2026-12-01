@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2461"
 title: "Billion Dollar Baby"
 slug: "billion-dollar-baby-1945"
@@ -714,6 +714,10 @@ wikipedia:
   summary: "Billion Dollar Baby is a musical with the book and lyrics by Betty Comden and Adolph Green and the score by Morton Gould. Comden and Green were fresh from their success with On the Town, and the production team was something of an On the Town reunion: once again, George Abbott directed and Jerome Robbins choreographed.\nThe musical is set on Staten Island and in Atlantic City during the late 1920s.  It follows the adventures of an ambitious young woman, Maribelle Jones, in her quest for wealth during the Prohibition era."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

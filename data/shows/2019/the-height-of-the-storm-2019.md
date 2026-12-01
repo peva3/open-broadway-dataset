@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332999"
 title: "The Height of the Storm"
 slug: "the-height-of-the-storm-2019"
@@ -349,6 +349,10 @@ wikipedia:
   summary: "The Height of the Storm is a play by Florian Zeller which follows a couple looking back at 50 years of marriage and realising their relationship may not be as perfect as they expected."
   plot: null
   awards_text: "The Wyndham's Theatre performance was named the best theatre show of the year by Michael Billington of The Guardian, and was later ranked by The Guardian writers as the 23rd best theatre show since 2000."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-332999-2020-distinguished-performance-00"
     award: "Distinguished Performance"

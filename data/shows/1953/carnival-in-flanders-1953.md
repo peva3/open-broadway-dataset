@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3859"
 title: "Carnival in Flanders"
 slug: "carnival-in-flanders-1953"
@@ -571,6 +571,10 @@ wikipedia:
   summary: "Carnival in Flanders is a musical with a book by Preston Sturges, lyrics by Johnny Burke, and music by Jimmy Van Heusen.\nBased on the 1934 French comedy film La Kermesse Héroïque, it is set in 1616 in the small Flemish village of Flackenburg, where a Spanish duke and his entourage descend upon the community. The mayor plays dead, hoping that his ruse will force the visitors to depart, but the duke sets his sights on the man's \"widow\" and begins to woo her. The musical had a brief run on Broadway in 1953.\nThe musical is the source of the song \"Here's That Rainy Day\", which has become a standard."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1954-actress-musical-00"
     award: "tony"

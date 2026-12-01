@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320707"
 title: "Solitaire"
 slug: "solitaire-1942"
@@ -188,6 +188,10 @@ wikipedia:
   summary: "Solitaire, patience, or card solitaire refer to a genre of card games whose common feature is that the aim is to arrange the cards in some systematic order or, in a few cases, to pair them off in order to discard them. Most are intended for play by a single player, but there are varieties for two or more players."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

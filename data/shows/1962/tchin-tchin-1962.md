@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323074"
 title: "Tchin-Tchin"
 slug: "tchin-tchin-1962"
@@ -213,6 +213,10 @@ wikipedia:
   summary: "Tchin-Tchin, also known as Chin-Chin, is a Paris-based romantic comedy by François Billetdoux (1927–1991). Directed by François Darbon and designed by Francine Gaillard-Risler, it premiered at the Théâtre de Poche in Montparnasse, Paris, on January 26, 1959. The author himself played the role of Cesareo Grimaldi, and Katharina Renn played Pamela Pusey-Picq."
   plot: "Pamela and Cesareo's respective spouses are having an affair. When they discover this, they meet. The initially priggish English lady is slowly seduced by the vibrant Italian. Unfortunately, his joie-de-vivre is mainly due to alcohol and she too becomes dependent on it, initiating a decline and fall."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actress-play-02"
     award: "tony"

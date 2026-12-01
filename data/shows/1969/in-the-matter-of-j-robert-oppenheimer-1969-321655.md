@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321655"
 title: "In the Matter of J. Robert Oppenheimer"
 slug: "in-the-matter-of-j-robert-oppenheimer-1969"
@@ -449,6 +449,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The original production of In the Matter of J. Robert Oppenheimer ran 12 previews and 54 performance. The production's return engagement ran 108 performances."
+  source: "playbill"
+  url: "https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295"
 awards:
   - id: "playbill-321655-1969-outstanding-performance-00"
     award: "Outstanding Performance"
@@ -491,7 +495,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -671,13 +674,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The original production of In the Matter of J. Robert Oppenheimer ran 12 previews and 54 performance. The production's return engagement ran 108 performances.
+
+*Synopsis from [Playbill](https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -686,4 +690,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

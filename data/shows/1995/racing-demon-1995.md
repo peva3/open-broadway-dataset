@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324051"
 title: "Racing Demon"
 slug: "racing-demon-1995"
@@ -444,6 +444,10 @@ wikipedia:
   summary: "Racing Demon is a 1990 play by English playwright David Hare. Part of a trio of plays about British institutions, it focuses on the Church of England, and tackles issues such as gay ordination, and the role of evangelism in inner-city communities. The play debuted at the National Theatre, in London."
   plot: null
   awards_text: "1990 Laurence Olivier Award for Best New Play\n\n1996 Tony Award for Best Play"
+synopsis:
+  text: "An older, spiritually doubting member of the Church of England's clergy competes with a brash young evangelical for the souls of the people in a working-class neighborhood in South London."
+  source: "playbill"
+  url: "https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240"
 awards:
   - id: "tony-1996-play-02"
     award: "tony"
@@ -498,7 +502,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -732,12 +735,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+An older, spiritually doubting member of the Church of England's clergy competes with a brash young evangelical for the souls of the people in a working-class neighborhood in South London.
+
+*Synopsis from [Playbill](https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -745,6 +749,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Racing Demon (play)](https://en.wikipedia.org/wiki/Racing_Demon_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

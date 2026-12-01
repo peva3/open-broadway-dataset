@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321341"
 title: "Edwin Booth"
 slug: "edwin-booth-1958"
@@ -246,6 +246,10 @@ wikipedia:
   summary: "Edwin Thomas Booth (November 13, 1833 – June 7, 1893) was an American stage actor and theatrical manager who toured throughout the United States and the major capitals of Europe, performing Shakespearean plays. In 1869, he founded Booth's Theatre in New York. He is considered by many to be the greatest American actor of the 19th century. However, his achievements are often overshadowed in modern discourse by his relationship with his younger brother, actor John Wilkes Booth, who assassinated the 16th president of the United States, Abraham Lincoln."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

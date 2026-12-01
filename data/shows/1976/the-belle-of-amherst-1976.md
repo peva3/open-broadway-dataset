@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323316"
 title: "The Belle of Amherst"
 slug: "the-belle-of-amherst-1976"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "The Belle of Amherst is a one-woman play by William Luce.\nBased on the life of poet Emily Dickinson from 1830 to 1886, and set in her Amherst, Massachusetts, home, the 1976 play makes use of her work, diaries, and letters to recollect her encounters with the significant people in her life – family, close friends, and acquaintances. It balances the agony of her seclusion with the brief bright moments when she was able to experience some joy.\nAfter one preview, the original Broadway production, directed by Charles Nelson Reilly and starring Julie Harris, opened on April 28, 1976, at the Longacre Theatre, where it ran for 116 performances. The Wall Street Journal reviewer wrote \"With her technical ability and her emotional range, Miss Harris can convey profound inner turmoil at the same time that she displays irrepressible gaiety of spirit.\"\nHarris, who portrayed 15 different characters in the play, won the Tony Award for Best Actress in a Play, earned a Drama Desk Award nomination for Unique Theatrical Experience, and won a Grammy Award for Best Spoken Word Recording. She appeared in a televised PBS production and extensively toured the country with the play for a number of …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actress-play-00"
     award: "tony"

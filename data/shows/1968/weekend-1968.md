@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321613"
 title: "Weekend"
 slug: "weekend-1968"
@@ -299,6 +299,10 @@ wikipedia:
   summary: "Weekend is a 1968 comedy play by Gore Vidal starring John Forsythe, Kim Hunter, and Carol Cole.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: "A Republican senator's son brings home a black girlfriend."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-featured-role-play-03"
     award: "tony"

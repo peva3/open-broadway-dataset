@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11453"
 title: "Brooklyn Boy"
 slug: "brooklyn-boy-2005"
@@ -373,6 +373,10 @@ wikipedia:
   summary: "Brooklyn Boy is a play by American playwright Donald Margulies. The play premiered in 2004 at South Coast Repertory and then on Broadway in 2005."
   plot: "Novelist Eric Weiss, critically celebrated but unsuccessful, \"arrives\" when his new, autobiographical novel becomes a best-seller.  An outsider all his life, he is suddenly on the inside of everything: town cars, television studios, the Sunday book review.  But as his career takes off, his personal life stutters.\nHis father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the river Styx, wondering when Eric will produce his first grandchild. His former friends and neighbors in Brooklyn celebrate his success while simultaneously being suspicious about his attitude toward them–in life and in his novel. And his success, rather than oiling the waters of his marriage, troubles them for him and his writer-wife."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11453-2005-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"

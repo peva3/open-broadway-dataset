@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322696"
 title: "O Mistress Mine"
 slug: "o-mistress-mine-1946"
@@ -162,6 +162,10 @@ wikipedia:
   summary: "\"O Mistress Mine\" is an Elizabethan song that appears in Shakespeare's play Twelfth Night. It is sung by the character Feste, who is asked to sing a love song by Sir Andrew Aguecheek and Sir Toby Belch. The words of the song are addressed to the singer/poet's lover.\nThe lyric is often assumed to be by Shakespeare, although he could have been referencing an existing song. \nThe play's first documented performance was in 1602. There is an instrumental piece entitled O Mistress Mine by Shakespeare's contemporary Thomas Morley which appeared in 1599. There has been speculation that Morley was commissioned to provide music for the play. Whether or not this was the case, Shakespearean scholars think that Morley's publication predates the first performance of the play. There is also a set of variations on the tune by William Byrd, another contemporary of Shakespeare. This version is included in the Fitzwilliam Virginal Book, a manuscript which it is not possible to date exactly."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

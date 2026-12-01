@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321300"
 title: "Miss Lonelyhearts"
 slug: "miss-lonelyhearts-1957"
@@ -214,6 +214,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-scenic-designer-03"
     award: "tony"

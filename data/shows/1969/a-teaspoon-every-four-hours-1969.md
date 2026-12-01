@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321653"
 title: "A Teaspoon Every Four Hours"
 slug: "a-teaspoon-every-four-hours-1969"
@@ -182,6 +182,10 @@ wikipedia:
   summary: "A Teaspoon Every Four Hours is a comedy play written by Jackie Mason and Mike Mortman which was produced on Broadway in 1969. The play set a Broadway record by having 97 previews before its official opening. After its official opening, A Teaspoon Every Four Hours closed after only one performance.\nThe play became the subject of public attention once again in 2011, when the musical Spider-Man: Turn Off the Dark announced a delay to its official opening, which eventually resulted in its breaking A Teaspoon Every Four Hours′ record for the most previews ever by a Broadway show which officially opened. (In 1976, the sexually themed musical revue Let My People Come played 128 performances but never officially opened.)"
   plot: "Nat Weiss (played by Mason himself in the Broadway production) is a Jewish widower who learns that his son is in love with a black woman. Eventually Nat himself falls in love with the woman's mother. The play's title is not explained in the play itself."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

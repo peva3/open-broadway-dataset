@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7052"
 title: "The Second Little Show"
 slug: "the-second-little-show-1930"
@@ -65,6 +65,10 @@ wikipedia:
   summary: "The Second Little Show is a musical revue with lyrics by Howard Dietz and music mostly by Arthur Schwartz.\nProduced by William A. Brady, Jr. and Dwight Deere Wiman, in association with Tom Weatherly, the Broadway production opened at the Royale Theatre on September 2, 1930 and closed in October 1930, after 63 performances. Directed by Wiman and Monty Woolley and choreographed by Dave Gould, with scenic design by Jo Mielziner, the cast included Jay C. Flippen, Gloria Grafton, and Al Trahan.\nThis was the second in a series of Little Shows, notable for the song \"Sing Something Simple\" with words and music by Herman Hupfeld, introduced by Ruth Tester.\nOther songs include \"I Like Your Face\" (originally \"Foolish Face\"), \"Lucky Seven\", \"What a Case I've Got On You\", and \"You're the Sunrise\".\nIn staging this production, producers of the first Little Show chose a cast of unknowns, and sales suffered as a result. At the same time, the stars of the first Little Show went on to success."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

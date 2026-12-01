@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318402"
 title: "This Thing Called Love"
 slug: "this-thing-called-love-1928"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "This Thing Called Love may refer to:\n\nThis Thing Called Love, a 1929 play by Edwin J. Burke\nThis Thing Called Love (1929 film), a romantic comedy based on the play\nThis Thing Called Love (1940 film), also based on the play\nThis Thing Called Love (album), a 1959 album by Tommy Sands\nThis Thing Called Love: The Greatest Hits of Alexander O'Neal, a 1992 album by Alexander O'Neal\n\"This Thing Called Love\", a song by Stephen Sanchez from Angel Face\nThe Thing Called Love, a 1993 American comedy-drama film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

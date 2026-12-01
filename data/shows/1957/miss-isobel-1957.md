@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321311"
 title: "Miss Isobel"
 slug: "miss-isobel-1957"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "Miss Isobel is a 1957 play by Michael Plant and Dennis Webb."
   plot: "An elderly lady regresses to her childhood."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-scenic-designer-05"
     award: "tony"

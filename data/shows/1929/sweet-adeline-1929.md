@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7422"
 title: "Sweet Adeline"
 slug: "sweet-adeline-1929"
@@ -986,6 +986,10 @@ wikipedia:
   summary: "Sweet Adeline is a musical with music by Jerome Kern, book and lyrics by Oscar Hammerstein II and original orchestration by Robert Russell Bennett. It premiered on Broadway in 1929. The story, set in the Gay Nineties, concerns a Hoboken, New Jersey girl who, unlucky in love, becomes a Broadway star."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

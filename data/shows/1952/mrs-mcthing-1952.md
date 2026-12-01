@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312487"
 title: "Mrs. McThing"
 slug: "mrs-mcthing-1952"
@@ -304,6 +304,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-312487-1952-best-american-play-00"
     award: "Best American Play"

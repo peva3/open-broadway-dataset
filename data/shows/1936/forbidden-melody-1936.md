@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2314"
 title: "Forbidden Melody"
 slug: "forbidden-melody-1936"
@@ -458,6 +458,10 @@ wikipedia:
   summary: "La melodía prohibida, translated into English in English reviews as Forbidden Melody, was a 1933 American Spanish language drama film directed by Frank Strayer, which stars José Mojica, Conchita Montenegro, and Mona Maris. The screenplay was written by Paul Perez and Enrique Jardiel Poncela, from a story by Eve Unsell. It was produced and distributed by Fox Films, which released it on September 13, 1933."
   plot: "Kalu and Tuila are two South Pacific islanders who are getting married.  Invited to their wedding are several tourists who have recently arrived aboard a yacht.  During the wedding Kalu sings a \"Forbidden Melody\", which is a song that a young man sings only once in his life, on the day of his wedding.  However, he is enticed by Peggy, a nightclub performer who arrived on the yacht, into an illicit affair, eventually leaving with the tourists when their yacht departs.  One of the other tourists is a nightclub owner, who offers Kalu a job back in the states.  \nIn the states, Kalu pursues Peggy, who leads him on.  He performs the \"Forbidden Melody\", which is recorded.  Eventually, Kalu discovers that Peggy was just leading him on.  Despondent, one night he gets quite drunk, and believing that he hears Tuila's calling to him, he runs into the street, where he is struck and killed by a fire engine.\nAt home in the South Pacific, the island's governor hears the recording of Kalu singing the \"Forbidden Melody\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

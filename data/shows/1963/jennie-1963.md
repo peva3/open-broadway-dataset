@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5306"
 title: "Jennie"
 slug: "jennie-1963"
@@ -591,6 +591,10 @@ wikipedia:
   summary: "Jennie is a musical with a book by Arnold Schulman, music by Arthur Schwartz, and lyrics by Howard Dietz, and starred Mary Martin.\nThe plot focuses on actors and married couple Jennie Malone and James O'Connor, who tour the country in popular melodramas. Much of the action consists of elaborate spoofs of the type of entertainment offered to audiences in the early 20th century."
   plot: "In 1906 Jennie Malone and James O'Connor tour the United States in popular melodramas; they are both an acting team and married couple.  In a small town in South Dakota, Jennie is appearing in the play \"The Mountie Gets His Man, or Chang Lu, King of the White Slaver\", and must perch on a tree limb, which lowers her over a fake waterfall. In another play, Jennie plays Shalimar in \"The Sultan's Last Bride\" with bells on her fingers. Jennie and James, with cane and straw hat, do a soft-shoe dance in another show.  \nWhen Jennie leaves her husband the English playwright Christopher Lawrence Cromwell offers her work."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

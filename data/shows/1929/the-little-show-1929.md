@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5682"
 title: "The Little Show"
 slug: "the-little-show-1929"
@@ -228,6 +228,10 @@ wikipedia:
   summary: "The Little Show was a musical revue with lyrics by Howard Dietz and music by Arthur Schwartz. It was the first of 11 musicals that featured the songs of Dietz and Schwartz. The revue opened at the Music Box Theatre on Broadway on April 30, 1929 and ran for 321 performances until February 1930."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

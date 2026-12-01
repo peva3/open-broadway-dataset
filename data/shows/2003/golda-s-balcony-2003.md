@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11472"
 title: "Golda's Balcony"
 slug: "golda-s-balcony-2003"
@@ -596,6 +596,10 @@ wikipedia:
   summary: "Golda's Balcony is a play by William Gibson. It premiered in 2003, starring Tovah Feldshuh, and received nominations for several awards, including the Tony Award for Best Actress in a Play."
   plot: "The play follows the trajectory of the life of Golda Meir from Russian immigrant to American schoolteacher to a leader of international politics as the fourth Prime Minister of Israel. Much of its focus is on the period surrounding the 1973 Yom Kippur War, when Israel's forces in the Golan Heights and Sinai were attacked by Egypt and Syria. Gibson's drama suggests Meir threatened Richard Nixon and Henry Kissinger with the launch of nuclear weapons against her enemies, conceivably starting World War III, unless the U.S. came to her country's aid.\nThe term \"Golda's Balcony\" refers to the nickname given to an area inside the secretive Dimona nuclear weapons facility from which visiting VIPs can observe some of the activity taking place in the underground portion of the facility."
   awards_text: null
+synopsis:
+  text: "The rise of Golda Meir from impoverished Russian schoolgirl to Prime Minister of Israel is one of the most amazing stories of the 20th century. Now her life has been transformed into a one-woman play of overwhelming power and triumph by William Gibson, author of The Miracle Worker."
+  source: "playbill"
+  url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
 awards:
   - id: "tony-2004-actress-play-02"
     award: "tony"
@@ -657,7 +661,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
-  - id: "playbill-11472-2003-outstanding-solo-performance-00"
+  - id: "playbill-11472-2003-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2003
     category: "Outstanding Solo Performance"
@@ -909,6 +913,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golda's Balcony](https://en.wikipedia.org/wiki/Golda%27s_Balcony) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332659"
 title: "Bernhardt/Hamlet"
 slug: "bernhardt-hamlet-2018"
@@ -385,6 +385,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-play-03"
     award: "tony"

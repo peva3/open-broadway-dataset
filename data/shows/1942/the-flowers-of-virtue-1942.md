@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320708"
 title: "The Flowers of Virtue"
 slug: "the-flowers-of-virtue-1942"
@@ -224,6 +224,10 @@ wikipedia:
   summary: "The Flowers of Virtue is a 1942 play by Marc Connelly.\nThe action, which takes place in a single day, concerns an American businessman, Grover Bemis, who following a breakdown retires to rural southern Mexico to recuperate. But a corrupt fascist Mexican general, Orijas, gets out of jail and – backed by Nazi money – aims to set up a Hitler-like dictatorship in Mexico. His first target happens to be the village Bemis has retired to. The general and his men cripple the power plant to put the villagers at their mercy, and capture the idealistic village leader Trinidad, bringing him to a drumhead trial as a communist. Bemis slips away, impersonates the village's patron saint, manages to restore power (by what the villagers consider a miracle), and gets a message through to the local government; Trinidad is saved and the villagers turn out Orijas. Bemis gives a speech at the curtain, avowing as to how it all really was a miracle, as the good in man always fights against evil, and this is the greatest miracle of all.\nThe Flowers of Virtue opened on January 19, 1942, at the National Theatre in Washington, D. C. It then went on to Broadway, opening at the Royale Theatre on Broadway on …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332885"
 title: "Almost Famous"
 slug: "almost-famous-2022"
@@ -631,6 +631,10 @@ wikipedia:
   summary: "Almost Famous is a 2019 stage musical with music by Tom Kitt, lyrics by Cameron Crowe and Kitt, and a book by Crowe. It is based on the 2000 film of the same name written and directed by Crowe.\nLoosely based on Crowe's life, the musical follows a teenager who becomes a journalist for Rolling Stone magazine in the 1970s. The show debuted in San Diego at The Old Globe in 2019, with previews beginning on September 13 and a premiere on September 27. It ran through October 27. Creative work continued during the COVID-19 shutdown. Like the film, the musical begins in the San Diego, home of the Miller family, progresses to the San Francisco offices of Rolling Stone, and then travels through the United States on tour with the fictional band Stillwater.\nThe Broadway production began previews on October 3, 2022, and opened November 3, 2022 at the Bernard B. Jacobs Theatre to mainly negative reviews. On December 19, it was announced that the show would close on January 8, 2023, after 30 previews and 77 performances. Critics thought the story didn't perform well on stage. The New York Times said the show was “too faithful to the movie to feel new, yet too staged to feel authentic.” Viewers …"
   plot: null
   awards_text: null
+synopsis:
+  text: "The year is 1973 and it’s all happening. Led Zeppelin is king, Richard Nixon is President, and idealistic 15-year-old William Miller is an aspiring music journalist. When Rolling Stone magazine hires him to go on the road with an up-and-coming band, William is thrust into the rock-and-roll circus, where his love of music, his longing for friendship, and his integrity as a writer collide. Almost Famous is about a young man finding his place in the world and the indelible characters he meets along the way."
+  source: "playbill"
+  url: "https://playbill.com/production/almost-famous-broadway-2022"
 awards:
   - id: "tony-2023-best-original-score-music-and-or-lyrics-written-for-the-theatre-01"
     award: "tony"
@@ -730,7 +734,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -979,12 +982,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The year is 1973 and it’s all happening. Led Zeppelin is king, Richard Nixon is President, and idealistic 15-year-old William Miller is an aspiring music journalist. When Rolling Stone magazine hires him to go on the road with an up-and-coming band, William is thrust into the rock-and-roll circus, where his love of music, his longing for friendship, and his integrity as a writer collide. Almost Famous is about a young man finding his place in the world and the indelible characters he meets along the way.
+
+*Synopsis from [Playbill](https://playbill.com/production/almost-famous-broadway-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -992,6 +996,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Almost Famous (musical)](https://en.wikipedia.org/wiki/Almost_Famous_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/almost-famous-broadway-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

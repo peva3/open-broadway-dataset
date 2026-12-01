@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3084"
 title: "Ain't Misbehavin'"
 slug: "ain-t-misbehavin-1978"
@@ -351,6 +351,10 @@ wikipedia:
   summary: "Ain't Misbehavin' is a musical revue with a book by Murray Horwitz and Richard Maltby Jr., and music by various composers and lyricists as arranged and orchestrated by Luther Henderson. It is named after the song by Fats Waller (with Harry Brooks and Andy Razaf), \"Ain't Misbehavin'\".\nThe musical is a tribute to the music of Waller (1904–1943), who composed in a time when Manhattan nightclubs such as the Cotton Club and the Savoy Ballroom were the playgrounds of high society and Lenox Avenue dives were filled with piano players banging out the new beat known as swing. Five performers present an evening of rowdy, raunchy, and humorous songs that encapsulate the various moods of the era and reflect Waller's view of life as a journey meant for pleasure and play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actress-featured-role-musical-00"
     award: "tony"
@@ -472,7 +476,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
-  - id: "playbill-3084-1978-outstanding-actress-in-a-musical-00"
+  - id: "playbill-3084-1978-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1978
     category: "Outstanding Actress in a Musical"
@@ -502,7 +506,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
-  - id: "playbill-3084-1978-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3084-1978-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1978
     category: "Outstanding Actor in a Musical"
@@ -562,7 +566,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
-  - id: "playbill-3084-1978-theatre-world-award-00"
+  - id: "playbill-3084-1978-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1978
     category: "Theatre World Award"

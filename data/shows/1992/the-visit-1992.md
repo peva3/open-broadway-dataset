@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324386"
 title: "The Visit"
 slug: "the-visit-1992"
@@ -382,6 +382,10 @@ wikipedia:
   summary: "The Visit (German: Der Besuch der alten Dame, English: The Visit of the Old Lady) is a 1956 tragicomic play by Swiss dramatist Friedrich Dürrenmatt."
   plot: "The story opens with the town of Güllen (a name evoking \"liquid manure\" in German) preparing for the arrival of famed billionaire Claire Zachanassian, who grew up there. Güllen has fallen on hard times, and the townspeople hope that Claire will provide them with much-needed funds. Alfred Ill (Anton Schill in a common English-language adaptation) is the owner of Güllen's general store and the most popular man in town. He was Claire's lover when they were young, and agrees with the mayor that the task of convincing her to make a donation should fall to him.\nAfter settling into the hotel, Claire joins the rest of the town, who have gathered outside for a homecoming celebration. Claire takes the opportunity to announce that she will make a huge donation: one billion (presumably Swiss francs), half for the town and half to be shared among the families. The townspeople are overjoyed, but their happiness is damped when Claire's butler steps forward to reveal her condition for the donation. The butler was once the Chief Magistrate of Güllen, and had heard the paternity suit that Claire had brought against Alfred. In the suit, Alfred produced two false witnesses (who have since been transformed into Claire's eunuchs), and the court ruled in his favor. Socially disgraced, Claire was exiled, lost the child and eventually met a wealthy client while working as a prostitute in the city. Her donation is conditional on someone killing Alfred. The mayor refuses and the town seems aghast, but Claire says that she will wait.\n\nAs time passes, Alfred becomes increasingly paranoid as he sees everyone purchasing especially costly items on credit in his shop. Alfred visits the police officer and the mayor, who have also bought new expensive items, and they dismiss his concerns. He then visits the priest, who attempts to calm him, but finally admits they have been paid off, and advises Alfred to flee.\nAlfred heads to the railway station to escape, but finds that the entire town is gathered there. They ask him where he is going, and he says that he is planning to move to Australia. They wish him well, again assuring him that he has nothing to fear in Güllen, but Alfred grows increasingly nervous nonetheless. The train arrives, but he decides not to board, believing that someone will stop him anyway. Paralyzed, he collapses in the crowd, crying, \"I'm lost!\"\n\nClaire weds a new husband in the Güllen cathedral. The doctor and the schoolmaster go to see her and explain that the townspeople have run up considerable debt since her arrival. The schoolmaster begs her to abandon her desire for vengeance and help the town out of the goodness of her heart, and also because it would be good business: they need her money merely as (profitable) investment, as the city despite its current ruined state has great economic potential. However, Claire informs him that she knows that quite well, and she herself had caused Güllen to fall on hard times to ensure that the people would do anything for money.\nAlfred's terror grows as the townspeople buy more expensive products on credit. Hearing of Claire's wedding, reporters are everywhere, and they enter the store to interview Alfred. The schoolmaster, drunk, tries to inform the press about Claire's proposal, but the townspeople stop him. The schoolmaster and Alfred have a discussion and the schoolmaster explains Alfred will be killed. Alfred accepts his guilt and acknowledges the town's suffering is his fault. Alfred is then confronted by the mayor who asks if he will accept the town's judgment. Alfred says that he will.\nClaire tells Alfred that she never stopped loving him, but that over time her love has grown into something monstrous.\nWhen Alfred arrives at the town meeting, it is flooded with the press, and the town publicly announces their acceptance of Claire's donation. The inhabitants then go through the formality of a vote, which is unanimous, and the mayor states that they have Alfred to thank for their newfound …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-actress-play-01"
     award: "tony"
@@ -428,7 +432,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
-  - id: "playbill-324386-1992-outstanding-actress-in-a-play-00"
+  - id: "playbill-324386-1992-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1992
     category: "Outstanding Actress in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8781"
 title: "Busker Alley"
 slug: "busker-alley-1995"
@@ -233,6 +233,10 @@ wikipedia:
   summary: "Busker Alley is a musical with music and lyrics by the Sherman Brothers and a book by AJ Carothers, based on the 1938 British film St. Martin's Lane.\nTommy Tune led a 1995 touring production as Charlie Baxter, a street entertainer in prewar London, in love with another busker, who follows her dream of becoming a star."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

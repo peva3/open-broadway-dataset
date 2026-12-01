@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2648"
 title: "Tambourines to Glory"
 slug: "tambourines-to-glory-1963"
@@ -395,6 +395,10 @@ wikipedia:
   summary: "Tambourines to Glory is a gospel play with music by Langston Hughes and Jobe Huntley which tells the story of two female street preachers who open a storefront church in Harlem. The play premiered on Broadway in 1963."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

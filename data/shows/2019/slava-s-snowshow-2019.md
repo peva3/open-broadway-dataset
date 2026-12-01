@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333330"
 title: "Slava's Snowshow"
 slug: "slava-s-snowshow-2019"
@@ -321,6 +321,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Russia's greatest clown strings together a series of breathtaking images performed to popular music. A giant cobweb stretches over the entire audience; a raging blizzard coats the audience in snow; giant helium-filled beach balls are kept afloat by the viewers. Lyrical, hilarious, poignant and brilliant. (Clown Show)"
+  source: "playbill"
+  url: "https://playbill.com/production/slavas-snowshowstephen-sondheim-theatre-2019-2020"
 awards: []
 source_material:
   work: null
@@ -333,7 +337,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -490,13 +493,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Russia's greatest clown strings together a series of breathtaking images performed to popular music. A giant cobweb stretches over the entire audience; a raging blizzard coats the audience in snow; giant helium-filled beach balls are kept afloat by the viewers. Lyrical, hilarious, poignant and brilliant. (Clown Show)
+
+*Synopsis from [Playbill](https://playbill.com/production/slavas-snowshowstephen-sondheim-theatre-2019-2020).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -506,4 +510,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/slavas-snowshowstephen-sondheim-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

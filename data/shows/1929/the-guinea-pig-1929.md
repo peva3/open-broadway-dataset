@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317500"
 title: "The Guinea Pig"
 slug: "the-guinea-pig-1929"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "The Guinea Pig is a 1929 comedy in three acts by Preston Sturges, his first play to appear on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

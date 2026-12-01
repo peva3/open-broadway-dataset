@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4420"
 title: "An Evening with Jerry Herman"
 slug: "an-evening-with-jerry-herman-1998"
@@ -228,6 +228,10 @@ wikipedia:
   summary: "An Evening with Jerry Herman is a musical revue of Jerry Herman's work and consists of songs written by him for several of his musicals and anecdotes about Herman's career."
   plot: null
   awards_text: null
+synopsis:
+  text: "Composer-lyricist Jerry Herman performs many of his classic songs on piano, with help from singers Lee Roy Reams and Florence Lacey and Jared Egan on bass."
+  source: "playbill"
+  url: "https://playbill.com/production/an-evening-with-jerry-herman-booth-theatre-vault-0000001671"
 awards: []
 source_material:
   work: null
@@ -236,7 +240,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -415,11 +418,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Composer-lyricist Jerry Herman performs many of his classic songs on piano, with help from singers Lee Roy Reams and Florence Lacey and Jared Egan on bass.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-evening-with-jerry-herman-booth-theatre-vault-0000001671).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -428,4 +432,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Evening with Jerry Herman](https://en.wikipedia.org/wiki/An_Evening_with_Jerry_Herman) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-jerry-herman-booth-theatre-vault-0000001671): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333521"
 title: "Sing Street"
 slug: "sing-street"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "Sing Street is a musical with music and lyrics by Gary Clark and John Carney and a book by Enda Walsh. The musical is based on Carney's 2016 film of the same name. The stage adaptation was originally presented at New York Theatre Workshop. Directed by Rebecca Taichman and produced by Barbara Broccoli, Brian Carmody, Patrick Milling-Smith, Michael Wilson, Orin Wolf, and Frederick Zollo, the musical was initially set to premiere on Broadway at the Lyceum Theatre in previews on March 26, 2020, and officially on April 19 with the same cast, but was ultimately delayed due to the COVID-19 pandemic. Nevertheless, a cast recording featuring the original Broadway cast was released on April 22, 2020. The show was presented by the Huntington Theatre Company in Boston in the fall of 2022, with plans to move to Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

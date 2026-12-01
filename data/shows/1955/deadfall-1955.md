@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321243"
 title: "Deadfall"
 slug: "deadfall-1955"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "Deadfall may refer to:\n\nDeadfall trap, a kind of trap for large animals, consisting of a heavy board or log that falls onto the prey\nDeadfall (1968 film), starring Michael Caine, Eric Portman, and Giovanna Ralli\nDeadfall, a BBC radio play (1987) by R.D. Wingfield\nDeadfall (1993 film), featuring Nicolas Cage, Charlie Sheen, James Coburn, and Peter Fonda\nDeadfall (2012 film), a 2012 film starring Eric Bana, Olivia Wilde, and Charlie Hunnam\nDeadfall (novel), a 1997 novel in the Virgin New Adventures series of Doctor Who\nDeadfall (band), a British thrash metal band from Nottingham\nDeadfall Creek, a river in Alaska\nDeadfall Adventures, a video game by The Farm 51\nDead to Fall, a metal-core band\nA fallen tree, such as a nurse log"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

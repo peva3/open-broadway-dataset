@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322979"
 title: "Epitaph for George Dillon"
 slug: "epitaph-for-george-dillon-1959"
@@ -302,6 +302,10 @@ wikipedia:
   summary: "Epitaph for George Dillon is an early John Osborne play, one of two he wrote in collaboration with Anthony Creighton (the other is Personal Enemy).  It was written before Look Back in Anger, the play which made Osborne's career, but opened a year after at Oxford Experimental Theatre in 1957, and was then produced at London's Royal Court theatre, where Look Back in Anger had debuted. It transferred to New York City shortly afterwards and garnered three Tony Award nominations."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-play-05"
     award: "tony"

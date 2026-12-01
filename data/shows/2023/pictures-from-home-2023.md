@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-picturesfromhome-2023-01-15"
 title: "Pictures From Home"
 slug: "pictures-from-home-2023"
@@ -344,6 +344,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A comic and dramatic portrait of a mother, a father and the son who photographed their lives. Based on the photo memoir by Larry Sultan, Pictures From Home will evoke memories of childhood, parenthood, and the vicissitudes that comprise familial relationships."
+  source: "playbill"
+  url: "https://playbill.com/production/pictures-from-home-broadway-studio-54-2023"
 awards: []
 source_material:
   work: null
@@ -355,7 +359,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -520,12 +523,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A comic and dramatic portrait of a mother, a father and the son who photographed their lives. Based on the photo memoir by Larry Sultan, Pictures From Home will evoke memories of childhood, parenthood, and the vicissitudes that comprise familial relationships.
+
+*Synopsis from [Playbill](https://playbill.com/production/pictures-from-home-broadway-studio-54-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -537,4 +541,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/pictures-from-home-broadway-studio-54-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

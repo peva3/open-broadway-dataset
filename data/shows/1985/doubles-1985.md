@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323862"
 title: "Doubles"
 slug: "doubles-1985"
@@ -259,6 +259,10 @@ wikipedia:
   summary: "Men's doubles, Women's doubles or Mixed doubles are sports having two players per side, including;\n\nBeach volleyball\nDoubles badminton\nDoubles curling\nFootvolley\nDoubles pickleball\nDoubles squash\nDoubles table tennis\nDoubles tennis\nDoubles may also refer to:"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

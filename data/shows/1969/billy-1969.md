@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3522"
 title: "Billy"
 slug: "billy-1969"
@@ -511,6 +511,10 @@ wikipedia:
   summary: "Billy is a musical based on the novel and play Billy Liar by Keith Waterhouse and Willis Hall. The book was written by Dick Clement and Ian La Frenais, the music is by John Barry, and the lyrics are by Don Black."
   plot: "Billy Fisher is an undertaker's assistant who daydreams and lies about his life. He wants to leave his dull, middle-class home in Yorkshire and his dreams become reality for him. In one dream, he is in the mythical land of \"Ambrosia\", where he is its president and also Captain of its football team. In other dreams he becomes both famous dancers Gene Kelly and Fred Astaire."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-choreographer-02"
     award: "tony"

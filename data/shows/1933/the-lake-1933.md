@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317890"
 title: "The Lake"
 slug: "the-lake-1933"
@@ -262,6 +262,10 @@ wikipedia:
   summary: "The Lake is a British play written by Dorothy Massingham and Murray MacDonald. It was first produced in the West End of London on March 1, 1933; directed by Tyrone Guthrie, it starred Marie Ney and ran successfully through to September 16. The play's chief author, Dorothy Massingham, killed herself in the same month the play opened.\nIt debuted on Broadway at the Martin Beck Theatre on December 26, 1933 and was one of acting legend Katharine Hepburn's first major Broadway roles. Directed by Jed Harris, the notorious \"big bad wolf\" of American theater, the play was a critical and popular flop, though it had a respectable run of 55 nights, closing in February 1934. Hepburn in particular drew sharp rebukes in the newspapers, many of which were penned by the same critics who loved her in The Warrior's Husband. Columnist Dorothy Parker famously remarked that Hepburn \"ran the gamut of emotions — from A to B.\" Despite the poor response, Harris decided to take the show to Chicago, saying to Hepburn, \"My dear, the only interest I have in you is the money I can make out of you.\" Hepburn refused, and paid Harris everything she had, $13,675, to close the production instead. Hepburn later …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

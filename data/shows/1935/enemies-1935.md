@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312617"
 title: "Enemies"
 slug: "enemies-1935"
@@ -70,6 +70,10 @@ wikipedia:
   summary: "Enemies (Russian: Враги, romanized: Vragi) is a 1906 Russian-language play by Maxim Gorky. It was published in 1906 in the collection Znaniye (Knowledge, book 14), in Saint Petersburg, at a time when Gorky was actively involved with the Russian revolutionary underground, which served as the impetus for the play. It is a recognized as an early work of socialist realism."
   plot: "The action takes place in 1905 at the factory of the landowners Bardiny and Skrobotov. Skrobotov is dissatisfied with the liberal policy of his partner Bardiny and complains that the workers are given too much voice – \"They don't dare squeak at me!\" says Skrobotov, sincerely believing that the working class should not be allowed entertainment, education, or voting rights.\nThe factory has a social democratic worker's organization, and its activists demand the removal of a cruel manager, Dichkov. Skrobotov categorically refuses, believing that even if Dichkov deserves removal in this case, doing so in response to worker demands would be a fatal step.\nDiscussions between the workers lead nowhere, the situation spirals out of control, Skrobotov summons the militia, and blood is shed. One of the enraged workers mortally wounds  Skrobotov, who before he dies identifies the worker as a communist. A murder investigation ensues, the militia arresting masses of workers. But the workers do not break, and display iron calm, coolness and courage.\nA worker, Akimov, comes to Bardiny and confesses to the murder. But other workers come, and stand behind Akimov. Skrobotov's widow Cleopatra advises Akimov to flee into exile, to which Akimov responds:\n\nWe will not be thrown out, no! We will do the throwing! We have lived in the dark of lawlessness long enough! Now we ourselves are aflame with light – a light you cannot put out. No fear can extinguish us now."
   awards_text: null
+synopsis:
+  text: "Enemies was performed as part of the Moscow Art Players repertory season."
+  source: "playbill"
+  url: "https://playbill.com/production/enemies-majestic-theatre-vault-0000007910"
 awards: []
 source_material:
   work: null
@@ -220,3 +224,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enemies (play)](https://en.wikipedia.org/wiki/Enemies_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/enemies-majestic-theatre-vault-0000007910): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330621"
 title: "I'll Eat You Last: A Chat With Sue Mengers"
 slug: "i-ll-eat-you-last-a-chat-with-sue-mengers-2013"
@@ -283,6 +283,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-330621-2013-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -314,7 +318,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
-  - id: "playbill-330621-2013-outstanding-solo-performance-00"
+  - id: "playbill-330621-2013-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2013
     category: "Outstanding Solo Performance"

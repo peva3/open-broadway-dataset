@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332123"
 title: "Beetlejuice"
 slug: "beetlejuice-2019"
@@ -1220,6 +1220,10 @@ wikipedia:
   summary: "Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, \"Beetlejuice\"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.\nThe musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025, in a limited engagement that ran until January 3, 2026. A US …"
   plot: "A group of people at a graveyard mourn the passing of Emily Deetz. Emily's daughter, Lydia, reflects on the death of her mother and her own inability to be noticed by her father, Charles (\"Prologue: Invisible\"). A millennia-old demon named Beetlejuice appears and mocks the idea of living life to the fullest, as it will all be worthless once death comes (\"The Whole 'Being Dead' Thing\"). Beetlejuice then addresses the audience directly, explaining that, as a demon, he is invisible to all living beings unless he gets a living person to say his name three times, and reveals that he has come up with a plan to accomplish this.\nBeetlejuice then introduces Adam and Barbara Maitland, a normal married couple who desperately want to start a family, who are not emotionally ready and project their insecurities onto their hobbies. As the Maitlands reason to themselves why they are not ready for a child, they fall to their deaths through unstable floorboards in their home (\"Ready, Set, Not Yet\"). The Handbook for the Recently Deceased falls from the sky, but Beetlejuice burns it, wanting the newly deceased Maitlands to haunt their house and get a living person to say his name three times. When the Maitlands awaken from their fall and realize that they are dead, Beetlejuice reveals himself to the couple and offers to help them adjust to the Afterlife (\"The Whole 'Being Dead' Thing, Pt. 2\"). He reveals to the Maitlands that a new family, the Deetzes, have bought their house and that in order to remain alone, they will have to scare them away, so the Maitlands accept his help (\"The Whole 'Being Dead' Thing, Pt. 3\").\nWhile moving in, Charles reveals to Lydia that he wants to start a gated community, using the house as a flagship model home, and is holding a dinner party with some business friends. Lydia expresses her desire for her mother to return, mentioning the fact that nobody seems to care that she is gone. Praying for her to send a sign that she is still there, Lydia vows to make her father acknowledge the fact that tragedy struck their family (\"Dead Mom\"). In the attic, Beetlejuice is trying to teach the Maitlands how to be scary. Despite his best attempts, they prove to be not scary at all (\"Fright of Their Lives\"). Beetlejuice becomes frustrated with the couple and abandons them, so they vow to scare the Deetz family away themselves (\"Ready, Set, Not Yet\" (reprise)). Meanwhile, Delia, a woman whom Charles hired to be Lydia's life coach and his secret lover, tells Lydia how everything happens for a reason but fails to get her in a positive state of mind (\"No Reason\"). After their session, Lydia meets the Maitlands as they are roaming the house trying to scare the Deetzes. Lydia wants to leave the house just as much as the Maitlands want her family out, so she tries to convince her dad that the house is haunted, only to find out that he and Delia are engaged.\nFeeling as if Charles is just trying to replace her mother, Lydia flees to the roof, considering suicide, where a depressed Beetlejuice laments that he will never be seen (\"Invisible\" (reprise)). He becomes ecstatic however when he realizes Lydia can see him; he advises her not to kill herself, with the intention of getting her to free him from his curse. Lydia teases Beetlejuice but does not say his name the necessary three times. The Maitlands come to check on Lydia, only to be possessed by Beetlejuice into saying positive things about him to further convince Lydia. Upon learning about possession and that any ghost can do it, regardless of skill, Lydia decides not to work with Beetlejuice and instead work with the Maitlands to ruin Charles' party (\"Say My Name\").\nAt the dinner party, Barbara and Adam possess Charles, Delia, and their guests (\"Day-O (The Banana Boat Song)\"). However, instead of being scared, the investors see the ghosts as a selling point; making them more interested in Charles' project. Feeling desperate, Lydia resorts to summoning Beetlejuice. Now visible to the …"
   awards_text: null
+synopsis:
+  text: "Lydia Deetz is a strange and unusual teenager who is obsessed with the whole “being dead thing.” Lucky for Lydia, her new house is haunted by a recently deceased couple and a degenerate demon who happens to have a thing for stripes. When Lydia calls on this ghost-with-the-most to scare away her insufferable parents, Beetlejuice comes up with the perfect plan, which involves exorcism, arranged marriages and an adorable girl scout who gets scared out of her wits. Under the direction of Governor Andrew Cuomo in response to rising concerns about the global coronavirus pandemic, all Broadway performances are suspended beginning March 12, 2020 with an anticipated return the week of April 13, 2020."
+  source: "playbill"
+  url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
 awards:
   - id: "playbill-332123-2019-outstanding-female-dancer-in-a-broadway-show-00"
     award: "Outstanding Female Dancer in a Broadway Show"
@@ -1326,7 +1330,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
-  - id: "playbill-332123-2019-outstanding-projection-design-00"
+  - id: "playbill-332123-2019-outstanding-projection-design-01"
     award: "Outstanding Projection Design"
     year: 2019
     category: "Outstanding Projection Design"
@@ -1431,7 +1435,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
-  - id: "playbill-332123-2019-distinguished-performance-00"
+  - id: "playbill-332123-2019-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2019
     category: "Distinguished Performance"
@@ -1476,7 +1480,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
-  - id: "playbill-332123-2019-outstanding-projection-design-00"
+  - id: "playbill-332123-2019-outstanding-projection-design-02"
     award: "Outstanding Projection Design"
     year: 2019
     category: "Outstanding Projection Design"
@@ -1849,5 +1853,6 @@ At the dinner party, Barbara and Adam possess Charles, Delia, and their guests (
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beetlejuice (musical)](https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

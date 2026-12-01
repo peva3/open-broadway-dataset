@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7477"
 title: "Tango Pasion"
 slug: "tango-pasion-1993"
@@ -378,6 +378,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-7477-1993-outstanding-choreography-00"
     award: "Outstanding Choreography"

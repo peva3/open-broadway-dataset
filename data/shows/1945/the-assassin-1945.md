@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320916"
 title: "The Assassin"
 slug: "the-assassin-1945"
@@ -288,6 +288,10 @@ wikipedia:
   summary: "The Assassin is a 1945 play by the American writer Irwin Shaw. It was inspired by the assassination of the Vichy French official Admiral François Darlan in 1942.\nThe play premiered at the Pavilion Theatre, Bournemouth before transferring to the Savoy Theatre in London's West End, running for 74 performances between March 22 and June 2, 1945. The original London cast included Henry Oscar, Barry Morse, Leslie Perrins, Charles Quatermaine and Rosalyn Boulter. It was first performed on Broadway at the National Theatre in October of the same year, but lasted for only 13 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

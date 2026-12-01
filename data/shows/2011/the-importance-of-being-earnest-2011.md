@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329764"
 title: "The Importance of Being Earnest"
 slug: "the-importance-of-being-earnest-2011"
@@ -554,6 +554,10 @@ wikipedia:
   summary: "The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893)  and An Ideal Husband (1895). First performed on 14 February 1895 at the St James's Theatre in London, it is a farcical comedy depicting the tangled affairs of two young men about town who lead double lives to evade unwanted social obligations, both assuming the name Ernest while wooing the two young women of their affections.\nThe play, celebrated for its wit and repartee, parodies contemporary dramatic norms, gently satirises late Victorian manners, and introduces – in addition to the two pairs of young lovers – the formidable Lady Bracknell, the fussy governess Miss Prism and the benign and scholarly Canon Chasuble. Contemporary reviews in Britain and overseas praised the play's humour, although some critics had reservations about its lack of social messages.\nThe successful opening night marked the climax of Wilde's career but was followed within weeks by his downfall. The Marquess of Queensberry, whose son Lord Alfred Douglas was Wilde's lover, unsuccessfully schemed to …"
   plot: "The play is set in \"The Present\" (1895 at the time of the premiere)."
   awards_text: "In 2016, Suchet was nominated for Best Actor in a Supporting Role as Lady Bracknell. In 2025, The National Theatre production was nominated for Best Revival, and Clarke was nominated for Best Actress in a Supporting Role."
+synopsis:
+  text: "Subtitled A Trivial Comedy for Serious People, Oscar Wilde’s last and greatest play concentrates all his incredible wit and observation into a dazzling satire of Victorian attitudes. All the tricks of romantic comedy and farce are employed to present us with a portrait of the most absurd people we will ever meet – ourselves."
+  source: "playbill"
+  url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
 awards:
   - id: "tony-2011-actor-play-01"
     award: "tony"
@@ -660,7 +664,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
-  - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
@@ -675,7 +679,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
-  - id: "playbill-329764-2011-outstanding-costume-design-00"
+  - id: "playbill-329764-2011-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2011
     category: "Outstanding Costume Design"
@@ -705,7 +709,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
-  - id: "playbill-329764-2011-outstanding-revival-of-a-play-00"
+  - id: "playbill-329764-2011-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2011
     category: "Outstanding Revival of a Play"
@@ -988,6 +992,7 @@ The play is set in "The Present" (1895 at the time of the premiere).
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

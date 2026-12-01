@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4873"
 title: "Goodtime Charley"
 slug: "goodtime-charley-1975"
@@ -539,6 +539,10 @@ wikipedia:
   summary: "Goodtime Charley is a musical with a book by Sidney Michaels, music by Larry Grossman, and lyrics by Hal Hackady.\nA humorous take on actual historical events, it focuses on the Dauphin of France, who evolves from a hedonistic young man enamored of women in general (and Joan of Arc in particular) into a regal king while Joan follows her voices to her tragic fate."
   plot: "Set in 15th Century France, the main character is Charles the Dauphin, the bastard son of Queen Isabella and a dissolute ne'er-do-well. This so-called \"Goodtime Charley\" meets his match in the Maid of Orleans, Joan of Arc. With her prodding and inspiration, \"Goodtime Charley\" grows from a fun-loving woman-chaser into Charles the VII, King of France, while Joan follows her voices to a greater fate as martyr and saint."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-musical-01"
     award: "tony"

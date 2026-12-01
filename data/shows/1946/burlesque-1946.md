@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321944"
 title: "Burlesque"
 slug: "burlesque-1946"
@@ -302,6 +302,10 @@ wikipedia:
   summary: "Burlesque is a play in three acts co-written by George Manker Watters and Arthur Hopkins. While described as a \"play with music\" and not strictly speaking a musical, the show did include songs with music by Albert Von Tilzer and Peter De Rose, and lyrics by Joe Trent and Edward Grant. A backstage drama set in the 1920s, the play tells the story of a husband and wife performing duo, Ralph \"Skid\" Johnson and Bonny King, who are smalltime burlesque theater performers in the United States. Their marriage is tested when Skid lands a job as leading comic in a hit Broadway show and the couple finds that success and fame come with a cost.\nBurlesque was a hit play of the 1927-1928 Broadway season, and had a successful Broadway revival in 1946. It was adapted multiple times into films. Actor Hal Skelly starred as Skid in both the original Broadway production, and in the film's first screen adaptation in 1929. The work is remembered for being an important early stage success in the career of actress Barbara Stanwyck who achieved acclaim in the role of Bonny in the New York production at the age of twenty."
   plot: "Set in the 1920s, the first act of the play takes place in a dressing room at a burlesque theater somewhere in the Midwestern United States. The plot follows burlesque show comic Skid Johnson and his wife, the dancer Bonny King, as they seek to move their way up in the entertainment world. Skid is talented and ambitious, but self-destructive with a penchant for drinking to excess and a wandering eye for women. Bonny loves him dearly but can also be acerbic in her wit towards him while possessing charisma and charm. Skid lands a job as a leading comic in a big Broadway musical show; taking that gig after being persuaded to pursue it by the chorus girl Sylvia Marco with whom he has been flirting. To get Skid's attention, Bonny flirts with a rich rancher Harvey Howell who has been buying tickets to their show every night.\nThe second act takes place at a hotel suite in New York City. Success and fame has led Skid to wander from his marriage, and he has an affair with Sylvia. Bonny decides to seek a divorce from him and marry the rancher. When Skid learns Bonny is suing him for divorce and marrying someone else he gets drunk and loses his job. The final act takes place at the Star Theatre in Paterson, New Jersey where Bonny is working once again in the same burlesque show after separating from Skid. Hat in hand, Skid returns to Bonny who forgives him, and they resume their marriage and performing together in the burlesque show."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

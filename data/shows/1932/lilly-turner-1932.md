@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315110"
 title: "Lilly Turner"
 slug: "lilly-turner-1932"
@@ -164,6 +164,10 @@ wikipedia:
   summary: "Lilly Turner is a 1933 American pre-Code drama film directed by William A. Wellman, and starring Ruth Chatterton, George Brent, and Frank McHugh. The film follows the title character, a downtrodden carnival sideshow performer who is abandoned by her bigamist husband and faced with a series of subsequent tragedies and romances. It is based on the 1932 play of the same name by Phillip Dunning and George Abbott. \nThe film was produced by First National Pictures and distributed under their banner in May 1933, despite the studio having been formally absorbed by Warner Bros. at that point. After its initial release, Warner Bros. attempted to reissue the film in 1936, but the Production Code Office denied them a certificate."
   plot: "Naive carnival sideshow performer Lilly Turner marries the flamboyant Rex Durkee, a magician she meets while working in Buffalo, New York. Shortly into the marriage, Lilly becomes disillusioned with Rex, who misleads her into believing the couple are going to start a new life in New York City. Instead, Rex takes Lilly along with him to a number of cities where he continues his sideshow act, claiming that his prospects in New York City's vaudeville circuit are low. Later, another woman claims Rex to be her husband, and charges him with bigamy. \nRex abandons a pregnant Lilly, who continues working in carnival sideshows. Lilly's friend and co-worker Dave Dixon marries Lilly so that her child can take his name, but Lilly suffers a miscarriage. Lilly and Dave continue performing in cheap sideshows together, finding consistent employment with a traveling medicine show. Dave descends into alcoholism, driving the jaded Lilly to seek other lovers while she is pursued by her male peers in the sideshow circuit.\nBob Chandler, an educated engineer temporarily driving taxis to make ends meet, sees Lilly performing in the sideshow and becomes smitten with her. The same night, the show's strongman, Fritz, who is obsessed with Lilly, suffers a psychotic episode that renders him unable to perform. Lilly suggests that Bob take his place, to which he agrees. The two begin a romance, and Lilly confesses to Bob that, despite Dave's protectiveness of her, the couple have remained platonic. \nWhile staying a hotel, Bob receives a telegram notifying him he has been offered a civil engineering job in Mexico City. He asks Lilly to leave with him on a train scheduled for that evening. Though initially hesitant, she agrees. Meanwhile, the institutionalized Fritz breaks out of the psychiatric hospital and accosts Lilly at the hotel. Dave and Bob intercept, but Dave is thrown from a second story window, causing a spinal fracture that requires him to be hospitalized. Dave begs Lilly to stay, and, despite her romance with Bob, she chooses to remain loyal to him. Bob understands Lilly's decision, but promises to always love her."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

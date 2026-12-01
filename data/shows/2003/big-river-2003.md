@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3514"
 title: "Big River"
 slug: "big-river-2003"
@@ -672,6 +672,10 @@ wikipedia:
   summary: "Big River: The Adventures of Huckleberry Finn is a musical with music and lyrics by Roger Miller, and a book by William Hauptman.\nBased on Mark Twain's classic 1884 novel, Adventures of Huckleberry Finn, it features music in the bluegrass and country styles in keeping with the setting of the novel. The 1985 Broadway production ran for more than 1,000 performances and remained one of the few very successful American musicals in the mid-1980s among the emerging successes coming from Great Britain. Big River won seven Tony Awards, including Best Musical."
   plot: "In pre-Civil War Missouri, near St. Petersburg, the vagabond child Huckleberry Finn describes the events by which Tom Sawyer and he had discovered a fortune. Huck has been adopted by the Widow Douglas and her unmarried sister Miss Watson, and his guardians, Judge Thatcher, Huck's best friend Tom Sawyer, and practically the entire town informs Huck that he needs to learn to read and write and read the Bible if he ever hopes to go to Heaven (\"Do Ya Wanna Go To Heaven?\"). The only one who does not attempt to pass judgment on Huck is Miss Watson's slave, Jim, who predicts that he will lead a life of \"considerable trouble and considerable joy\". Exasperated with the constraints on his daily life, Huck escapes his bedtime and steals away to Tom Sawyer's \"hideout\", an old cave. In the cave, Tom, Huck, and a group of their friends plan to form a band of robbers who will rampage around the countryside (\"The Boys\").\nHuck, on his way home, thinks about the confines of his life and his wish that he will find meaning in his life (\"Waitin' For the Light To Shine\"). Huck returns home in the darkness to find his Pap, a violent drunk waiting for him, who drags him off to his cabin in the woods. In his drunkenness, Pap swings from tomfoolery to extreme violence as he rails against a government that would take his son (and his son's money) away from him (\"Guv'ment\"). Pap attempts to kill Huck, hallucinating that he is the Angel of Death, but passes out in an inebriated mess.  The next day, Pap goes off to trade and Huck takes the opportunity to escape. He kills a pig and scatters the blood and gore around the cabin to make it appear as if he hss been murdered. Huck reflects that this is just the sort of thing Tom Sawyer would do, and Tom appears to sing a vaudeville-style turn about the usefulness of hogs (\"Hand for the Hog\").\nHuck flees to the nearby Jackson's Island, where he, alone, asserts his self-assurance (\"I, Huckleberry, Me\"), but Huck is not alone; Miss Watson's slave, Jim, is there, as well. He has run away to avoid being sold down the river to New Orleans. Despite his unease with the concept of abolitionism, Huck offers to help Jim reach freedom in the North. A posse is after Jim; with only moments to spare, they find a raft and get it afloat in the mighty Mississippi River (\"Muddy Water\").\nJim and Huck travel only at night and do not get far from Jackson's Island before they are reminded of the seriousness of their actions; a boat carrying runaway slaves back to their masters passes them in the night (\"The Crossing\"). The days are long as the two forge their way up the river.  They pass a flooded house, and a dead man floating in the water that Jim will not let Huck look at. As they sing of the beauty of the river (\"River in the Rain\") in a fog, they sail past the mouth of the Ohio — their path to freedom. Soon after, they pick up two drifters who commandeer the small raft as they escape the latest mob on their tail. The con men claim to be a Duke and a King, the long-lost heirs to the Duchy of Bridgewater and the French throne. Huck is intrigued by the delinquent \"royals\". The King and the Duke commandeer the raft and plot to sell Jim back into slavery for their own profit, unbeknownst to Huck (\"When the Sun Goes Down in the South\").\n\nHuck, Jim, the Duke, and the King wash ashore in Bricktown, Arkansas, and attempt to fleece the rubes they find. The Duke and King come up with a scheme to make money (\"The Royal Nonesuch\"), tricking the townspeople. By the end of the evening, Huck can appreciate a new way of life — the three are now several hundred dollars richer. When he returns to the raft, Huck plays a horrible trick on Jim by assuming the guise of a slave hunter. Unamused, Jim rebukes Huck for the first time. After some thought, Huck realizes that Jim, though a slave, is still a human being and deserves an apology (\"Worlds Apart\").\nThe King and Duke reappear to dragoon Huck into their next escapade. While Jim is, again, left …"
   awards_text: null
+synopsis:
+  text: "In Roger Miller and William Hauptman's musical adaptation of Mark Twain's The Adventures of Huckleberry Finn, rebellious teenager Huck takes off on a raft with runaway slave Jim, encountering conmen, an orphaned family and bigotry along the way."
+  source: "playbill"
+  url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
 awards:
   - id: "tony-2004-actor-featured-role-musical-03"
     award: "tony"
@@ -733,7 +737,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
-  - id: "playbill-3514-2004-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3514-2004-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2004
     category: "Outstanding Actor in a Musical"
@@ -1088,6 +1092,7 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

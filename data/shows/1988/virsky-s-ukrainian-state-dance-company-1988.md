@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313128"
 title: "Virsky's Ukrainian State Dance Company"
 slug: "virsky-s-ukrainian-state-dance-company-1988"
@@ -102,6 +102,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

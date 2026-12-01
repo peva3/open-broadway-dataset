@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2207"
 title: "Green Grow the Lilacs"
 slug: "green-grow-the-lilacs-1931"
@@ -356,6 +356,10 @@ wikipedia:
   summary: "Green Grow the Lilacs is a folk song of Irish origin that was popular in the United States during the mid-19th century.\nThe song title is the source of a folk etymology for the word gringo that states that the Mexicans misheard U.S. troops singing \"green grow\" during the Mexican–American War.\nThe song appears in the 1931 stage play of the same name by Lynn Riggs, which is the basis of the 1943 musical Oklahoma!"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

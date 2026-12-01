@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316980"
 title: "The Great Man"
 slug: "the-great-man-1931"
@@ -180,6 +180,10 @@ wikipedia:
   summary: "The Great Man is a 2000 Australian play by David Williamson about the death of a prominent Labor Party politician and its impact on people close to him."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

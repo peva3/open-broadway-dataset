@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2872"
 title: "Broadway Follies"
 slug: "broadway-follies-1981"
@@ -428,6 +428,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2872-1981-outstanding-featured-actor-in-a-musical-00"
     award: "Outstanding Featured Actor in a Musical"

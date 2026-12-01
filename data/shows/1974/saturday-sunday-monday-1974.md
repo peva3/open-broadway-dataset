@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321776"
 title: "Saturday Sunday Monday"
 slug: "saturday-sunday-monday-1974"
@@ -235,6 +235,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321776-1975-outstanding-set-design-00"
     award: "Outstanding Set Design"

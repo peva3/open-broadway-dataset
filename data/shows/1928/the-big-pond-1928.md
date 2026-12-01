@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315184"
 title: "The Big Pond"
 slug: "the-big-pond-1928"
@@ -138,6 +138,10 @@ wikipedia:
   summary: "The Big Pond is a 1930 American pre-Code romantic comedy film based on a 1928 play of the same name by George Middleton and A. E. Thomas.  The film was written by Garrett Fort, Robert Presnell Sr. and Preston Sturges, who provided the dialogue in his first Hollywood assignment, and was directed by Hobart Henley. The film stars Maurice Chevalier and Claudette Colbert, and features George Barbier, Marion Ballou, and Andrée Corday, and was released by Paramount Pictures.\nThe Big Pond was nominated for the Academy Award for Best Actor for Maurice Chevalier. It also provided Chevalier with his first American hits \"You Brought a New Kind of Love to Me\" by Irving Kahal, Pierre Norman and Sammy Fain and \"Livin' in the Sunlight, Lovin' in the Moonlight\" by Al Sherman and Al Lewis."
   plot: "During a vacation in Venice, Barbara Billings, daughter of a prominent American chewing gum magnate, falls in love with Pierre Mirande, a French tour guide from a noble family that lost its fortune during World War I. Pierre loves Barbara in return and sings to her that \"You Brought a New Kind of Love to Me\". Although Barbara's mother likes Pierre, her father and her fiancé Ronnie see him as a fortune-hunting foreigner. In order to get rid of him, Barbara's father decides to give him a job doing the hardest work at his factory across the \"big pond\" in New York City.\nDespite doing tough work, Pierre genuinely enjoys his job, impressing his coworker. He also captivates his landlady and her young helper with his Parisian charm and humor. Unfortunately, Pierre becomes exhausted from his work and falls asleep on the night that he is to attend Barbara's party. He is then fired when he is wrongly accused of spilling illicit rum on chewing gum samples. However, the incident inspires him to devise a new product for the company – rum-flavored chewing gum. The product is a success. He wins back his job and finds favor with Barbara's father, who promotes him.\nAlthough Pierre hopes to use his new position to marry Barbara, he neglects his relationship with her in the process. While he plans to open a new branch of the company in Cleveland and to adopt \"You Brought a New Kind of Love\" as a new sales jingle, a frustrated Barbara declares that she will marry Ronnie instead.  However, Pierre whisks her away in a speedboat and the two reconcile and embrace."
   awards_text: "Maurice Chevalier was nominated for a 1930 Academy Award for \"Best Actor in a Leading Role\" for his performance in The Big Pond as well as his performance in The Love Parade (1929)."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

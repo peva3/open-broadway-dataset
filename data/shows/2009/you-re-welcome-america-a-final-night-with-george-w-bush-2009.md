@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311889"
 title: "You're Welcome America. A Final Night with George W. Bush"
 slug: "you-re-welcome-america-a-final-night-with-george-w-bush-2009"
@@ -104,6 +104,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

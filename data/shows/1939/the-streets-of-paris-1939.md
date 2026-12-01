@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2375"
 title: "The Streets of Paris"
 slug: "the-streets-of-paris-1939"
@@ -550,6 +550,10 @@ wikipedia:
   summary: "The Streets of Paris is a musical revue featuring Bobby Clark, Luella Gear, Abbott and Costello and Carmen Miranda, debuted on May 29, 1939 in Boston and on June 19, 1939 in New York. Had two hours and-a-half, with the interval. The musical was staged from June 1939 to 10 February 1940, totaling 274 presentations."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

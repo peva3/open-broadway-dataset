@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321646"
 title: "The Watering Place"
 slug: "the-watering-place-1969"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "The Watering Place is a play written by Lyle Kessler. His first full length, it debuted on Broadway, starring Shirley Knight and William Devane\nMichael Langham, the initial director of the play, and future director at Juilliard, came to its producer Eugene Persson, and begged him to let him direct it. \"Langham is known to be choosy and usually Producers hunt him down\" an article in New York Magazine said at the time.\nOn February 17, 1969, Alan Schneider took over the role as director for The Watering Place. The opening was delayed until March 6.\nThe play closed the first day it opened, but Kessler believed the reason for its lack of success on Broadway had more to do with other variables than the merit of the play itself.\n\"....there were a lot of problems\" Kessler said in an interview in 1990, \"We'd had a change of directors, some of the casting wasn't right. And at the time, people didn't want to see anything about Vietnam.\"\nKessler, who went on to write Orphans, won a Rockefeller Foundation grant for The Watering Place. The play has had segments published in a number of anthologies including Best Plays of 1969-1970 and Monologues--women: 50 speeches from the contemporary …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

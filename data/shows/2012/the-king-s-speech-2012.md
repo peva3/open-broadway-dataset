@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330267"
 title: "The King's Speech"
 slug: "the-king-s-speech-2012"
@@ -60,6 +60,10 @@ wikipedia:
   summary: "The King's Speech is a 2012 play written by David Seidler and based on the 2010 Academy Award-winning film of the same name. The play was staged at the Wyndham's Theatre on London's West End and opened on 27 March 2012 and closed on 12 May 2012."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

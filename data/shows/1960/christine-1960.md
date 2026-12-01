@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3996"
 title: "Christine"
 slug: "christine-1960"
@@ -646,6 +646,10 @@ wikipedia:
   summary: "Christine is a musical by Pearl S. Buck and Charles K. Peck Jr. (book), Paul Francis Webster (lyrics) and Sammy Fain (music). Loosely based on the 1945 novel My Indian Family by Hilda Wernher, it tells the story of a woman who travels to India where she ends up falling in love with her recently widowed Indian son-in-law. Notable for the involvement of Pulitzer and Nobel prize-winning author Pearl S. Buck, the musical premiered on Broadway in 1960."
   plot: "The musical is based on the book My Indian Family, which tells the story of an Austrian woman who travels to India to spend time with her daughter and her Indian son-in-law. While in India, the daughter dies and the mother-in-law steps in to help the widowed husband find a new bride. The musical follows some of the broad strokes of the book, but with significant changes including a love story between the mother-in-law (Christine) and the widowed son-in-law."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

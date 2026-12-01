@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316005"
 title: "The Bishop Misbehaves"
 slug: "the-bishop-misbehaves-1935"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "The Bishop Misbehaves is a comedy crime play written by Frederick J. Jackson. It premiered at the Phoenix Theatre in London on 23 September 1934. It opened on Broadway on 20 February 1935, where the American critics were more impressed than those in London had been. It ran for 121 performances at the Cort Theatre. It portrays the avid reader of detective fiction, the Bishop of Broadminster, being accidentally drawn into a mysterious case that occurs near his cathedral."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

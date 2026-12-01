@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2334"
 title: "Between the Devil"
 slug: "between-the-devil-1937"
@@ -425,6 +425,10 @@ wikipedia:
   summary: "Between the Devil is a musical comedy with book and lyrics by Howard Dietz and music by Arthur Schwartz."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

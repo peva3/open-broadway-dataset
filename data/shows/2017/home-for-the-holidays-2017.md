@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332412"
 title: "Home for the Holidays"
 slug: "home-for-the-holidays-2017"
@@ -252,6 +252,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Drawing from a rich musical catalog that rivals only Broadway itself, Home for the Holidays features three of the greatest voices of their generation performing contemporary takes on more than 25 perennial favorites. Backed by a kinetic eight-piece rhythm and brass band, traditional favorites like “O Come All Ye Faithful” and “O Holy Night” provide heart as they come to life side-by-side with radio favorites such as “All I Want for Christmas is You” and “Christmas (Baby, Please Come Home).”"
+  source: "playbill"
+  url: "https://playbill.com/production/home-for-the-holidays-august-wilson-theatre-2017-2018"
 awards: []
 source_material:
   work: null
@@ -263,7 +267,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -430,12 +433,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Drawing from a rich musical catalog that rivals only Broadway itself, Home for the Holidays features three of the greatest voices of their generation performing contemporary takes on more than 25 perennial favorites. Backed by a kinetic eight-piece rhythm and brass band, traditional favorites like “O Come All Ye Faithful” and “O Holy Night” provide heart as they come to life side-by-side with radio favorites such as “All I Want for Christmas is You” and “Christmas (Baby, Please Come Home).”
+
+*Synopsis from [Playbill](https://playbill.com/production/home-for-the-holidays-august-wilson-theatre-2017-2018).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -445,4 +449,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/home-for-the-holidays-august-wilson-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

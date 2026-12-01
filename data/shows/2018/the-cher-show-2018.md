@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332373"
 title: "The Cher Show"
 slug: "the-cher-show-2018"
@@ -1010,6 +1010,10 @@ wikipedia:
   summary: "The Cher Show is a jukebox musical with a book by Rick Elice that tells the story of the life and career of Cher, using songs that she performed throughout her career. The part of Cher is played by three actresses: one portraying her in the 1950s and 60s (nicknamed \"Babe\"), one for the 1970s (nicknamed \"Lady\"), and one for the 1980s and 90s (nicknamed \"Star\"). The three interact with each other at various points.\nThe musical had a workshop in the fall of 2017 in New York City, followed by its world premiere at the Oriental Theatre in Chicago, on June 12, 2018. The production opened on Broadway in December 2018. The original cast album was released on digital platforms on April 12, 2019, and on compact disc on May 10, 2019. The Cher Show played its final Broadway performance on August 18, 2019. A revised production launched at the Leicester Curve in April 2022, before embarking on a UK tour."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Cher Show is based on the life of Cherilyn Sarkisian La Piere Bono Allman or as her friends call her, Cher! The kid on a tricycle, vowing to be famous. The teenage phenom who crashes by twenty. The glam TV star who quits at the top. The would-be actress with an Oscar. The rock goddess with a hundred million records sold. The legend who’s done it all, still scared to walk on stage. The wife, mother, daughter, sister, friend. The woman, looking for love. The ultimate survivor, chasing her dream. They’re all here, dressed to kill, singing their asses off, telling it like it is. And they’re all the star of The Cher Show."
+  source: "playbill"
+  url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-performance-by-an-actress-in-a-leading-role-in-a-musical-00"
     award: "tony"
@@ -1206,7 +1210,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
-  - id: "playbill-332373-2019-outstanding-actress-in-a-musical-00"
+  - id: "playbill-332373-2019-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2019
     category: "Outstanding Actress in a Musical"
@@ -1244,7 +1248,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1560,12 +1563,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Cher Show is based on the life of Cherilyn Sarkisian La Piere Bono Allman or as her friends call her, Cher! The kid on a tricycle, vowing to be famous. The teenage phenom who crashes by twenty. The glam TV star who quits at the top. The would-be actress with an Oscar. The rock goddess with a hundred million records sold. The legend who’s done it all, still scared to walk on stage. The wife, mother, daughter, sister, friend. The woman, looking for love. The ultimate survivor, chasing her dream. They’re all here, dressed to kill, singing their asses off, telling it like it is. And they’re all the star of The Cher Show.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1573,6 +1577,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cher Show (musical)](https://en.wikipedia.org/wiki/The_Cher_Show_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

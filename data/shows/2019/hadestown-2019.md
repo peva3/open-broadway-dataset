@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332678"
 title: "Hadestown"
 slug: "hadestown-2019"
@@ -2830,6 +2830,10 @@ wikipedia:
   summary: "Hadestown is a musical with music, lyrics, and book by Anaïs Mitchell. It blends versions of two ancient Greek myths, Orpheus and Eurydice and Hades and Persephone, to explore enduring and contemporary themes such as poverty and love.\nThe original sung-through version of the musical was performed in Barre and Vergennes, Vermont, in 2006, followed by a tour in Vermont and Massachusetts in 2007. Mitchell, unsure about the future of the musical, turned it into a concept album, released in 2010.\nIn 2012, Mitchell met Rachel Chavkin, and the two reworked the stage version, with additional songs and dialogue. The new version of the musical, directed by Chavkin, premiered off-Broadway at New York Theatre Workshop (NYTW) on May 6, 2016, and ran through July 31. Following productions in Edmonton, Alberta, Canada, and London, England, the show premiered on Broadway in 2019. The Broadway production received critical acclaim, and at the 73rd Tony Awards it received 14 nominations (the most that year) and won eight, including Best Musical and Best Original Score. A filmed version was released in 2026, starring five of the original principal Broadway cast members."
   plot: "The Greek god Hermes welcomes the audience to the show, introducing the story, characters, ensemble, and band (\"Road to Hell\"). Eurydice and the Fates describe Eurydice’s cynical worldview as well as the harsh weather and famine (\"Any Way the Wind Blows\"). Orpheus, Hermes' ward, introduces himself to Eurydice and abruptly asks her to marry him (\"Come Home with Me\"). Eurydice is doubtful, as they both live in poverty. Orpheus tells her that he is writing a song to make spring come again, and they will no longer have to endure hardship (\"Wedding Song\").\nPrompted by Hermes, Orpheus tells the story of Hades and Persephone (\"Epic I\"). Persephone arrives in the world above and celebrates summertime (\"Livin' it Up on Top\"), while Eurydice begins to fall in love with Orpheus (\"All I've Ever Known\"). Hades comes early to collect Persephone, who voices her misery at having to return to Hadestown, Hades' underground factory. Despite hearing about the never-ending labor endured by the factory workers, Eurydice is intrigued by the Fates' rich praise of Hadestown, and its promise of protection (\"Way Down Hadestown\"). The cold weather returns, and Eurydice searches for food and firewood, urging Orpheus to finish his song (\"A Gathering Storm\"). Orpheus continues working on his song (\"Epic II\") as Eurydice becomes more desperate as times grow harder.\nAfter Persephone and Hades argue (\"Chant\"), Hades leaves Hadestown to find someone who will appreciate its safety and security. He comes across a desperate Eurydice, who has become caught in a snowstorm, and invites her to come to Hadestown (\"Hey, Little Songbird\"), and the Fates urge Eurydice to join him (\"When the Chips Are Down\"). With the cold surging and an empty stomach, Eurydice sees no other choice except to follow Hades. She bids goodbye to the preoccupied Orpheus and heads to Hadestown; the Fates chastise the audience for judging her for choosing self-interest over love (\"Gone, I'm Gone\"). Orpheus realizes Eurydice is missing and resolves to rescue her from Hadestown. Using Hermes' instructions, he travels to Hadestown the long way without the use of the train (\"Wait for Me\"). As Hades revels in his power and dominion over the denizens of his realm (\"Why We Build the Wall\"), Eurydice arrives in Hadestown and signs a contract to become a worker in Hadestown.\n\nPersephone sings to the patrons of a speakeasy that she runs behind Hades's back (\"Our Lady of the Underground\"). Eurydice begins to recognize the consequences of her choice to go to Hadestown: she will become a forgotten laborer and can never leave unless Hades lets her go (\"Way Down Hadestown\" (reprise)). Regretting her decision, she begins to forget her life and the world above (\"Flowers\").\nOrpheus arrives in Hadestown and promises Eurydice that he will take her home (\"Come Home with Me\" (reprise)). Hades tells him that Eurydice willingly signed the contract and orders the workers to attack Orpheus (\"Papers\"). The Fates tell him to give up hope (\"Nothing Changes\"). Orpheus vows to find a way to free Eurydice, rallying the workers and catching Persephone's attention in the process (\"If It's True\").\nPersephone is inspired by Orpheus's determination and pleads with Hades to let Eurydice go (\"How Long?\"). While the workers begin to question the freedom they were promised, Hades challenges Orpheus to sing his completed song, threatening to kill him afterwards (\"Chant\" (reprise)). Orpheus sings his song, reminding Hades of his love for Persephone (\"Epic III\"). Hades and Persephone reconcile with a dance (\"Epic III ('They Danced...')\"), after which Orpheus and Eurydice promise to stay together no matter the difficulty (\"Promises\"). Orpheus asks Hades if they may leave, and Hades tells him that he has not reached a decision. The Fates taunt Hades for his dilemma: If he kills Orpheus and keeps Eurydice captive, they become martyrs, but if he lets them go, he loses control over his workers as they have begun to agitate for their freedom …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2019-best-musical-00"
     award: "tony"
@@ -3236,7 +3240,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
-  - id: "playbill-332678-2019-distinguished-performance-00"
+  - id: "playbill-332678-2019-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2019
     category: "Distinguished Performance"
@@ -3341,7 +3345,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
-  - id: "playbill-332678-2019-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-332678-2019-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2019
     category: "Outstanding Featured Actor in a Musical"
@@ -3371,7 +3375,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/hadestownwalter-kerr-theatre-2018-2019"
-  - id: "playbill-332678-2019-outstanding-director-of-a-musical-00"
+  - id: "playbill-332678-2019-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2019
     category: "Outstanding Director of a Musical"

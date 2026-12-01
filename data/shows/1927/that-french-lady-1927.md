@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317053"
 title: "That French Lady"
 slug: "that-french-lady-1927"
@@ -134,6 +134,10 @@ wikipedia:
   summary: "That French Lady is a lost 1924 American silent romance drama film directed by Edmund Mortimer  and starring Shirley Mason. It was produced and distributed by Fox Film Corporation.\nIt was based on a play by William Hurlbut, The Strange Woman and was played on Broadway in 1913 by Elsie Ferguson."
   plot: null
   awards_text: null
+synopsis:
+  text: "Due to a change in the plot, That French Lady was renamed The French Kiss when it transferred to the Central Theatre."
+  source: "playbill"
+  url: "https://playbill.com/production/that-french-lady-ritz-theatre-vault-0000003046"
 awards: []
 source_material:
   work: null
@@ -149,7 +153,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -273,7 +276,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Due to a change in the plot, That French Lady was renamed The French Kiss when it transferred to the Central Theatre.
+
+*Synopsis from [Playbill](https://playbill.com/production/that-french-lady-ritz-theatre-vault-0000003046).*
 
 ## Data Gaps
 
@@ -282,7 +287,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -293,3 +297,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That French Lady](https://en.wikipedia.org/wiki/That_French_Lady) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/that-french-lady-ritz-theatre-vault-0000003046): production synopsis.

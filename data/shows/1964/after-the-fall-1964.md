@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321476"
 title: "After The Fall"
 slug: "after-the-fall-1964"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "After the Fall is a play by the American dramatist Arthur Miller."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actor-play-03"
     award: "tony"

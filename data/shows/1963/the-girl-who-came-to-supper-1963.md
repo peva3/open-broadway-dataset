@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4801"
 title: "The Girl Who Came to Supper"
 slug: "the-girl-who-came-to-supper-1963"
@@ -558,6 +558,10 @@ wikipedia:
   summary: "The Girl Who Came to Supper is a musical with a book by Harry Kurnitz and music and lyrics by Noël Coward, based on Terence Rattigan's 1953 play The Sleeping Prince. The musical premiered on Broadway in 1963."
   plot: "The story is set in 1911 London at the time of George V's coronation. American-born chorus girl Mary Morgan becomes involved with Balkan archduke Charles, the widowed prince regent of Carpathia, after he sees a performance of her West End musical The Coconut Girl.  She soon becomes involved with the actions of his teenaged son, King Nicholas, as well as the Queen Mother."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actress-featured-role-musical-00"
     award: "tony"

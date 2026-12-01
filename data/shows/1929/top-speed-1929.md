@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2160"
 title: "Top Speed"
 slug: "top-speed-1929"
@@ -538,6 +538,10 @@ wikipedia:
   summary: "Top Speed is a musical in two acts with music by Harry Ruby, lyrics by Bert Kalmar, and a book co-authored by Guy Bolton, Ruby, and Kalmar. The musical is set at the Onawanda Lodge, a fictional resort in the Thousand Islands that sits on the American side of the Canada–United States border in New York. The story follows two young and financially poor American men who fall in love with two wealthy American heiresses while vacationing far above their economic means. Misadventures ensue when the boys are asked to pilot a speed boat owned by one of the girls in an international boat race."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

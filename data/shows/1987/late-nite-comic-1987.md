@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2926"
 title: "Late Nite Comic"
 slug: "late-nite-comic-1987"
@@ -421,6 +421,10 @@ wikipedia:
   summary: "Late Night Comic is a  stage musical, written by playwright (Allan Knee) and composer/lyricist (Brian Gari). The musical ran for 17 performances on Broadway, in 1987."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

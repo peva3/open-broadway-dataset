@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321297"
 title: "Four Winds"
 slug: "four-winds-1957"
@@ -169,6 +169,10 @@ wikipedia:
   summary: "Four Winds is a 1953 thriller play by the British writer Alex Atkinson. A murder mystery it takes place entirely in a cottage on the edge of the Yorkshire Moors.\nIt premiered at the Theatre Royal, Brighton before transferring to the Phoenix Theatre in London's West where it ran for 38 performances between 29 September and 31 October 1953. The original cast included William Kendall, Frank Lawton, Raymond Francis, Peggy Evans, Betty Ann Davies and Patricia Cutts. It then went on tour."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

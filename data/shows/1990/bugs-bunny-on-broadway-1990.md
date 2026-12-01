@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2961"
 title: "Bugs Bunny on Broadway"
 slug: "bugs-bunny-on-broadway-1990"
@@ -254,6 +254,10 @@ wikipedia:
   summary: "Bugs Bunny on Broadway (also titled Bugs Bunny at the Symphony and Bugs Bunny at the Symphony II) is a concert musical featuring Looney Tunes characters such as Bugs Bunny, Daffy Duck, and Elmer Fudd. The production was conceived by George Daugherty, incorporating scores by Carl Stalling and Milt Franklyn.\nThe musical, and its 2010 sequel Bugs Bunny at the Symphony, combines classic Warner Bros. Looney Tunes projected on a large screen accompanied by a live orchestra performing the original score. This production team has been touring the world continuously since 1990 and has played to a total international audience of almost 2 million people."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

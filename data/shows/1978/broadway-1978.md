@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8916"
 title: "Broadway"
 slug: "broadway-1978"
@@ -114,6 +114,10 @@ wikipedia:
   summary: "Broadway is a 1926 Broadway play  produced by Jed Harris and written and directed by George Abbott and Philip Dunning. It was Abbott's first big hit on his way to becoming \"the most famous play doctor of all time\" after he \"rejiggered\" Dunning's play. The crime drama used \"contemporary street slang and a hard-boiled, realistic atmosphere\" to depict the New York City underworld during Prohibition. It opened on September 16, 1926, at the Broadhurst Theatre and was one of the venue's greatest hits, running for 603 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

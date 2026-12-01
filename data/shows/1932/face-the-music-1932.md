@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4433"
 title: "Face the Music"
 slug: "face-the-music-1932"
@@ -670,6 +670,10 @@ wikipedia:
   summary: "Face the Music is a musical, the first collaboration between Moss Hart (book) and Irving Berlin (music and lyrics). Face the Music opened on Broadway in 1932, and has had several subsequent regional and New York stagings. The popular song \"Let's Have Another Cup of Coffee\" was introduced in the musical by J. Harold Murray."
   plot: "Producer Hal Reisman desperately seeks backers for his Broadway show. Because of the Great Depression, once-rich investors are \"Lunching at the Automat\". Kit Baker, a former musical-comedy star and her boyfriend Pat Mason are now out of work and poor (\"Let's Have Another Cup of Coffee\"). In his search, Reisman meets crooked policemen who need to get rid of their illegal money before they are found out. The corrupt police chief Martin van Buren Meshbesher and his eccentric wife Myrtle become investors in the show, expecting it to be a failure. In the show-within-the-show, Rodney St. Clair sings \"My Beautiful Rhinestone Girl\".  However, when risqué material is added the show is raided and the government tries to close it. The flop becomes a hit because of the publicity."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

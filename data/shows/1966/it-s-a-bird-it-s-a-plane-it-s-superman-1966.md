@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5264"
 title: "It's a Bird...It's a Plane...It's Superman"
 slug: "it-s-a-bird-it-s-a-plane-it-s-superman-1966"
@@ -560,6 +560,10 @@ wikipedia:
   summary: "It's a Bird... It's a Plane... It's Superman is a 1966 musical composed by Charles Strouse, with lyrics by Lee Adams and book by David Newman and Robert Benton. It is based on the comic book character Superman created by Jerry Siegel and Joe Shuster and published by DC Comics.\nWhile the show's original Broadway run was well-reviewed, it did not catch on with audiences. Closing after three and a half months and costing an unprecedented $600,000, the show was Broadway's biggest flop at the time. These numbers have been disputed, with Hal Prince reporting that the show was capitalized at $400,000; other shows had proven to be bigger flops."
   plot: "The plot revolves around Superman's efforts to defeat Dr. Abner Sedgwick, a ten-time Nobel Prize-losing scientist who seeks to avenge the scientific world's dismissal of his brilliance by attempting to destroy the world's symbol of good. Additionally, Superman comes into romantic conflict with Max Mencken, a columnist for the Daily Planet newspaper, who resents Lois Lane's attraction to Superman, and later teams up with Sedgwick to destroy Superman."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actor-musical-01"
     award: "tony"

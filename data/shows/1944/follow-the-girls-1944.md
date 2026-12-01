@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4604"
 title: "Follow the Girls"
 slug: "follow-the-girls-1944"
@@ -1097,6 +1097,10 @@ wikipedia:
   summary: "Follow the Girls is a musical with a book by Guy Bolton, Eddie Davis and Fred Thompson and music and lyrics by Dan Shapiro, Milton Pascal, and Phil Charig.\nA major wartime hit in both New York City and London, its thin plot about a burlesque striptease queen who becomes the star attraction at the Spotlight, a servicemen's club in Great Neck, Long Island, serves as an excuse for a series of songs, dance numbers, and comedy routines."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

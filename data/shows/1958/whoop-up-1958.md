@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7842"
 title: "Whoop-Up"
 slug: "whoop-up-1958"
@@ -564,6 +564,10 @@ wikipedia:
   summary: "Whoop-Up is a musical with music by Moose Charlap, lyrics by Norman Gimbel, and book by Cy Feuer and Ernest Martin, based on Stay Away, Joe by Dan Cushman.  It was directed by Cy Feuer, with sets and lighting by Jo Mielziner and choreography by Onna White. \nProduced by Feuer and Martin, the Broadway production opened on December 22, 1958 at the Shubert Theatre, where it ran for 56 performances. Cast included Sylvia Syms, Paul Ford, Susan Johnson, Ralph Young and Romo Vincent. Julienne Marie was nominated for a Tony Award for Best Featured Actress in a Musical for her performance. The plot is described thus: \"Welcome to Glenda's Place - a saloon half-on, half-off a Montana Indian reservation. Glenda's one tough gal, until her native American boyfriend returns after two years on the rodeo circuit.\"\nAn original cast recording was made by MGM Records but the show's short run curtailed album sales and the record was soon deleted from the catalog. In 1987 Larry L. Lash at PolyGram Records, which had purchased the MGM catalogue, digitally remastered and reissued Whoop-Up on CD, adding ten bonus tracks of songs from the score performed by pop artists of the day including Connie Francis, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actress-featured-role-musical-01"
     award: "tony"

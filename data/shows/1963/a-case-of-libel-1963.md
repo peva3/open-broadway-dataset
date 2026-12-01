@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323094"
 title: "A Case of Libel"
 slug: "a-case-of-libel-1963"
@@ -296,6 +296,10 @@ wikipedia:
   summary: "A Case of Libel is a 1963 novel by the British writer John Bingham. Unlike his usual crime-thrillers, it is a drama about a libel case brought by a woman against a national newspaper headed by a ruthless new editor."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actor-featured-role-play-03"
     award: "tony"

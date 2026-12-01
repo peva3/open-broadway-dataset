@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321577"
 title: "That Summer - That Fall"
 slug: "that-summer-that-fall-1967"
@@ -192,6 +192,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321577-1967-theatre-world-award-00"
     award: "Theatre World Award"

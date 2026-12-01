@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315774"
 title: "Topaze"
 slug: "topaze-1930"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Topaze is a 1928 comedy play in four acts by the French writer Marcel Pagnol. It tells the story of a modest school teacher who is fired for being too honest and decides to become a dishonest businessman. The play premiered on 9 October 1928 at the Théâtre des Variétés. It was performed on Broadway in 1930 with Frank Morgan in the title role."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

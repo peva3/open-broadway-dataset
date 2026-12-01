@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324022"
 title: "Twilight: Los Angeles, 1992"
 slug: "twilight-los-angeles-1992-1994"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "Twilight: Los Angeles, 1992 is a one-woman play written and originally performed by Anna Deavere Smith, an American actress, playwright and professor. It is about the infamous 1992 Los Angeles riots.\nIt was originally commissioned by the Mark Taper Forum in Los Angeles and premiered there in 1993. The original Broadway production opened at the Cort Theatre in New York City on April 17, 1994, and ran for 72 performances.\nThe play is composed of a series of monologues by real people connected directly and indirectly to the uprising. Smith chose the texts of the monologues and the subjects from interviews that she had conducted with more than 300 individuals in the process of researching the play. It is considered an example of the genre of verbatim theatre. The play was nominated in 1994 for a Tony Award for Best Play. It won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nA 2021 off-Broadway revival, produced by Signature Theatre Company at the Pershing Square Signature Center in New York was well-received and won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
   plot: null
   awards_text: "The original production was nominated for the 1994 Tony Award for Best Play, losing to Angels in America: Perestroika. Smith was nominated for the Tony Award for Best Actress in a Play, losing to Diana Rigg in Medea. Twilight won the Drama Desk Award for Outstanding One-Person Show, Smith's second such honor in two years.\nThe 2021 off-Broadway revival won the Lucille Lortel Award for Outstanding Revival, out of four nominations."
+synopsis:
+  text: "In 1992, the news of the police officers’ acquittal in Rodney King’s police brutality case reverberated throughout the streets of Los Angeles. Called “a riot,” “a revolution,” and “a social explosion,” the events that followed drew worldwide attention—and inspired playwright, actor, and scholar Anna Deavere Smith ( Notes from the Field: Doing Time in Education, Let Me Down Easy, Fires in the Mirror ) to dissect the anatomy of the civil unrest. Her Tony Award-nominated, Obie Award-winning exploration derived from interviews with more than 350 Los Angelinos reveals the fault lines that set the city ablaze. “As necessary now as when Los Angeles was actively smoldering,” ( The New York Times ), Twilight: Los Angeles, 1992 is a stirring cry for reform."
+  source: "playbill"
+  url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
 awards:
   - id: "tony-1994-actress-play-03"
     award: "tony"
@@ -391,7 +395,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -583,13 +586,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In 1992, the news of the police officers’ acquittal in Rodney King’s police brutality case reverberated throughout the streets of Los Angeles. Called “a riot,” “a revolution,” and “a social explosion,” the events that followed drew worldwide attention—and inspired playwright, actor, and scholar Anna Deavere Smith ( Notes from the Field: Doing Time in Education, Let Me Down Easy, Fires in the Mirror ) to dissect the anatomy of the civil unrest. Her Tony Award-nominated, Obie Award-winning exploration derived from interviews with more than 350 Los Angelinos reveals the fault lines that set the city ablaze. “As necessary now as when Los Angeles was actively smoldering,” ( The New York Times ), Twilight: Los Angeles, 1992 is a stirring cry for reform.
+
+*Synopsis from [Playbill](https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -599,6 +603,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twilight: Los Angeles, 1992](https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

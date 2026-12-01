@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6127"
 title: "Music Is"
 slug: "music-is-1976"
@@ -450,6 +450,10 @@ wikipedia:
   summary: "Music Is is a musical with a book by George Abbott, music by Richard Adler, and lyrics by Will Holt. It is the second musical adaptation of the William Shakespeare play Twelfth Night, following Your Own Thing in 1968."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-choreographer-02"
     award: "tony"
@@ -496,7 +500,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
-  - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1977
     category: "Outstanding Featured Actor in a Musical"

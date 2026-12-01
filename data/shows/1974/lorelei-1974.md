@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2774"
 title: "Lorelei"
 slug: "lorelei-1974"
@@ -721,6 +721,10 @@ wikipedia:
   summary: "Lorelei is a musical with a book by Kenny Solms and Gail Parent, lyrics by Betty Comden and Adolph Green, and music by Jule Styne. It is a revision of the Joseph Fields-Anita Loos book for the 1949 production Gentlemen Prefer Blondes and includes many of the Jule Styne-Leo Robin songs written for the original.\nThe 1974 Broadway production of Lorelei, directed by Robert Moore and starring Carol Channing, ran for 320 performances."
   plot: "Subtitled Gentlemen Still Prefer Blondes, it opens with the title character, a heavily-bejeweled, very wealthy widow, about to set sail on the SS Ile de France. The moment reminds her of a past voyage she took with her best friend and fellow showgirl Dorothy Shaw, and in a flashback we relive their madcap adventures after Lorelei's plans to marry Gus Esmond are derailed by his father and the two women sail from New York City to Paris and settle in at the Hôtel Ritz."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actress-musical-01"
     award: "tony"

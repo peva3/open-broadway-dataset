@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3376"
 title: "Barbara Cook: A Concert for the Theatre"
 slug: "barbara-cook-a-concert-for-the-theatre-1987"
@@ -167,6 +167,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-3376-1987-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

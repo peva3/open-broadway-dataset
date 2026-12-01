@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331190"
 title: "An Act of God"
 slug: "an-act-of-god-2015"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "An Act of God is a play by David Javerbaum. The stage play is adapted from Javerbaum's  The Last Testament: A Memoir By God."
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on a satirical book and twitter account, An Act of God is a 90- minute conversation in which God will reveal the mysteries of the Bible and answer some of the greatest existential questions that plague mankind."
+  source: "playbill"
+  url: "https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102"
 awards:
   - id: "playbill-331190-2016-outstanding-sound-design-of-a-play-00"
     award: "Outstanding Sound Design of a Play"
@@ -320,7 +324,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -501,11 +504,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on a satirical book and twitter account, An Act of God is a 90- minute conversation in which God will reveal the mysteries of the Bible and answer some of the greatest existential questions that plague mankind.
+
+*Synopsis from [Playbill](https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -513,5 +517,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

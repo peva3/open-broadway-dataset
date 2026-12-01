@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323759"
 title: "Duet for One"
 slug: "duet-for-one-1981"
@@ -198,6 +198,10 @@ wikipedia:
   summary: "Duet for One is a 1986 British drama film adapted from the play, a two-hander by Tom Kempinski, about a world-famous concert violinist named Stephanie Anderson who is suddenly struck with multiple sclerosis. It is set in London, and directed by Andrei Konchalovsky. The story was, at the time of the premiere of the play, assumed to be based on the life of cellist Jacqueline du Pré, who was diagnosed with MS, and her husband, conductor Daniel Barenboim, but Kempinski has stated that the subject of the play was a cathartic explosion of his own anxieties and depression."
   plot: "Stephanie Anderson, a world-famous violinist, becomes unable to play because of multiple sclerosis. A depressed psychiatrist she sees is unable to help with her rage and frustration. Her star pupil, realizing he will learn nothing more, leaves her. Her husband departs with his young secretary, and her accompanist dies. Her fierce desire to be alone in her pain alienates everybody except her faithful maid. She gives all her musical effects to a totter (an itinerant scrap merchant), who she asks into her bed as well. Watching a videotape of a concert triumph, she takes an overdose but the maid breaks in to try and save her. In an epilogue, which may be a dream, the psychiatrist has become a friend while her ex-husband and former pupil come back to see her, as does the ghost of her accompanist."
   awards_text: "Golden Globe for Best Actress in a Drama Role: Julie Andrews (Nominated)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

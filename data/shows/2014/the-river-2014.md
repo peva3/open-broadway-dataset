@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331006"
 title: "The River"
 slug: "the-river-2014"
@@ -298,6 +298,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-331006-2015-distinguished-performance-00"
     award: "Distinguished Performance"

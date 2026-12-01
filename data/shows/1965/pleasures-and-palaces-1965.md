@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6687"
 title: "Pleasures and Palaces"
 slug: "pleasures-and-palaces-1965"
@@ -341,6 +341,10 @@ wikipedia:
   summary: "Pleasures and Palaces is a musical with a book by Frank Loesser and Sam Spewack and music and lyrics by Loesser. It is based on Spewack's flop 1961 play Once There Was a Russian  and takes its title from the opening lyrics of the 1823 song \"Home, Sweet Home\": \"Mid pleasures and palaces though we may roam, Be it ever so humble, there's no place like home.\""
   plot: "In this comic look at actual historical events, John Paul Jones enters into the service of the Empress Catherine II of Russia in 1788, specifically to fight the Turks and recapture Constantinople for Russia, and becomes involved in political intrigue and romantic complications. Catherine is in love with Grigori Alexandrovich Potemkin, who is enamored with the murderous Sura, who finds herself torn between Potemkin and Jones."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

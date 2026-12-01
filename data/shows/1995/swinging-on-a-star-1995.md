@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7451"
 title: "Swinging on a Star"
 slug: "swinging-on-a-star-1995"
@@ -484,6 +484,10 @@ wikipedia:
   summary: "Swinging on a Star  is a musical revue, featuring the music of Johnny Burke, with the lyrics by Burke and the music by Burke and several of his partners, such as Erroll Garner and Jimmy Van Heusen. The name of the revue is from the Oscar-winning song that Burke wrote with Jimmy Van Heusen for the 1944 film Going My Way."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1996-musical-03"
     award: "tony"
@@ -515,7 +519,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
-  - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1996
     category: "Outstanding Featured Actor in a Musical"

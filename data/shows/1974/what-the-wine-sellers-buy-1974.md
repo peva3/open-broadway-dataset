@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323272"
 title: "What the Wine-Sellers Buy"
 slug: "what-the-wine-sellers-buy-1974"
@@ -449,6 +449,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actor-featured-role-play-03"
     award: "tony"

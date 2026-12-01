@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323720"
 title: "A Life"
 slug: "a-life-1980"
@@ -233,6 +233,10 @@ wikipedia:
   summary: "A Life is a bittersweet comedy by Irish playwright Hugh Leonard. The primary character is Desmond Drumm, a highly intelligent but bitterly cynical civil servant who must try to make sense of his life after learning that he has a terminal illness.\nA major subplot involves Drumm's feeling for Mary (once known as Mibs), the only woman he ever truly loved. Drumm alienated Mary years earlier, and she married a lazy, callow, layabout who represents everything Drumm dislikes in lower-class Irish culture. Drumm was a secondary character in Leonard's earlier Tony Award-winning play Da."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-actor-play-02"
     award: "tony"

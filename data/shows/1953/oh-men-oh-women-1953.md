@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322862"
 title: "Oh, Men!  Oh, Women!"
 slug: "oh-men-oh-women-1953"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "Oh, Men! Oh, Women! is a 1957 American comedy film written, produced and directed by Nunnally Johnson, based on the play of the same name by Edward Chodorov. It stars Ginger Rogers, Dan Dailey and David Niven. It was the feature film debut of Tony Randall, who had played Dailey's role in the Broadway version, albeit as part of the replacement cast."
   plot: "Mildred Turner is a patient of a New York psychiatrist, Dr. Alan Coles. She is bored and frustrated in her marriage to a movie star, Arthur Turner.  Coles is about to marry Myra Hagerman but is perplexed when neurotic new patient Grant Cobbler claims he is sleepless and heartsick over \"Myra,\" the woman he loves. Coles is then completely bewildered when Mildred mentions that her husband also used to date Myra.  While confronting her about all this, Coles can hardly believe his eyes when a tipsy Arthur shows up at Myra's, embracing her, followed by Cobbler, who repeats his adoration of her. It leads to a fight, followed by Coles meeting the other two suitors in a bar to drown their sorrows. Coles is able to persuade Arthur to show wife Mildred the affection she wants.\nAlan later boards a luxury liner on the day he and Myra are supposed to set sail on a honeymoon cruise, not knowing if she will show up. When she does, Cobbler turns up as well. Coles tosses him down the gangplank. While still arguing about their situation, Coles and Myra fail to notice that the ship has sailed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

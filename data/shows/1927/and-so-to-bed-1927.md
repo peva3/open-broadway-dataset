@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317017"
 title: "And So To Bed"
 slug: "and-so-to-bed-1927"
@@ -190,6 +190,10 @@ wikipedia:
   summary: "And so to bed is an expression often used by Samuel Pepys at the end of his day's diary entry.\nIt may also refer to:\n\nAnd So To Bed (play) (1926), by J. B. Fagan\n\"And So To Bed\" (1958), a song on the Jack Pleis and His Orchestra album, Music for Two Sleepy People\n\"And So To Bed\" (1970), a song on the Atomic Rooster album, Atomic Roooster\n\"And So To Bed\" (1986), a song on the Phish album, Phish"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

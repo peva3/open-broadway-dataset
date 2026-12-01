@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323006"
 title: "Goodbye Charlie"
 slug: "goodbye-charlie-1959"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Goodbye Charlie is a 1959 play written by George Axelrod. It opened on Broadway on December 16, 1959, and closed on March 19, 1960."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actress-featured-role-play-03"
     award: "tony"

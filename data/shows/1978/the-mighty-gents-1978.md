@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323370"
 title: "The Mighty Gents"
 slug: "the-mighty-gents-1978"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "The Mighty Gents is a 1978 play which originally starred Morgan Freeman and Dorian Harewood in its Broadway theater debut."
   plot: "The story of former gang members in Newark, New Jersey."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actor-featured-role-play-01"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thoughtsofacoloredman-2021-10-03"
 title: "Thoughts of a Colored Man"
 slug: "thoughts-of-a-colored-man-2021"
@@ -346,6 +346,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Over the course of a single day in the pulsing heart of Brooklyn, the hopes, sorrows, fears, and joys of seven men reverberate far beyond the barbershops and basketball courts of their community. Vulnerable and vibrant, raw and alive — these are the Thoughts of a Colored Man."
+  source: "playbill"
+  url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
 awards:
   - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-music-in-a-play-00"
     award: "Outstanding Music in a Play"
@@ -417,7 +421,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -590,12 +593,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Over the course of a single day in the pulsing heart of Brooklyn, the hopes, sorrows, fears, and joys of seven men reverberate far beyond the barbershops and basketball courts of their community. Vulnerable and vibrant, raw and alive — these are the Thoughts of a Colored Man.
+
+*Synopsis from [Playbill](https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -606,5 +610,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

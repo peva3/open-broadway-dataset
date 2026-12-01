@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321193"
 title: "The Strong Are Lonely"
 slug: "the-strong-are-lonely-1953"
@@ -290,6 +290,10 @@ wikipedia:
   summary: "The Strong Are Lonely is a 1959 Australian television play produced by Ray Menmuir and starring John Alden. It was one of several plays set in South America."
   plot: "The struggle by Spanish Jesuits to establish themselves in Paraguay. At a Jesuit mission, a state official arrives from Madrid, because Spanish slave owners are upset at Indian labourers are fleeing to the mission where they can live freely and in communities."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

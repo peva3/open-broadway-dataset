@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317926"
 title: "Distant Drums"
 slug: "distant-drums-1932"
@@ -205,6 +205,10 @@ wikipedia:
   summary: "Distant Drums is a 1951 American Florida Western film directed by Raoul Walsh and starring Gary Cooper. It is set during the Second Seminole War in the 1840s, with Cooper playing an American captain who successfully destroys a fort held by Spanish gunrunners and is pursued into the Everglades by a large group of Seminoles. The fort used in the film was the historic Castillo de San Marcos in St. Augustine, Florida, and most of the principal photography occurred on location in Florida."
   plot: "During the Second Seminole War in 1840, American general Zachary Taylor sends naval lieutenant Tufts and scout Monk to a remote Florida island home, where the reclusive captain Quincy Wyatt lives with his five-year-old son. The soldiers' mission is to destroy an old Spanish fort being used as a base for Spanish gunrunners aiding the Seminoles, and they convince the reluctant Wyatt to lead the small strike force as Taylor had requested.\nWyatt and his men successfully destroy the fort and rescue a group of prisoners held there. One of them, Judy Beckett, develops romantic feelings for Wyatt as they flee from a large group of pursuing Seminoles through the Everglades. The journey is perilous and several of the troops are killed, including one who is attacked by an alligator and dragged underwater. Wyatt leads the survivors to his remote homestead, where he is shocked to discover that his home has been burned and his son is missing. Meanwhile, the pursuing Seminoles arrive nearby, and Wyatt challenges their chief, Ocala, to single combat. Wyatt kills him in an underwater fight and the Seminoles flee. Soon after, he discovers that his son had been taken to safety before his home had been attacked, and they are reunited."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323748"
 title: "Gemini"
 slug: "gemini-1977"
@@ -309,6 +309,10 @@ wikipedia:
   summary: "Gemini is a 1976 American play by Albert Innaurato that became the fourth longest-running non-musical play in Broadway history."
   plot: "Set in the backyard of a blue-collar neighborhood in South Philadelphia early in the summer of 1973, the comedy-drama focuses on the 21st birthday celebration of Harvard student Francis Geminiani. In attendance are his divorced father Fran and Fran's widowed girlfriend Lucille, next-door neighbor Bunny Weinberger and her overweight son Herschel, and Francis' classmates, the wealthy WASP Hastings siblings; Judith (who seeks romance with Francis) and Randy (the object of Francis' unexpressed affection), who have arrived unexpectedly, much to their friend's dismay. All are dysfunctional to varying degrees, and the interactions among them provide the play with its comic and dramatic moments."
   awards_text: "1977 Off-Broadway\nObie Award\nAnne DeSalvo – performance – winner\nDanny Aiello- performance – winner\nAlbert Innaurato – playwriting – winner\n1977 Broadway\nDrama Desk Award for Outstanding New American Play – nomination"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323748-1977-outstanding-new-play-american-00"
     award: "Outstanding New Play (American)"

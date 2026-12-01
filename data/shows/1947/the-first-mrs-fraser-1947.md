@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323455"
 title: "The First Mrs. Fraser"
 slug: "the-first-mrs-fraser-1947"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "The First Mrs. Fraser is a 1929 play by the Irish writer St. John Ervine. After his second wife leaves him for somebody else, a man returns to his true love - his first wife. The play has been revived a number of times and is one of Ervine's best-known works."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

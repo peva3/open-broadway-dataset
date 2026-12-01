@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4006"
 title: "Chu Chem"
 slug: "chu-chem-1989"
@@ -480,6 +480,10 @@ wikipedia:
   summary: "Chu Chem is a musical with a book by Ted Allen, lyrics by Jim Haines and Jack Wohl, and music by Mitch Leigh."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-4006-1989-special-award-00"
     award: "Special Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3321"
 title: "Avenue Q"
 slug: "avenue-q-2003"
@@ -2383,6 +2383,10 @@ wikipedia:
   summary: "Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty. It won Best Musical, Book, and Score at the 2004 Tony Awards. The show's format is a parody of Sesame Street, but its content involves adult-oriented themes. It has been praised for its approach to themes of racism, homosexuality and internet pornography.\nThe musical premiered off-Broadway in 2003 at the Vineyard Theatre, co-produced by the Vineyard Theatre and The New Group. In July of that same year, the show moved to the John Golden Theatre on Broadway, where it ran until 2009, playing for over 2,500 performances. It transferred to the off-Broadway New World Stages within weeks of ending its Broadway run, where it played until 2019; together, the two productions played 6,569 performances. Major productions have been staged in Las Vegas and the West End, and the musical has been staged and toured in several countries around the world. A school-friendly script has been produced.\nThe principal cast includes four puppeteers and three human actors. The puppet characters, Princeton, Kate, Nicky, and others, are played by the unconcealed …"
   plot: "The show is set on a Sesame Street-like \"outer-outer borough\" of New York City."
   awards_text: null
+synopsis:
+  text: "Humans and puppets interact in this tale of twenty-somethings learning how to live and love in New York City. Think \"Sesame Street\" with adult themes, humor and song."
+  source: "playbill"
+  url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
 awards:
   - id: "tony-2004-actor-musical-04"
     award: "tony"
@@ -2624,7 +2628,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
-  - id: "playbill-3321-2004-theatre-world-award-00"
+  - id: "playbill-3321-2004-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2004
     category: "Theatre World Award"
@@ -2980,6 +2984,7 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

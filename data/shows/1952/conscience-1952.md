@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321165"
 title: "Conscience"
 slug: "conscience-1952"
@@ -103,6 +103,10 @@ wikipedia:
   summary: "Conscience; or, The Bridal Night is an 1821 tragedy by the Irish writer James Haynes. It premiered at the Theatre Royal, Drury Lane in London on 21 February 1821. The original cast included Sarah West as Elmira, John Powell as Duke of Venice, John Cooper as Arsenio, James William Wallack as Lorenzo. It was acted five times on its original run. It then appeared at the Anthony Street Theatre in New York in May 1821. Haynes dedicated the play to James Perry. John Genest considered the play's language better than its plot."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

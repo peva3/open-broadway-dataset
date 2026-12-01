@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-badcinderella-2023-02-19"
 title: "Bad Cinderella"
 slug: "bad-cinderella-2023"
@@ -742,6 +742,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the exceptionally beautiful kingdom of Belleville, the fields are idyllic, the prince is charming, and the townsfolk are ravishing. Only one stubborn peasant stands in the way of absolute perfection: Cinderella. To the flawless residents and royals of Belleville, this damsel IS the distress."
+  source: "playbill"
+  url: "https://playbill.com/production/bad-cinderella-broadway-imperial-theatre-2023"
 awards: []
 source_material:
   work: null
@@ -753,7 +757,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -1001,12 +1004,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the exceptionally beautiful kingdom of Belleville, the fields are idyllic, the prince is charming, and the townsfolk are ravishing. Only one stubborn peasant stands in the way of absolute perfection: Cinderella. To the flawless residents and royals of Belleville, this damsel IS the distress.
+
+*Synopsis from [Playbill](https://playbill.com/production/bad-cinderella-broadway-imperial-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -1018,4 +1022,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/bad-cinderella-broadway-imperial-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

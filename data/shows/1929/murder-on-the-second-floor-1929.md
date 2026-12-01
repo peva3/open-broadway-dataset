@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315160"
 title: "Murder on the Second Floor"
 slug: "murder-on-the-second-floor-1929"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Murder on the Second Floor is a play by Frank Vosper. The 1929 Broadway play was produced by Albert H. Woods and directed by William Mollison."
   plot: "Murder on the Second Floor is a three-act play written by British actor and playwright Frank Vosper. The play is a psychological thriller set in a Bloomsbury boarding house. The narrative centers on Joseph Reynolds, a struggling novelist who resides on the second floor. As Reynolds becomes obsessed with crafting a murder mystery plot, the line between his fiction and reality begins to blur, leading to a series of actual murders within the boarding house. The play delves into themes of obsession, the creative process, and the thin veil separating imagination from reality."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

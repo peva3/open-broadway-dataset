@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323173"
 title: "There's a Girl in My Soup"
 slug: "there-s-a-girl-in-my-soup-1967"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "There's a Girl in My Soup is a stage comedy written by Terence Frisby. Set in the 1960s, it tells the story of a smooth-talking TV chef, Robert Danvers, who falls for a much younger woman, Marion.  She leaves her hippie boyfriend, Jimmy, to live with Danvers, but eventually returns to Jimmy, leaving Danvers bereft.\nIt opened on 30 May 1966 at the  Golders Green Hippodrome and transferred soon after to the Globe Theatre. There's a Girl in My Soup ran for 6+1⁄2 years until 1973 to become the longest-running comedy in the history of the West End. The play ran at the Globe Theatre for 3+1⁄2 years, from March 1966 until 6 August 1969, when it transferred to the Comedy Theatre, opening there on 18 August 1969 and closing in 1973 after 2,547 performances. Nat Cohen was an investor in the play.\nIt was unprecedented for a comedy to run for such a long time. This record was later broken by No Sex Please, We're British and then Run for Your Wife.\nThe title alludes to the well-known set-up line for a series of popular 20th century Anglo-American jokes about rude or sarcastic food servers: \"Waiter, there's a fly in my soup.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

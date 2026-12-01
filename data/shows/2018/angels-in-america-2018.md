@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332323"
 title: "Angels in America"
 slug: "angels-in-america-2018"
@@ -587,6 +587,10 @@ wikipedia:
   summary: "Angels in America: A Gay Fantasia on National Themes is a 1991 two-part play by American playwright Tony Kushner. The two parts of the play, Millennium Approaches and Perestroika, are occasionally presented separately. The work won numerous awards, including the Pulitzer Prize for Drama, the Tony Award for Best Play, and the Drama Desk Award for Outstanding Play. Part one of the play premiered in 1991, followed by part two in 1992. The full play premiered in 1992 at Center Theatre Group in Los Angeles. Later that same year it had its UK premiere at the National Theatre in London, while its Broadway opening was in 1993. \nIn 2017, Angels in America received a much-acclaimed National Theatre revival that won the Laurence Olivier Award for Best Revival. Later that year, the production transferred to Broadway, where it won three Tony Awards, including Best Revival of a Play.\nThe play is a complex, often metaphorical, and at times symbolic examination of AIDS and homosexuality in the United States in the 1980s. Certain major and minor characters are supernatural beings (angels) or deceased persons (ghosts), some based on historical figures. The play contains multiple roles for several …"
   plot: "Set in New York City, the play takes place between October 1985 and February 1986."
   awards_text: null
+synopsis:
+  text: "In Tony Kushner's Pulitzer Prize-winning play, set in 1980s New York City, a gay man is abandoned by his lover when he contracts the AIDS virus, and a closeted Mormon lawyer's marriage to his pill-popping wife stalls. Other characters include the infamous McCarthy-ite lawyer Roy Cohn, Ethel Rosenberg, a former drag queen who works as a nurse, and an angel."
+  source: "playbill"
+  url: "https://playbill.com/production/angels-in-america-millennium-approaches-neil-simon-theatre-2017-2018"
 awards:
   - id: "tony-2018-actor-play-00"
     award: "tony"
@@ -1015,4 +1019,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels in America](https://en.wikipedia.org/wiki/Angels_in_America) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-millennium-approaches-neil-simon-theatre-2017-2018): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

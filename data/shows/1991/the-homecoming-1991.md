@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11533"
 title: "The Homecoming"
 slug: "the-homecoming-1991"
@@ -222,6 +222,10 @@ wikipedia:
   summary: "The Homecoming is a two-act play written in 1964 and published in 1965 by the English playwright and screenwriter Harold Pinter. Its premières in London (1965) and New York (1967) were both directed by Sir Peter Hall. The original Broadway production won the 1967 Tony Award for Best Play. Its 40th-anniversary Broadway production at the Cort Theatre was nominated for a 2008 Tony Award for \"Best Revival of a Play\".\nSet in North London, the play has six characters. Five of these are men of the same family: Max, a retired butcher; his brother Sam, a chauffeur; and Max's three sons: Teddy, a philosophy professor in the United States; Lenny, a pimp who only makes discreet references to his \"occupation\" and his clientele and flats in the city (London); and Joey, a brute training to become a professional boxer and who works in demolition. The sixth character is a woman, Ruth, Teddy's wife. The play concerns Teddy's and Ruth's \"homecoming\", which has distinctly different symbolic and thematic implications. In the initial productions (as well as a 1973 film adaptation), Pinter's first wife, Vivien Merchant, played Ruth."
   plot: "After having lived in the United States for six years, Teddy brings his wife, Ruth, home for the first time to meet his working-class family in North London, where he grew up, and which she finds more familiar than their academic life in America. The two married in London before moving to the United States.\nMuch sexual tension occurs as Ruth teases Teddy's brothers and father, and the men taunt one another in a game of one-upmanship, resulting in Ruth's staying behind with Teddy's relatives as \"one of the family\" and Teddy returning home to their three sons in America without her."
   awards_text: null
+synopsis:
+  text: "An expat professor brings his wife home to North London to meet his working-class family. Fraught with jealousy, tension and rivalry, the homecoming threatens their marriage and intensifies a lifetime of aggression among brothers and sons."
+  source: "playbill"
+  url: "https://playbill.com/production/the-homecoming-criterion-center-stage-right-vault-0000003840"
 awards:
   - id: "playbill-11533-1992-theatre-world-award-00"
     award: "Theatre World Award"
@@ -442,5 +446,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-homecoming-criterion-center-stage-right-vault-0000003840): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

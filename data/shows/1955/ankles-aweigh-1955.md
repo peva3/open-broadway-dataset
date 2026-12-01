@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3197"
 title: "Ankles Aweigh"
 slug: "ankles-aweigh-1955"
@@ -616,6 +616,10 @@ wikipedia:
   summary: "Ankles Aweigh is a musical with a book by Guy Bolton and Eddie Davis, lyrics by Dan Shapiro, and music by Sammy Fain. The plot involves Hollywood starlet Wynne, who secretly marries a Navy pilot while filming a movie in Sicily.  She disguises herself as a sailor and stows away on his ship to grab a covert honeymoon. They get mixed up with an espionage ring.\nThe original Broadway production opened April 18, 1955, and ran for 176 performances, but lost money."
   plot: "Act I\nA Hollywood starlet, Wynne, is in Sicily with her sister Elsey to film her movie debut in a low-budget musical (\"Italy\").  She falls in love with U.S. Navy lieutenant Bill Kelley (\"Nothing at All\").  The two secretly marry, violating a clause in her contract. With the aid of her sister and two of her husband's service buddies, Dinky and Spud, Wynne disguises herself as a sailor (\"Walk Like a Sailor\") and stows away on Bill's ship, the U.S.S. Alamo, so that they can slip away for a honeymoon. When they reach Morocco, they run into Bill's jealous Moroccan ex-girlfriend, Lucia (\"Headin' for the Bottom\"), who is now the mistress of the leader of an espionage ring.  As revenge, Lucia implicates him as a spy.\n\nAct II\nWith the help of her sister and his buddies, Wynne and Bill eventually find a way to absolve him of the charges, he becomes a hero, and they live happily ever after (\"Eleven O'Clock Song\")."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

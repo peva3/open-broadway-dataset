@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311777"
 title: "A Christmas Carol"
 slug: "a-christmas-carol-1991"
@@ -104,6 +104,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Austin’s hottest holiday tradition returns with new music and surprises! ZACH’s adaptation of Dickens’ A Christmas Carol is a musical sleigh ride through rhythm and time, infusing the traditional Victorian story with a score that spans all genres and eras. This family-friendly spectacular creates a joyous spirit that has everyone dancing in the aisles. Join the Cratchit family and three soulful ghosts as they take Scrooge on a joyride to rediscover his heart and love for human kindness."
+  source: "playbill"
+  url: "https://playbill.com/production/a-christmas-carol-eugene-oneill-theatre-vault-0000004701"
 awards:
   - id: "playbill-311777-1992-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -131,7 +135,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -275,13 +278,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Austin’s hottest holiday tradition returns with new music and surprises! ZACH’s adaptation of Dickens’ A Christmas Carol is a musical sleigh ride through rhythm and time, infusing the traditional Victorian story with a score that spans all genres and eras. This family-friendly spectacular creates a joyous spirit that has everyone dancing in the aisles. Join the Cratchit family and three soulful ghosts as they take Scrooge on a joyride to rediscover his heart and love for human kindness.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-christmas-carol-eugene-oneill-theatre-vault-0000004701).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -290,5 +294,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-eugene-oneill-theatre-vault-0000004701): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

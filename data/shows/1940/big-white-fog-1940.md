@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320627"
 title: "Big White Fog"
 slug: "big-white-fog-1940"
@@ -275,6 +275,10 @@ wikipedia:
   summary: "Big White Fog is a play by American playwright Theodore Ward and his first major work. The play follows the fictional Mason family across three generations between 1922 and 1933. Half of the family supports a return to Africa and Garveyism, while the other half of the family seeks the American Dream.\nCompleted in 1937, the play was first produced by the Negro Unit of the Chicago Federal Theatre Project in 1938 at the Great Northern Theatre in Chicago, Illinois. A 1940 revival of Big White Fog was the first production of the Negro Playwrights Company in New York. In 2007, Michael Attenborough directed its European premiere at the Almeida Theatre, and commissioned their resident playwright Roy Williams to write Out of the Fog, a modern look and comparison of contemporary blacks in England versus those in the 1920s in Chicago."
   plot: "Big White Fog demonstrates the internal black tensions of the 1920s by following the Masons, a black family living in a rented house in Chicago. The residents consist of Victor Mason, his wife Ella, their son Lester, Victor's brother Percy, and Ella's brother-in-law Dan. Lester has received a college scholarship, Percy is returning home from military service, and Dan is a landlord. Their situation slowly spirals downward, with Lester losing his scholarship because he is black, and when the Great Depression hits, the family faces eviction. Victor, in his disillusionment, turns to Garveyism, and plans to emigrate to Africa. Lester begins to support a Communist revolution. Dan remains committed to the American Dream."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

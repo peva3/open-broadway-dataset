@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323416"
 title: "The Lady from Dubuque"
 slug: "the-lady-from-dubuque-1980"
@@ -248,6 +248,10 @@ wikipedia:
   summary: "The Lady from Dubuque is a play by Edward Albee, which premiered on Broadway in 1980 for a brief run. The play ran in London in 2007."
   plot: "The play's first act finds three young couples (Sam + Jo hosting Fred + Carol and Lucinda + Edgar) engaging in party games like Twenty Questions.  Jo's angry bitterness becomes apparent earlier than its source, which is the terminal disease that tortures her and will soon claim her life.  At the end of the act, after the mounting tension drives the guests to leave, Sam carries Jo up to bed.  Suddenly, a fourth couple appears from the wings: a glamorous older woman (Elizabeth) and her black companion (Oscar).  She asks the audience, \"Are we in time?  Is this the place?\" and answers her own questions: \"Yes, we are in time.  This is the place.\"  The curtain falls.\nIn Act One, the recurrent theme of the game was \"Who are you?\"  Now that question becomes more serious, as Sam, shocked by the appearance of these strangers in his house, repeatedly demands that Elizabeth reveal her identity.  She eventually insists that she is Jo's mother, come from Dubuque, Iowa \"for her daughter's dying\".  However, Sam knows Jo's mother as a small, balding woman with pink hair, who lives in New Jersey and is estranged from Jo, and Elizabeth is clearly not she.  Unfortunately for Sam, who vigorously protests the veracity of Elizabeth's claims, Jo runs into Elizabeth's arms and never questions her appearance or identity. Whoever she and Oscar may—or may not—be, they clearly represent the coming of Death, something familiar and unknown. At the end of the play, Oscar carries the dying Jo upstairs one last time. As the devastated Sam demands once more to learn Elizabeth's true identity, she ends the play with this line: \"Why, I'm the lady from Dubuque. I thought you knew. [to the audience] I thought he knew.\"\nElizabeth's curtain lines, quoted above, typify the Pirandellian style of the play's dialogue, in which characters frequently make comments directly to the audience (the first occurs very early, when Jo, observing the Twenty Questions game in progress, looks out at the audience and asks, \"Don't you hate party games?\").  These lines, reflected in the play's name, are a joke on the 1925 stereotyping editorial statement, \"[the New Yorker magazine] is not edited for the old lady in Dubuque.\""
   awards_text: null
+synopsis:
+  text: "Three couples meet in a living room and play dangerous games, avoiding the topic of one woman's imminent death, until they are interrupted by the arrival of a black man and a woman calling herself \"the lady from Dubuque\" and saying she is the dying woman's mother."
+  source: "playbill"
+  url: "https://playbill.com/production/the-lady-from-dubuque-morosco-theatre-vault-0000002383"
 awards:
   - id: "tony-1980-actor-featured-role-play-03"
     award: "tony"
@@ -477,4 +481,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from Dubuque](https://en.wikipedia.org/wiki/The_Lady_from_Dubuque) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lady-from-dubuque-morosco-theatre-vault-0000002383): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5707"
 title: "Look to the Lilies"
 slug: "look-to-the-lilies-1970"
@@ -478,6 +478,10 @@ wikipedia:
   summary: "Look to the Lilies is a  stage musical with a book by Leonard Spigelgass, lyrics by Sammy Cahn, and music by Jule Styne.\nBased on both the 1962 novel and film versions of Lilies of the Field, it tells the story of a group of German nuns, headed by a determined, dauntless Mother Superior, who manage to get an African American itinerant handyman/jack-of-all-trades named Homer Smith to build a chapel for the New Mexico community in which they live, despite not having money to pay him."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

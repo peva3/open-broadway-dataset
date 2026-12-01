@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329804"
 title: "Rain: A Tribute to the Beatles"
 slug: "rain-a-tribute-to-the-beatles-2010"
@@ -537,6 +537,10 @@ wikipedia:
   summary: "Rain: A Tribute to the Beatles, styled RAIN, is a Beatles tribute and later a theatrical production. It predates the popular Broadway show Beatlemania by several years Rain and has played Broadway, and toured for years.\nThe show takes the form of a roughly chronological history of the Beatles via their music. About 30 songs are performed during the show. Other than some onstage banter, there is very little dialogue during the production, which consists mostly of exact re-enactments of the Beatles' music. The multimedia production uses high-definition backdrops that feature psychedelic effects, vintage television commercials, and video footage of Rain cast members recreating iconic Beatle moments. For legal reasons, Rain never calls its performers the names of the actual members of the Beatles.\nEach production of Rain features two performers for each member of the Beatles, who alternate shows; plus an off-stage keyboardist to replicate the studio sounds familiar from later Beatles records."
   plot: "The show begins with the four actors portraying an early version of the Beatles' appearance at the Cavern Club in 1962. When this scene closes, the Beatles journey to America, beginning their tour at The Ed Sullivan Show. Moving forward, the Beatles' directions are changing musically while their band grows in popularity performing their largest concert at New York City's Shea Stadium. Subsequent scenes use hallucinogenic and psychedelic designs to represent the Beatles' ever increasing experimentation with substances and Eastern philosophies. The show culminates with the breakup of the group and the end of the 1960s."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-329804-2011-outstanding-musical-revue-00"
     award: "Outstanding Musical Revue"

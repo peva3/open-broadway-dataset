@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312364"
 title: "Sherlock Holmes"
 slug: "sherlock-holmes-1929"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyle, based on Conan Doyle's character Sherlock Holmes. After three previews it premiered on Broadway November 6, 1899, at the Garrick Theatre in New York City."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

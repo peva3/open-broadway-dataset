@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320515"
 title: "Sea Legs"
 slug: "sea-legs-1937"
@@ -401,6 +401,10 @@ wikipedia:
   summary: "Sea Legs is an American musical with music by Michael H. Cleary and lyrics by Arthur Swanstrom. The musical book by Swanstrom is based on the play The Cat Came Back by Laurence E. Johnson, Beula King, and Avery Hopwood. Produced by Albert Bannister and J. Edmund Byrne, the production opened on Broadway at the Mansfield Theatre where it ran from May 18, 1937, through May 29, 1937 for a total of 15 performances.\nThe cast included Dorothy Stone and her husband, Charles Collins."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

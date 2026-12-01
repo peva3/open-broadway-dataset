@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7513"
 title: "13 Daughters"
 slug: "13-daughters-1961"
@@ -741,6 +741,10 @@ wikipedia:
   summary: "13 Daughters was a short-lived Broadway musical with book, music and lyrics by Eaton Magoon, Jr., starring Don Ameche.  It played for 28 performances in 1961. The story was influenced by the life of Magoon's great-grandparents Chun Afong and his wife Julia Fayerweather Afong and their twelve daughters."
   plot: "Set in 19th-century Hawaii, the plot involves a Chinese merchant, Chun, and a Hawaiian princess, Emmaloa, who wed and have 13 daughters. A prophecy predicts the daughters will not be married until the couple's 13 calabash trees bloom.  Tradition dictates the oldest daughter must be the first to marry, but she is more interested in missionary work and no tree has yet blossomed. Soon the daughters' luck will change, however, despite the prophecy."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-conductor-and-musical-director-01"
     award: "tony"

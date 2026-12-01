@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323054"
 title: "Write Me a Murder"
 slug: "write-me-a-murder-1961"
@@ -227,6 +227,10 @@ wikipedia:
   summary: "Write Me a Murder is a mystery play in three acts by Frederick Knott, which premiered on Broadway at the Belasco Theatre on October 26, 1961, presented by the Compass Productions, Inc., directed by George Schaefer, stage design by Warren Clymer, costume design by Noel Taylor. It ran for 196 performances, closing on April 14, 1962 at the Belasco Theatre."
   plot: "The play tells the story of the brothers Clive and David Rodingham, who inherit the family fortune upon the death of their father. They then meet business man Charles and his wife Julie, a would-be thriller writer. Charles is anxious to work with the brothers on property deals, and so encourages David, who is also a writer, to co-write a murder story with Julie. It isn’t long before the two concoct the perfect crime, which twisted into a reality."
   awards_text: "Knott was awarded an Edgar Allan Poe Award for Best Play from the Mystery Writers of America. He had won an earlier Edgar Award in this same category for Dial M for Murder."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

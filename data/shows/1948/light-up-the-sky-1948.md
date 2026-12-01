@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322747"
 title: "Light Up the Sky"
 slug: "light-up-the-sky-1948"
@@ -208,6 +208,10 @@ wikipedia:
   summary: "Light Up the Sky is a three-act play written by the American playwright Moss Hart. It is a character-driven satire with the fast pacing of a farce, a simple plot, medium-sized cast, and only one setting. The plot concerns the interrelations of theater people before and after a first-night tryout, when they experience nervous anticipation, perceived failure, and unexpected success in sequence. The play became known before its premiere as well-founded rumors suggested some characters were modelled on actual theater personalities. There are allusions to figures from the larger world of New York shows, including David Belasco and George Jean Nathan, as well as topical references to the late 1940s stage scene. The most egregious of these was Hart's mention of real drama critics then active in Boston, attributing to them spurious quotes for the fictional tryout.\nThe play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
   plot: "The story concerns the tryout of a fictional play, The Time Is Now, at the Colonial Theatre in Boston. The play itself is neither seen nor heard. The setting is the living room of the star's luxury suite, in the Ritz-Carlton hotel across the street from the theater.\nThe first act takes place at 5:30 pm, before the tryout starts, with hopes high and nerves on edge. Miss Lowell sits at a typewriter in the living room, with just Orson for company. One or two at a time the other characters come in and are introduced:  Carleton FitzGerald, the overly emotional director; Frances Black, the shockingly outspoken wife of the producer; Owen Turner, the experienced older playwright just stopping by for a drink; Stella Livingston, the star's pessimistic mother who prophisises doom; Peter Sloan, the starry-eyed young trucker turned author, whose novice effort is now being given a tryout; Sidney Black, the excited, over-eager producer sponsoring his first play; and finally, Irene Livingston, the self-absorbed, aristocratic-behaving star.\nThe second act occurs at 12:30 am, after the performance has had a seemingly disastrous finish, many in the audience having laughed and walked out before the ending. Sloan is blamed for the failure, and in turn vents about the harsh treatment lavished on him by those who earlier praised his work. Turner counsels him to accept compromises in his play in order to salvage it. Meanwhile, joyfully raucous Shriners, attending a convention, roam the hotel hallways and even burst into the suite on occasion. The act ends with Sloan storming out, headed for the airport.\nThe final act is set at 3:30 am; the rest of the characters are still conducting a gloomy post-mortem on the performance. They are disturbed by the entry of an uninvited guest, William H. Gallegher, a Shriner, who announces the play is a success. He has copies of the early morning papers, from which it is learned the audience were largely his drunken compatriots, with the critics hailing the play as very good but needing some work. Sidney Black phones a plain-clothes detective, who brings Sloan unwillingly back from the airport. Grasping the changed state of affairs, Sloan takes charge of the others, who now look to him for advice on how to proceed."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

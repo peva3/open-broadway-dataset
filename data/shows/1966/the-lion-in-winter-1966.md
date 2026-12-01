@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321548"
 title: "The Lion in Winter"
 slug: "the-lion-in-winter-1966"
@@ -235,6 +235,10 @@ wikipedia:
   summary: "The Lion in Winter is a 1966 play by James Goldman, depicting the personal and political conflicts of Henry II of England, his wife Eleanor of Aquitaine, their children and their guests during Christmas 1183. It premiered on Broadway at the Ambassador Theatre on March 3, 1966, starring Robert Preston and Rosemary Harris, who won a Tony Award for her portrayal of Eleanor. It was adapted by Goldman into an Academy Award-winning 1968 film of the same name, starring Peter O'Toole and Katharine Hepburn. The play has been produced numerous times, including Broadway and West End revivals."
   plot: "Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Angevin Empire, the play opens with the arrival of Henry's wife Eleanor of Aquitaine, whom he has had imprisoned since 1173. The story concerns the gamesmanship between Henry, Eleanor, their three surviving sons Richard, Geoffrey, and John, and their Christmas Court guest, the King of France, Philip II Augustus (French: Philippe Auguste), who was the son of Eleanor's ex-husband, Louis VII of France (by his third wife, Adelaide). Also involved is Philip's half-sister Alais (by Louis VII's second wife Constance), who has been at court since she was betrothed to Richard at age eight, but has since become Henry's mistress."
   awards_text: null
+synopsis:
+  text: "It is Christmas in the 12th century, and Henry II’s family is in tatters. His once-loving wife and now sworn enemy, Eleanor of Aquitaine, has been released from prison and is seeking vengeance at any cost; his three sons – Richard, Geoffrey, and John – are profoundly incompetent, consumed by petty sibling squabbles and gridlocked in duplicitous scheming; and his mistress (who just happens to be betrothed to his son) is running out of patience, demanding either a wedding or the return of her much-needed dowry. And you thought your holidays were complicated! The Lion in Winter depicts – with acerbic wit – a family’s attempt to persevere in the face of staggering egos, ruthless ambition, and deceit at every turn as the fate of their country hangs in the balance."
+  source: "playbill"
+  url: "https://playbill.com/production/the-lion-in-winter-ambassador-theatre-vault-0000001017"
 awards:
   - id: "tony-1966-actress-play-00"
     award: "tony"
@@ -458,4 +462,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-lion-in-winter-ambassador-theatre-vault-0000001017): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

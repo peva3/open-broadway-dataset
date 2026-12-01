@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-camelot-2023-03-12"
 title: "Camelot"
 slug: "camelot-2023"
@@ -747,6 +747,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "King Arthur founds the kingdom of Camelot and the Knights of the Round Table, who fight for justice and right, only to see his ideal crumble when his wife Guenevere falls in love with his favorite knight, Sir Lancelot."
+  source: "playbill"
+  url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
 awards:
   - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-fight-choreography-00"
     award: "Outstanding Fight Choreography"
@@ -862,7 +866,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1123,11 +1126,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+King Arthur founds the kingdom of Camelot and the Knights of the Round Table, who fight for justice and right, only to see his ideal crumble when his wife Guenevere falls in love with his favorite knight, Sir Lancelot.
+
+*Synopsis from [Playbill](https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1138,5 +1142,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311734"
 title: "Mary Stuart"
 slug: "mary-stuart-2009"
@@ -508,6 +508,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2009-actress-play-03"
     award: "tony"
@@ -674,7 +678,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
-  - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
+  - id: "playbill-311734-2009-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2009
     category: "Outstanding Actress in a Play"
@@ -689,7 +693,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
-  - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
+  - id: "playbill-311734-2009-outstanding-actress-in-a-play-02"
     award: "Outstanding Actress in a Play"
     year: 2009
     category: "Outstanding Actress in a Play"

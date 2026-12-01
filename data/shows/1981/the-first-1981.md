@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4546"
 title: "The First"
 slug: "the-first-1981"
@@ -709,6 +709,10 @@ wikipedia:
   summary: "The First is a musical with a book by critic Joel Siegel.  The music was composed by Robert Brush, and Martin Charnin wrote the lyrics.  The show is based on the life of Brooklyn Dodgers second baseman Jackie Robinson, the first African-American to play major league baseball in the 20th century.\nThe musical premiered on Broadway at the Martin Beck Theatre on November 17, 1981 and closed on December 12, 1981 after 31 performances and 33 previews (although often erroneously reported as having 37 performances). Charnin has said that despite \"stellar reviews,\" the musical failed to secure one: that of Frank Rich of The New York Times, \"which at the time meant everything.\" Directed by Charnin and choreographed by Alan Johnson, the original cast included David Alan Grier as Jackie Robinson, and Lonette McKee as his wife Rachel."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actor-featured-role-musical-02"
     award: "tony"

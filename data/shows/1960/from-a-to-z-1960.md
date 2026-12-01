@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2602"
 title: "From A to Z"
 slug: "from-a-to-z-1960"
@@ -370,6 +370,10 @@ wikipedia:
   summary: "From A to Z is a musical revue with a book by Woody Allen, Herbert Farjeon, and Nina Warner Hook and songs by Jerry Herman, Fred Ebb, Mary Rodgers, Everett Sloane, Jay Thompson, Dickson Hughes, Jack Holmes, Paul Klein, Norman Martin, William Dyer, and Charles Zwar."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

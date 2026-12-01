@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2988"
 title: "Fool Moon"
 slug: "fool-moon-1995"
@@ -162,6 +162,10 @@ wikipedia:
   summary: "Fool Moon may refer to:\n\nFool Moon (The Dresden Files), a 2001 novel by Jim Butcher\nFool Moon (film), a 2016 French film\nFool Moon (play), a 1993 play by Bill Irwin and David Shiner\nFool Moon (band), a Hungarian a cappella group\nFool Moon, a 1989 album by Amon Düül UK\nFool Moon, a 2008 album by Anslom Nakikus\n\"Fool Moon\", a song by Anteros from the 2020 film Eurovision Song Contest: The Story of Fire Saga"
   plot: null
   awards_text: null
+synopsis:
+  text: "Renowned physical comedians Bill Irwin and David Shiner present an evening of mime and comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/fool-moon-ambassador-theatre-vault-0000000978"
 awards: []
 source_material:
   work: null
@@ -173,7 +177,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -340,13 +343,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Renowned physical comedians Bill Irwin and David Shiner present an evening of mime and comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/fool-moon-ambassador-theatre-vault-0000000978).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -357,4 +361,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-ambassador-theatre-vault-0000000978): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

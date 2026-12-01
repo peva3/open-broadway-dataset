@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323349"
 title: "The Shadow Box"
 slug: "the-shadow-box-1977"
@@ -311,6 +311,10 @@ wikipedia:
   summary: "The Shadow Box is a play written by actor Michael Cristofer. The play made its Broadway debut on March 31, 1977. It is the winner of the 1977 Pulitzer Prize for Drama and Tony Award for Best Play. The play was made into a telefilm, directed by Paul Newman in 1980."
   plot: "The play takes place over 24 hours in three separate cottages on the grounds of a large hospital in the United States. Within the three cabins are three patients: Joe, Brian and Felicity, who are to live with their respective families as they have reached the end of their treatment. They have agreed to be part of a psychological program where they live within the hospital grounds and have interviews with a psychiatrist.\n\nAct One\nIt is morning, and Joe is sitting in the interview area talking to the interviewer. We are introduced to the idea that he is dying and that his family is about to arrive, whom he hasn’t seen for most of his treatment. The interviewer acts as a tool for each of the patients and their families to relay their feelings about their situation; the characters speak bluntly to the interviewer. Each of the families is introduced in this section of the play. When Joe’s wife Maggie and son Steve arrive, it quickly becomes apparent that Maggie is avoiding dealing with the prospect of her future without Joe. She refuses to enter their cabin, and Steve has no idea of his father’s impending death.\nBrian takes an aloof approach to his illness; he wants to live each day until the last. Rather than skirt the issues, he confronts them with a dark humor. His young gay lover Mark is with him at the camp. Beverly, Brian's \"trashy but devoted ex-wife,\" arrives.\nThe third family is Felicity and her daughter Agnes. Felicity is \"an old woman who drifts between senility and combative lucidness.\" Her daughter Agnes is \"a mousy, browbeaten spinster who tries to keep her mother happy with fictional letters from a daughter who in fact is long dead.\"\nIt is a normal day for each of these characters; getting to learn their individuality is the heart of the play. The act flows between the serious and the humorous. The first act reveals that each of the three characters is radically different. They are connected by their futures, whether they are terminal or not. As the act ends, Joe and Maggie are beginning to talk, Agnes is struggling to connect to her mother, and Brian and Beverly are dancing.\n\nAct Two\nIt is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian and Beverly are reminiscing, Mark is becoming frustrated by his lover's jollity, and Agnes is beginning to talk to the interviewer. As the act continues, cracks are shown in Brian’s brutal forthrightness about his illness and Mark's feelings about his impending death. Beverly provides some raw insight within her seemingly scattered exterior. Joe and Maggie continue to struggle to have a deeper conversation about their future. Agnes reveals a secret about her sister Claire. We learn that she died some years ago in an accident in Louisiana. Over the past two years, Agnes has been writing letters to her mother from her sister, and the interviewer presents her with some hard questions. More is learned about the characters' lives before they became ill, material that makes their current situation more poignant. By the end of the act, no moral conclusions have been drawn, no one has died, and no one is going to live forever. The audience thinks not about each person's impending death but what to do with this \"moment\" that each has to live."
   awards_text: "Source: PlaybillVault\n\nAwards\n1977 Tony Award for Best Play\n1977 Tony Award Direction of a Play (Gordon Davidson)\n1977 Pulitzer Prize for Drama\n1977 Clarence Derwent Award, Most Promising Female Performer (Rose Gregorio)\nNominations\n1977 Drama Desk Award for Outstanding New American Play\n1977 Drama Desk Award, Outstanding Featured Actress in a Play (Rose Gregorio, Joyce Ebert)\n1977 Tony Award, Featured Actor in a Play (Laurence Luckinbill)\n1977 Tony Award, Featured Actress in a Play (Rose Gregorio, Patricia Elliot)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-actor-featured-role-play-03"
     award: "tony"
@@ -402,7 +406,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
-  - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 1977
     category: "Outstanding Featured Actress in a Play"

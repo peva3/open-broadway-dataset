@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4116"
 title: "Copperfield"
 slug: "copperfield-1981"
@@ -647,6 +647,10 @@ wikipedia:
   summary: "Copperfield is a 1981 musical with a book, music, and lyrics by Al Kasha and Joel Hirschhorn, who were nominated for the 1981 Tony Award for Best Original Score. It is based on the classic 1850 novel David Copperfield by Charles Dickens.\nThe Broadway production was directed and choreographed by Rob Iscove. It began previews at the ANTA Playhouse on March 25, opened on April 16, and closed on April 26 after 39 performances, including 26 previews."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1981-original-musical-score-02"
     award: "tony"

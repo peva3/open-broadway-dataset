@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4842"
 title: "Golden Boy"
 slug: "golden-boy-1964"
@@ -578,6 +578,10 @@ wikipedia:
   summary: "Golden Boy is a musical in two acts with a book by Clifford Odets and William Gibson, lyrics by Lee Adams, and music by Charles Strouse.\nBased on the 1937 play of the same name by Odets, it focuses on Joe Wellington, a young man from Harlem who, despite his family's objections, turns to prizefighting as a means of escaping his ghetto roots and finding fame and fortune. He crosses paths with Mephistopheles-like promoter Eddie Satin and eventually betrays his manager Tom Moody when he becomes romantically involved with Moody's girlfriend Lorna Moon. The musical premiered in 1964."
   plot: null
   awards_text: null
+synopsis:
+  text: "A black boxer falls for his manager's white girlfriend in this musical adaptation of the Clifford Odets' play."
+  source: "playbill"
+  url: "https://playbill.com/production/golden-boy-majestic-theatre-vault-0000007841"
 awards:
   - id: "tony-1965-actor-musical-01"
     award: "tony"
@@ -650,7 +654,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -888,14 +891,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A black boxer falls for his manager's white girlfriend in this musical adaptation of the Clifford Odets' play.
+
+*Synopsis from [Playbill](https://playbill.com/production/golden-boy-majestic-theatre-vault-0000007841).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -905,4 +909,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (musical)](https://en.wikipedia.org/wiki/Golden_Boy_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-majestic-theatre-vault-0000007841): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

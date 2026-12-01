@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332271"
 title: "Gettin' the Band Back Together"
 slug: "gettin-the-band-back-together-2018"
@@ -632,6 +632,10 @@ wikipedia:
   summary: "Gettin' the Band Back Together is a musical with music and lyrics by Mark Allen and a book by Ken Davenport and the Grundleshotz, a group of performers and writers including Sebastian Arcelus, Fred Berman, Michael Hirstreet, Jenna Coker Jones, Craig Jorczak, Nathan Kaufman, Jay Klaitz, Emily McNamara, Jennifer Miller, Bhavesh Patel, Sarah Saltzberg and Fletcher Young."
   plot: "In New York City, businessman Mitch Papadopolous is fired on his fortieth birthday.  He returns to Sayreville, New Jersey, his hometown, to move back in with his mother, Sharon (\"Jersey\").  Mitch's best friend, Bart, suggests they reunite their old band, Juggernaut, and when Tygen Billows, their nemesis from high school, learns that Mitch has returned to Sayreville, he challenges Mitch to a rematch of the Battle of the Bands competition that Juggernaut won twenty years earlier.\nMitch is initially reluctant to reunite the band (\"One of Those Guys\"), but when Tygen threatens to foreclose on Sharon's and Bart's houses, Mitch agrees to enter the Battle of the Bands on the condition that if his band wins, Sharon and Bart will get to keep their houses.  Mitch and Bart convince their old band-mates, Sully and Robbie, to get the band back together (\"Gettin' the Band Back Together\"), with the exception of Kenny, who died while playing a concert at an amusement park two years earlier (\"Kenny's Hymn\").  The band replaces Kenny with Ricky, a sixteen-year-old student from the local high school where Bart teaches math.\nJuggernaut begins rehearsals, encouraged by Sharon, and book their first gig playing a Jewish wedding (\"Hava Nagila\").  Mitch begins talking to Dani, his ex from high school who is dating Tygen.  Mitch and Tygen get into a fist fight at a bar, landing Juggernaut in jail (\"Life Without Parole\").\nThe band gets out of jail just in time for the Battle of the Bands, where Juggernaut performs their new song (\"Do Over\")."
   awards_text: null
+synopsis:
+  text: "Mitch Papadopolous always dreamed about being the next Bon Jovi, but he chose security over stardom and left those daydreams behind for a day job. For a while he thought he had everything—the high paying job, the high-rise apartment—until his 40th birthday when he got handed a pink slip and had to move back in with his Mom in Sayreville, New Jersey. And when his high school arch nemesis (with a 20-year-old grudge and a tangerine spray tan) threatens to foreclose on their house, this big-shot banker must save his small-town home the only way he can… by winning The Battle of the Bands. So he dusts off his guitar, gathers his old gang (the math teacher who isn’t good at math, the Irish cop who dreams about being on Broadway, the dermatologist who can’t get a date, and a 16-year-old Jewish rapper who makes Vanilla Ice look cool), and sets out to win the battle… and maybe even win back the high school sweetheart he left behind… proving it’s never too late to give your dreams one last shot."
+  source: "playbill"
+  url: "https://playbill.com/production/gettin-the-band-back-together-belasco-theatre-2018-2019"
 awards: []
 source_material:
   work: null
@@ -891,4 +895,5 @@ The band gets out of jail just in time for the Battle of the Bands, where Jugger
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gettin' the Band Back Together](https://en.wikipedia.org/wiki/Gettin%27_the_Band_Back_Together) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/gettin-the-band-back-together-belasco-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

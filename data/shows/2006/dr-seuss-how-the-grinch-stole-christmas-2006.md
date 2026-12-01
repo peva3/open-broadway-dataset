@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10796"
 title: "Dr. Seuss' How the Grinch Stole Christmas!"
 slug: "dr-seuss-how-the-grinch-stole-christmas-2006"
@@ -998,6 +998,10 @@ wikipedia:
   summary: "Dr. Seuss' How the Grinch Stole Christmas! The Musical, or simply How the Grinch Stole Christmas! The Musical, is a seasonal musical stage adaptation of the 1957 Dr. Seuss book How the Grinch Stole Christmas!. Versions of the musical have been produced since the 1990s, including a Broadway production that ran during two Christmas seasons."
   plot: null
   awards_text: null
+synopsis:
+  text: "Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical based upon the classic Dr. Seuss book. Back for another incredible year, the family favorite features the songs “Santa for a Day,” “You’re a Mean One, Mr. Grinch,” and “Welcome, Christmas (Fah Who Doraze),” the delightful carol from the popular animated version of How the Grinch Stole Christmas! Celebrate the holidays as the Old Globe Theatre is once again transformed into the snow-covered Who-ville, right down to the last can of Who-hash."
+  source: "playbill"
+  url: "https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678"
 awards:
   - id: "playbill-10796-2007-outstanding-costume-design-00"
     award: "Outstanding Costume Design"
@@ -1022,7 +1026,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1359,12 +1362,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical based upon the classic Dr. Seuss book. Back for another incredible year, the family favorite features the songs “Santa for a Day,” “You’re a Mean One, Mr. Grinch,” and “Welcome, Christmas (Fah Who Doraze),” the delightful carol from the popular animated version of How the Grinch Stole Christmas! Celebrate the holidays as the Old Globe Theatre is once again transformed into the snow-covered Who-ville, right down to the last can of Who-hash.
+
+*Synopsis from [Playbill](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1372,5 +1376,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dr. Seuss' How the Grinch Stole Christmas! The Musical](https://en.wikipedia.org/wiki/Dr._Seuss%27_How_the_Grinch_Stole_Christmas%21_The_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

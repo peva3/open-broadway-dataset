@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329874"
 title: "The Motherf**ker With the Hat"
 slug: "the-motherf-ker-with-the-hat-2011"
@@ -346,6 +346,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2011-actor-play-02"
     award: "tony"
@@ -512,7 +516,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
-  - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2011
     category: "Outstanding Featured Actor in a Play"
@@ -572,7 +576,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
-  - id: "playbill-329874-2011-outstanding-actor-in-a-play-00"
+  - id: "playbill-329874-2011-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2011
     category: "Outstanding Actor in a Play"

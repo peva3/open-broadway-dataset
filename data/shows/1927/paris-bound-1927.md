@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315908"
 title: "Paris Bound"
 slug: "paris-bound-1927"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "(For a similar sounding film of the same year see Paris (1929 film))\nParis Bound is a 1929 American pre-Code romantic drama film directed by Edward H. Griffith and starring Ann Harding and Fredric March. It is based on the 1927 play of the same name by Philip Barry."
   plot: "Jim Hutton and Mary Archer are liberal-minded lovers content to remain faithful to each other in spirit only without need of a marriage certificate. However, they eventually do wed. Among the wedding guests is the young composer Richard Parrish, hardly disguising his admiration for the bride, and Noel Farley, whose passion is exceeded only by the pain of losing Jim to another woman. A child is born to them. When Jim goes off to Europe on a business trip, Mary declines to accompany him. Noel, who owns a villa at Antibes, lures Jim into a rendezvous. Meanwhile, Mary has an affair with Richard. Learning of Jim's rendezvous, she considers a Paris divorce so as to marry Richard. When Jim unexpectedly returns, he tells Mary of his affair with a French woman. Mary is devastated, for she would never believe that her husband would actually sleep with another woman. In the end their mutual love is confirmed, and they decide to adopt traditional marriage morals and remain monogamous."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

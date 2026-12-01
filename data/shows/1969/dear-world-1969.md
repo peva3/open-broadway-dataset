@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4205"
 title: "Dear World"
 slug: "dear-world-1969"
@@ -606,6 +606,10 @@ wikipedia:
   summary: "Dear World is a musical with music and lyrics by Jerry Herman and book by Jerome Lawrence and Robert E. Lee. With its opening, Herman became the first composer-lyricist in history to have three productions running simultaneously on Broadway. It starred Angela Lansbury, who won the Tony Award for Leading Actress in a Musical in 1969 for her performance as the Countess Aurelia. \nBased on The Madwoman of Chaillot by French dramatist Jean Giraudoux, as adapted by Maurice Valency, the plot follows the eccentric Countess Aurelia and her struggles against the straitlaced authority figures in her life. She and her Chaillot cohort defend their Parisian neighborhood against scheming and corrupt developers. The forces of idealism, love, and poetry win over those of greed, materialism, and science."
   plot: "A corporation has discovered oil under the streets of Paris, directly under a bistro. The Countess Aurelia (known as The Madwoman of Chaillot) lives in the bistro's basement, driven mad because of a lost lover and reminiscing about her past. When the corporation decides to blow up the bistro to get the oil, a young executive, Julian, helps to foil the plan because he has fallen in love with Nina, the bistro's waitress. Aurelia lures the corporation executives to the underground in the sewer system."
   awards_text: null
+synopsis:
+  text: "When oil is discovered underneath the streets of Paris, and conniving industrialists plan to dig the city up to get at it, the people of Paris turn to Countess Aurelia, the Madwoman of Chaillot, to save them."
+  source: "playbill"
+  url: "https://playbill.com/production/dear-world-mark-hellinger-theatre-vault-0000005799"
 awards:
   - id: "tony-1969-actress-musical-00"
     award: "tony"
@@ -921,4 +925,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear World](https://en.wikipedia.org/wiki/Dear_World) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dear-world-mark-hellinger-theatre-vault-0000005799): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

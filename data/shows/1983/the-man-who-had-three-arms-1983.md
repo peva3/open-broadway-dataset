@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323801"
 title: "The Man Who Had Three Arms"
 slug: "the-man-who-had-three-arms-1983"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "The Man Who Had Three Arms is a two-act play for three actors by Edward Albee. The play ran briefly on Broadway in 1983."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

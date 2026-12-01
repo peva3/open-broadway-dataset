@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323193"
 title: "We Bombed in New Haven"
 slug: "we-bombed-in-new-haven-1968"
@@ -331,6 +331,10 @@ wikipedia:
   summary: "We Bombed in New Haven is a 1967 play by Joseph Heller. An anti-war black comedy, it is thematically linked in part to Heller's famous novel Catch-22.\nThe play opened on Broadway at the Ambassador Theatre on October 16, 1968, and closed on December 29, 1968, after 85 performances.\nThe play is heavily metatheatrical, being not only staged at but also set at the Ambassador Theatre, the actors playing actors appearing in a play at the Ambassador. This play-within-a-play concerns a strategic bombing squadron; the squadron commander frequently steps out of character to reassure the audience that they are only watching a play.\nThis conceit is carried to the point where the actors themselves exhibit confusion over whether they really are actors playing airmen, or actual airmen. For instance, in the second act, Henderson (played by Ron Leibman) is scheduled to be killed – he knows this, being familiar with the script, and is not worried; but then later, a corporal is killed on a mission, and Henderson is unable to find him offstage. Henderson worries that the corporal really has been killed, and that perhaps the \"play\" is reality.\nThis \"phantasmagoric world in which actors might not know …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323193-1969-outstanding-performance-00"
     award: "Outstanding Performance"

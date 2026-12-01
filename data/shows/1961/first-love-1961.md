@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321411"
 title: "First Love"
 slug: "first-love-1961"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "First Love is a 1795 sentimental comedy play by the British playwright Richard Cumberland. It was first performed at the Drury Lane Theatre in May 1795. Frederick Mowbray becomes the protector of Sabrina Rosny after her abandonment by Lord Sensitive.\nThe original Drury Lane cast included Richard Wroughton as Lord Sensitive, Thomas King as Sir Miles Mowbray, John Palmer as Frederick Mowbray, John Bannister as David, Robert Palmer as Mr Wrangle, Richard Suett as Billy Bustler, Elizabeth Farren as Lady Ruby, Jane Pope as Mrs Wrangle, Charlotte Tidswell as Mrs Kate, Dorothea Jordan as Sabrina Rosny and Ann Heard as Lady Ruby's Servant."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

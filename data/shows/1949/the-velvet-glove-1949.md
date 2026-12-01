@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321088"
 title: "The Velvet Glove"
 slug: "the-velvet-glove-1949"
@@ -156,6 +156,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321088-1950-theatre-world-award-00"
     award: "Theatre World Award"

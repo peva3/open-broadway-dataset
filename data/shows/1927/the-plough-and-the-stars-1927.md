@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314212"
 title: "The Plough and the Stars"
 slug: "the-plough-and-the-stars-1927"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "The Plough and the Stars is a four-act play by the Irish writer Seán O'Casey that was first performed on 8 February 1926 at the Abbey Theatre. It is set in Dublin and addresses the 1916 Easter Rising. The play's title references the Starry Plough flag which was used by the Irish Citizen Army.\nIt is the third play of O'Casey's well-known \"Dublin Trilogy\" – the other two being The Shadow of a Gunman (1923) and Juno and the Paycock (1924)."
   plot: "The first two acts take place in November 1915, looking forward to the liberation of Ireland. The last two acts are set during the Easter Rising, in April 1916."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

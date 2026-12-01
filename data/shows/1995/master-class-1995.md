@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311569"
 title: "Master Class"
 slug: "master-class-1995"
@@ -710,6 +710,10 @@ wikipedia:
   summary: "Master Class is a 1995 play by American playwright Terrence McNally, presented as a fictional master class by opera singer Maria Callas near the end of her life, in the 1970s. The play features incidental vocal music by Giuseppe Verdi, Giacomo Puccini, and Vincenzo Bellini. The play opened on Broadway in 1995, with stars Zoe Caldwell and Audra McDonald winning Tony Awards."
   plot: "The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher, is holding a singing master class. Alternately dismayed and impressed by the students before her, she retreats into recollections about her own life and career. Included in her musings are her fierce hatred of her rivals, the unforgiving press that savaged her early performances, her triumphs at La Scala, and her relationship with Aristotle Onassis. The play culminates in a monologue about the sacrifices made in the name of art."
   awards_text: "Master Class won both the 1996 Drama Desk Award for Outstanding New Play and the 1996 Tony Award for Best Play. Zoe Caldwell won the 1996 Tony Award for Actress in a Play, and Audra McDonald won the 1996 Tony Award for Featured Actress in a Play.\nThe 2011 Broadway production was nominated for Best Revival of a Play at the 66th Tony Awards."
+synopsis:
+  text: "Terrence McNally's Tony Award-winning play is based on the legendary series of master classes given by opera diva Maria Callas at Juilliard. In the play, Callas berates her students as much as she encourages them and confronts the disappointments in her own life and her relationship with the shipping tycoon Aristotle Onassis."
+  source: "playbill"
+  url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
 awards:
   - id: "tony-1996-actress-play-00"
     award: "tony"
@@ -831,7 +835,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
-  - id: "playbill-311569-1996-outstanding-actress-in-a-play-00"
+  - id: "playbill-311569-1996-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1996
     category: "Outstanding Actress in a Play"
@@ -1094,6 +1098,7 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

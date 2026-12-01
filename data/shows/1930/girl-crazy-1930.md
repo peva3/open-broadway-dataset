@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4781"
 title: "Girl Crazy"
 slug: "girl-crazy-1930"
@@ -650,6 +650,10 @@ wikipedia:
   summary: "Girl Crazy is a 1930 musical by George Gershwin with lyrics by Ira Gershwin and book by Guy Bolton and John McGowan. Co-leads Ginger Rogers and Ethel Merman made their stage debuts in the first production and Rogers became an overnight star. \nRich in song, it follows the story of spoiled rich boy Danny Churchill, who has been sent to fictional Custerville, Arizona, to manage his family's ranch. His father wants him there to focus on matters more serious than alcohol and women but Danny turns the place into a dude ranch, importing showgirls from Broadway and hiring Kate Forthergill (Merman's role) as entertainer. Visitors come from both coasts and Danny falls in love with the local postmistress, Molly Gray (Rogers' role).\nThree subsequent film adaptations adjusted the plot. The most notable, Girl Crazy (1943 film), starred Mickey Rooney and Judy Garland, with the latter playing a combined Kate and Molly."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

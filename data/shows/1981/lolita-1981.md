@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323733"
 title: "Lolita"
 slug: "lolita-1981"
@@ -293,6 +293,10 @@ wikipedia:
   summary: "Lolita is a play adapted by Edward Albee from Vladimir Nabokov's 1955 novel of the same name. The troubled production opened at the Brooks Atkinson Theatre on Broadway on March 19, 1981, after 31 previews and closed after only 12 performances.\nAlbee later insisted, \"My adaptation of Nabokov's Lolita, of course, was never done on Broadway. Something called Lolita with my name attached to it was produced on Broadway, but it was not my adaptation of Nabokov's Lolita. The one really truly ugly theater experience I have had in a long and reasonably happy career was the experience of losing control of the production of that play.\" The full text of Albee's adaptation of Lolita, with copyright dates of 1979, 1980, and 1984, was published in the third volume of his collected plays. In his introduction he noted, \"no one who saw the execrable production the play received on Broadway could penetrate through it to the homage I was paying Nabokov.\"\nFrank Rich in his New York Times review wondered why the play even opened after \"weeks of delays\" as it was \"the kind of embarrassment that audiences do not quickly forget or forgive.\" Rich said the least of its sins were incompetence, being boring, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

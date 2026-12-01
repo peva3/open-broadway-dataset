@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323215"
 title: "Last of the Red Hot Lovers"
 slug: "last-of-the-red-hot-lovers-1969"
@@ -271,6 +271,10 @@ wikipedia:
   summary: "Last of the Red Hot Lovers is a comedy by Neil Simon. It premiered on Broadway in 1969."
   plot: null
   awards_text: null
+synopsis:
+  text: "Last of the Red Hot Lovers will have you laughing from start to finish. Barney Cashman believes life is passing him by (maybe a mid-life crisis?) so he sets out to put some excitement into his life. His mother’s apartment is empty one afternoon each week, so he decides seduction—with three uniquely comedic women—is the answer. His failed attempts lead to hilarious results as Barney discovers he may not actually be the Last of the Red Hot Lovers. Neil Simon’s hit comedy is a guaranteed laugh-out-loud romantic romp!"
+  source: "playbill"
+  url: "https://playbill.com/production/last-of-the-red-hot-lovers-eugene-oneill-theatre-vault-0000004725"
 awards:
   - id: "tony-1970-actor-play-01"
     award: "tony"
@@ -343,7 +347,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -521,14 +524,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Last of the Red Hot Lovers will have you laughing from start to finish. Barney Cashman believes life is passing him by (maybe a mid-life crisis?) so he sets out to put some excitement into his life. His mother’s apartment is empty one afternoon each week, so he decides seduction—with three uniquely comedic women—is the answer. His failed attempts lead to hilarious results as Barney discovers he may not actually be the Last of the Red Hot Lovers. Neil Simon’s hit comedy is a guaranteed laugh-out-loud romantic romp!
+
+*Synopsis from [Playbill](https://playbill.com/production/last-of-the-red-hot-lovers-eugene-oneill-theatre-vault-0000004725).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -538,4 +542,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Last of the Red Hot Lovers](https://en.wikipedia.org/wiki/Last_of_the_Red_Hot_Lovers) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/last-of-the-red-hot-lovers-eugene-oneill-theatre-vault-0000004725): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

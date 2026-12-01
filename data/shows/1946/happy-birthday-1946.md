@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9170"
 title: "Happy Birthday"
 slug: "happy-birthday-1946"
@@ -311,6 +311,10 @@ wikipedia:
   summary: "Happy Birthday is a comedic stage play written by American playwright Anita Loos. The play premiered on Broadway at the Broadhurst Theatre in 1946. The show was nominated for two Tony Awards, Best Costumes by Lucinda Ballard and Best Lead Actress in a Play for Helen Hayes, who won the award as Addie Bemis. The plays tells the story of a librarian and her escapades when she decides to have a night on the town."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1947-actress-play-01"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17"
 title: "POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive"
 slug: "potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-2022"
@@ -429,6 +429,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s just another (omg, wtf, lmfao) day at 1600 Pennsylvania Ave. When a White House PR nightmare spins into a legit sh*tshow, seven brilliant and beleaguered women must risk life, liberty, and the pursuit of sanity to keep the commander-in-chief out of trouble. POTUS, or Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive is a bawdy and irreverent look at sex, politics and the women in charge of the man in charge of the free world. Who knew that global crisis is always just a four-letter word away."
+  source: "playbill"
+  url: "https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022"
 awards:
   - id: "tony-2022-best-performance-by-an-actress-in-a-featured-role-in-a-play-02"
     award: "tony"
@@ -490,7 +494,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022"
-  - id: "playbill-pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17-2022-distinguished-performance-00"
+  - id: "playbill-pb-potusorbehindeverygreatdumbassaresevenwo-2022-04-17-2022-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2022
     category: "Distinguished Performance"
@@ -530,7 +534,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -725,12 +728,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s just another (omg, wtf, lmfao) day at 1600 Pennsylvania Ave. When a White House PR nightmare spins into a legit sh*tshow, seven brilliant and beleaguered women must risk life, liberty, and the pursuit of sanity to keep the commander-in-chief out of trouble. POTUS, or Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive is a bawdy and irreverent look at sex, politics and the women in charge of the man in charge of the free world. Who knew that global crisis is always just a four-letter word away.
+
+*Synopsis from [Playbill](https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -741,6 +745,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

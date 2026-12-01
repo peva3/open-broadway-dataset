@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2686"
 title: "Pickwick"
 slug: "pickwick-1965"
@@ -775,6 +775,10 @@ wikipedia:
   summary: "Pickwick is a musical with a book by Wolf Mankowitz, music by Cyril Ornadel, and lyrics by Leslie Bricusse. Based on the 1837 novel The Pickwick Papers by Charles Dickens, it is set in and around London and Rochester in 1828.\nProduced by Bernard Delfont, Pickwick premiered in the West End in 1963, with Harry Secombe in the lead role and choreography by Gillian Lynne."
   plot: "Set in England in 1828, the story centres on wealthy Samuel Pickwick and his valet Sam Weller, who are in a debtors' prison where they recall the misadventures that led to their imprisonment.\nOn the previous Christmas Eve, Pickwick introduced his friend Wardle, Wardle's daughters, Emily and Isabella, and their Aunt Rachael to Nathaniel Winkle, Augustus Snodgrass, and Tracy Tupman, three members of the Pickwick Club. They were soon joined by Alfred Jingle, who tricked Tupman into paying for his ticket to a ball that evening. Upon learning Rachael is an heiress, Jingle set out to win her hand and eventually succeeded.\nPickwick engages Sam Weller as his valet and, through a series of misunderstandings, he inadvertently leads his landlady, Mrs. Bardell, to believe he has proposed marriage to her. Pickwick is charged with breach of promise and hauled into court, where he is found guilty as charged and sentenced to prison when he stubbornly refuses to pay her compensation."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actor-musical-03"
     award: "tony"

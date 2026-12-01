@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-stephensondheimsoldfriends-2025-03-30"
 title: "Stephen Sondheim's Old Friends"
 slug: "stephen-sondheim-s-old-friends-2025"
@@ -511,6 +511,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A tribute revue to late musical theatre trailblazer Stephen Sondheim."
+  source: "playbill"
+  url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
 awards:
   - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-outstanding-sound-design-of-a-musical-00"
     award: "Outstanding Sound Design of a Musical"
@@ -557,7 +561,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
-  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-00"
+  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2025
     category: "Distinguished Performance"
@@ -584,7 +588,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -810,13 +813,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A tribute revue to late musical theatre trailblazer Stephen Sondheim.
+
+*Synopsis from [Playbill](https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -827,5 +831,6 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

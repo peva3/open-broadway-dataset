@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321334"
 title: "Don Juan"
 slug: "don-juan-1958"
@@ -242,6 +242,10 @@ wikipedia:
   summary: "Don Juan (Spanish: [doŋ ˈxwan]), also known as Don Giovanni (Italian), is a legendary fictional Spanish libertine who devotes his life to seducing women. \nThe original version of the story of Don Juan appears in the 1630 play El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest) by Tirso de Molina. The play includes most of the elements found and later adapted in subsequent works, including the setting (Seville), the characters (Don Juan, his servant, his love interest, and her father, whom he kills), moralistic themes (honor, violence and seduction, vice and retribution), and the dramatic, supernatural ending in which Don Juan dines with and is then dragged down to hell by the stone statue of the father he had previously slain. Tirso de Molina's play was subsequently adapted into numerous plays and poems, of which the most famous include a 1665 play, Dom Juan, by Molière; a 1787 opera, Don Giovanni, with music by Mozart and a libretto by Lorenzo da Ponte largely adapting Tirso de Molina's play; a satirical and epic poem, Don Juan, by Lord Byron; and Don Juan Tenorio, a romantic play by José Zorrilla.\nBy linguistic extension, from the name of …"
   plot: "There have been many versions of the Don Juan story, but the basic outline remains the same: Don Juan is a wealthy Andalusian libertine who devotes his life to seducing women. He takes great pride in his ability to seduce women of all ages and stations in life, and he often disguises himself and assumes other identities in order to seduce women. The aphorism that Don Juan lives by is: \"Tan largo me lo fiáis\" (translated as \"What a long term you are giving me!\"). This is his way of indicating that he is young and that death is still distant—he thinks he has plenty of time to repent later for his sins.\nHis life is also punctuated with violence and gambling, and in most versions he kills a man: Don Gonzalo (the Commendatore), the father of Doña Ana, a girl he has seduced. This murder leads to the famous \"last supper\" scene, where Don Juan invites a statue of Don Gonzalo to dinner. There are different versions of the outcome: in some versions Don Juan dies, having been denied salvation by God; in other versions he willingly goes to Hell, having refused to repent; in some versions Don Juan asks for and receives a divine pardon."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321334-1959-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311868"
 title: "Voices in the Dark"
 slug: "voices-in-the-dark-1999"
@@ -324,6 +324,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A radio talk-show host is menaced by a threatening caller in John Pielmeier's thriller."
+  source: "playbill"
+  url: "https://playbill.com/production/voices-in-the-dark-longacre-theatre-vault-0000006860"
 awards: []
 source_material:
   work: null
@@ -334,7 +338,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -516,12 +519,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A radio talk-show host is menaced by a threatening caller in John Pielmeier's thriller.
+
+*Synopsis from [Playbill](https://playbill.com/production/voices-in-the-dark-longacre-theatre-vault-0000006860).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -531,4 +535,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/voices-in-the-dark-longacre-theatre-vault-0000006860): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

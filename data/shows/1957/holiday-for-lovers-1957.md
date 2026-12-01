@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321284"
 title: "Holiday for Lovers"
 slug: "holiday-for-lovers-1957"
@@ -198,6 +198,10 @@ wikipedia:
   summary: "Holiday for Lovers is a 1957 play written by Ronald Alexander. It opened on Broadway on February 14, 1957, and closed after 100 performances on May 11, 1957. It was later adapted into the 1959 film Holiday for Lovers."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

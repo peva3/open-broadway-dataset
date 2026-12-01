@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8317"
 title: "Paul Sills' Story Theatre"
 slug: "paul-sills-story-theatre-1970"
@@ -289,6 +289,10 @@ wikipedia:
   summary: "Paul Sills' Story Theatre is a play with music, adapted from fairy tales collected by the Brothers Grimm and Aesop's Fables."
   plot: null
   awards_text: "Source: Playbill\n\nTony Award\nBest Play (Produced by Zev Buffman) (nominee)\nBest Featured Actor in a Play—Paul Sand (winner)\nBest Lighting Design—H. R. Poindexter (winner)\nDrama Desk Award\nOutstanding Performance—Paul Sand (winner)\nOutstanding Director—Adapted and Directed by Paul Sills (winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-actor-featured-role-play-00"
     award: "tony"

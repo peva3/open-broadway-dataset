@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311813"
 title: "84 Charing Cross Road"
 slug: "84-charing-cross-road-1982"
@@ -236,6 +236,10 @@ wikipedia:
   summary: "84, Charing Cross Road is a 1970 non-fiction book by Helene Hanff. It is an epistolary memoir composed of letters from the twenty-year correspondence between the author and Frank Doel, chief buyer for Marks & Co antiquarian booksellers, and others, located at the eponymous address in London. It was later adapted into a 1975 television play, a 1976 radio drama, a 1981 stage play, and a 1987 film."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

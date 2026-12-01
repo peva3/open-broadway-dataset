@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2292"
 title: "Revenge With Music"
 slug: "revenge-with-music-1934"
@@ -577,6 +577,10 @@ wikipedia:
   summary: "Revenge with Music is a musical comedy with book and lyrics by Howard Dietz and music by Arthur Schwartz, that opened on Broadway in 1934. This was the first \"book\" musical by Dietz and Schwartz."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

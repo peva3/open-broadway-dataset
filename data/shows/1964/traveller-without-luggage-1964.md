@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323112"
 title: "Traveller Without Luggage"
 slug: "traveller-without-luggage-1964"
@@ -267,6 +267,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actress-featured-role-play-01"
     award: "tony"

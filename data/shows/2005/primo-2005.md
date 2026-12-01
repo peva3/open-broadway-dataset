@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11400"
 title: "Primo"
 slug: "primo-2005"
@@ -237,6 +237,10 @@ wikipedia:
   summary: "Primo is a 2005 film directed by Richard Wilson, starring the BAFTA-nominated Antony Sher and broadcast by HBO and the BBC.\nThis film is a recording of the Royal National Theatre production of the play Primo, also directed by Wilson. Adapted by Antony Sher from If This Is a Man, also known as  Survival in Auschwitz (1947) by Primo Levi, it is a monologue told as a memoir by an older Primo looking back at his life in Auschwitz.\nSet designer Hildegard Bechtler devised a symbolist set consisting of a single bare wall and a lone chair with variations in lighting.\nBritish composer, Jonathan Goldstein, was nominated for an Ivor Novelllo award for the score to the film.\nWilson and Sher travelled to Auschwitz whilst researching the play. Sher was confined in the back of a lorry and German actors were hired to shout out orders to him in order to give him some feel of the powerlessness and confusion Levi experienced during his incarceration. Sher said that he found the play terribly draining; he refused to extend the play or to tour with it."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11400-2006-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -268,7 +272,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
-  - id: "playbill-11400-2006-outstanding-solo-performance-00"
+  - id: "playbill-11400-2006-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2006
     category: "Outstanding Solo Performance"

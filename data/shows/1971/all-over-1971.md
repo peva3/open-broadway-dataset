@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321686"
 title: "All Over"
 slug: "all-over-1971"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "All Over is a two-act play written in 1970 by Edward Albee. He had originally developed it in 1967 as a short play entitled Death, the second half of a projected double bill with another play called Life (which later became Seascape)."
   plot: "A wife and mistress are waiting for the death of the man they both love. Their great love is a man who is wealthy and famous. The wife and mistress form an alliance in a ritual of the death watch."
   awards_text: "Tony Award, Best Actress in a Play\nColleen Dewhurst (nominee)\nDrama Desk Award, Outstanding Performance\nColleen Dewhurst (winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actress-play-02"
     award: "tony"

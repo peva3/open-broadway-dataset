@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330424"
 title: "Scandalous"
 slug: "scandalous-2012"
@@ -646,6 +646,10 @@ wikipedia:
   summary: "Scandalous: The Life and Trials of Aimee Semple McPherson is a musical with a book and lyrics by Kathie Lee Gifford and music by David Pomeranz and David Friedman. The musical has had productions in 2005 at the White Plains, New York Performing Arts Center, at the Signature Theatre in 2007, in 2011 at the 5th Avenue Theatre in Seattle and in 2012 on Broadway. The musical is based on the life of Aimee Semple McPherson."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2013-actress-musical-02"
     award: "tony"

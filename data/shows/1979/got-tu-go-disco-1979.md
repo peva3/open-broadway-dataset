@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4874"
 title: "Got Tu Go Disco"
 slug: "got-tu-go-disco-1979"
@@ -519,6 +519,10 @@ wikipedia:
   summary: "Got tu Go Disco is a musical with music and lyrics by Kenny Lehman, John Davis, Ray Chew, Nat Adderley Jr., Thomas Jones, Wayne Morrison, Steve Boston, Eugene Narmore, Betty Rowland, Jerry Powell and a book by John Zodrow. Following nine previews, the show opened on Broadway in June 1979, where it ran for eight performances.\nThe plot adapts the Cinderella story to a nightclub setting, as the young woman Cassette sells clothes by day and becomes queen of the dancefloor by night."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

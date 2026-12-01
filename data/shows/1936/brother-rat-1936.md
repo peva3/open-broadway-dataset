@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316374"
 title: "Brother Rat"
 slug: "brother-rat-1936"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "Brother Rat is a 1938 American comedy drama film about cadets at Virginia Military Institute in Lexington, Virginia, directed by William Keighley, and starring Ronald Reagan, Priscilla Lane, Eddie Albert (in his film debut), Jane Wyman, and Wayne Morris.\nThe film is an adaptation of the successful Broadway play of the same name written by two former VMI cadets, John Monks, Jr. and Fred Finklehoffe, which ran for 577 performances between December 1936 and April 1938. Albert and supporting actor William Tracy reprised their roles from the stage productions.\nAfter the film's production, Reagan married Wyman in 1940. The title refers to the term used for cadets in their first year at the institute.  Scenes of the film were shot on site in Lexington on the institute's historic parade ground, and the baseball game scene was filmed at Alumni Memorial Field."
   plot: "At the Virginia Military Institute, roommates Billy Randolph (Wayne Morris), Dan Crawford (Ronald Reagan) and Bing Edwards (Eddie Albert) are three good-natured troublemakers who are trying to clean up their act in the weeks leading up to graduation. Still, try as they might, they cannot seem to stop breaking the rules, which include sneaking girlfriends on campus, and pawning the college's valuable sword to get money to bet on a baseball game. When the secretly married Edwards learns his wife (Jane Bryan) is pregnant, his preoccupation leads to events that really send everything out of order."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

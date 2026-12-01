@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
 title: "A Beautiful Noise, The Neil Diamond Musical"
 slug: "a-beautiful-noise-the-neil-diamond-musical-2022"
@@ -975,6 +975,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "With his first break into songwriting in the 1960s and his meteoric rise in the 1970s, and plenty of crushing disappointments and heart-stopping triumphs along the way, Neil Diamond has maintained an almost unthinkable level of superstardom for five straight decades. How did a poor Jewish kid from Brooklyn become one of the most universally adored showmen of all time? There’s only one way to tell it: a musical set to his era-defining smash hits that entranced the world."
+  source: "playbill"
+  url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
 awards:
   - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-choreography-in-a-broadway-show-00"
     award: "Outstanding Choreography in a Broadway Show"
@@ -1006,7 +1010,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
-  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2023
     category: "Outstanding Dancer in a Broadway Show"
@@ -1066,7 +1070,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
-  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-01"
     award: "Outstanding Featured Performance in a Musical"
     year: 2023
     category: "Outstanding Featured Performance in a Musical"
@@ -1138,7 +1142,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No cast credits recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1394,13 +1397,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+With his first break into songwriting in the 1960s and his meteoric rise in the 1970s, and plenty of crushing disappointments and heart-stopping triumphs along the way, Neil Diamond has maintained an almost unthinkable level of superstardom for five straight decades. How did a poor Jewish kid from Brooklyn become one of the most universally adored showmen of all time? There’s only one way to tell it: a musical set to his era-defining smash hits that entranced the world.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No cast credits recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1411,5 +1415,6 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

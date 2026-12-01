@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8308"
 title: "Robert and Elizabeth"
 slug: "robert-and-elizabeth"
@@ -69,6 +69,10 @@ wikipedia:
   summary: "Robert and Elizabeth is a musical with music by Ron Grainer and book and lyrics by Ronald Millar.  The story is based on an unproduced musical titled The Third Kiss by Judge Fred G. Moritt, which in turn was adapted from the play The Barretts of Wimpole Street by Rudolph Besier.  It is an operetta-style musical which tells the story of the romance and elopement of poets Robert Browning and Elizabeth Barrett. The original 1964 London production was a success, starring John Clements as Barrett, June Bronhill as Elizabeth and Keith Michell as Robert.  Several revivals have followed."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

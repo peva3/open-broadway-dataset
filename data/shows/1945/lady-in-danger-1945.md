@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320895"
 title: "Lady in Danger"
 slug: "lady-in-danger-1945"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Lady in Danger may refer to:\n\nLady in Danger (film), a 1934 British comedy thriller film\nLady in Danger (stage play), a 1942 play by Max Afford\nLady in Danger (radio drama), a 1955 Australian radio play based on the stage play\nLady in Danger (TV play), a 1959 Australian television play based on the stage play"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

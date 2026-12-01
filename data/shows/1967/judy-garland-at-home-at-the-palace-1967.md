@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2707"
 title: "Judy Garland 'At Home at the Palace'"
 slug: "judy-garland-at-home-at-the-palace-1967"
@@ -146,6 +146,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2427"
 title: "Early to Bed"
 slug: "early-to-bed-1943"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "Early to Bed is a musical produced by Richard Kollmar with music by Fats Waller, and lyrics and book by George Marion Jr. The comic farce takes place in a brothel in Martinique, which various visitors arriving for an international athletics competition mistake for a finishing school. The madam attempts to maintain this misapprehension while various characters have romantic dalliances.\nIt premiered in Boston, Massachusetts, in 1943 before moving to Broadway for a year-long run, and it subsequently went on tour. Much of the original material for Early to Bed was lost after the tour, including four of its songs, and no cast recordings exist due to the 1942–1944 musicians' strike. Some of its songs were published as sheet music, and Waller recorded versions of some of them himself, but he died suddenly during the Broadway run. Two of its songs feature in the 1978 revue Ain't Misbehavin', and the show was reconstructed and performed as a small-scale revival in 2009.\nEarly to Bed received highly positive reviews, with critics praising the performances and visual elements. Waller's music received a more mixed reception, and the plot, though one-dimensional, was considered …"
   plot: "Each of the two acts of Early to Bed is framed as a flashback being narrated by a character named O'Connor in a present-day New York bar. The action takes place in interwar Martinique. El Magnifico, an ageing Spanish bullfighter, is travelling to the \"Pan-American Goodwill Games\" with his son, Pablo, and his valet, Pooch, when his car breaks down. The son is hit by another car and is taken to recover at the Angry Pigeon, a bordello run by Rowena, a former schoolteacher. The woman who was driving, a nightclub dancer named Lois who was travelling to a gig, is also injured, and is taken to the Angry Pigeon as well. The pair fall in love. El Magnifico and Rowena have had a romantic affair in the past, and still feel a connection, and Pooch and Rowena's maid Lily-Ann are also attracted to each other.\nAt the Angry Pigeon is a newly hired prostitute named Eileen – of all the newcomers, she is the only one who understands that the Angry Pigeon is a brothel, with all the others assuming it is a finishing school. Rowena keeps the true nature of the establishment hidden in order to continue wooing El Magnifico. Presently, the California State University track team arrive in the area for the Goodwill Games, and El Magnifico invites them to stay at the Angry Pigeon. Together with the prostitutes they build a parade float for the Games, but the effort expended on building it, and interacting with the prostitutes, leads to the team losing. President Roosevelt congratulates them via radio regardless, assuming that they deliberately allowed the other countries to win, and the Martinique mayor acknowledges Rowena and the Angry Pigeon for their role. All the couples are united."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

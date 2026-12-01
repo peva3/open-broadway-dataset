@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5331"
 title: "Jimmy"
 slug: "jimmy-1969"
@@ -695,6 +695,10 @@ wikipedia:
   summary: "Jimmy is a musical with a score by Bill Jacob, lyrics by Patti Jacob, dance arrangements by John Berkman, and a book by Melville Shavelson and Morrie Ryskind.  The musical describes the rise and fall of New York City Mayor Jimmy Walker, whose career was marred by corruption. It was a romanticized version of Walker's tenure as mayor, as presented in the 1957 film Beau James, starring Bob Hope. The film came from a biography of Walker, also titled Beau James, written by Gene Fowler.\nJimmy had a brief Broadway run from October 1969 to January 1970, starring Frank Gorshin as Walker, Anita Gillette as Betty Compton, and Julie Wilson. Jack L. Warner and Don Saxon produced the original Broadway production under the direction of Joseph Anthony. It closed after 8 previews and 84 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-costume-designer-02"
     award: "tony"

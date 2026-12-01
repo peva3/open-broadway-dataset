@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312320"
 title: "The Venetian Twins"
 slug: "the-venetian-twins-1968"
@@ -210,6 +210,10 @@ wikipedia:
   summary: "The Venetian Twins (Italian: I due gemelli veneziani, or \"The two Venetian twins\") is a 1747 play by Carlo Goldoni, based on Plautus's Menaechmi.\nIt was performed by Il Teatro Stabile of Genoa at the 1965 Edinburgh International Festival, directed by Luigi Squarzina and starring the celebrated Italian actor Alberto Lionello as the two twins. More recent productions include one at the Watermill Theatre and a 1993 production directed by Michael Bogdanov for the Royal Shakespeare Company.\n  The play has also been adapted and staged as a 1979 Australian two-act musical comedy. The play was performed by Greene Shoots Theatre at the Edinburgh Fringe Festival at C Venues (main) in August 2010. Shakespeare & Company (Massachusetts) presented the play in English as part of its outdoor Bankside Festival, June 29-August 27, 2011, at Lenox, Massachusetts."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321466"
 title: "One Flew Over the Cuckoo's Nest"
 slug: "one-flew-over-the-cuckoo-s-nest-1963"
@@ -319,6 +319,10 @@ wikipedia:
   summary: "One Flew Over the Cuckoo's Nest may refer to:\n\nOne Flew Over the Cuckoo's Nest (novel), a 1962 novel by Ken Kesey\nOne Flew Over the Cuckoo's Nest (play), a 1963 stage adaptation of the novel starring Kirk Douglas\nOne Flew Over the Cuckoo's Nest (film), a 1975 film adaptation of the novel starring Jack Nicholson"
   plot: null
   awards_text: null
+synopsis:
+  text: "Mental hospital patient Randle McMurphy leads a revolt against cold Nurse Ratched in this stage adaptation of the Ken Kesey novel."
+  source: "playbill"
+  url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-cort-theatre-vault-0000003523"
 awards: []
 source_material:
   work: null
@@ -330,7 +334,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -498,13 +501,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Mental hospital patient Randle McMurphy leads a revolt against cold Nurse Ratched in this stage adaptation of the Ken Kesey novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/one-flew-over-the-cuckoos-nest-cort-theatre-vault-0000003523).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -515,3 +519,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/one-flew-over-the-cuckoos-nest-cort-theatre-vault-0000003523): production synopsis.

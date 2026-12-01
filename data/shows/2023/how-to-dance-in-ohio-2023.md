@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-howtodanceinohio-2023-11-19"
 title: "How to Dance in Ohio"
 slug: "how-to-dance-in-ohio-2023"
@@ -628,6 +628,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on the award-winning HBO documentary, How to Dance in Ohio is a heart-filled new musical exploring the need to connect and the courage it takes to step out into the world. At a group counseling center in Columbus, Ohio, seven autistic young adults prepare for a spring formal dance–a rite of passage that breaks open their routines and sets off hilarious and heartbreaking encounters with love, stress, excitement, and independence. How to Dance in Ohio is a story about people standing on the cusp of the next phase of their lives, facing their hopes and fears, ready to make a very big first move…and dance."
+  source: "playbill"
+  url: "https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023"
 awards:
   - id: "playbill-pb-howtodanceinohio-2023-11-19-2024-outstanding-lead-performer-in-a-musical-00"
     award: "Outstanding Lead Performer in a Musical"
@@ -743,7 +747,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -974,11 +977,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on the award-winning HBO documentary, How to Dance in Ohio is a heart-filled new musical exploring the need to connect and the courage it takes to step out into the world. At a group counseling center in Columbus, Ohio, seven autistic young adults prepare for a spring formal dance–a rite of passage that breaks open their routines and sets off hilarious and heartbreaking encounters with love, stress, excitement, and independence. How to Dance in Ohio is a story about people standing on the cusp of the next phase of their lives, facing their hopes and fears, ready to make a very big first move…and dance.
+
+*Synopsis from [Playbill](https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -989,5 +993,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/how-to-dance-in-ohio-broadway-belasco-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

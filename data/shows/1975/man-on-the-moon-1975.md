@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2793"
 title: "Man on the Moon"
 slug: "man-on-the-moon-1975"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Man on the Moon is a 1975 musical written by John Phillips of the Mamas & The Papas and directed by Paul Morrissey. It was produced by Andy Warhol with Richard Turley. The production opened at the Little Theatre in New York City on January 29, 1975, following an extended preview run, and closed after two performances. \nThe musical follows an American astronaut who leads a mission of interplanetary dignitaries to prevent the destruction of the universe by a bomb planted on the Moon by an evil scientist. \nIn 2009, a cast album was released through Varèse Sarabande."
   plot: "Set on Earth, the Moon, and Canis Minor, the story revolves around the evil scientist Dr. Bomb, head of the United States space program, who plans to blow up the Moon. He is aided by the diminutive Leroy, a \"part-man and part big-red box\" human bomb."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

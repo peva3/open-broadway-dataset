@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-justforus-2023-06-25"
 title: "Just For Us"
 slug: "just-for-us-2023"
@@ -210,6 +210,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In the wake of a string of anti-Semitic threats pointed in his direction online, standup comic Edelman decides to go straight to the source; specifically, Queens, where he covertly attends a meeting of White Nationalists and comes face-to-face with the people behind the keyboards. What happens next forms the backbone of the shockingly relevant, utterly hilarious, and only moderately perspirant stories that comprise Just For Us."
+  source: "playbill"
+  url: "https://playbill.com/production/just-for-us-broadway-hudson-theatre-2023"
 awards:
   - id: "playbill-pb-justforus-2023-06-25-2024-distinguished-performance-00"
     award: "Distinguished Performance"
@@ -238,7 +242,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -389,13 +392,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In the wake of a string of anti-Semitic threats pointed in his direction online, standup comic Edelman decides to go straight to the source; specifically, Queens, where he covertly attends a meeting of White Nationalists and comes face-to-face with the people behind the keyboards. What happens next forms the backbone of the shockingly relevant, utterly hilarious, and only moderately perspirant stories that comprise Just For Us.
+
+*Synopsis from [Playbill](https://playbill.com/production/just-for-us-broadway-hudson-theatre-2023).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -406,5 +410,6 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/just-for-us-broadway-hudson-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

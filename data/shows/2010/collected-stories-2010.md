@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324660"
 title: "Collected Stories"
 slug: "collected-stories-2010"
@@ -315,6 +315,10 @@ wikipedia:
   summary: "Collected Stories is a play by Donald Margulies which premiered at South Coast Repertory in 1996, and was presented on Broadway in 2010. \nThe play was a Pulitzer Prize finalist in 1997."
   plot: "Ruth Steiner is a teacher and respected short story writer. Her student and protégée is Lisa Morrison. Over the course of six years, Lisa journeys from insecure student to successful writer.  After publishing a well-received collection of short stories, Lisa writes a novel based on Ruth's affair with the poet Delmore Schwartz. The women deal with the moral dilemma of whether a person's life events are suitable for another to use in their own creative process.\nAlthough Delmore Schwartz was a real-life poet and short-story writer, the characters of \"Ruth Steiner\" and \"Lisa\" are both entirely fictional. Margulies, who teaches playwrighting at Yale University, knows that \"mentors and protégés exist everywhere.\"\nCollected Stories was inspired by the literary scandal revealed through Stephen Spender's now-famous letter to The New York Times (Sept. 4, 1994), in which he accused American novelist, David Leavitt, of plagiarizing Stephen’s 1951 novel World Within World, especially its “literary structure, character development, dialogue and plot” in his 1993 novel, While England Sleeps."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2010-actress-play-02"
     award: "tony"

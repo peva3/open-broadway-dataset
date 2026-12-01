@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322969"
 title: "Patate"
 slug: "patate-1958"
@@ -152,6 +152,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322969-1959-theatre-world-award-00"
     award: "Theatre World Award"

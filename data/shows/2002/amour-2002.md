@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3178"
 title: "Amour"
 slug: "amour-2002"
@@ -452,6 +452,10 @@ wikipedia:
   summary: "Amour is a musical fantasy with an English book and lyrics by Jeremy Sams, music by Michel Legrand, and original French lyrics by Didier Van Cauwelaert, who also wrote the original French libretto.\nThe musical is adapted from the 1943 short story Le Passe-Muraille by Marcel Aymé and set in Paris shortly after World War II. It centers on a shy, unassuming clerk who develops the ability to walk through walls, and who challenges himself to stick to his moral center and change others' lives, and his own, as a result."
   plot: "In Paris after World War II, a shy, unassuming \"invisible\" civil servant, Dusoleil, lives alone and works in a dreary office under a tyrannical boss. His lazy co-workers are unhappy because Dusoleil is a hard worker who finishes his work early. To pass the time, he writes letters to his mother and daydreams about the beautiful Isabelle. Isabelle is kept locked away by her controlling husband, the prosecutor-general with an unsavory past. When Dusoleil miraculously gains the ability to walk through walls, he begins to steal from the rich and give to the poor. He also gains the self-confidence to woo Isabelle, who is intrigued by the news stories about Passepartout, a mysterious criminal who can walk through walls.\nDusoleil's life, as well as Isabelle's and the other characters, takes a rich and, for a while, romantic turn. As Dusoleil admits to being Passepartout, he is put on trial in front of the prosecutor. Before the trial progresses, Isabelle reveals her husband's secret—that he was a Nazi collaborator. Dusoleil is pardoned and he spends one romantic night with Isabelle. When he takes pills that the doctor has given him, mistaking them for aspirin, he loses his magic power. He becomes stuck mid-leap in a wall, and his memory is carried on in story and song."
   awards_text: null
+synopsis:
+  text: "An unassuming French civil servant discovers he can walk through walls and tries to use the gift to do good deeds and win his lady love, in this whimsical musical from Michel Legrand and Jeremy Sams."
+  source: "playbill"
+  url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
 awards:
   - id: "tony-2003-actor-musical-02"
     award: "tony"
@@ -1024,6 +1028,7 @@ Dusoleil's life, as well as Isabelle's and the other characters, takes a rich an
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amour (musical)](https://en.wikipedia.org/wiki/Amour_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/amour-music-box-theatre-vault-0000002571): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

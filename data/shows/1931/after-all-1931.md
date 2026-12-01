@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314627"
 title: "After All"
 slug: "after-all-1931"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "After All is a 1929 play by the British writer John Van Druten. After a West End run at the Apollo Theatre it transferred to Broadway in 1931."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

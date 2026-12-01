@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11532"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1997"
@@ -515,6 +515,10 @@ wikipedia:
   summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
   plot: null
   awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
+synopsis:
+  text: "Frances Goodrich and Albert Hackett's play is based on the true story of a young Jewish girl who kept a diary of her time hiding from the Nazis in an attic of her father's office during World War II."
+  source: "playbill"
+  url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
 awards:
   - id: "tony-1998-actress-featured-role-play-02"
     award: "tony"
@@ -591,7 +595,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
-  - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
@@ -621,7 +625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
-  - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 1998
     category: "Outstanding Featured Actress in a Play"
@@ -644,7 +648,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -875,12 +878,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Frances Goodrich and Albert Hackett's play is based on the true story of a young Jewish girl who kept a diary of her time hiding from the Nazis in an attic of her father's office during World War II.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -888,6 +892,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

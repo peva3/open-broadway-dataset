@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311686"
 title: "Ma Rainey's Black Bottom"
 slug: "ma-rainey-s-black-bottom-1984"
@@ -276,6 +276,10 @@ wikipedia:
   summary: "Ma Rainey's Black Bottom is a 1982 play by August Wilson, set in a recording studio in 1920s Chicago, during a recording session of the titular song by the blues singer Ma Rainey. The play deals with issues of race, art, religion, and the historic exploitation of Black recording artists by white producers; it is part of the ten-play Pittsburgh Cycle (also referred to as The Century Cycle) by the playwright, chronicling the 20th century African-American experience.\nMa Rainey's Black Bottom was published in the early 1980s and premiered at the Eugene O'Neill Theater Center. Its Broadway debut at the Cort Theatre in 1984 won a New York Drama Critics' Circle award and garnered a Tony Award nomination for Best Play. In 2020, Wilson's play was adapted for film."
   plot: "In a Chicago recording studio in 1927, Ma Rainey's band players Cutler, Toledo, Slow Drag, and Levee gather to record a new album of her songs. As they wait for her to arrive they tell stories, joke, philosophize, and argue. Tension is apparent between the young hot-headed trumpeter Levee who dreams of having his own band, and veterans Cutler, Slow Drag, and Toledo who all desire to stay true to Ma Rainey.\nBy the time Ma Rainey arrives with entourage in tow, recording has fallen badly behind schedule, enraging producers Sturdyvant and Irvin. Ma's insistence that her stuttering nephew Sylvester speak the title song's introduction wreaks further havoc. As the band waits for various technical problems to be solved, Levee and Cutler come to blows. Levee is then simultaneously fired by Ma for his uncompromising behavior and rejected by producer Sturdyvant when he tries to get his own record deal. In a rage, Levee fatally stabs Toledo, destroying any possibility of a future for himself."
   awards_text: null
+synopsis:
+  text: "Legendary blues musician \"Ma\" Rainey, an ambitious trumpeter who hopes she will perform his arrangement of her signature tune, and the rest of her band and hangers-on make their music and deal with the harsh reality of their business and lives in 1927 Chicago."
+  source: "playbill"
+  url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
 awards:
   - id: "tony-1985-actor-featured-role-play-01"
     award: "tony"
@@ -600,5 +604,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

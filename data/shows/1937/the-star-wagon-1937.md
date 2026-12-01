@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316903"
 title: "The Star-Wagon"
 slug: "the-star-wagon-1937"
@@ -282,6 +282,10 @@ wikipedia:
   summary: "The Star-Wagon was a 1937 Broadway drama written by Maxwell Anderson, produced and staged by Guthrie McClintic, with scenic design by Jo Mielziner and musical direction by Albert Pearl. The general manager was Stanley Gilkey. It ran for 223 performances from September 29, 1937, to April 1938 at the Empire Theatre."
   plot: "A fantasy of time-travel. The setting is manufacturing town in Eastern Ohio at what was the present time for the audience in the premiere, 1937. The setting then changes to thirty-five years back in time, 1905, and to a few years before that. Stephen Minch is an inventor and Martha Minch is his wife. A time travel machine is developed, the star-wagon. 1905 is the subsequent time for when the time travelers arrive in the same location, at the dawn of the automobile. The end result of the time traveling the world consist of what is to be, and that is just what happens."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

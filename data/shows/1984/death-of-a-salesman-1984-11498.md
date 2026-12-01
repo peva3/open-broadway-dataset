@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11498"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1984"
@@ -257,6 +257,10 @@ wikipedia:
   summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
   plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
   awards_text: null
+synopsis:
+  text: "One man and his family are caught up in the pressures and delusions of living the American Dream. Miller's play is the story of a traveling salesman whose illusions of picture-perfect business and family life cave in on him. The 1984 revival of Death of a Salesman played 97 performances at the Broadhurst Theatre between March 29, 1984, and July 1, 1984. The production played an 88-performance return engagement at the same theatre from September 14, 1984, to November 18, 1984."
+  source: "playbill"
+  url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
 awards:
   - id: "playbill-11498-1984-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"
@@ -288,7 +292,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
-  - id: "playbill-11498-1984-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11498-1984-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1984
     category: "Outstanding Featured Actor in a Play"
@@ -318,7 +322,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
-  - id: "playbill-11498-1984-outstanding-revival-00"
+  - id: "playbill-11498-1984-outstanding-revival-01"
     award: "Outstanding Revival"
     year: 1984
     category: "Outstanding Revival"
@@ -545,4 +549,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

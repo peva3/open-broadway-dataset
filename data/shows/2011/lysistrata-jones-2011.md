@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330014"
 title: "Lysistrata Jones"
 slug: "lysistrata-jones-2011"
@@ -473,6 +473,10 @@ wikipedia:
   summary: "Lysistrata Jones is a musical comedy adaptation of Aristophanes' comedy Lysistrata. The book is by Douglas Carter Beane and the score is by Lewis Flinn.  After a critically acclaimed off-Broadway run with Transport Group Theatre Company, the show opened on Broadway in December 2011 and closed in January 2012. The show tells the tale of the men on a losing college basketball team whose cheerleader girlfriends refuse to have sex with them until they win a game."
   plot: "The plot of the musical is inspired by the plot of the ancient Greek play Lysistrata, with some artistic liberties to bring the story in to the 21st century. In the original play, Lysistrata leads the women of Athens to stop having sex with their husbands and lovers until the long-lasting Peloponnesian War is finally ended. In the musical, the men's basketball team at fictional Athens University has lost every game for the last 30 years when a cheerleader named Lysistrata \"Lyssie J.\" Jones transfers to the school. Lyssie J. inspires the girls at the school to stop having sex with the team members until they finally win a game."
   awards_text: null
+synopsis:
+  text: "A modern adaptation of Aristophanes' Lysistrata, Lewis Flinn and Douglas Carter Beane's musical introduces us to a hapless basketball team and its cheerleaders, who come up with a \"Just Say No!\" campaign to inspire victory."
+  source: "playbill"
+  url: "https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755"
 awards:
   - id: "tony-2012-book-musical-01"
     award: "tony"
@@ -784,6 +788,7 @@ The plot of the musical is inspired by the plot of the ancient Greek play Lysist
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lysistrata Jones](https://en.wikipedia.org/wiki/Lysistrata_Jones) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

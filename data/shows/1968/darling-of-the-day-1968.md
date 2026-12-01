@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4188"
 title: "Darling of the Day"
 slug: "darling-of-the-day-1968"
@@ -578,6 +578,10 @@ wikipedia:
   summary: "Darling of the Day is a musical with a book by Nunnally Johnson, lyrics by E. Y. Harburg, and music by Jule Styne. Based on the Arnold Bennett novel Buried Alive and his play The Great Adventure, the original 1968 Broadway production starred Vincent Price and Patricia Routledge, who won the Tony Award for Best Actress in a Musical."
   plot: "In 1905 London, Priam Farll is an artist, brilliant, unconventional and shy, although he can be violently outspoken. He once offended Queen Victoria and was exiled to the South Pacific (shades of Gauguin), but Edward VII has succeeded to the throne, and Farll has been recalled to London to receive a knighthood.\nAppalled by \"society's\" expectations of its \"darling of the day\" (a common Victorian/Edwardian term meaning something like \"fashionable celebrity\") Farll seizes the chance to \"get out of the world alive\" when his faithful butler Henry Leek suddenly dies, and their identities are confused by an official.  Instead of correcting the error, Farll quietly assumes the identity of the deceased, and Leek's corpse is officially buried in Westminster Abbey as the famous artist.\nHe soon finds himself married to Alice Challice, a bright, well-to-do widow who had been corresponding with the real Henry Leek – and settles down to a happy \"upper working class\" existence. Farll continues to paint, and when his wife runs into financial difficulties he sells a few paintings. Complications naturally ensue, and his \"cover\" becomes increasingly flimsy. Just as it looks as if he will be compelled to resume his real identity, a piece of truly Gilbertian nonsense brings all to a satisfactory conclusion, and he is allowed to stay plain Henry Leek after all."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-musical-00"
     award: "tony"

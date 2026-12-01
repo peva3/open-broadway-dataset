@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7953"
 title: "You Never Know"
 slug: "you-never-know-1938"
@@ -502,6 +502,10 @@ wikipedia:
   summary: "You Never Know is a musical with a book by Rowland Leigh, adapted from the original European play By Candlelight, by Siegfried Geyer and Karl Farkas, with music by Cole Porter and Robert Katscher, lyrics by Cole Porter, additional lyrics by Leigh and Edwin Gilbert, directed by Leigh, and songs by others.\nThe show was written not long after the riding accident that left Porter semi-crippled."
   plot: "Maria, maid to Mme. Baltin, impersonates her mistress while carrying out an assignation with the Baron de Romer's valet, Gaston, whom she believes to be the Baron himself.  The Baron discovers the pair, but, being a good sport, he assumes the role of his servant in order to assist Gaston in his romantic pursuit.  When Mme. Baltin discovers her maid's deceit, she is less of a good sport and exposes the masquerade.  All ends happily, though, as the foursome sup by candlelight.  Other characters include the Baron's gregarious friend Ida Courtney and Mme. Baltin's cheating husband, Henri, the dry goods king of France."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

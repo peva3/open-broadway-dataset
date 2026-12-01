@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329958"
 title: "Gore Vidal's The Best Man"
 slug: "gore-vidal-s-the-best-man-2012"
@@ -561,6 +561,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A well-born, womanizing idealist and an ambitious member of the working class compete for the office of President of the United States in Gore Vidal's satire of campaign double-dealings."
+  source: "playbill"
+  url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
 awards:
   - id: "tony-2012-actor-play-02"
     award: "tony"
@@ -652,7 +656,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
-  - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
@@ -682,7 +686,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
-  - id: "playbill-329958-2012-outstanding-revival-of-a-play-00"
+  - id: "playbill-329958-2012-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2012
     category: "Outstanding Revival of a Play"
@@ -708,7 +712,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -921,13 +924,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A well-born, womanizing idealist and an ambitious member of the working class compete for the office of President of the United States in Gore Vidal's satire of campaign double-dealings.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -936,5 +940,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

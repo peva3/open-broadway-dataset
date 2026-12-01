@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316488"
 title: "Indiscretion"
 slug: "indiscretion-1929"
@@ -128,6 +128,10 @@ wikipedia:
   summary: "Indiscretion is an 1800 comedy play by the British writer Prince Hoare.\nThe original Drury Lane cast included Thomas King as Sir Marmaduke Maxim, John Bannister as Burly, William Barrymore as Clermont, Robert Palmer as Frederic, Charles Holland as Gaylove, Ralph Wewitzer as Lounge, Alexander Webb as Francis, Montague Talbot as Algernon, Jane Pope as Victoria and Dorothea Jordan as Julia."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

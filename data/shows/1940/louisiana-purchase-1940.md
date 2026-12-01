@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5722"
 title: "Louisiana Purchase"
 slug: "louisiana-purchase-1940"
@@ -702,6 +702,10 @@ wikipedia:
   summary: "Louisiana Purchase is a musical with music and lyrics by Irving Berlin and book by Morrie Ryskind based on a story by B. G. DeSylva. Set in New Orleans, the musical lightly satirises Louisiana Governor Huey Long and his control over Louisiana politics. An honest U.S. senator travels to Louisiana to investigate corruption in the Louisiana Purchase Company; the company's lawyer attempts to divert him via the attentions of two beautiful women, but the senator maintains his integrity and ends up marrying one of them. In 1941 it was adapted for the film Louisiana Purchase directed by Irving Cummings.\nThe show opened at the Shubert Brothers' Imperial Theatre, New York City on May 28, 1940 and ran for 444 performances. It was produced by Buddy De Sylva, who also wrote the story, and staged by Edgar MacGregor. The musical orchestrations were by Robert Emmett Dolan and N. Lang Van Cleve, with the ballets by George Balanchine and the musical staging and dances by Carl Randall. On June 19, 1996, a concert version with the complete score was recorded at Carnegie Hall (during four performances), including three additional songs cut from the original album."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

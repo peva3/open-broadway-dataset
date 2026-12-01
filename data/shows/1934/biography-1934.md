@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317901"
 title: "Biography"
 slug: "biography-1934"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "Biography is a 1932 play by S.N. Behrman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

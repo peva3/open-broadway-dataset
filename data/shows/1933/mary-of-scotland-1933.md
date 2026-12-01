@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315872"
 title: "Mary of Scotland"
 slug: "mary-of-scotland-1933"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "Mary of Scotland was a 1933 Broadway three-act play written in blank verse by Maxwell Anderson, produced by the Theatre Guild, directed by Theresa Helburn and with scenic and costume design by Robert Edmond Jones. It ran for 248 performances from November 27, 1933 to July 1934 at the Alvin Theatre. Anderson's son Quentin Anderson played a warder. It was included in Burns Mantle's The Best Plays of 1933-1934.\nIt was adapted into a 1936 film Mary of Scotland mostly directed by John Ford and starring Fredric March and Katharine Hepburn.\nA rehearsal for the play provided the setting for a 1976 sketch of \"Mama's Family\" on The Carol Burnett Show that featured Carol Burnett, Harvey Korman, Vicki Lawrence, and Madeline Kahn."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

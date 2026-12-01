@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321055"
 title: "Make Way for Lucia"
 slug: "make-way-for-lucia-1948"
@@ -173,6 +173,10 @@ wikipedia:
   summary: "Make Way for Lucia is a 1948 comedy play by the British writer John Van Druten. It is based on the 1931 novel Mapp and Lucia by E. F. Benson. In a small town in between the wars England, a pretentious new arrival, Lucia, crosses sword with the local queen bee Miss Mapp.\nThe play ran for 29 performances at the Cort Theatre on Broadway from 22 December 1948 to 15 January 1949. The cast included Isabel Jeans, Catherine Willard as the two leads, with Cyril Ritchard, Ivan Simpson, Viola Roache and Philip Tonge.\nThe production featured sets and costumes by Lucinda Ballard."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

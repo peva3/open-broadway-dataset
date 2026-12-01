@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7036"
 title: "Say, Darling"
 slug: "say-darling-1958"
@@ -470,6 +470,10 @@ wikipedia:
   summary: "Say, Darling is a three-act comic play by Abe Burrows and Richard and Marian Bissell about the creation of a Broadway musical. While the play featured nine original songs with lyrics by Betty Comden and Adolph Green and music by Jule Styne, all the songs are presented as either rehearsal or audition material."
   plot: null
   awards_text: null
+synopsis:
+  text: "The heady experience of putting on a Broadway musical is dramatized, with some music, from Richard Bissell's novella based on his experience adapting his novel into The Pajama Game."
+  source: "playbill"
+  url: "https://playbill.com/production/say-darling-anta-playhouse-vault-0000005318"
 awards:
   - id: "tony-1959-actor-featured-role-play-04"
     award: "tony"
@@ -511,7 +515,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -726,13 +729,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The heady experience of putting on a Broadway musical is dramatized, with some music, from Richard Bissell's novella based on his experience adapting his novel into The Pajama Game.
+
+*Synopsis from [Playbill](https://playbill.com/production/say-darling-anta-playhouse-vault-0000005318).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -742,5 +746,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say, Darling](https://en.wikipedia.org/wiki/Say%2C_Darling) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/say-darling-anta-playhouse-vault-0000005318): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

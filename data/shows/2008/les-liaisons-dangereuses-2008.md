@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11386"
 title: "Les Liaisons Dangereuses"
 slug: "les-liaisons-dangereuses-2008"
@@ -440,6 +440,10 @@ wikipedia:
   summary: "Les Liaisons Dangereuses (French: [le ljɛzɔ̃ dɑ̃ʒ(ə)ʁøz]) is a 1985 play by Christopher Hampton adapted from the 1782 novel of the same name by Pierre Choderlos de Laclos. The play was first staged by the Royal Shakespeare Company and opened at The Other Place in Stratford-upon-Avon on 24 September 1985 starring Lindsay Duncan, Alan Rickman, Juliet Stevenson, Lesley Manville, and Fiona Shaw. It made its Broadway debut in 1987, with Duncan and Rickman reprising their roles. The play has since been revived several times on Broadway and the West End.\nThe play was adapted into the 1988 film Dangerous Liaisons, directed by Stephen Frears and starring Glenn Close, John Malkovich, and Michelle Pfeiffer."
   plot: "The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals who use sex as a weapon of humiliation and degradation, all the while enjoying their cruel games. Their targets are the virtuous (and married) Madame de Tourvel and Cécile de Volanges, a young girl who has fallen in love with her music tutor, the Chevalier Danceny. In order to gain their trust, Merteuil and Valmont pretend to help the secret lovers so they can use them later in their own treacherous schemes."
   awards_text: null
+synopsis:
+  text: "Former lovers, La Marquise de Merteuil and Le Vicomte de Valmont compete in games of seduction and revenge. These merciless aristocrats toy with the hearts and reputations of innocents. Merteuil incites Valmont to corrupt the convent-educated Cecile de Volanges before her wedding night but Valmont has other designs. His target is the peerlessly virtuous and happily married Madame de Tourvel."
+  source: "playbill"
+  url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
 awards:
   - id: "tony-2008-actor-play-01"
     award: "tony"
@@ -621,7 +625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371"
-  - id: "playbill-11386-2008-outstanding-costume-design-00"
+  - id: "playbill-11386-2008-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2008
     category: "Outstanding Costume Design"
@@ -964,6 +968,7 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

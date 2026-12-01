@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324458"
 title: "Ivanov"
 slug: "ivanov-1997"
@@ -480,6 +480,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In Anton Chekhov's 1887 drama, a man attempts to escape his dying wife by playing cards with an attractive young woman on a nearby estate, ultimately becoming disgusted at his own conduct."
+  source: "playbill"
+  url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
 awards:
   - id: "tony-1998-actor-featured-role-play-03"
     award: "tony"
@@ -556,7 +560,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
-  - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 1998
     category: "Outstanding Featured Actor in a Play"
@@ -594,7 +598,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -822,11 +825,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In Anton Chekhov's 1887 drama, a man attempts to escape his dying wife by playing cards with an attractive young woman on a nearby estate, ultimately becoming disgusted at his own conduct.
+
+*Synopsis from [Playbill](https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -835,6 +839,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

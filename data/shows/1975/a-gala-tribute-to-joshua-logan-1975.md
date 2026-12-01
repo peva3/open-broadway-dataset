@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321792"
 title: "A Gala Tribute to Joshua Logan"
 slug: "a-gala-tribute-to-joshua-logan-1975"
@@ -127,6 +127,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

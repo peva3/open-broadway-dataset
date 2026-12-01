@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6928"
 title: "Rockabye Hamlet"
 slug: "rockabye-hamlet-1976"
@@ -520,6 +520,10 @@ wikipedia:
   summary: "Rockabye Hamlet is a rock musical with a book, lyrics, and music by Cliff Jones. It is based on the classic tragedy by William Shakespeare and tells the story of a Danish prince who plots revenge on his uncle for killing his father."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

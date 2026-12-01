@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320725"
 title: "The Strings, My Lord, Are False"
 slug: "the-strings-my-lord-are-false-1942"
@@ -268,6 +268,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

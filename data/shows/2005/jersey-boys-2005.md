@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9921"
 title: "Jersey Boys"
 slug: "jersey-boys-2005"
@@ -4057,6 +4057,10 @@ wikipedia:
   summary: "Jersey Boys is a jukebox musical with a book by Marshall Brickman and Rick Elice. It is presented in a documentary-style format that dramatizes the formation, success and breakup of the 1960s rock 'n' roll group the Four Seasons. The musical is structured as four \"seasons\", each narrated by a different member of the band who gives his own perspective on its history and music. Songs include \"Big Girls Don't Cry\", \"Sherry\", \"December, 1963 (Oh, What a Night)\", \"My Eyes Adored You\", \"Stay\", \"Can't Take My Eyes Off You\", \"Walk Like A Man\", \"Who Loves You\", \"Working My Way Back to You\" and \"Rag Doll\".\nThe musical premiered at the La Jolla Playhouse in 2004 and ran on Broadway from 2005 to 2017. Since its debut it has been on two North American national tours and two national tours of the UK and Ireland. The show has been produced in London's West End, Amstetten, Las Vegas, Chicago, Toronto, Melbourne and other Australian cities, Singapore, South Africa, the Netherlands, Japan, Dubai, and China. Jersey Boys won four 2006 Tony Awards, including Best Musical, and the 2009 Laurence Olivier Award for Best New Musical.\nThe musical spawned a film adaptation in 2014."
   plot: "Spring\n\"Ces soirées-là\" is performed. Tommy DeVito introduces himself and explains that the song, a number-one hit in France in 2000, is an adaptation of \"December, 1963 (Oh, What a Night)\", a song his group, The Four Seasons, originated. He begins to tell the band's story, explaining that each of the four members has his own version, but that they all begin on a streetcorner in Belleville, New Jersey, in the early 1950s (\"Silhouettes\").\nTommy is a member of the cover group \"The Variety Trio\" with his brother Nick DeVito and friend Nick Massi (\"You're the Apple of My Eye\"). They bring on Frankie Castelluccio (\"I Can't Give You Anything but Love\"), whom Tommy takes under his wing. The DeVito brothers are sent to Rahway Prison for a robbery (\"Earth Angel\"), leaving Frankie in the care of Massi, who works with him on vocal technique (\"A Sunday Kind of Love\") until Massi is himself taken to Rahway for a parole violation. Once Tommy is released, he rejoins Frankie, reluctantly setting Frankie up with Mary Delgado, who convinces Frankie to change his last name (which he had intended to change to \"Valley\") to the more Italian \"Valli;\" Mary and Frankie soon marry. A year later, Frankie falls prey to a fake murder scam, which Tommy defuses by calling his boss, mobster Gyp DeCarlo; Frankie is pressured into singing a song he had not done since age 15 (\"My Mother's Eyes\") and pleases DeCarlo, who offers a \"claim check\" for any future favor. Tommy constantly changes the group's name, lineup and style in an effort to keep up with fads, playing in small clubs to almost no success; one particular incident has the trio adding comedian Hank Majewski, whose monkey act (\"I Go Ape\") ends in disaster. One day, while running a pin-setting scam at a bowling alley, Tommy's co-conspirator Joe Pesci introduces the group to a singer-songwriter from Bergenfield who he thinks will be a great fit: Bob Gaudio.\n\nSummer\nBob takes over the narration, telling the audience that he already had a hit single with \"Short Shorts\" and not to believe Tommy plucked him from obscurity. Bob goes with Joe to see the band perform, and is immediately impressed by Frankie's voice on \"Moody's Mood for Love\". In an on-the-spot audition, Bob plays his song \"Cry for Me\" with the band and agrees to join if he is granted equal partnership and gets to keep his songwriting rights, to which Tommy (at Frankie and Nick's prodding) grudgingly agrees. One weekend, Bob takes Frankie to the Brill Building and secures a session musician contract with Bob Crewe (\"Backup Sessions\"). Crewe insists that the band, upset at the poor pay and not being able to record their own material, has an \"identity crisis\" and needs to make a firm decision on a name, which they take from the same alley where Tommy was running his scam (leading the owner to chase them off when the band tries to audition): the Four Seasons.\nCrewe schedules the group's first true recording session, and minutes before it begins, Bob writes their breakthrough hit: \"Sherry\", which explodes in popularity after a disc jockey named Barry Belson plays the song repeatedly. Bob's fears of again being relegated to one-hit wonder status are eased when \"Big Girls Don't Cry\" and \"Walk Like a Man\" follow \"Sherry\" to the top and establish their audience as the young American working class. With the band's newfound success, Bob cuts Frankie in on his songwriting royalties, while Nick takes Bob under his wing, helping him buy a new Cadillac and setting him up with a woman at a Christmas party, to whom Bob loses his virginity (\"December, 1963 (Oh, What a Night)\"). The band takes on a new opening act, the New Jersey girl group The Angels (\"My Boyfriend's Back\"), who become the band's paramours; meanwhile, Tommy has racked up a personal debt to the loan sharks in the tens of thousands of dollars. Frankie's constant touring and his wife Mary's alcoholism eventually lead them to divorce (\"My Eyes Adored You\"). The band survives the British Invasion …"
   awards_text: null
+synopsis:
+  text: "Jersey Boys chronicles the creation, rise, fall and coming-apart of a 1960s rock 'n' roll quartet, The Four Seasons — accompanied by their Golden Oldies hit parade — in which each member of the band recounts his own section (or season): spring (Tommy DeVito), summer (Bob Gaudio), fall (Nick Massi) and winter (Frankie Valli)."
+  source: "playbill"
+  url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
 awards:
   - id: "tony-2006-actor-musical-00"
     award: "tony"
@@ -4283,7 +4287,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2006
     category: "Outstanding Featured Actor in a Musical"
@@ -4343,7 +4347,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-new-broadway-musical-00"
+  - id: "playbill-9921-2006-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2006
     category: "Outstanding New Broadway Musical"
@@ -4358,7 +4362,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-actor-in-a-musical-00"
+  - id: "playbill-9921-2006-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2006
     category: "Outstanding Actor in a Musical"
@@ -4373,7 +4377,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2006
     category: "Outstanding Featured Actor in a Musical"
@@ -4388,7 +4392,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-director-of-a-musical-00"
+  - id: "playbill-9921-2006-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2006
     category: "Outstanding Director of a Musical"
@@ -4403,7 +4407,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
-  - id: "playbill-9921-2006-outstanding-choreography-00"
+  - id: "playbill-9921-2006-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2006
     category: "Outstanding Choreography"
@@ -4883,6 +4887,7 @@ Crewe schedules the group's first true recording session, and minutes before it 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jersey Boys](https://en.wikipedia.org/wiki/Jersey_Boys) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322234"
 title: "Candles, Snow & Mistletoe"
 slug: "candles-snow-mistletoe-1993"
@@ -116,6 +116,10 @@ wikipedia:
   summary: "Candles, Snow & Mistletoe is the 13th album by popular children's entertainers Sharon, Lois & Bram, originally released in 1993. This holiday album is one of Sharon, Lois & Bram's biggest productions and recordings they worked on during their career. The album is produced by Glen Roven, an Emmy-Award winning producer who has worked with Liza Minnelli. Lyrics were written by Mark Saltzman who also worked with Sesame Street. This album, unlike previous Sharon, Lois & Bram albums, has a Broadway sound to the album. It featured a complete orchestra and was recorded using the same microphones as The Manhattan Transfer.\nNot only was Candles, Snow & Mistletoe a musical recording, but it was also a CBC Television Special, later released onto video, as well as a Broadway Show. This was Sharon, Lois & Bram's first holiday-themed album that was recorded for the, then newly founded, Drive Entertainment label. The album featured all the lyrics to the songs as well a recipe from each member of the trio. The album became the fastest selling album in their career with initial shipments in excess of 100,000 units."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320773"
 title: "Those Endearing Young Charms"
 slug: "those-endearing-young-charms-1943"
@@ -111,6 +111,10 @@ wikipedia:
   summary: "Those Endearing Young Charms may refer to:\n\nBelieve Me, if All Those Endearing Young Charms, an Irish folk song\nThose Endearing Young Charms, a 1943 play by Jerome Chodorov\nThose Endearing Young Charms (film), a 1945 American film based on Chodorov's play\nThose Endearing Young Charms (TV series), a short-lived television series that aired in 1952"
   plot: null
   awards_text: null
+synopsis:
+  text: "Also: Belasco Theatre, 8/1/43—8/7/43"
+  source: "playbill"
+  url: "https://playbill.com/production/those-endearing-young-charms-booth-theatre-vault-0000001786"
 awards: []
 source_material:
   work: null
@@ -126,7 +130,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -253,7 +256,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Also: Belasco Theatre, 8/1/43—8/7/43
+
+*Synopsis from [Playbill](https://playbill.com/production/those-endearing-young-charms-booth-theatre-vault-0000001786).*
 
 ## Data Gaps
 
@@ -262,7 +267,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -273,3 +277,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Those Endearing Young Charms](https://en.wikipedia.org/wiki/Those_Endearing_Young_Charms) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/those-endearing-young-charms-booth-theatre-vault-0000001786): production synopsis.

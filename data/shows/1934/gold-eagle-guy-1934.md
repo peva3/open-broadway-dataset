@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318303"
 title: "Gold Eagle Guy"
 slug: "gold-eagle-guy-1934"
@@ -472,6 +472,10 @@ wikipedia:
   summary: "Gold Eagle Guy is a 1934 Broadway five scene drama written by Melvin Levy, \nproduced by the Group Theatre with D. A. Doran, Jr., staged by Lee Strasberg, \nchoreography by Helen Tamiris with scenic design by Donald Oenslager and costume design by Kay Morrison. It ran for 65 performances from November 28, 1934, to January 1935 at the Morosco Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

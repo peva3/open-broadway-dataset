@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323299"
 title: "Summer Brave"
 slug: "summer-brave-1975"
@@ -303,6 +303,10 @@ wikipedia:
   summary: "Summer Brave is a play by William Inge, a revision of his Pulitzer Prize-winning 1953 play Picnic. Set in Independence, Kansas, a small town in Kansas in the early 1950s, it focuses on Hal Carter, an attractive young stranger who drifts into town just before the annual Labor Day celebration and sets off a chain of events that prompts various residents to reflect on the present and contemplate an unpromising future."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

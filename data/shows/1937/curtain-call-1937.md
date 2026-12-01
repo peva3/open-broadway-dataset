@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316905"
 title: "Curtain Call"
 slug: "curtain-call-1937"
@@ -213,6 +213,10 @@ wikipedia:
   summary: "A curtain call (often known as a walkdown or a final bow) occurs at the end of a performance when one or more performers return to the stage to be recognized by the audience for the performance. In musical theatre, the performers typically recognize the orchestra and its conductor at the end of the curtain call. Luciano Pavarotti holds the record for receiving 165 curtain calls, more than any other artist, for his February 24, 1988, performance of Nemorino in Gaetano Donizetti's L'elisir d'amore."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

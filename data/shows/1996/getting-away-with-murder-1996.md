@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312489"
 title: "Getting Away With Murder"
 slug: "getting-away-with-murder-1996"
@@ -312,6 +312,10 @@ wikipedia:
   summary: "Getting Away with Murder is a play written by Stephen Sondheim and George Furth, which ran for 17 performances on Broadway in 1996."
   plot: null
   awards_text: null
+synopsis:
+  text: "This non-musical theatre piece by Stephen Sondheim, co-written with George Furth, is a thriller that puts seven patients of a psychiatrist together for a session on the top floor of an apartment building, with the doctor permanently unavailable."
+  source: "playbill"
+  url: "https://playbill.com/production/getting-away-with-murder-broadhurst-theatre-vault-0000002003"
 awards: []
 source_material:
   work: null
@@ -323,7 +327,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -508,13 +511,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+This non-musical theatre piece by Stephen Sondheim, co-written with George Furth, is a thriller that puts seven patients of a psychiatrist together for a session on the top floor of an apartment building, with the doctor permanently unavailable.
+
+*Synopsis from [Playbill](https://playbill.com/production/getting-away-with-murder-broadhurst-theatre-vault-0000002003).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -525,3 +529,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Getting Away with Murder (play)](https://en.wikipedia.org/wiki/Getting_Away_with_Murder_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/getting-away-with-murder-broadhurst-theatre-vault-0000002003): production synopsis.

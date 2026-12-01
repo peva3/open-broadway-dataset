@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5481"
 title: "Knickerbocker Holiday"
 slug: "knickerbocker-holiday-1938"
@@ -471,6 +471,10 @@ wikipedia:
   summary: "Knickerbocker Holiday is a 1938 musical written by Kurt Weill (music) and Maxwell Anderson (book and lyrics), based loosely on Washington Irving's Knickerbocker's History of New York about life in 17th-century New Netherland (old New York). The musical numbers include \"September Song\", now considered a pop standard.\n\nThe musical is set in 1647 Manhattan, at the time of the arrival of Peter Stuyvesant, the new Director-General of New Netherland. The local politician Tienhoven is selling brandy and firearms to the Indians, and his prospective son-in-law Brom Broeck is aware of his political corruption. Tienhoven arranges for Broeck to be executed by hanging, but Stuyvesant pardons the young man. Broeck and his new patron are both planning to marry the same woman."
   plot: "The action is narrated by 19th-century author Washington Irving, who announces his intent to write a history of the original Dutch settlement of New Amsterdam. The story opens in Manhattan in 1647, where the colony awaits the arrival of its new Governor from Holland, Peter Stuyvesant. Irving selects the young Brom Broeck as his hero. Broeck is a brave but impulsive fellow who becomes enraged if anyone tries to give him orders. The narrator and his character reflect that this independent streak is characteristic of American citizens.\nBrom is in love with Tina Tienhoven, whose father heads the corrupt town council. Brom knows that Tienhoven is selling brandy and firearms to the Indians—a criminal offense. Tienhoven, with the support of his cronies, arranges to have Brom convicted and hanged. Brom survives by putting the noose around his waist instead of his neck just as Stuyvesant arrives on the scene. Impressed by the young man's ingenuity, the Governor pardons him.\nStuyvesant plans to marry Tina and to declare war as his first official act of governance. After many mishaps and recriminations, all ends happily when the narrator reminds Stuyvesant that history will not remember him kindly if he persists in his dictatorial actions. Brom and Tina are free to marry, and the musical ends as Stuyvesant reflects that perhaps he will make a good American, given his own independence and resistance to authority."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

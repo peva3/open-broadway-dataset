@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11510"
 title: "Jumpers"
 slug: "jumpers-1974"
@@ -360,6 +360,10 @@ wikipedia:
   summary: "Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores and satirises the field of academic philosophy by likening it to a less-than-skilful competitive gymnastics display. Jumpers raises questions such as \"What do we know?\" and \"Where do values come from?\" It is set in an alternative reality in which some British astronauts have landed on the Moon and \"Radical Liberals\" (read pragmatists and relativists) have taken over the British government (the play seems to suggest that pragmatists and relativists would be immoral since Archie says that murder is not wrong, merely \"antisocial\"). It was inspired by the notion that a crewed Moon landing would ruin the Moon as a poetic trope and possibly lead to a collapse of moral values. It has been said that Jumpers is \"a play often dismissed as too clever by half\", but a number of other writers have listed it among Stoppard's highest achievements."
   plot: "A significant element of the play is George's unavailing efforts to define 'Good' and other philosophical abstractions in which he demonstrates his foolishness and lack of connection with the real world.\nThe bathetic climax comes when George, firing an arrow to demonstrate Zeno's paradox, accidentally shoots dead a pet hare that he uses to model the fable of The Hare and the Tortoise. Blinded by grief, he steps on and crushes the tortoise, which forms the other part of the demonstration.\nThe British Moon landing parodies the 1910–1913 Terra Nova expedition to the South Pole led by Robert Falcon Scott since the astronauts, rather than dying together, turn on one another in adversity."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11510-1974-outstanding-performance-00"
     award: "Outstanding Performance"

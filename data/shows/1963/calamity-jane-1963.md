@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9089"
 title: "Calamity Jane"
 slug: "calamity-jane-1963"
@@ -64,6 +64,10 @@ wikipedia:
   summary: "Calamity Jane (A Musical Western) is a stage musical based on the historical figure of frontierswoman Calamity Jane. The non-historical, somewhat farcical plot involves the authentic Calamity Jane's professional associate Wild Bill Hickok, and presents the two as having a contentious relationship that ultimately proves to be a cover for mutually amorous feelings. The Calamity Jane stage musical was an adaptation of a 1953 Warner Bros. musical film of  the same name that starred Doris Day. First produced in 1961, the stage musical Calamity Jane features six songs not heard in the film. According to Jodie Prenger, star of the Calamity Jane 2014–15 UK tour, the songs added for the stage musical had been written for but not included in the Calamity Jane film (\"Love You Dearly\" had been used in the 1954 Doris Day musical film Lucky Me)."
   plot: "Deadwood City's two most famous peace officers, Calamity Jane and Wild Bill Hickok, get involved in saving the neck of Henry Miller, the local saloon operator. It seems that \"Millie\" has been promoting a beautiful actress named Frances Fryer, but Frances turns out to be a male, Francis. Millie's attempt to cover up is soon unmasked by the angry miners, and only Calamity can cool the crowd with her trusty pistols. To keep the peace, Calamity sets out for Chicago to bring back the miners' real heart-throb, Adelaid Adams. In Chicago Calamity mistakes Adelaid’s maid, Katie Brown, for the actress and hauls her back to Deadwood. Onstage Katie is greeted warmly, but breaks down and confesses that she is not the famous star. Calamity once more has to restore order and persuades the audience to give Katie a chance. They do, and she wins the heart of every male in town including Calamity's dashing love hope, Lt. Danny Gilmartin. Calamity reluctantly overcomes her jealousy over losing Danny and discovers her true love for Wild Bill."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323287"
 title: "Seascape"
 slug: "seascape-1975"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Seascape is a two-act play by American playwright Edward Albee.  He completed it in 1974, having first developed it in 1967 as a short play named Life, the first half of a projected double bill with another play called Death (which later became All Over). Seascape won the 1975 Pulitzer Prize for Drama."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-featured-role-play-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323330"
 title: "Poor Murderer"
 slug: "poor-murderer-1976"
@@ -323,6 +323,10 @@ wikipedia:
   summary: "Poor Murderer is a play written by Pavel Kohout that premiered at the Ethel Barrymore Theatre on Broadway on 20 October 1976 and closed on 2 January 1977 after 87 performances."
   plot: "The show follows a famous actor under treatment in a mental institution who wonders: did he really kill the actor playing Polonius as he was playing Hamlet, or was it only an illusion?"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

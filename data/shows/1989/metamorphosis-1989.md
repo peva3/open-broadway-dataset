@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323655"
 title: "Metamorphosis"
 slug: "metamorphosis-1989"
@@ -274,6 +274,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actor-play-01"
     award: "tony"

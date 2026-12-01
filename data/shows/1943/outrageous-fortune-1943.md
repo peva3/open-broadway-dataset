@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320792"
 title: "Outrageous Fortune"
 slug: "outrageous-fortune-1943"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Outrageous Fortune is a comedy play by the British writer Ben Travers. A farce, it premiered at the Theatre Royal, Newcastle before transferring to the Winter Garden Theatre in London's West End where it ran for 250 performances from 13 November 1947 to 19 June 1948. The West End cast included Robertson Hare, Ralph Lynn and Gordon James. A review in The Illustrated London News said it \"has grandly reestablished the old \"Aldwych\" tradition.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

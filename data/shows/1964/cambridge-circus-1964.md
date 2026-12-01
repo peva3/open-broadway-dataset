@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2650"
 title: "Cambridge Circus"
 slug: "cambridge-circus-1964"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Cambridge Circus may refer to:\n\nCambridge Circus, London, a traffic junction (formerly a roundabout) in London, England\nCambridge Circus (economics), a group of economists who worked with the famous economist John Maynard Keynes\nCambridge Circus (comedy), a comedy revue that played in London in the 1960s"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

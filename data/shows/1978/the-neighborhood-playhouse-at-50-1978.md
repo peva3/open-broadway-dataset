@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321823"
 title: "The Neighborhood Playhouse at 50"
 slug: "the-neighborhood-playhouse-at-50-1978"
@@ -75,6 +75,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

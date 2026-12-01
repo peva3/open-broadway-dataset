@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316960"
 title: "Life Begins"
 slug: "life-begins-1932"
@@ -261,6 +261,10 @@ wikipedia:
   summary: "Life Begins may refer to:\n\nLife Begins (TV series), a British TV series broadcast on ITV between February 2004 and October 2006\nLife Begins (1932 film), a film directed by James Flood and co-directed by Elliott Nugent\nLife Begins (2009 film), a Canadian short drama film\nA Life Begins, a 2010 Canadian French language drama film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

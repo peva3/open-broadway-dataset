@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4196"
 title: "A Day in Hollywood / A Night in the Ukraine"
 slug: "a-day-in-hollywood-a-night-in-the-ukraine-1980"
@@ -379,6 +379,10 @@ wikipedia:
   summary: "A Day in Hollywood / A Night in the Ukraine is a musical comedy consisting of two essentially independent one-act plays, with a book and lyrics by Dick Vosburgh and music by Frank Lazarus.  Additionally, songs by other composers are incorporated into the score. The musical premiered in the West End and then ran on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1980-actor-featured-role-musical-01"
     award: "tony"
@@ -560,7 +564,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
-  - id: "playbill-4196-1980-outstanding-choreography-00"
+  - id: "playbill-4196-1980-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1980
     category: "Outstanding Choreography"

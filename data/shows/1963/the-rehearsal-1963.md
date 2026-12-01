@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321458"
 title: "The Rehearsal"
 slug: "the-rehearsal-1963"
@@ -228,6 +228,10 @@ wikipedia:
   summary: "The Rehearsal was a satirical play aimed specifically at John Dryden and generally at the sententious and overly ambitious theatre of the Restoration tragedy. The play was first staged on 7 December 1671 at the Theatre Royal, and published anonymously in 1672, but it is certainly by George Villiers, 2nd Duke of Buckingham and others. Several people have been suggested as collaborators, including Samuel Butler of Hudibras fame, Martin Clifford, and Thomas Sprat, a Royal Society founder and later Bishop of Rochester.\nThe play concerns a playwright named Bayes attempting to stage a play. The play he is going to put on is made up almost entirely of excerpts of existing heroic dramas. The name \"Bayes\" indicates the poet laureate. The previous poet laureate had been William Davenant, and Davenant did stage spectacles and plays with exceptionally bombastic speeches from the heroes (e.g. The Siege of Rhodes). However, the poet laureate at the time of the play was Dryden, and most of the excerpts in the play-within-a-play are liftings from Dryden. In particular, Dryden's The Conquest of Granada, which had been his most popular play (and the one whose preface had defined \"heroic drama\"), is …"
   plot: null
   awards_text: null
+synopsis:
+  text: "A countess persuades her husband's best friend to join her in her disapproval of his latest mistress as they all retreat to a chateau to stage Marivaux's The Double Inconstancy."
+  source: "playbill"
+  url: "https://playbill.com/production/the-rehearsal-royale-theatre-vault-0000010232"
 awards: []
 source_material:
   work: null
@@ -240,7 +244,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -392,14 +395,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A countess persuades her husband's best friend to join her in her disapproval of his latest mistress as they all retreat to a chateau to stage Marivaux's The Double Inconstancy.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-rehearsal-royale-theatre-vault-0000010232).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -410,3 +414,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rehearsal (play)](https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-rehearsal-royale-theatre-vault-0000010232): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5899"
 title: "Marlowe"
 slug: "marlowe-1981"
@@ -421,6 +421,10 @@ wikipedia:
   summary: "Marlowe is a 1981 musical with a book by Leo Rost, lyrics by Rost and Jimmy Horowitz, and music by Horowitz. Despite a claim in the Playbill that \"the story of this drama is essentially true and accurate,\" much of it is a fictionalized account of the life of Elizabethan playwright Christopher Marlowe."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actress-musical-01"
     award: "tony"

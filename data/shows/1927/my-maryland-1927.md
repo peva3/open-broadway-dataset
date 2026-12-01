@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2067"
 title: "My Maryland"
 slug: "my-maryland-1927"
@@ -595,6 +595,10 @@ wikipedia:
   summary: "My Maryland is a \"musical romance\" with book and lyrics by Dorothy Donnelly and music by Sigmund Romberg, based on the play Barbara Frietchie by Clyde Fitch. The musical takes place in the towns of Frederick, Maryland and Hagerstown, Maryland."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

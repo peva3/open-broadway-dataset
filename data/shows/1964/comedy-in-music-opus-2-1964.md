@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4085"
 title: "Comedy in Music Opus 2"
 slug: "comedy-in-music-opus-2-1964"
@@ -125,6 +125,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

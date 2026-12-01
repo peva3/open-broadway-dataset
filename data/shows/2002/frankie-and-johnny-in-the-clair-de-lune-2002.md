@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311694"
 title: "Frankie And Johnny In The Clair De Lune"
 slug: "frankie-and-johnny-in-the-clair-de-lune-2002"
@@ -416,6 +416,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A lonely waitress and a short order cook's first date turns into a one-night stand—maybe more."
+  source: "playbill"
+  url: "https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lune-belasco-theatre-vault-0000010757"
 awards:
   - id: "tony-2003-actor-play-04"
     award: "tony"
@@ -471,7 +475,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -660,12 +663,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A lonely waitress and a short order cook's first date turns into a one-night stand—maybe more.
+
+*Synopsis from [Playbill](https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lune-belasco-theatre-vault-0000010757).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -674,6 +678,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lune-belasco-theatre-vault-0000010757): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

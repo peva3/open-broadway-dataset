@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5089"
 title: "High Society"
 slug: "high-society-1998"
@@ -757,6 +757,10 @@ wikipedia:
   summary: "High Society is a musical comedy with music and lyrics by Cole Porter, a book by Arthur Kopit and additional lyrics by Susan Birkenhead. The stage version adapts Porter's score for the 1956 film of the same name, which was based on the stage comedy The Philadelphia Story. The musical features much of the film's score, augmented by several songs selected from Porter's catalogue. The plot follows a pretentious Oyster Bay socialite who is planning to wed an equally pretentious executive, when her ex-husband arrives to disrupt the proceedings.\nThe musical premiered in San Francisco in late 1997, transferred to Broadway in early 1998, receiving mixed to unfavorable reviews, and closed after five months. Since then, it has been staged in the West End and elsewhere."
   plot: "Glamorous but pretentious Long Island socialite Tracy Samantha Lord is planning a lavish June 1938 wedding to an equally pretentious executive, George Kittredge. Guests include her mother, grumpy little sister Dinah, and absent-minded Uncle Willy, who lives in a house near the Lord estate. Willy is hosting a party for the wedding guests that evening, the night before the wedding. Tracy's unwelcome ex-husband and neighbor, C.K. Dexter Haven, sails up to the estate in his yacht. Dexter informs Tracy and her family that tabloid reporters Mike Connor and Liz Imbrie will be covering the wedding for Spy while pretending to be guests.  Dexter invited them to stop Spy from publishing an exposé of Tracy's father Seth, who is estranged from Tracy's mother because he is having an affair with a dancer, Tina Mara. Dexter tries to convince the suspicious Dinah of his good intentions.\nWhen Mike and Liz arrive, Tracy and Dinah do not let on that they know of the reporters' charade. Tracy pretends that Uncle Willie is her father, but when her father arrives, she pretends that he is Uncle Willie. Dexter confronts Tracy about their relationship, leaving her confused; suddenly George seems so pompous. She also is finding Mike to be sweet and remembers some good times with Dexter on his yacht. She starts drinking champagne before the party at Uncle Willie's even begins.\n\nAfter the party, Tracy is still drinking champagne, and she misbehaves, dancing with the staff and Mike. George is angry and embarrassed. Dinah hurries to Dexter's house, finding him packing for a trip. She calls him a coward and informs him that Tracy is drinking champagne, which he knows makes her wild. After many farcical comings and goings back at the estate, George reminds Tracy of their wedding the next day, warns her about her behavior and stomps away. Mike tells Tracy that George is not good enough for her. He kisses her, and she tipsily invites him to go skinny dipping in the pool. Dexter and Dinah return to witness other romantic entanglements unfolding between Seth and his wife and Uncle Willy and Liz, who really loves Mike. As soon as Tracy gets in the water, the champagne catches up with her, and Mike puts her innocently in her bed.\nIn the morning, Tracy realizes that she was in the pool with Mike and, her memory hazy, fears that she had sex with him, ruining her wedding and social standing. All works out in the end, however, with Tracy's parents reuniting, the blackmail threat quashed, Mike realizing that he is really in love with Liz, and Tracy reuniting with Dexter. Since the wedding is already scheduled and paid for, Dexter steps up and all ends happily."
   awards_text: null
+synopsis:
+  text: "Tracy Lord is marrying again and must deal with her ex-husband, C.K. Dexter Haven, and two intrusive reporters in this stage adaptation of the Cole Porter film musical, based on Philip Barry's play The Philadelphia Story."
+  source: "playbill"
+  url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
 awards:
   - id: "tony-1998-actor-featured-role-musical-02"
     award: "tony"
@@ -878,7 +882,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
-  - id: "playbill-5089-1998-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5089-1998-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1998
     category: "Outstanding Actress in a Musical"
@@ -893,7 +897,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
-  - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1998
     category: "Outstanding Featured Actor in a Musical"
@@ -1257,6 +1261,7 @@ In the morning, Tracy realizes that she was in the pool with Mike and, her memor
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Society (musical)](https://en.wikipedia.org/wiki/High_Society_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/high-society-st-james-theatre-vault-0000004173): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

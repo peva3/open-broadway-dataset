@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-kimberlyakimbo-2022-10-16"
 title: "Kimberly Akimbo"
 slug: "kimberly-akimbo-2022"
@@ -738,6 +738,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Kim is a bright and funny Jersey teen, who happens to look like a 72-year-old lady. And yet her aging condition may be the least of her problems. Forced to maneuver family secrets, borderline personalities, and possible felony charges, Kim is determined to find happiness in a world where not even time is on her side."
+  source: "playbill"
+  url: "https://playbill.com/production/kimberly-akimbo-broadway-2022"
 awards:
   - id: "tony-2023-best-musical-00"
     award: "tony"
@@ -869,7 +873,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1081,12 +1084,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Kim is a bright and funny Jersey teen, who happens to look like a 72-year-old lady. And yet her aging condition may be the least of her problems. Forced to maneuver family secrets, borderline personalities, and possible felony charges, Kim is determined to find happiness in a world where not even time is on her side.
+
+*Synopsis from [Playbill](https://playbill.com/production/kimberly-akimbo-broadway-2022).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1097,5 +1101,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/kimberly-akimbo-broadway-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

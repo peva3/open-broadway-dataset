@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323394"
 title: "My Old Friends"
 slug: "my-old-friends-1979"
@@ -279,6 +279,10 @@ wikipedia:
   summary: "My Old Friends is a 1979 stage musical created by Mel Mandel and Norman Sachs."
   plot: "At the Golden Years retirement hotel, there's a mixed bag of guests, a little romance, plenty of time for song, a little dancing and lots of jokes."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-actress-featured-role-musical-03"
     award: "tony"

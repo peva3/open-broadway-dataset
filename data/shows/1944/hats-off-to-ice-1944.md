@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320844"
 title: "Hats Off to Ice"
 slug: "hats-off-to-ice-1944"
@@ -726,6 +726,10 @@ wikipedia:
   summary: "Hats Off to Ice was an ice show originally conceived by figure skating champion Sonja Henie, G.S. Eyssell, and Arthur Wirtz. The show was presented at the Center Theatre in New York City and ran from 1944 to 1946 for a total of 889 performances. It became Henie's most popular show."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

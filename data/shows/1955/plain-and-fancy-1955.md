@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6681"
 title: "Plain and Fancy"
 slug: "plain-and-fancy-1955"
@@ -752,6 +752,10 @@ wikipedia:
   summary: "Plain and Fancy is a musical comedy with a book by Joseph Stein and Will Glickman, lyrics by Arnold B. Horwitt, and music by Albert Hague. One of the first depictions of an Amish community in American popular culture, it includes a traditional barn raising and an old-fashioned country wedding. The musical ran on Broadway in 1955–56, and has been produced yearly at the Round Barn Theatre in Nappanee, Indiana since 1986."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6681-1955-theatre-world-award-00"
     award: "Theatre World Award"
@@ -768,7 +772,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
-  - id: "playbill-6681-1955-theatre-world-award-00"
+  - id: "playbill-6681-1955-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1955
     category: "Theatre World Award"
@@ -783,7 +787,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
-  - id: "playbill-6681-1955-theatre-world-award-00"
+  - id: "playbill-6681-1955-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1955
     category: "Theatre World Award"

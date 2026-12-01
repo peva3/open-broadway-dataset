@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-celebrityautobiography-2026-05-17"
 title: "Celebrity Autobiography"
 slug: "celebrity-autobiography-2026"
@@ -510,6 +510,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Celebrity Autobiography is the 90-minute (give or take a few laughs) international hit comedy sensation featuring a constantly-expanding rotating cast of today's celebrities from TV, film and stage, sports, and, yes, even politics, acting out OTHER celebrities’ unintentionally hilarious autobiographies live on Broadway. In addition to solo excerpts, the show combines passages from various autobiographies to create unforgettable ensemble \"mash-ups\" that ping-pong into riotously funny \"he said, she said\" scenarios, famous love triangles, and wildly different takes on the same experience."
+  source: "playbill"
+  url: "https://playbill.com/production/celebrity-autobiography-broadway-sam-s-shubert-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -524,7 +528,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -711,14 +714,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Celebrity Autobiography is the 90-minute (give or take a few laughs) international hit comedy sensation featuring a constantly-expanding rotating cast of today's celebrities from TV, film and stage, sports, and, yes, even politics, acting out OTHER celebrities’ unintentionally hilarious autobiographies live on Broadway. In addition to solo excerpts, the show combines passages from various autobiographies to create unforgettable ensemble "mash-ups" that ping-pong into riotously funny "he said, she said" scenarios, famous love triangles, and wildly different takes on the same experience.
+
+*Synopsis from [Playbill](https://playbill.com/production/celebrity-autobiography-broadway-sam-s-shubert-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -730,4 +734,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/celebrity-autobiography-broadway-sam-s-shubert-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

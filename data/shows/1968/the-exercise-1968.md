@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321619"
 title: "The Exercise"
 slug: "the-exercise-1968"
@@ -154,6 +154,10 @@ wikipedia:
   summary: "The Exercise is a 1968 American two-hander play about an acting exercise."
   plot: "There were two roles in the play: The Actress, played by Anne Jackson, and The Actor, played by Stephen Joyce (though this role originally was to be performed by Lou Antonio). The characters, who had a two-year affair which ended two years before the start of the play, sought to hurt one another through improv acting exercises. In one improvisational exercise, the actress pretended to be in childbirth and the actor, her fetus, an exercise intended to be cruel as the actress revealed that she had had an abortion."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

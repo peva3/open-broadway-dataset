@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322815"
 title: "Point of No Return"
 slug: "point-of-no-return-1951"
@@ -302,6 +302,10 @@ wikipedia:
   summary: "Point of No Return was a Broadway play starring Henry Fonda and Frances Bavier. It was written by Paul Osborn, based on the novel of the same name by John P. Marquand.\nPrior to its Broadway opening, Point of No Return had its world premiere in New Haven on 29 October 1951.  It then moved to the Colonial Theatre in Boston for three weeks beginning 6 November 1951 and then two weeks at the Forrest Theatre in Philadelphia beginning 29 November 1951.\nPoint of No Return ran at the Alvin theater (now the Neil Simon Theatre) from 13 December 1951 – 22 November 1952."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1952-actor-featured-role-play-00"
     award: "tony"

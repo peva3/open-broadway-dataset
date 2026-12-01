@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322829"
 title: "The Time of the Cuckoo"
 slug: "the-time-of-the-cuckoo-1952"
@@ -285,6 +285,10 @@ wikipedia:
   summary: "The Time of the Cuckoo is a play by American playwright Arthur Laurents. It focuses on the bittersweet romance between Leona Samish, a single American executive secretary vacationing in Europe and Renato Di Rossi, a shopkeeper she meets in Venice. Di Rossi, trapped in a loveless marriage, relentlessly pursues Leona, who initially is shocked by the thought of an illicit affair but eventually succumbs to the Italian's charms.\nThe Broadway production was directed by Harold Clurman. The play opened at the Empire Theater on October 15, 1952, and closed on May 30, 1953, after 263 performances. The theatre was demolished shortly after the play closed.\nThe play was adapted for the screen under the title Summertime (starring Katharine Hepburn and Rossano Brazzi) and titled in Great Britain as Summer Madness in 1955, directed by British director David Lean (Lawrence of Arabia, Doctor Zhivago). In 1965, it was adapted into the Broadway musical Do I Hear a Waltz? with a book by Laurents, music by Richard Rodgers and lyrics by Stephen Sondheim."
   plot: null
   awards_text: "Shirley Booth won the Tony Award for Best Performance by a Leading Actress in a Play."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1953-actress-play-00"
     award: "tony"

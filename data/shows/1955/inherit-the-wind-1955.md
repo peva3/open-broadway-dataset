@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322904"
 title: "Inherit the Wind"
 slug: "inherit-the-wind-1955"
@@ -722,6 +722,10 @@ wikipedia:
   summary: "Inherit the Wind is an American play by Jerome Lawrence and Robert Edwin Lee, which debuted in Dallas under the direction of Margo Jones in 1955. The story fictionalizes the 1925 Scopes trial as a means to discuss the then-contemporary McCarthy trials."
   plot: null
   awards_text: null
+synopsis:
+  text: "Feel the heat of the courtroom in the sizzling American classic Inherit the Wind, an explosive drama inspired by the most important trial of the 20th Century. As a media circus descends upon a small American town, two of the largest figures of their time engage in a battle of wits and wills to ensure that justice is served, in the process charting the course of education for generations. An international phenomenon that became an Oscar®-nominated film, Inherit the Wind will get your pulse racing as you relive a defining moment of American history, brought to life by Asolo Rep’s new Producing Artistic Director Peter Rothstein."
+  source: "playbill"
+  url: "https://playbill.com/production/inherit-the-wind-national-theatre-vault-0000002784"
 awards:
   - id: "tony-1956-actor-play-00"
     award: "tony"
@@ -813,7 +817,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1076,7 +1079,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Feel the heat of the courtroom in the sizzling American classic Inherit the Wind, an explosive drama inspired by the most important trial of the 20th Century. As a media circus descends upon a small American town, two of the largest figures of their time engage in a battle of wits and wills to ensure that justice is served, in the process charting the course of education for generations. An international phenomenon that became an Oscar®-nominated film, Inherit the Wind will get your pulse racing as you relive a defining moment of American history, brought to life by Asolo Rep’s new Producing Artistic Director Peter Rothstein.
+
+*Synopsis from [Playbill](https://playbill.com/production/inherit-the-wind-national-theatre-vault-0000002784).*
 
 ## Data Gaps
 
@@ -1084,7 +1089,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1094,5 +1098,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/inherit-the-wind-national-theatre-vault-0000002784): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

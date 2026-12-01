@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317927"
 title: "Ten Nights in a Barroom"
 slug: "ten-nights-in-a-barroom-1932"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "Ten Nights in a Bar-Room, sometimes given as Ten Nights in a Barroom, is a temperance play in three acts by William W. Pratt. It was adapted from Timothy Shay Arthur's 1854 novel Ten Nights in a Bar-Room and What I Saw There. It was first performed in 1858 in a touring production by Bidwell and Marston's Company. Newspapers report that the BMC company performed the play at Hampden Hall in Springfield, Massachusetts, in July 1858 with Yankee Locke leading the cast as Sample Twichell and Pratt taking on the role of Mr. Romaine. The tour included a stop on Broadway at Purdy's National Theatre; opening there on August 23, 1858 and running for just 7 performances. The cast was led by Yankee Locke as Sample Swichel and Mrs. J. J. Prior as Mrs. Morgan. It played at the National Theatre in Boston after the close of the New York run.\nWhile the play only lasted a week in New York, it had a tremendously successful life as a road show with multiple different companies touring in the play simultaneously for decades. The play had a significant impact in engendering support for the temperance movement in America and was credited with inspiring the creation and passage of temperance laws in …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

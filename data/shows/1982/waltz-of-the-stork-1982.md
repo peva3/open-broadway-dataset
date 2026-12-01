@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10430"
 title: "Waltz of the Stork"
 slug: "waltz-of-the-stork-1982"
@@ -189,6 +189,10 @@ wikipedia:
   summary: "Waltz of the Stork is a 1982 American semi-autobiographical play written and originally performed by Melvin Van Peebles.\nIt also featured his son Mario Van Peebles. The play originally ran for four months in 1982. It ran from January 5, 1982, to May 23, 1982.\nThe song \"The Apple Stretching\", featured in this play, was later covered by Grace Jones, and released as a single. In 2008, a film based on the play, Confessionsofa Ex-Doofus-ItchyFooted Mutha, was released, directed by Van Peebles."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

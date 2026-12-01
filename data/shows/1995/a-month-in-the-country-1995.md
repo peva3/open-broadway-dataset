@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311791"
 title: "A Month in the Country"
 slug: "a-month-in-the-country-1995"
@@ -441,6 +441,10 @@ wikipedia:
   summary: "A Month in the Country (Russian: Месяц в деревне, romanized: Mesiats v derevne) is a play in five acts by Ivan Turgenev, his only well-known work for the theatre. Originally titled The Student, it was written in France between 1848 and 1850 and first published in 1855 as Two Women. The play was not staged until 1872, when it was given as A Month in the Country at a benefit performance for the Moscow actress Ekaterina Vasilyeva (1829–1877), who was keen to play the leading role of Natalya Petrovna."
   plot: "The setting is the Islaev country estate in the 1840s. Natalya Petrovna, a headstrong 29-year-old, is married to Arkadi Islaev, a rich landowner seven years her senior. Bored with life, she welcomes the attentions of Mikhail Rakitin as her devoted but resentful admirer, without ever letting their friendship develop into a love affair.\nThe arrival of the handsome 21-year-old student Aleksei Belyaev as tutor to her son Kolya ends her boredom. Natalya falls in love with Aleksei, but so does her ward Vera, the Islaevs' 17-year-old foster daughter. To rid herself of her rival, Natalya proposes that Vera should marry a rich old neighbour, but the rivalry remains unresolved.\nRakitin struggles with his love for Natalya, and she wrestles with hers for Aleksei, while Vera and Aleksei draw closer. Misunderstandings arise, and when Arkadi begins to have his suspicions, both Rakitin and Aleksei are obliged to leave. As other members of the household drift off to their own worlds, Natalya's life returns to a state of boredom."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1995-actress-play-03"
     award: "tony"

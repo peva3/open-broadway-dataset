@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-juliet-2022-10-30"
 title: "& Juliet"
 slug: "juliet-2022"
@@ -2062,6 +2062,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Created by the Emmy®-winning writer from “Schitt’s Creek,” this hilarious new musical flips the script on the greatest love story ever told. & Juliet asks: what would happen next if Juliet didn’t end it all over Romeo? Get whisked away on a fabulous journey as she ditches her famous ending for a fresh beginning and a second chance at life and love—her way. Juliet’s new story bursts to life through a playlist of pop anthems as iconic as her name, including Since U Been Gone‚ Roar, Baby One More Time, Larger Than Life‚ That’s The Way It Is, and Can't Stop the Feeling —all from the genius songwriter/producer behind more #1 hits than any other artist this century. Break free of the balcony scene and get into this romantic comedy that proves there’s life after Romeo. The only thing tragic would be missing it. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm, Thursday @7pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @1pm and 6:30pm December 22–27: Tuesday @7pm, Wednesday @2pm, Thursday @2pm, Saturday @2pm and 8pm, Sunday @1pm and 6:30pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
 awards:
   - id: "tony-2023-best-musical-01"
     award: "tony"
@@ -2288,7 +2292,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
-  - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-00"
+  - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -2363,7 +2367,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
-  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-00"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2023
     category: "Outstanding Book of a Musical"
@@ -2417,7 +2421,6 @@ flags:
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -2748,11 +2751,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Created by the Emmy®-winning writer from “Schitt’s Creek,” this hilarious new musical flips the script on the greatest love story ever told. & Juliet asks: what would happen next if Juliet didn’t end it all over Romeo? Get whisked away on a fabulous journey as she ditches her famous ending for a fresh beginning and a second chance at life and love—her way. Juliet’s new story bursts to life through a playlist of pop anthems as iconic as her name, including Since U Been Gone‚ Roar, Baby One More Time, Larger Than Life‚ That’s The Way It Is, and Can't Stop the Feeling —all from the genius songwriter/producer behind more #1 hits than any other artist this century. Break free of the balcony scene and get into this romantic comedy that proves there’s life after Romeo. The only thing tragic would be missing it. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm, Thursday @7pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @1pm and 6:30pm December 22–27: Tuesday @7pm, Wednesday @2pm, Thursday @2pm, Saturday @2pm and 8pm, Sunday @1pm and 6:30pm December 28–January 3: Monday @7pm, Tuesday @2pm and 7:30pm, Wednesday @2pm and 7:30pm, Friday @8pm, Saturday @2pm and 8pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -2763,6 +2767,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

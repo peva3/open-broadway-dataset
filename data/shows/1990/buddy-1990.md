@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2960"
 title: "Buddy"
 slug: "buddy-1990"
@@ -583,6 +583,10 @@ wikipedia:
   summary: "Buddy: The Buddy Holly Story is a musical in two acts written by Alan Janes, and featuring the music of Buddy Holly. It opened at the Plymouth Theatre Royal in August 1989 before It transferred to the Victoria Palace Theatre on 12 October 1989. An early example of the jukebox musical, Buddy ran in London's West End for over 12 years, playing 5,140 performances. Janes took over the producing of the show himself in 2004, and Buddy has been on tour extensively in the UK since then, having played Broadway, five U.S. National Tours and numerous other productions around the world. The show was nominated for an Olivier Award for Best Musical."
   plot: "In 1956, with the support of Lubbock, Texas, radio DJ, Hipockets Duncan, Buddy and his two friends form a Country & Western band – Buddy Holly & the Crickets – and begin a career in music. After a difficult start at Decca Records in Nashville, they sign a contract with up-and-coming, innovative record producer Norman Petty, who is based in Clovis, New Mexico. Buddy Holly & the Crickets start to record hits from the studio built in Norman's backyard, among them \"That'll Be the Day\", which climbed the charts to number one. Buddy Holly & the Crickets became the hottest act in the country and began a national tour.\nBuddy and his band go to New York where they perform at the Apollo Theater in New York City, making history as the first white band to perform there.\n\nWhile recording in New York, Buddy proposes to Maria Elena Santiago, the Puerto Rican receptionist of his music publisher after a courtship of all of five hours. Newly married and ambitious, he shifts focus to New York and a rift develops between him and the Crickets. After a declaration of home truths during a recording session, the band split and Buddy unexpectedly finds himself having to pursue a solo career.\nBuddy joins The Winter Dance Party of 1959, a bus tour through the Midwest quenching the teenage thirst for the \"new music called Rock 'n' Roll\" The tour is hard work, the weather conditions appalling and the performers are alternating between sleeping in the luggage racks and dropping into hospital to be treated for frostbite.\nThe story ends on February 3, 1959, after a rocking concert with the \"Big Bopper\" J.P. Richardson and Ritchie Valens at the Surf Ballroom in Clear Lake, Iowa. Buddy makes the fateful decision to break his promise to his pregnant wife not to fly, as he and the other two headliners board a small plane and take off into the night destined for their next show. During a snow storm, in the dead of night, the plane crashes and spares no survivors."
   awards_text: null
+synopsis:
+  text: "Buddy is the smash hit musical celebration of the life of Buddy Holly and how in just three short years, Buddy set the music world on fire and forever changed the face and sound of rock ‘n’ roll. Charting the true story of Buddy Holly’s meteoric rise in popularity from the moment in 1957 when “That’ll Be the Day” hit the airwaves until his tragic death less than two years later, this rocking musical features several of the decade's greatest hits, including “Peggy Sue,” “Everyday,” Ritchie Valens’ “La Bamba,” The Big Bopper’s “Chantilly Lace”, “Oh Boy,” and many more."
+  source: "playbill"
+  url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
 awards:
   - id: "tony-1991-actor-musical-02"
     award: "tony"
@@ -629,7 +633,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
-  - id: "playbill-2960-1991-outstanding-actor-in-a-musical-00"
+  - id: "playbill-2960-1991-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1991
     category: "Outstanding Actor in a Musical"
@@ -928,5 +932,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/buddy-shubert-theatre-vault-0000010468): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323291"
 title: "We Interrupt This Program..."
 slug: "we-interrupt-this-program-1975"
@@ -411,6 +411,10 @@ wikipedia:
   summary: "We Interrupt This Program... is a 1975 play by Norman Krasna.\nIn 1975 ABC provided $125,000 for a production by Alexander Cohen. The play premiered in 1975 and received bad reviews."
   plot: "This play's audience is held hostage by a group of criminals seeking the release of an imprisoned friend."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

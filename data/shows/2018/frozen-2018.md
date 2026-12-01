@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332027"
 title: "Frozen"
 slug: "frozen-2018"
@@ -1635,6 +1635,10 @@ wikipedia:
   summary: "Frozen is a musical with music and lyrics by Kristen Anderson-Lopez and Robert Lopez, and book by Jennifer Lee, based on Walt Disney Animation Studios' 2013 animated film Frozen. The story centers on the relationship between two sisters who are princesses, Elsa and Anna. Elsa has magical powers to create snow and ice, which she does not know how to control. After inheriting the throne, Elsa flees, inadvertently causes the kingdom to become frozen in an eternal winter, and nearly kills her sister. She must sacrifice and show true love to save the day.\nProduced by Disney Theatrical Productions, the musical had a tryout at the Buell Theatre in Denver, Colorado in August 2017 and premiered on Broadway in March 2018 at the St. James Theatre to mixed reviews. Due to the COVID-19 pandemic, the Broadway production closed on March 11, 2020, after 26 previews and 825 regular performances. A North American tour began in 2019 and closed in 2024. International productions followed, including a West End production that opened in September 2021 and closed in September 2024."
   plot: "A Greek chorus introduces Princess Elsa of Arendelle, and her playful younger sister, Princess Anna (\"Vuelie\", \"Let the Sun Shine On\"). While the family knows about Elsa's magic, it is kept a secret from the people of Arendelle. One night at bedtime, Elsa and Anna build a magical snowman and name it Olaf (\"A Little Bit of You\"); Elsa creates snow in their room. In their excitement, Elsa accidentally injures Anna with her icy magic. Their parents, King Agnarr and Queen Iduna, call for the aid of the colony of hidden folk, led by Grand Pabbie (\"Hidden Folk\"). He heals Anna and removes her memories of Elsa's magic. Elsa asks Grand Pabbie to remove her magic, but he says that it is a part of her. He gives her a vision of her future, frightening Elsa, who believes that her magic will cause death. The King isolates the sisters within the castle. Elsa shuts Anna out when Anna seeks to play (\"Do You Want to Build a Snowman?\"), and Elsa's fear of her powers grows. While the princesses are still young, the Queen and King sail to seek a solution to help Elsa control her powers, and they die at sea during a storm.\nYears pass. The day before Elsa's coronation as Queen of Arendelle, Anna asks if there is anything she can do for her sister. Elsa, her room coated in ice, refuses to open her door out of fear of hurting Anna again. Anna is excited for the castle's gates to open (\"For the First Time in Forever\") and meets the handsome Prince Hans (\"Hans of the Southern Isles\"). Although the people rejoice at the prospect of a new monarch (\"Queen Anointed\"), Elsa is terrified that the kingdom's citizens might find out about her powers and fear her, while wishing to be able to reconnect with Anna (\"Dangerous to Dream\"). Elsa's coronation goes smoothly, and she initiates her first contact with Anna in years. They enjoy the coronation together, with Anna talking the Duke of Weselton out of dancing with the newly crowned Queen. However, Elsa leaves after Anna asks about keeping the gates open. Anna falls in love with Hans (\"Love Is an Open Door\"), who quickly proposes marriage to her, and the two share a kiss after she accepts. The couple asks for Elsa's blessing, who objects because the two have only known each other for a day.  After intense questioning from Anna about shutting her out of her life, Elsa accidentally unleashes her powers before the court. The Duke brands her a monster. Elsa flees to the North Mountain without realizing that her suppressed magic has engulfed Arendelle in an eternal winter.\nAnna goes in search of Elsa, leaving Hans in charge of the kingdom during her absence. Up in the mountains, ice harvester Kristoff and his reindeer Sven (\"Reindeer(s) Are Better Than People\") are found by the ill-equipped Anna, still in her coronation dress. She orders Kristoff to take her to the North Mountain, the source of the storm. Kristoff gives her a set of winter clothes, and she leaves her dress behind. In view of her sudden engagement, Kristoff and Anna disagree about love as they cross a bridge (\"What Do You Know About Love\"), and Anna saves Kristoff from falling off the bridge. Anna and Kristoff then encounter a newly created Olaf, who offers to guide them to Elsa and sings about his love for summer (\"In Summer\"). A soldier arrives in Arendelle with Anna's dress, and Hans fears for Anna's safety. He assembles a search party (\"Hans of the Southern Isles\" (reprise)), including the Duke and two of his men, who intend to put her in her place. Meanwhile, on the North Mountain, Elsa builds an ice castle with her powers and transforms her coronation dress into a sparkly ice gown (\"Let It Go\").\n\nAnna, Kristoff, and Olaf arrive at Wandering Oaken's Trading Post & Sauna to meet the owner, Oaken (\"Hygge\"). Anna enjoys the sauna together with its many other patrons. Kristoff convinces Oaken and his patrons to aid their journey; Oaken gives them provisions and a winter dress for Anna.\nReaching the ice palace, Anna meets Elsa (\"I Can't Lose You\"), …"
   awards_text: null
+synopsis:
+  text: "It was announced on May 14, 2020 that Frozen would not reopen as a result of the continued industry-wide shut down due the pandemic. The production played its last performance March 11, 2020."
+  source: "playbill"
+  url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
 awards:
   - id: "tony-2018-book-musical-01"
     award: "tony"
@@ -1801,7 +1805,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
-  - id: "playbill-332027-2018-distinguished-performance-00"
+  - id: "playbill-332027-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -2300,6 +2304,7 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frozen (musical)](https://en.wikipedia.org/wiki/Frozen_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/frozenst-james-theatre-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

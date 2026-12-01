@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311584"
 title: "Dance Of Death"
 slug: "dance-of-death-2001"
@@ -396,6 +396,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-actress-play-03"
     award: "tony"

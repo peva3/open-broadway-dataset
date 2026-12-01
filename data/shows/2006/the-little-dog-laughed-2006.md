@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11370"
 title: "The Little Dog Laughed"
 slug: "the-little-dog-laughed-2006"
@@ -329,6 +329,10 @@ wikipedia:
   summary: "The Little Dog Laughed is a 2006 American comedy play by Douglas Carter Beane. The play initially ran at Second Stage Theater having its Broadway debut at the Cort Theatre on November 13, 2006.\nThe original Off-Broadway and Broadway productions received positive reviews by theatre critics, praising the cast, which featured Neal Huff, Julie White, Johnny Galecki and Zoe Lister-Jones. The Broadway production received two nominations at the 61st Tony Awards, including for Best Play and  Best Performance by a Leading Actress in a Play for White, winning for the latter. For his stage debut performance Galecki was honored with the Theatre World Award."
   plot: "The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler named Alex; and Alex's girlfriend Ellen. When Mitchell and Alex become involved in a physical relationship, Diane is concerned that what she describes as Mitchell's \"slight recurring case of homosexuality\" will derail his career before it gets started."
   awards_text: null
+synopsis:
+  text: "A hot young Hollywood actor is up for the role of a lifetime, and his agent Diane will do anything in her power to keep his \"slight recurring case of homosexuality\" under wraps."
+  source: "playbill"
+  url: "https://playbill.com/production/the-little-dog-laughed-cort-theatre-vault-0000003468"
 awards:
   - id: "tony-2007-actress-play-00"
     award: "tony"
@@ -587,6 +591,7 @@ The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler n
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Dog Laughed](https://en.wikipedia.org/wiki/The_Little_Dog_Laughed) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-little-dog-laughed-cort-theatre-vault-0000003468): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

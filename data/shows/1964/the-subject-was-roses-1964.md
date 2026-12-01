@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323109"
 title: "The Subject Was Roses"
 slug: "the-subject-was-roses-1964"
@@ -203,6 +203,10 @@ wikipedia:
   summary: "The Subject Was Roses is a Pulitzer Prize-winning 1964 play written by Frank D. Gilroy, who also adapted the work in 1968 for a film with the same title."
   plot: "Timmy Cleary returns home from his service during World War II. While he seems to vindicate himself in his father's eyes for surviving the war, his drinking and cursing disturb his mother. Though his parents, John and Nettie, seem to be happy, the peace proves to be a façade. Soon old emotional wounds and unresolved marital problems resurface. Caught in the middle, Timmy feels responsible for their squabbling, but can see no way to resolve their problems."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actor-featured-role-play-00"
     award: "tony"

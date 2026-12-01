@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11475"
 title: "Sight Unseen"
 slug: "sight-unseen-2004"
@@ -344,6 +344,10 @@ wikipedia:
   summary: "Sight Unseen is a play by Donald Margulies. The play premiered at South Coast Repertory in 1991, and then was produced Off-Broadway in 1992 and on Broadway in 2004."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2005-actress-play-01"
     award: "tony"
@@ -375,7 +379,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sight-unseen-biltmore-theatre-vault-0000001523"
-  - id: "playbill-11475-2005-outstanding-actress-in-a-play-00"
+  - id: "playbill-11475-2005-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2005
     category: "Outstanding Actress in a Play"

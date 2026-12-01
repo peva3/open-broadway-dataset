@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7243"
 title: "Song and Dance"
 slug: "song-and-dance-1985"
@@ -769,6 +769,10 @@ wikipedia:
   summary: "Song and Dance is a musical comprising two acts, one told entirely in \"Song\" and one entirely in \"Dance\", tied together by a unifying love story.\nThe \"Song\" act is Tell Me on a Sunday, with lyrics by Don Black and music by Andrew Lloyd Webber, about a young British woman's romantic misadventures in New York City and Hollywood. The \"Dance\" act is a ballet choreographed to Variations, composed by Andrew Lloyd Webber for his cellist brother Julian, which is based on the A Minor Caprice No. 24 by Paganini."
   plot: "Song focuses on an English girl who has recently arrived in New York City. Following an argument with her boyfriend, they decide to break up. She writes to her mother in England about what happened, and that she has met a new man, Hollywood producer Sheldon Bloom, with whom she travels to California. She eventually realizes that Sheldon has only been using her as a trophy, and she ends things once and for all.\nThe woman returns to New York disappointed and meets a younger man who she finds more fulfilling. When he has to leave on a business trip, the woman can't bear to let him go. Her friend later comes over to tell her about the man's infidelity, and she asks him for the truth.\nDepressed, the woman walks through the city streets. She meets a married man and reflects on whether their affair is wrong. The married man comes by to confess his love; however, she realizes that she has been using him. In the end she decides that it was not the end of the world to have no one.\nDance explores the story of the younger man, his various relationships and his commitment issues. At the end, the man sees the woman, and they make up, joining both at last in Song and Dance."
   awards_text: "Original London production\n\nOriginal Broadway production"
+synopsis:
+  text: "In the first act of this Andrew Lloyd Webber-Don Black-Richard Maltby, Jr. musical, Emma, an aspiring English hat designer, moves to New York and experiences four affairs in a one-woman song cycle. In the second act, one of her boyfriends, a Nebraskan computer salesman named Joe, experiences New York through dance."
+  source: "playbill"
+  url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
 awards:
   - id: "playbill-7243-1986-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"
@@ -1078,5 +1082,6 @@ Dance explores the story of the younger man, his various relationships and his c
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Song and Dance](https://en.wikipedia.org/wiki/Song_and_Dance) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

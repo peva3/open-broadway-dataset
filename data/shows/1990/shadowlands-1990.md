@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323967"
 title: "Shadowlands"
 slug: "shadowlands-1990"
@@ -399,6 +399,10 @@ wikipedia:
   summary: "Shadowlands is a play by William Nicholson adapted from his 1985 television film of the same name, directed by Norman Stone and produced by David M. Thompson for BBC Wales. It debuted at the Theatre Royal in Plymouth on 5 October 1989 before premiering at the Queen's Theatre in London on 23 October 1989. The play is about the relationship between Oxford don and author C. S. Lewis and the American writer Joy Gresham."
   plot: "The story follows Lewis as he meets an American fan, Joy Gresham, whom he befriends and eventually marries. The story also focuses on his relationship with his brother, Warren Lewis and deals with his personal struggle: Lewis preaches that one should endure suffering with patience, but finds that the simple answers he had preached no longer apply when Joy becomes afflicted with cancer and eventually dies."
   awards_text: null
+synopsis:
+  text: "The renowned English author C.S. Lewis strikes up a correspondence with the divorced American poet Joy Davidman, which leads to an unexpected romance and marriage and a love that must surmount a tragic obstacle."
+  source: "playbill"
+  url: "https://playbill.com/productions/shadowlands-brooks-atkinson-theatre-vault-0000008009"
 awards:
   - id: "tony-1991-actor-play-00"
     award: "tony"
@@ -671,6 +675,7 @@ The story follows Lewis as he meets an American fan, Joy Gresham, whom he befrie
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shadowlands (play)](https://en.wikipedia.org/wiki/Shadowlands_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/shadowlands-brooks-atkinson-theatre-vault-0000008009): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

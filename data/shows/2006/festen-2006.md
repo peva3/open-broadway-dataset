@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11435"
 title: "Festen"
 slug: "festen-2006"
@@ -384,6 +384,10 @@ wikipedia:
   summary: "Festen is a British stage adaptation of the 1998 Danish film of the same name (The Celebration being the film's release title in North America). The adaptation is by English playwright David Eldridge. It was first staged in 2004 by producer Marla Rubin at the Almeida Theatre in London, and has since been staged in many countries around the world."
   plot: "As in the original movie, Festen satirises the hypocrisy of a large and wealthy family by observing the events that unfold at the ancestral home during a reunion held to celebrate the oldest family member's 60th birthday.\nAs the time arises for birthday speeches to be made to the party's subject, one of his sons stands and asks the assembled guests to choose which of two prepared speeches he should read. The guests select one not knowing its contents, and the son declares it the \"truth speech\". As he begins to talk, it becomes dramatically clear that he is not praising his father but accusing him of having sexually abused him and his sister, who committed suicide shortly before the events, during their childhood. The rest of the story traces the family's turbulent battle with the truth to discover whether the son's cold rage is justified or the product of a deranged imagination."
   awards_text: "The London production was nominated for five Olivier Awards in 2005. It also won both the Evening Standard and Critics Circle Best Director Awards and the Evening Standard Best Designer award, in addition to the Whatsonstage Theatregoer's Choice Award for Best New Play."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11435-2006-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"

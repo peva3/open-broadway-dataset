@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323039"
 title: "Mary, Mary"
 slug: "mary-mary-1961"
@@ -365,6 +365,10 @@ wikipedia:
   summary: "Mary, Mary is a play by Jean Kerr.   After two previews, the Broadway production opened on March 8, 1961, at the original Helen Hayes Theatre, where it ran for nearly three years and nine months before transferring to the Morosco, where it closed on December 12, 1964, after 1572 performances, making it the longest-running non-musical Broadway play of the 1960s."
   plot: "The plot focuses on wisecracking cynic Mary and infuriatingly-sensible Bob, who have recently divorced and have not seen each other in nine months. They meet at his apartment in hopes that they can avert an audit by the Internal Revenue Service, and a snowstorm forces Mary to spend the night. The next morning, mutual friend and lawyer Oscar, Hollywood-heartthrob neighbor Dirk Winston, and Bob's considerably-younger fiancée Tiffany arrive on the scene. The comedy's humor is derived from discussions about income taxes, marriage, alimony, divorce, remarriage, extramarital affairs, weight-loss programs, exercise, and sex."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actress-play-03"
     award: "tony"

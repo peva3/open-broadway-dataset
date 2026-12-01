@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317456"
 title: "The Truth Game"
 slug: "the-truth-game-1930"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "The Truth Game is a comedy play by the British writer Ivor Novello, first staged in 1928."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2486"
 title: "Three to Make Ready"
 slug: "three-to-make-ready-1946"
@@ -468,6 +468,10 @@ wikipedia:
   summary: "Three to Make Ready is an American revue in two acts with a sketches and lyrics by Nancy Hamilton and music by Morgan Lewis. It was produced on Broadway in 1946."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

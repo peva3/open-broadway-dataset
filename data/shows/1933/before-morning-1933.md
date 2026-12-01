@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317426"
 title: "Before Morning"
 slug: "before-morning-1933"
@@ -163,6 +163,10 @@ wikipedia:
   summary: "Before Morning is a 1933 American pre-Code crime drama directed by Arthur Hoerl, and starring Leo Carrillo, Lora Baxter, and Taylor Holmes. The film was\nadapted for the screen by \nArthur Hoerl, from the 1933 Broadway play of the same name by Edward and Edna Riley."
   plot: "Actress Elsie Manning is engaged to Horace Baker, but has also been in a romantic relationship with James Nichols who has named her as the beneficiary in his will. Not knowing about her engagement, Nichols asks his wife for a divorce and is refused. Nichols dies in Manning's apartment after she tells him she's engaged to Baker. When Baker arrives on the scene, he agrees to help her dispose of the body by having Nichols moved to a sanitarium. The owner, Dr. Gruelle, tells them Nichols was murdered by poison and attempts to extort money from Manning for his statement that the death was of natural causes. Gruelle tries the same scam on the widow of Nichols, who eventually agrees when the poison is found in her purse. It is revealed that Gruelle is in reality Police Inspector Maitland, intent on solving the murder."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

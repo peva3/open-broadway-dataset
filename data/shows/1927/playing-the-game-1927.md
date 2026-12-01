@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314217"
 title: "Playing the Game"
 slug: "playing-the-game-1927"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Playing the Game is a 1918 American silent comedy drama film directed by Victor Schertzinger and written by Julien Josephson and R. Cecil Smith. The film stars Charles Ray, Doris May, Harry L. Rattenberry, Robert McKim, William Elmer, and Leota Lorraine. The film was released on May 5, 1918, by Paramount Pictures. It is not known whether the film currently survives, and it may be a lost film."
   plot: "As described in a film magazine, believing that killed a professional dancer in a cafe brawl, Larry Prentiss along with his valet Hodges flee to the west to where he owns a ranch. The two are waylaid, robbed of their clothes, and set adrift. In this condition they are picked up by the foreman of Larry's ranch, Flash Purdy. Larry, wanting to make good on his merits, refuses to make known his identity. Hardships follow in which Larry incurs the enmity of Flash Purdy. Larry later saves the ranch payroll during a running gun fight and in the midst of a hand-to-hand struggle learns that Moya Shannon, daughter of the ranch manager, loves him. In the days that follow he squares his account with Purdy, but his adventure comes to a close when his identity becomes known after he receives a telegram from his uncle."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

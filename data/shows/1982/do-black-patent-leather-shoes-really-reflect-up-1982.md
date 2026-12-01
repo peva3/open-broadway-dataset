@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2885"
 title: "Do Black Patent Leather Shoes Really Reflect Up?"
 slug: "do-black-patent-leather-shoes-really-reflect-up-1982"
@@ -342,6 +342,10 @@ wikipedia:
   summary: "Do Black Patent Leather Shoes Really Reflect Up? is a novel published in 1975 by author John R. Powers. It was subsequently adapted into a Broadway musical and a screenplay."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

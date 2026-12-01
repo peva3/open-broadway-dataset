@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5297"
 title: "Jane Eyre"
 slug: "jane-eyre-2000"
@@ -792,6 +792,10 @@ wikipedia:
   summary: "Jane Eyre is a musical drama with music and lyrics by composer-lyricist Paul Gordon and a book by John Caird, based on the 1847 novel by Charlotte Brontë. The musical premiered on Broadway in 2000.\nOn February 15th, 2026, the musical was part of the Manhattan Concert Production Broadway Series at Lincoln Center’s David Geffen Hall starring Erika Henningsen and Ramin Karimloo. [1] \n30 years on since the original production, the musical will make its UK premiere at London's Southwark Playhouse on 28th August 2026. It will be directed by John Caird."
   plot: "Act 1\nJane Eyre, a young orphan, is living at Gateshead but is ill-treated by her Aunt Mrs. Reed and cousin John Reed. Jane is sent to a boarding school. Over the years, Jane becomes a teacher at the boarding school but longs to see other sights. She becomes a tutor of Adèle Varens, a young French girl who lives at Thornfield Hall as the ward of the owner, Edward Rochester. When a fire breaks out, Jane puts it out and saves Edward's life, and the two become close. Edward, however, cannot accept his affection for Jane, and so invites wealthy guests as a distraction. It appears that Blanche Ingram and Edward may be getting married, and Jane is unhappy over this.\nMason, an old friend, arrives, and Edward is disturbed. He asks Jane whether she would leave if he had a terrible secret, and she vows her faithfulness.\n\nAct 2\nWhen Mason is attacked in the attic, he is helped by Jane and Edward and leaves.\nEdward, pretending to be a gypsy, tells Blanche Ingram that he is not rich, and she hastily departs Thornfield. Edward at last tells Jane that he loves her and proposes marriage, and Jane happily accepts. However, on the day of the wedding, Mason tells the secret. Edward is already married to Bertha (who is Mason's sister) and his mad wife lives in the attic of Thornfield. Jane, unwilling to live with Edward without being married, leaves. Bertha meanwhile sets fire to Thornfield, and dies in the flames.\nJane, hungry and exhausted after wandering the moors, has returned to Gateshead Hall, and discovers that her aged aunt is near death. Mrs. Reed has tried to steal her inheritance, but Jane forgives this last evil treatment. St. John Rivers, a clergyman, proposes marriage and Jane almost accepts. But, she hears Edward calling out to her. She returns to Thornfield to see that it has been destroyed. Jane and Edward, blind and crippled in the attempt to save his wife, are married. Edward's sight is partially restored as Jane shows him their new-born son."
   awards_text: null
+synopsis:
+  text: "A story of ambition and independence, gothic mystery and great passionate love, Jane Eyre has enchanted generations Accompanied by an epic sweeping score, prepare to see Jane, the first feminist literary icon, like you never have before."
+  source: "playbill"
+  url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
 awards:
   - id: "tony-2001-actress-musical-04"
     award: "tony"
@@ -913,7 +917,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
-  - id: "playbill-5297-2001-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5297-2001-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2001
     category: "Outstanding Actress in a Musical"
@@ -1240,6 +1244,7 @@ Jane, hungry and exhausted after wandering the moors, has returned to Gateshead 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jane Eyre (musical)](https://en.wikipedia.org/wiki/Jane_Eyre_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7026"
 title: "Saturday Night Fever"
 slug: "saturday-night-fever-1999"
@@ -1440,6 +1440,10 @@ wikipedia:
   summary: "Saturday Night Fever is a 1998 jukebox musical based on the 1977 film Saturday Night Fever. Its book is by Nan Knighton (in collaboration with Arlene Phillips, Paul Nicholas, and Robert Stigwood), and the songs mostly consist of songs that were featured in the film's soundtrack, which in turn were mostly written and performed by the Bee Gees.\nThe musical focuses on Tony Manero, an Italian-American Brooklyn youth whose weekend is spent at the local discotheque. There he luxuriates in the admiration of the crowd and a growing relationship with Stephanie Mangano, and can temporarily forget the realities of his life, including a dead-end job in a paint store and his gang of deadbeat friends. In an effort to make it a family-friendly show, many of the film's darker elements, including references to racial conflict, drug use, and violence, were eliminated from the plot."
   plot: null
   awards_text: null
+synopsis:
+  text: "A young, working-class Italian-American man finds escape on the disco dance floor in this musical adaptation of the 1977 film."
+  source: "playbill"
+  url: "https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332"
 awards:
   - id: "playbill-7026-2000-outstanding-new-broadway-musical-00"
     award: "Outstanding New Broadway Musical"
@@ -1478,7 +1482,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1853,11 +1856,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A young, working-class Italian-American man finds escape on the disco dance floor in this musical adaptation of the 1977 film.
+
+*Synopsis from [Playbill](https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1865,5 +1869,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saturday Night Fever (musical)](https://en.wikipedia.org/wiki/Saturday_Night_Fever_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

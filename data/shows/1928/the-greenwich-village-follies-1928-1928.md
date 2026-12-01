@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2101"
 title: "The Greenwich Village Follies [1928]"
 slug: "the-greenwich-village-follies-1928-1928"
@@ -788,6 +788,10 @@ wikipedia:
   summary: "The Greenwich Village Follies was a musical revue that played for eight seasons in New York City from 1919 to 1927. Launched by John Murray Anderson, and opening on July 15, 1919, at the newly constructed Greenwich Village Theatre near Christopher Street, the show's success has been credited in part to its timing: as a non-union production, it was unaffected by the then-current actors' strike."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

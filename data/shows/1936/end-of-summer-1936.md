@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315995"
 title: "End of Summer"
 slug: "end-of-summer-1936"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "End of Summer may refer to:\n\nThe End of Summer, a 1961 Japanese film directed by Yasujirō Ozu\nEnd of Summer (1995 film), an American film directed by Linda Yellen\nEnd of Summer (2017 film), a Chinese film directed by Quan Zhou\nEnd of Summer (TV series), a 2024 Swedish television series\nEnd of Summer (OVA), a 1994 anime for the Dōkyūsei video games\nEnd of Summer (play), a 1936 play by S. N. Behrman\n\"End of Summer\" (song), a 2025 song by Tame Impala"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

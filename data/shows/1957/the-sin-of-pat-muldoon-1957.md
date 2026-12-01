@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321287"
 title: "The Sin of Pat Muldoon"
 slug: "the-sin-of-pat-muldoon-1957"
@@ -181,6 +181,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

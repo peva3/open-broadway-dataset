@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324027"
 title: "The Sisters Rosensweig"
 slug: "the-sisters-rosensweig-1993"
@@ -744,6 +744,10 @@ wikipedia:
   summary: "The Sisters Rosensweig is a play by Wendy Wasserstein. The play focuses on three Jewish-American sisters and their lives. It \"broke theatrical ground by concentrating on a non-traditional cast of three middle-aged women.\" Wasserstein received the William Inge Award for Distinguished Achievement in American Theatre for this play."
   plot: "Sara, who lives in London, is a representative for a major Hong Kong bank and is about to turn 54. Her sisters, Gorgeous Teitelbaum and Pfeni Rosensweig, arrive to help celebrate the birthday. Gorgeous is Dr. Gorgeous with a radio-advice program; Pfeni is a world traveler. Various friends and boyfriends also arrive for the party. In particular, Mervyn, a friend of Pfeni's boyfriend Geoffrey, falls instantly in love with Sara."
   awards_text: "1992–1993 season – Best Broadway Play (winner)\n1992–1993 season – Best Actor (Play) - Robert Klein (winner)\n1992–1993 season – Best Actress (Play) - Madeline Kahn (winner)\n1992–1993 season – Best Actress (Play) - Jane Alexander (nominee)\n1992–1993 season – Best Director (Play) (winner)\n\n1993 Best Play (nominee)\n1993 Best Actress in a Play - Madeline Kahn (winner)\n1993 Best Actress in a Play - Jane Alexander (nominee)\n1993 Best Costume Design - Jane Greenwood (nominee)\n1993 Best Direction of a Play (nominee)\n\n1993 Outstanding New Play (nominee)\n1993 Outstanding Actress in a Play - Jane Alexander (winner)\n1993 Outstanding Featured Actor in a Play - Robert Klein (nominee)\n1993 Outstanding Featured Actress in a Play - Madeline Kahn (winner)\n1993 Outstanding Director of a Play (nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actress-play-00"
     award: "tony"
@@ -895,7 +899,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
-  - id: "playbill-324027-1993-outstanding-director-of-a-play-00"
+  - id: "playbill-324027-1993-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 1993
     category: "Outstanding Director of a Play"
@@ -925,7 +929,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
-  - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
+  - id: "playbill-324027-1993-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1993
     category: "Outstanding Actress in a Play"
@@ -940,7 +944,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
-  - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
+  - id: "playbill-324027-1993-outstanding-actress-in-a-play-02"
     award: "Outstanding Actress in a Play"
     year: 1993
     category: "Outstanding Actress in a Play"

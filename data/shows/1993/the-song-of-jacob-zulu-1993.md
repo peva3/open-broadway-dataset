@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7245"
 title: "The Song of Jacob Zulu"
 slug: "the-song-of-jacob-zulu-1993"
@@ -561,6 +561,10 @@ wikipedia:
   summary: "The Song of Jacob Zulu is an American play that debuted on Broadway in 1993. Written by Tug Yourgrau, with lyrics by Tug Yourgrau and Ladysmith Black Mambazo and music by Ladysmith Black Mambazo and produced by the Steppenwolf Theatre Company, the play is a drama set during Apartheid in South Africa. The play's Broadway production was nominated for six Tony Awards, including Best Play, Best Actor in a Play for K. Todd Freeman, and Best Featured Actor in a Play for Zakes Mokae."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actor-play-01"
     award: "tony"

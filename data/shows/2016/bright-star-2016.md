@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331411"
 title: "Bright Star"
 slug: "bright-star-2016"
@@ -718,6 +718,10 @@ wikipedia:
   summary: "Bright Star is a musical written and composed by Steve Martin and Edie Brickell. It is set in the Blue Ridge Mountains of North Carolina in 1945–46 with flashbacks to 1923. The musical is inspired by their Grammy-winning collaboration on the 2013 bluegrass album Love Has Come for You and, in turn, the folk tale of the Iron Mountain Baby."
   plot: "In 1946, editor Alice Murphy greets the audience and tells them that, instead of overseeing other people's stories, she is going to tell her own (\"If You Knew My Story\"). One year earlier, in the town of Hayes Creek, serviceman and aspiring writer Billy Cane returns home after serving in World War II. He reunites with his father and his childhood friend Margo before learning that his mother has died (\"She's Gone\"). Several weeks later, Billy visits Margo and tells her he is going to submit his stories to The Asheville Southern Journal (\"Bright Star\").\nUpon arriving at the offices of the Journal, he finds himself rebuffed by employees Daryl and Lucy. However, Alice finds herself charmed by a brazen lie that Billy tells and considers accepting his stories. She later declines Lucy's invitation to a dance, but privately reflects on a time when she would have gone to a dance (\"Way Back in the Day\").\nFlashing back to 1923, a sixteen-year-old Alice flirts with Jimmy Ray Dobbs in her hometown of Zebulon, North Carolina (\"Whoa, Mama\"). When Alice returns home later that night, her parents reprimand her while pondering her unfortunate future. (\"Firmer Hand/Do Right\") Meanwhile, Jimmy Ray returns home only to be lectured by his father, Mayor Josiah Dobbs, on what the future holds for him (\"A Man's Gotta Do\").\nIn 1945, upon receiving encouragement from Alice in the form of a ten dollar check, Billy decides to settle down in Asheville and dedicate his time to writing. Margo reflects that she had other hopes for her future with Billy, but she decides to put her hopes aside and be supportive of his dreams (\"Asheville\").\nIn 1923, Alice and Jimmy Ray make their way to the riverbank (\"What Could Be Better\"). Sometime later, Alice goes to see the town physician, Doctor Norquist after feeling ill only to learn she is pregnant. Jimmy Ray proposes after learning of her pregnancy, but she is persuaded by Doctor Norquist and Mayor Dobbs to wait to get married in favor of staying in a remote cabin until giving birth. She divides her time in isolation between knitting a sweater for the baby and talking about their child with Jimmy Ray when he visits (\"I Can't Wait\").\nShortly after giving birth to a baby son, Alice and her mother learn that Mayor Dobbs and Alice's father have supposedly put the child up for adoption. Alice tries to make her father change his mind, but is bullied and demeaned by the room of men who have barged in and overpowered her, and who take her son from her (\"Please, Don't Take Him\"). Mayor Dobbs departs with the baby in a valise and boards the train to Hayes Creek before throwing the valise into the river when no one is looking (\"A Man's Gotta Do [Reprise]\").\n\nIn 1924, Alice prepares to attend college in Chapel Hill and privately yearns to find her son. Meanwhile, in 1945, Margo talks with her friends about how she misses Billy (\"Sun Is Gonna Shine\"). Back in 1924, Jimmy Ray tells his now ailing father that he is going to meet Alice in Chapel Hill. When Mayor Dobbs confesses what happened to the baby, Jimmy Ray decides to stay with his father after realizing he can't possibly tell Alice the truth (\"Heartbreaker\").\nIn 1946, Daryl and Lucy encounter a creatively frustrated Billy while sharing an after-work drink and try to cheer him up, culminating in Lucy and Billy sharing a drunken kiss (\"Another Round\"). The next day, Alice tells Billy that one of his stories is set to be published in the Journal. He confesses that he has been writing about Hayes Creek before inviting her to see where his stories take place. She agrees to do so after a planned visit to Raleigh to complete some unfinished business.\nIn Raleigh, Alice requests permission to look through adoption papers drafted during the period when her son would have been registered. After failing to find what she is looking for, Alice encounters Jimmy Ray and learns about Josiah's actions. Believing their son to be dead, the two reaffirm their love for each other (\"I Had a …"
   awards_text: null
+synopsis:
+  text: "When successful literary editor Alice Murphy meets an ambitious young soldier just home from World War II, their connection inspires Alice to confront her past. Together they discover a stunning secret with the power to transform their lives."
+  source: "playbill"
+  url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
 awards:
   - id: "tony-2016-actress-musical-02"
     award: "tony"
@@ -906,7 +910,7 @@ awards:
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87165"
+    person_id: "87164"
     productions:
       - "Bright Star"
     production_ids:
@@ -1019,7 +1023,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
-  - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
@@ -1154,7 +1158,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
-  - id: "playbill-331411-2016-outstanding-actress-in-a-musical-00"
+  - id: "playbill-331411-2016-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2016
     category: "Outstanding Actress in a Musical"
@@ -1513,6 +1517,7 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bright Star (musical)](https://en.wikipedia.org/wiki/Bright_Star_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/bright-star-cort-theatre-vault-0000014147): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

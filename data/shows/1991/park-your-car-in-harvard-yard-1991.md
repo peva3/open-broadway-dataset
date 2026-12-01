@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323984"
 title: "Park Your Car in Harvard Yard"
 slug: "park-your-car-in-harvard-yard-1991"
@@ -263,6 +263,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-actress-play-03"
     award: "tony"

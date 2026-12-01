@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315890"
 title: "As Husbands Go"
 slug: "as-husbands-go-1931"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "As Husbands Go is a 1934 American pre-Code comedy film directed by Hamilton MacFadden and written by S. N. Behrman and Sonya Levien. It is based on the 1931 play As Husbands Go by Rachel Crothers. The film stars Warner Baxter, Helen Vinson, Warner Oland, Catherine Doucet, G. P. Huntley, Frank O'Connor, and Eleanor Lynn. The film was released on January 27, 1934, by Fox Film Corporation."
   plot: "Lucille Lingard and her friend Emmie bid farewell to their European friends on their last night in Paris. Lucille has fallen for the debonair Ronald Derbyshire and dreads returning to her mundane Midwestern hometown in Iowa and her stolid husband Charles. Back in America, Lucille plans to get a divorce and is delighted when Ronald show up. However, he and Charles unexpectedly become close friends, and Ronald admits that he does not find Lucille as attractive as he did in Paris. He leaves the next day and Lucille stays with her husband, won over once more to her family life."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

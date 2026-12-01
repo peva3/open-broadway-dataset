@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5033"
 title: "Hazel Flagg"
 slug: "hazel-flagg-1953"
@@ -714,6 +714,10 @@ wikipedia:
   summary: "Hazel Flagg is a 1953 musical, book by Ben Hecht, based on a story by James H. Street. The lyrics are by Bob Hilliard, and music by Jule Styne. The musical is based on the 1937 screwball comedy film Nothing Sacred, the primary screenwriter of which was Ben Hecht."
   plot: null
   awards_text: "1953 Tony Award for Best Actor in a Musical (Thomas Mitchell)\n1953 Tony Award for Best Costume Design (Play or Musical) (Miles White)\n1953 Theatre World Award (Sheree North)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1953-actor-musical-00"
     award: "tony"

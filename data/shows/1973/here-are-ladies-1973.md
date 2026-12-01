@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321740"
 title: "Here Are Ladies"
 slug: "here-are-ladies-1973"
@@ -94,6 +94,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321740-1971-outstanding-performance-00"
     award: "Outstanding Performance"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329648"
 title: "A Behanding In Spokane"
 slug: "a-behanding-in-spokane-2010"
@@ -364,6 +364,10 @@ wikipedia:
   summary: "A Behanding in Spokane is a 2010 black comedy play by Martin McDonagh. It premiered at the Schoenfeld Theatre on Broadway in 2010.  Set in the fictional town of Tarlington, Ohio, it is McDonagh's first play to be set in the United States."
   plot: null
   awards_text: "Walken was nominated for the 2010 Tony Award for Best Lead Actor in a Play, the 2010 Outer Critics Circle Award for Outstanding Lead Actor in a Play, and the Drama Desk Award in the same category. The play was nominated for the Drama League Award for Outstanding Production of a Play."
+synopsis:
+  text: "The hapless, volatile Carmichael has searched tirelessly for his missing hand, severed years before by a band of ruffians. His search culminates in an encounter with a small-time con couple who hope to profit from his desperate pursuit."
+  source: "playbill"
+  url: "https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536"
 awards:
   - id: "tony-2010-actor-play-04"
     award: "tony"
@@ -410,7 +414,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536"
-  - id: "playbill-329648-2010-outstanding-actor-in-a-play-00"
+  - id: "playbill-329648-2010-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2010
     category: "Outstanding Actor in a Play"
@@ -432,7 +436,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -644,11 +647,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The hapless, volatile Carmichael has searched tirelessly for his missing hand, severed years before by a band of ruffians. His search culminates in an encounter with a small-time con couple who hope to profit from his desperate pursuit.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -656,6 +660,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Behanding in Spokane](https://en.wikipedia.org/wiki/A_Behanding_in_Spokane) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

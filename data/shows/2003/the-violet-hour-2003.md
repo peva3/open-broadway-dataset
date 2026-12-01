@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11481"
 title: "The Violet Hour"
 slug: "the-violet-hour-2003"
@@ -348,6 +348,10 @@ wikipedia:
   summary: "The Violet Hour is a play by Richard Greenberg which premiered at the  South Coast Repertory in 2002 and ran on Broadway in 2003."
   plot: "The play takes place in New York in 1919. A young publisher named John Pace Seavering has enough money to publish one book. He is torn between two options - publishing the gargantuan novel of his former college roommate, Denis McCleary, who hopes that he and his fiancée, Rosamund Plinth, can win the blessing of her wealthy father - or publishing the memoirs of his lover Jessie Brewster, a famous singer. Then, a mysterious machine appears in the office, spewing paper. John and his assistant Gidger discover that the papers are from books published far in the future, chronicling the history of the publishing house after it achieves success and prestige.  Gidger, John's assistant, learns that he is forgotten by time (while even his dog merits a mention). John learns that while he becomes a well-to-do publisher, the success has disastrous results for both Denis and Jessie. He tries to avert these fates by refusing to publish either manuscript, but realizes that their paths are unavoidable. Finally, he agrees to publish both, knowing that what happens afterwards is out of his hands."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11481-2004-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316451"
 title: "When Ladies Meet"
 slug: "when-ladies-meet-1933"
@@ -124,6 +124,10 @@ wikipedia:
   summary: "When Ladies Meet may refer to:\n\nWhen Ladies Meet (play), a 1932 play by Rachel Crothers\nWhen Ladies Meet (1933 film), an adaptation of the play\nWhen Ladies Meet (1941 film), another adaptation"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

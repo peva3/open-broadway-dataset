@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322666"
 title: "The Searching Wind"
 slug: "the-searching-wind-1944"
@@ -236,6 +236,10 @@ wikipedia:
   summary: "The Searching Wind is a 1946 American drama film directed by  William Dieterle and starring Robert Young, Sylvia Sidney, and Ann Richards. It is based on the play of the same name by Lillian Hellman. It had originally been planned for producer Hal Wallis to make the film at Warner Bros., but after he left the studio he brought the project to Paramount Pictures."
   plot: "In 1945, after hearing of the death of Mussolini, an American career diplomat and his family reflect on his mistakes he made during the interwar years."
   awards_text: null
+synopsis:
+  text: "A diplomat accepts Mussolini's takeover of Rome while beginning a long affair with his wife's best friend, leading to personal tensions as political storm clouds gather, in Lillian Hellman's play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-searching-wind-fulton-theatre-vault-0000004539"
 awards: []
 source_material:
   work: null
@@ -415,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Searching Wind](https://en.wikipedia.org/wiki/The_Searching_Wind) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-searching-wind-fulton-theatre-vault-0000004539): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317503"
 title: "Gypsy"
 slug: "gypsy-1929"
@@ -124,6 +124,10 @@ wikipedia:
   summary: "Gypsy was a 1929 Broadway three-act play written by Maxwell Anderson\nand produced by Richard Herndon. Directed by George Cukor, the production ran for 64 performances from \nJanuary 14, 1929, to March 1929 at the Klaw Theatre. It was included in Burns Mantle's \nThe Best Plays of 1928-1929."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

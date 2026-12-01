@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322872"
 title: "The Burning Glass"
 slug: "the-burning-glass-1954"
@@ -177,6 +177,10 @@ wikipedia:
   summary: "The Burning Glass is a 1954 dramatic play by Charles Morgan."
   plot: "The Burning Glass tells the story of Christopher Terriford, a British scientist who discovers a new method of capturing solar energy. This \"burning glass\" can greatly benefit mankind, but it can also be used to wipe out distant targets with devastating flame, so like the atomic bomb it holds the potential to destroy mankind. Because of this, Terriford won't give his discovery to the British Government, instead depositing half the formula in a bank and the other half in his wife's memory.\nTerriford and the British Prime Minister debate at the intersection of morality, patriotism, conscience, and necessity. Terriford  – who wishes he could forget his discovery, but can't – tells the Prime Minister that the time has come for science to withhold knowledge as \"we haven't developed at the same time our spiritual or our political qualities... We are like a monstrous giant... There can be a blasphemy of applied science. We have reached that point.\"\nThen dark forces – perhaps Russian agents, but identified only as \"The Enemy\"  – kidnap Terriford. But Terriford refuses to talk and is released. Meanwhile, his wife and associate have undertaken to recreate the burning glass in his absence. His associate, remorseful for having played an inadvertent part in provoking Terriford's kidnapping, fearful of being kidnapped next (and that he is too weak to guard the secret he now knows), and in love with Terriford's wife, commits suicide."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

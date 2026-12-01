@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4146"
 title: "Crazy for You"
 slug: "crazy-for-you-1992"
@@ -2103,6 +2103,10 @@ wikipedia:
   summary: "Crazy for You is a romantic comedy musical with a book by Ken Ludwig, lyrics by Ira Gershwin, and music by George Gershwin. Billed as \"The New Gershwin Musical Comedy\", it is largely based on the songwriting team's 1930 musical Girl Crazy, but also incorporates songs from several other productions. It won the 1992 Tony Award (Broadway), the 1993 Olivier Award (London), and the 1994 Dora Award (Toronto) for Best Musical."
   plot: "Act 1\nBackstage at the Zangler Theater in New York in the 1930s, the last performance of the Zangler Follies is wrapping up for the season, and Tess, the Dance Director, is dodging the advances of the married Bela Zangler.  Bobby Child, the rich son of a banking family, is backstage hoping for an audition with Mr. Zangler.  Bobby performs \"K-ra-zy for You,\" but fails to impress Zangler, having landed on Zangler's foot during the final flourish of his dance routine.  Dejected, Bobby heads outside.\nBobby is met by Irene, the wealthy woman to whom he has been engaged for five years, and then by his mother, who demands that Bobby take over her piece of the banking business.  Bobby is told to go to Deadrock, Nevada, to foreclose on a rundown theater.  As the women argue over him, Bobby imagines himself dancing with the Follies Girls and joins them in a rousing rendition of \"I Can't Be Bothered Now.\"   Brought back to reality, Bobby decides to escape to Nevada.\nWhen Bobby arrives in Deadrock, it's clear that the gold mining town has seen better days.  The men, who are cowboys, sing \"Bidin' My Time\" in a long, slow drawl.  Everett Baker receives a letter from New York warning of the bank foreclosing on the Gaiety Theater.  The only woman left in this forlorn town is Everett's daughter, the spunky Polly Baker, who vows to get even with Bobby Child if she ever meets him.\nLank Hawkins, proprietor of the town's saloon, argues with Everett, trying to convince Everett to let him buy the theater before the bank takes it. The stubborn old man refuses to give up the theater due to his memories of Polly's mother being the star of all the theater's old shows.\nBobby enters the town almost dying of thirst, and falls in love with Polly at first sight, not realizing who she is, and expresses his excitement in \"Things Are Looking Up.\"  Lank isn't pleased to see a rival for Polly's affections.\nBobby finds himself in quite a bind.  If he forecloses on the theater he will lose the girl of his dreams.  Inspired, he comes up with the idea of putting on a show to pay off the mortgage. Polly agrees to this plan until she finds out who he is and suspects a trick. Bobby and Polly are both heartbroken, but Bobby decides to put on the show anyway... disguised as Mr. Zangler. Polly, deeply hurt, expresses her loneliness in \"Someone to Watch Over Me.\"\nA few days later, ten Follies Girls on vacation from The Zangler Follies appear like a mirage in the desert.  Bobby has asked them to help stage a spectacular show in Deadrock.  When the men of Deadrock see the girls, the sleepy town becomes very lively. Lank Hawkins continues to express extreme dislike for the show, threatening to shoot Bobby. Rehearsals for the show aren't going well and the cowboys in particular are terrible dancers. Bobby changes all that in the course of one rehearsal with the song \"Slap That Bass.\" Spirits are now at a high point. Meanwhile, to Bobby's dismay, Irene arrives, threatening to expose Bobby's charade, and Polly has fallen in love with Bobby's impersonation of Zangler.  She expresses her love for Zangler with the song \"Embraceable You.\"\nOpening night arrives, with everyone's hopes high (\"Tonight's the Night!\"). Sadly, everyone is disappointed to find that the only people to arrive at the show are Eugene and Patricia Fodor, British tourists writing a guidebook on the American West.  What starts out as a disappointment changes into the realization that the show has galvanized the once sleepy town.  They celebrate with a spirited rendition of \"I Got Rhythm\" while the real Zangler stumbles unnoticed into the town, almost dehydrated, and collapses just as the scene ends.\n\nAct 2\nIn Lank's saloon Bobby is professing his love to Polly.  Unfortunately, she is still in love with the man who she thinks is Zangler.  Bobby is about to convince Polly that he has been impersonating \"Zangler\" when the real Zangler stumbles into the saloon looking for Tess.\nZangler finds Tess, but refuses her …"
   awards_text: null
+synopsis:
+  text: "Put on your dancing shoes as you are transported back to the Roaring Twenties by Crazy for You, the Tony Award®-winning, toe-tapping, romantic musical comedy that has delighted audiences worldwide. Featuring iconic Gershwin songs such as “Someone to Watch Over Me,” “I Got Rhythm,” and “Embraceable You,” Crazy for You delivers comic high jinks, spectacular dance numbers, and fun for the entire family. Following the triumph of last season’s smash hit Cabaret, Josh Rhodes’ direction and choreography will delight you with this brand-new production of a deliciously old- fashioned musical."
+  source: "playbill"
+  url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
 awards:
   - id: "tony-1992-actor-musical-01"
     award: "tony"
@@ -2374,7 +2378,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
-  - id: "playbill-4146-1992-outstanding-choreography-00"
+  - id: "playbill-4146-1992-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1992
     category: "Outstanding Choreography"
@@ -2389,7 +2393,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
-  - id: "playbill-4146-1992-outstanding-set-design-00"
+  - id: "playbill-4146-1992-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 1992
     category: "Outstanding Set Design"
@@ -2404,7 +2408,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
-  - id: "playbill-4146-1992-outstanding-costume-design-00"
+  - id: "playbill-4146-1992-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 1992
     category: "Outstanding Costume Design"
@@ -2861,6 +2865,7 @@ Zangler finds Tess, but refuses her …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crazy for You (musical)](https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

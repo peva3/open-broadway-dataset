@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11394"
 title: "Passing Strange"
 slug: "passing-strange-2008"
@@ -599,6 +599,10 @@ wikipedia:
   summary: "Passing Strange is a comedy-drama rock musical about a young African American's journey of self-discovery as an artist, while combining strong existentialist and meta-fictional elements (especially self-referential humor). The musical's lyrics and book are by Stew with music and orchestrations by Heidi Rodewald and Stew. It was created in collaboration with director Annie Dorsen.\nThe musical was developed at the Sundance Institute Theatre Lab in 2004 and 2005, one of the few works to be invited back for a second round of development.  It had productions in Berkeley, California and Off-Broadway before opening on Broadway in 2008, garnering strong reviews and several awards. Spike Lee filmed the musical on Broadway in July 2008, premiering the film in 2009."
   plot: "The Narrator introduces himself as Stew (\"Prologue\"), openly referring to himself, his collaborator Heidi, and the rest of the band, and occasionally interrupting the plot and interacting directly with the characters throughout the play. The Narrator introduces the African-American male protagonist as \"the Youth\"—whom the Narrator also refers to as the \"hero\" or \"pilgrim\". In a late 1970s South Central Los Angeles middle-class neighborhood, the Youth begins searching for \"the real\" during his teenaged years, having just briefly turned to Zen Buddhism in defiance of his single mother's conservative Christian faith (\"Baptist Fashion Show\"). Regardless, he is reluctantly dragged to her church and feels surprisingly moved by the church's gospel band, joyfully equating gospel to rock & roll (\"Blues Revelation / Freight Train\") and, deciding to explore the spiritual power of music, he joins the church choir (\"Edwina Williams\"). Here, he meets the pastor's son and choir director, Franklin Jones, who as a marijuana-smoking closeted gay man, exposes the Youth to drugs, New Negro culture, and European philosophy (\"Arlington Hill\"). The Youth eventually begins playing guitar, deserts Franklin's choir, and forms a punk rock band (\"Sole Brother\"), which quickly dissolves during a bad LSD trip (\"Must've Been High\").\nThe Youth saves money to travel to Europe where he hopes to truly develop as a musical artist, despite his mother and community's disapproval (\"Mom Song / Philistines\"), culminating in an argument that satirizes the overly dramatic styles of European experimental cinema and which soon merges onstage into the actual journey to Europe (\"Merci Beaucoup, M. Godard\"). Now in promiscuous Amsterdam, with its easy access to drugs and sex (\"Amsterdam\"), the Youth experiences his first sense of acceptance when a local squatter, Marianna, unquestioningly accepts him into her apartment (\"Keys\"). After happily living among Marianna and other free-spirited artists (\"We Just Had Sex\"), he finds he cannot write songs when he has nothing to complain about. He heads to Berlin, leaving behind an upset Marianna, who tells him not to return (\"Paradise\").\n\nThe Youth arrives in West Berlin during a May Day riot (\"May Day\"), joining some of the performance-artist protesters (\"Surface\"). His integrity falters when he misrepresents himself as poor to be accepted by the revolutionary artists whom he now lives with, collectively called Nowhaus. Desi, his new girlfriend and the Nowhaus leader, tells him that only love is real (\"Damage\").\nThe Youth can never bring himself to be honest about his background (\"Identity\"), though he basks in a romanticized African-American stereotype amidst his German friends (\"The Black One\"). Desi finally expresses her feelings that the Youth is concealing his true identity (\"Come Down Now\"). Meanwhile, he is irritated by his heartsick mother's phone calls and delays visiting her, even with Christmas approaching, when the other Nowhaus members abruptly return home to their families. The Youth pleads with Desi to stay with him during the holidays, but they fight over their differing views on love and she leaves him (\"Youth's Unfinished Song\").\nThe Narrator's self-reflections promptly enter into the Youth's story (\"Work the Wound\"), concluding with the unexpected scene of the Youth at his mother's funeral. With this surprisingly dramatic turns of events, the tone of the play shifts from largely comedic to suddenly heavy-hearted. The Narrator and the Youth confront each other directly and in a serious moment for the first time as the Youth copes with his grief; dealing with the loss of the same mother, it is clear now that the Narrator and Youth represent the same person at two different times in his life (\"Passing Phase\"). The Youth, after declaring that only art can correct the mistake known as life, resurrects his mother's spirit through his art (\"Is It Alright?\"). Ultimately, however, only the more mature Narrator remains …"
   awards_text: null
+synopsis:
+  text: "A young musician rebels against his conservative upbringing by embarking on a search for \"the real.\" From L.A. to Amsterdam to Berlin, he chases youthful dreams and spiritual clarity against a shifting backdrop of locales and acquaintances."
+  source: "playbill"
+  url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
 awards:
   - id: "tony-2008-actor-musical-03"
     award: "tony"
@@ -915,7 +919,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
-  - id: "playbill-11394-2008-theatre-world-award-00"
+  - id: "playbill-11394-2008-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2008
     category: "Theatre World Award"
@@ -1224,6 +1228,7 @@ The Narrator's self-reflections promptly enter into the Youth's story ("Work the
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passing Strange](https://en.wikipedia.org/wiki/Passing_Strange) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

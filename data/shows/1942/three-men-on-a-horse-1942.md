@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321873"
 title: "Three Men on a Horse"
 slug: "three-men-on-a-horse-1942"
@@ -188,6 +188,10 @@ wikipedia:
   summary: "Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and George Abbott. The comedy focuses on a man who discovers he has a talent for choosing the winning horse in a race as long as he never places a bet himself. Originally titled Hobby Horse by John Cecil Holm, Three Men On A Horse was a property controlled and produced by Alex Yokel, who reached out to Warner Bros. for  financial assistance; Warner agreed to provide financing on the condition Yokel find someone to doctor the script and direct the Broadway production. George Abbott, the director, who had since 1932 directed and produced each of his Broadway productions, immediately saw the potential. He rewrote the script and agreed to direct if he received co-author credit and split the author's royalties with Holm. Abbott wrote a third act, resulting in a new three-act play titled Three Men on a Horse."
   plot: "Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his wife and brother-in-law and frustrated by his low-paying job writing greeting card verses, decides to declare his independence by skipping work and spending the day in a local saloon. There he meets three men who make a living by betting on horse races. When they discover Erwin has an almost supernatural ability to go through a racing form and pick the winners, they persuade him to join them at a New York City hotel and regularly give them tips. Complications arise when Erwin begins to miss his wife and job and his cronies insist he put some money on a horse himself, despite his claim he will lose his power if he places a bet."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

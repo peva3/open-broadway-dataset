@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8269"
 title: "Mary C. Brown and the Hollywood Sign"
 slug: "mary-c-brown-and-the-hollywood-sign"
@@ -60,6 +60,10 @@ wikipedia:
   summary: "Mary C. Brown and the Hollywood Sign was the fourth solo LP by Dory Previn, released in November 1972. This was a thematic album about Hollywood misfits.  The songs were intended for a musical revue that ran briefly in Los Angeles. It was planned to stage it on Broadway, but the previews were poor and the show was cancelled before it opened."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6847"
 title: "The Red Shoes"
 slug: "the-red-shoes-1993"
@@ -900,6 +900,10 @@ wikipedia:
   summary: "The Red Shoes is a musical with a book by Marsha Norman, lyrics by Norman and Bob Merrill (credited as Paul Stryker) and music by Jule Styne.  Based on Powell and Pressburger's 1948 film, it tells the tale of a young ballerina who performs in an adaptation of the 1845 Hans Christian Andersen story."
   plot: "In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and Monte Carlo. Victoria Page is a ballet dancer with the company, which is led by Boris Lermontov. Julian Craster is an idealistic but egocentric young composer, who is in love with Victoria. Lermontov is a middle-aged impresario who wants to control Victoria, both on-stage and off. She is torn between the two men and her desire to dance, and ultimately commits suicide."
   awards_text: "Drama Desk Award for Outstanding Actress in a Musical (Illmann, nominee)\nDrama Desk Award for Outstanding Supporting Actor in a Musical (De la Peña, nominee)\nTheatre World Award (Illmann, winner)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-6847-1994-outstanding-supporting-actor-in-a-musical-00"
     award: "Outstanding Supporting Actor in a Musical"

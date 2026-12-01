@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thelastfiveyears-2025-03-23"
 title: "The Last Five Years"
 slug: "the-last-five-years-2025"
@@ -471,6 +471,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "The winner of two Drama Desk Awards, this modern musical takes a devastatingly honest look at Cathy and Jamie and their journey of falling in and out of love over five years. Jason Robert Brown’s cult favorite is a raw and intimate window into two perspectives of one relationship and an unforgettable chronicle through the joy and ache of love."
+  source: "playbill"
+  url: "https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025"
 awards:
   - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-outstanding-revival-of-a-musical-00"
     award: "Outstanding Revival of a Musical"
@@ -502,7 +506,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025"
-  - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-distinguished-performance-00"
+  - id: "playbill-pb-thelastfiveyears-2025-03-23-2025-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2025
     category: "Distinguished Performance"
@@ -527,7 +531,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -719,12 +722,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The winner of two Drama Desk Awards, this modern musical takes a devastatingly honest look at Cathy and Jamie and their journey of falling in and out of love over five years. Jason Robert Brown’s cult favorite is a raw and intimate window into two perspectives of one relationship and an unforgettable chronicle through the joy and ache of love.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -735,5 +739,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-last-five-years-broadway-hudson-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

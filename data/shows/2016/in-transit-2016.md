@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331568"
 title: "In Transit"
 slug: "in-transit-2016"
@@ -532,6 +532,10 @@ wikipedia:
   summary: "In Transit is a one-act musical with book, music and lyrics by Kristen Anderson-Lopez, James-Allen Ford, Russ Kaplan and Sara Wordsworth. The musical, performed entirely a cappella, ran Off-Broadway in 2010, and on Broadway in 2016."
   plot: "Boxman begins the show by pointing out the amount of time spent in transit by New Yorkers (\"A Math Question\") and the cast laments how the MTA gets in their way of getting places (\"Deep Beneath the City/Not There Yet\"). Jane, a struggling actress, wishes that she could be successful and stop temping to make a living which she resolves to do by getting the part she is auditioning for (\"Do What I Do\"). Steven and Trent go to visit Trent's mother in Texas and are deeply uncomfortable at her homophobic views (\"Four Days Home\"). On his way to a job interview, Nate discovers that his MetroCard is out of money and begs Althea to let him go through (\"Broke\"). Althea refuses, but Boxman gives him a ride. Ali attempts to contact her ex, Dave, through any means possible on a Saturday night (\"Saturday Night Obsession\"). Nate meets up with friends from his old job and one offers to be his wingman to help him get a date with Jane who is there with her coworkers (\"Wingman\"). They go to get a drink after and exchange numbers. They both reflect on the date and Jane attempts to call Nate, however, discovers that his number doesn't work (\"But Ya Know\").  The characters reflect on how they still have not achieved their goals (\"Not There Yet Reprise\"). The sounds of different workers in the city overwhelm Jane as she tries to hear a call from her agent (\"Keep it Goin'\"). Jane tells them all to be quiet and finds out that she has been cast in a Broadway show. Later, as Jane has just quit her temping job, she gets a call that she is no longer cast and the role has been offered to Pippa Middleton. She asks her boss if she will take her back and her boss gives Jane some much-needed advice: to give up on her dreams and get a normal job, helping that idea along by offering Jane a much better position at the office (\"A Little Friendly Advice\").  Trent's mom visits New York and Trent attempts to come out to her, but quickly discovers that she doesn't want to know because of her faith (\"Choosing Not To Know\"). After running the New York City Marathon, Ali runs into Dave and his new girlfriend Cathy on her way home. She reflects on her relationship with Dave, realizing that pining over him has left her stagnant and she needs to move on from him  (\"The Moving Song\"). After Trent's mother leaves the city, Steven tells Trent that he loves him anyway and chooses him and they decide to get married that day, and Ali runs into her brother Nate and tells him that she will be moving home to finish her degree, however Nate convinces her to move in with him and finish her degree in New York (\"We Are Home\"). Jane reflects on living in the moment (\"Getting There\"). Ali finishes her degree, Nate and Jane are married with a baby, Steven and Trent get married and Trent's mother is in attendance, and Althea is running for mayor of New York. (\"Finale\")"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

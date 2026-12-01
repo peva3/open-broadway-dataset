@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4368"
 title: "Eddie Fisher at the Winter Garden"
 slug: "eddie-fisher-at-the-winter-garden-1962"
@@ -208,6 +208,10 @@ wikipedia:
   summary: "Eddie Fisher at the Winter Garden is a live album by American singer Eddie Fisher, recorded in October 1962 and released in early 1963. It gained several positive reviews upon its release, and made a small impression on the Billboard album chart."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

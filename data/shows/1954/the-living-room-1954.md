@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321222"
 title: "The Living Room"
 slug: "the-living-room-1954"
@@ -162,6 +162,10 @@ wikipedia:
   summary: "The Living Room is a 1953 play by Graham Greene."
   plot: "The play consists of two acts, each of two scenes and is set entirely in the living room of Rose Pemberton and her two elderly aunts who live with the aunts' brother James, a disabled Roman Catholic priest. The aunts have a long-running fear of death in the house, with any bedroom being locked away from further use following a death of its resident family member. The story revolves around the introduction of Rose's new lover, Michael Dennis, to the family. It later transpires that Michael is married when his suicidal wife arrives at the house."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

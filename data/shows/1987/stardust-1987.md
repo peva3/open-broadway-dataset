@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2930"
 title: "Stardust"
 slug: "stardust-1987"
@@ -356,6 +356,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2930-1987-outstanding-featured-actress-in-a-musical-00"
     award: "Outstanding Featured Actress in a Musical"

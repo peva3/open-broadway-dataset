@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3189"
 title: "Angel"
 slug: "angel-1978"
@@ -381,6 +381,10 @@ wikipedia:
   summary: "Angel is a Broadway musical that opened at the Minskoff Theatre in New York on May 4, 1978. It was based on Ketti Frings’ Pulitzer Prize winning 1957 theatrical adaptation of Thomas Wolfe's best-selling 1929 novel, Look Homeward, Angel.\nThe musical features songs with lyrics by Peter Udell and music by Gary Geld—the same team who created the musicals Shenandoah and Purlie. Frings and Udell collaborated on the book. Angel was directed by Philip Rose and choreographed by Robert Tucker. The production featured costumes by Pearl Somner, lighting design by John Gleason and scenery by Ming Cho Lee.\nFor her performance, Frances Sternhagen received a Tony Award nomination for Best Leading Actress in a Musical in 1978. Additionally, Joel Higgins was nominated for a 1978 Drama Desk Award for Outstanding Featured Actor in a Musical.\nThe musical was savaged by the critics, and closed on May 13 after only five performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-actress-musical-03"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321620"
 title: "Soldiers"
 slug: "soldiers-1968"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "Soldiers: An Obituary for Geneva (Soldaten. Nekrolog auf Genf) is a 1967 play by Rolf Hochhuth which makes unverified claims about an attempt by Winston Churchill to appease Joseph Stalin. It alleges that he was involved in the murder of the Polish Prime Minister, General Władysław Sikorski, in an airplane crash in 1943.\nGerman writer Rolf Hochhuth wrote the play on the occasion of the 100th anniversary of the First Geneva Convention, alleging that Churchill condoned the murder of Sikorski in order to appease Stalin, and also highlighting Churchill's support for the mass bombing of German cities in 1943. The play was intended to be premiered by Britain's National Theatre Company in 1967, but this was cancelled and the play was produced instead in the West End with John Colicos as Churchill. In her review for The Spectator in December 1968, Hilary Spurling accused Hochhuth of distorting Sikorski's real politics to make the \"intrinsically implausible case, that Churchill murdered Sikorski\" thus implying for unclear reasons that Churchill \"preferred to deal with Sikorski's infinitely more intransigent successors\" over the location of the post-war Polish border.\nHochhuth, unaware that …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

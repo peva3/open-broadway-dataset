@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3020"
 title: "Patti LuPone: Matters of the Heart"
 slug: "patti-lupone-matters-of-the-heart-2000"
@@ -122,6 +122,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

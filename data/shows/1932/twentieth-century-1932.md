@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322567"
 title: "Twentieth Century"
 slug: "twentieth-century-1932"
@@ -273,6 +273,10 @@ wikipedia:
   summary: "Twentieth Century is a 1932 play by Ben Hecht and Charles MacArthur based on the unproduced play Napoleon of Broadway by Charles B. Millholland, inspired by his experience working for the eccentric Broadway impresario David Belasco."
   plot: "The Hecht-MacArthur comedy is set in the observation car of the 20th Century Limited, travelling from Chicago to New York's Grand Central Terminal. Aboard the luxury train are egomaniacal theatre producer Oscar Jaffe, desperately in need of a hit, and his former paramour and protégé, temperamental actress Lily Garland (born Mildred Plotka), who abandoned him for a Hollywood career. Oscar is determined to sign her for his new show, and Lily is just as determined to ignore his advances, both professional and personal."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

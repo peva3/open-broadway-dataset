@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-daysofwineandroses-2024-01-07"
 title: "Days Of Wine And Roses"
 slug: "days-of-wine-and-roses-2024"
@@ -414,6 +414,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A searing new musical about a couple falling in love in 1950’s New York and struggling against themselves to rebuild a family."
+  source: "playbill"
+  url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
 awards:
   - id: "tony-2024-best-original-score-music-and-or-lyrics-written-for-the-theatre-01"
     award: "tony"
@@ -475,7 +479,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
-  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-00"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-01"
     award: "Outstanding Lead Performer in a Musical"
     year: 2024
     category: "Outstanding Lead Performer in a Musical"
@@ -535,7 +539,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
-  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-00"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-01"
     award: "Outstanding Lead Performer in a Broadway Musical"
     year: 2024
     category: "Outstanding Lead Performer in a Broadway Musical"
@@ -620,7 +624,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -837,12 +840,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A searing new musical about a couple falling in love in 1950’s New York and struggling against themselves to rebuild a family.
+
+*Synopsis from [Playbill](https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -853,6 +857,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

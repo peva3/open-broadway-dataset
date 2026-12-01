@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332911"
 title: "Celebrity Autobiography"
 slug: "celebrity-autobiography-2018"
@@ -201,6 +201,10 @@ wikipedia:
   summary: "Celebrity Autobiography: In Their Own Words was a one-hour comedy television special that premiered on December 5, 2005, on Bravo. The show featured comedians reading actual excerpts from celebrity autobiographies. The special was based on a live show written by Eugene Pack, which opened in Los Angeles, California in 1998.\nExcerpts were chosen because of their melodramatic and/or vacuous nature. Autobiographies which were connected, such as memoirs by former Hollywood couple Burt Reynolds and Loni Anderson, were read together.\nCelebrities whose autobiographies were read included Burt Reynolds, Loni Anderson, members of 'N Sync, Madonna, Sylvester Stallone, Mr. T, Elizabeth Taylor, Kathie Lee Gifford, Ivana Trump, Zsa Zsa Gabor, Vanna White, Kenny Loggins, Tommy Lee and David Cassidy. Comedians included Bruce Vilanch, Jay Mohr, Cheryl Hines, Kevin Nealon, Doris Roberts, Fred Willard, Niecy Nash, Kel Mitchell, Laraine Newman and Andrea Martin.\nAn off-Broadway production with a rotating cast featuring Matthew Broderick, Kristen Johnston, Rachel Dratch, Kristen Wiig, Sherri Shepherd, Richard Kind, Claudia Shear, Scott Adsit, Fred Armisen, Will Forte, Jason Sudeikis, Kenan Thompson, …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Celebrity Autobiography is the 90-minute (give or take a few laughs) international hit comedy sensation featuring a constantly-expanding rotating cast of today's celebrities from TV, film and stage, sports, and, yes, even politics, acting out OTHER celebrities’ unintentionally hilarious autobiographies live on Broadway. In addition to solo excerpts, the show combines passages from various autobiographies to create unforgettable ensemble \"mash-ups\" that ping-pong into riotously funny \"he said, she said\" scenarios, famous love triangles, and wildly different takes on the same experience."
+  source: "playbill"
+  url: "https://playbill.com/production/celebrity-autobiographymarquis-theatre-2018-2019"
 awards: []
 source_material:
   work: null
@@ -213,7 +217,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -372,14 +375,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Celebrity Autobiography is the 90-minute (give or take a few laughs) international hit comedy sensation featuring a constantly-expanding rotating cast of today's celebrities from TV, film and stage, sports, and, yes, even politics, acting out OTHER celebrities’ unintentionally hilarious autobiographies live on Broadway. In addition to solo excerpts, the show combines passages from various autobiographies to create unforgettable ensemble "mash-ups" that ping-pong into riotously funny "he said, she said" scenarios, famous love triangles, and wildly different takes on the same experience.
+
+*Synopsis from [Playbill](https://playbill.com/production/celebrity-autobiographymarquis-theatre-2018-2019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -390,4 +394,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Celebrity Autobiography: In Their Own Words](https://en.wikipedia.org/wiki/Celebrity_Autobiography%3A_In_Their_Own_Words) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/celebrity-autobiographymarquis-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

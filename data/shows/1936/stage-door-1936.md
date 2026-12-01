@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317387"
 title: "Stage Door"
 slug: "stage-door-1936"
@@ -321,6 +321,10 @@ wikipedia:
   summary: "Stage Door is a 1936 stage play by Edna Ferber and George S. Kaufman about a group of struggling actresses who room at the Footlights Club, a fictitious theatrical boardinghouse in New York City modeled after the real-life Rehearsal Club. The three-act comedy opened on Broadway on October 22, 1936, at the Music Box Theatre and ran for 169 performances. The play was adapted into the 1937 film of the same name, and was also adapted for television."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

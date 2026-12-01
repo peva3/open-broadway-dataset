@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322085"
 title: "Galileo"
 slug: "galileo-1967"
@@ -232,6 +232,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322085-1967-outstanding-director-of-a-play-00"
     award: "Outstanding Director of a Play"

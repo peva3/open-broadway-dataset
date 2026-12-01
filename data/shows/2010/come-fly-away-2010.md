@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329661"
 title: "Come Fly Away"
 slug: "come-fly-away-2010"
@@ -873,6 +873,10 @@ wikipedia:
   summary: "Come Fly Away is a dance revue conceived, directed and choreographed by Twyla Tharp, around the songs of Frank Sinatra.  The musical, set in a New York City nightclub, follows four couples as they look for love.\nIt premiered on Broadway in March 2010 after tryouts in Atlanta and has received mostly warm reviews."
   plot: null
   awards_text: null
+synopsis:
+  text: "In a dance revue conceived and choreographed by Twyla Tharp, four couples fall in and out of love in a song-and-dance filled nightclub showcasing more than 30 Frank Sinatra songs."
+  source: "playbill"
+  url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
 awards:
   - id: "tony-2010-actress-featured-role-musical-03"
     award: "tony"
@@ -919,7 +923,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
-  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -934,7 +938,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
-  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-02"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2010
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -964,7 +968,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
-  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-01"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -979,7 +983,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
-  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-02"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2010
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1061,7 +1065,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1380,11 +1383,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In a dance revue conceived and choreographed by Twyla Tharp, four couples fall in and out of love in a song-and-dance filled nightclub showcasing more than 30 Frank Sinatra songs.
+
+*Synopsis from [Playbill](https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1392,6 +1396,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Fly Away](https://en.wikipedia.org/wiki/Come_Fly_Away) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

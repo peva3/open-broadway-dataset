@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318375"
 title: "The Life Line"
 slug: "the-life-line-1930"
@@ -142,6 +142,10 @@ wikipedia:
   summary: "The Life Line is a 1919 American silent drama film directed by Maurice Tourneur and starring Jack Holt, Wallace Beery and Lew Cody. The picture was based on the play The Romany Rye by the British playwright George R. Sims. The film is set amongst criminal classes in the slums of London."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

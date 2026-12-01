@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322078"
 title: "Dinner at Eight"
 slug: "dinner-at-eight-1966"
@@ -343,6 +343,10 @@ wikipedia:
   summary: "Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. The plot deals with the Jordan family, who are planning a society dinner, and what they, as well as various friends and acquaintances—all of whom have their own problems and ambitions—do as they prepare for the event. The film adaptation Dinner at Eight followed, and Mentone Productions released a spoof, Supper at Six. Several revivals, a made-for-TV movie, and an opera followed."
   plot: null
   awards_text: null
+synopsis:
+  text: "A couple in financial trouble invite a variety of socially prominent, social-climbing and socially fading characters to a dinner party at their home."
+  source: "playbill"
+  url: "https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890"
 awards:
   - id: "playbill-322078-1967-theatre-world-award-00"
     award: "Theatre World Award"
@@ -369,7 +373,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -539,13 +542,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A couple in financial trouble invite a variety of socially prominent, social-climbing and socially fading characters to a dinner party at their home.
+
+*Synopsis from [Playbill](https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -555,4 +559,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

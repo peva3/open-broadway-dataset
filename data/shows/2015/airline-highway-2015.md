@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331143"
 title: "Airline Highway"
 slug: "airline-highway-2015"
@@ -415,6 +415,10 @@ wikipedia:
   summary: "Airline Highway is an American play, written by Lisa D'Amour and set in New Orleans. Commissioned by the Steppenwolf Theatre Company, the play made its Broadway debut in April 2015 at Manhattan Theatre Club's Samuel J Friedman Theatre. It received four Tony Award nominations, including Best Featured Actor in a Play for K. Todd Freeman and Best Featured Actress in a Play for Julie White. Additionally, it received three Drama Desk Award nominations, winning one for Freeman. Its final performance was on June 7, 2015."
   plot: "Airline Highway takes place in the parking lot of The Hummingbird Motel, off the titular highway near New Orleans, where the residents have gathered to celebrate the life of Miss Ruby, an iconic burlesque queen who has been a mother figure to them all. Miss Ruby's life is nearing its end, and she requests that her funeral takes place while she is still alive. As the Mardi Gras-esque celebration continues into the night, the stories of the residents, their pain and disappointments unfold."
   awards_text: null
+synopsis:
+  text: "In the parking lot of The Hummingbird, a once-glamorous motel on New Orleans' infamous Airline Highway, a group of friends gather. A rag-tag collection of strippers, hustlers, and philosophers have come together to celebrate the life of Miss Ruby, an iconic burlesque performer who has requested a funeral before she dies. The party rages through the night as old friends resurface to pay their respects."
+  source: "playbill"
+  url: "https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081"
 awards:
   - id: "tony-2015-actor-featured-role-play-02"
     award: "tony"
@@ -780,6 +784,7 @@ Airline Highway takes place in the parking lot of The Hummingbird Motel, off the
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Airline Highway (play)](https://en.wikipedia.org/wiki/Airline_Highway_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

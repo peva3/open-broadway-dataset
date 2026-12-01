@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thegreatgatsby-2024-03-31"
 title: "The Great Gatsby"
 slug: "the-great-gatsby-2024"
@@ -1539,6 +1539,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Transporting audiences to the lavish Roaring Twenties, F. Scott Fitzgerald’s timeless story follows eccentric and mysterious millionaire Jay Gatsby, who will stop at nothing in the pursuit of the lost love of his youth, Daisy Buchanan. Through its fascinatingly nuanced characters, driven by complex inner lives erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it finally comes to life on the greatest American stage, through an electrifying jazz and pop-infused score, and a grand production befitting the 21 st century. SCHEDULE: November 30–December 20: Monday @7pm, Wednesday @7pm, Thursday @2pm and 8pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @1pm and 7pm, Wednesday @7pm, Friday @2pm and 8pm, Saturday @2pm and 8pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
 awards:
   - id: "tony-2024-best-costume-design-of-a-musical-00"
     award: "tony"
@@ -1656,7 +1660,6 @@ flags:
 gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1956,13 +1959,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Transporting audiences to the lavish Roaring Twenties, F. Scott Fitzgerald’s timeless story follows eccentric and mysterious millionaire Jay Gatsby, who will stop at nothing in the pursuit of the lost love of his youth, Daisy Buchanan. Through its fascinatingly nuanced characters, driven by complex inner lives erupting with extravagance and longing – this epic tale has always been destined to sing. Now, it finally comes to life on the greatest American stage, through an electrifying jazz and pop-infused score, and a grand production befitting the 21 st century. SCHEDULE: November 30–December 20: Monday @7pm, Wednesday @7pm, Thursday @2pm and 8pm, Friday @7pm, Saturday @2pm and 8pm, Sunday @3pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm, Saturday @2pm and 8pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @1pm and 7pm, Wednesday @7pm, Friday @2pm and 8pm, Saturday @2pm and 8pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1972,6 +1976,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

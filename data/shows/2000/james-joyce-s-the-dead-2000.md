@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5294"
 title: "James Joyce's The Dead"
 slug: "james-joyce-s-the-dead-2000"
@@ -564,6 +564,10 @@ wikipedia:
   summary: "James Joyce's The Dead is a Broadway musical by Richard Nelson and Shaun Davey based upon James Joyce's short story \"The Dead\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2000-actor-musical-04"
     award: "tony"
@@ -745,7 +749,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
-  - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2000
     category: "Outstanding Featured Actress in a Musical"
@@ -760,7 +764,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
-  - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2000
     category: "Outstanding Featured Actor in a Musical"

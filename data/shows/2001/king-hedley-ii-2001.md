@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311851"
 title: "King Hedley II"
 slug: "king-hedley-ii-2001"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "King Hedley II is a play by American playwright August Wilson, the ninth in his ten-part series, The Pittsburgh Cycle. The play ran on Broadway in 2001 and was revived Off-Broadway in 2007."
   plot: null
   awards_text: "2001 Broadway\nPulitzer Prize for Drama (2000 finalist)\nTony Award for Best Play (nomination)\nTony Award, Best Actor in a Play (Brian Stokes Mitchell) (nomination)\nTony Award, Best Actress in a Play (Leslie Uggams) (nomination)\nTony Award, Best Featured Actor in a Play (Charles Brown)(nomination)\nTony Award, Best Featured Actress in a Play, (Viola Davis) (WINNER)\nTony Award, Best Direction of a Play (Marion McClinton) (nomination)\nDrama Desk Award for Best Play (nomination)\nDrama Desk Award Outstanding Actor in a Play (Mitchell) (nomination)\nDrama Desk Award Outstanding Featured Actor in a Play (Brown) (nomination)\nDrama Desk Award Outstanding Featured Actress in a Play (Davis) (WINNER)\nDrama Desk Award Outstanding Set Design of a Play (David Gallo) (nomination)\n2007 Off-Broadway\nAudelco Award Dramatic Production of the Year (nomination)\nLucille Lortel Award for Outstanding Revival (nomination)"
+synopsis:
+  text: "King Hedley II continues the stories of characters first introduced in Seven Guitars and shows the tragic realities for Black men in 1980’s, Reagan-era Pittsburgh. After seven years in prison, King attempts to rebuild his life, peddling stolen refrigerators to get the money to buy a video store. But his self-worth is built on self-delusion, and he plants seeds where nothing will grow."
+  source: "playbill"
+  url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
 awards:
   - id: "tony-2001-actor-play-03"
     award: "tony"
@@ -505,7 +509,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
-  - id: "playbill-311851-2001-outstanding-actress-in-a-play-00"
+  - id: "playbill-311851-2001-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2001
     category: "Outstanding Actress in a Play"
@@ -520,7 +524,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
-  - id: "playbill-311851-2001-outstanding-actor-in-a-play-00"
+  - id: "playbill-311851-2001-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2001
     category: "Outstanding Actor in a Play"
@@ -543,7 +547,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -758,12 +761,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+King Hedley II continues the stories of characters first introduced in Seven Guitars and shows the tragic realities for Black men in 1980’s, Reagan-era Pittsburgh. After seven years in prison, King attempts to rebuild his life, peddling stolen refrigerators to get the money to buy a video store. But his self-worth is built on self-delusion, and he plants seeds where nothing will grow.
+
+*Synopsis from [Playbill](https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -771,6 +775,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Hedley II](https://en.wikipedia.org/wiki/King_Hedley_II) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-johnproctoristhevillain-2025-03-23"
 title: "John Proctor is the Villain"
 slug: "john-proctor-is-the-villain-2025"
@@ -504,6 +504,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "At a high school in a rural town in Georgia, an English class is studying The Crucible, but the students are more preoccupied with navigating young love, sex ed, and a few school scandals. As they delve into the American classic, the students begin to question the play’s perspective and the validity of naming John Proctor the show’s hero. With deep wells of passion and biting humor, John Proctor is the Villain is a new comedy from a major new American voice, capturing a generation in mid-transformation, running on pop music, optimism, and fury, and discovering that their future is not bound by the past."
+  source: "playbill"
+  url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
 awards:
   - id: "tony-2025-best-play-03"
     award: "tony"
@@ -685,7 +689,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
-  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-01"
     award: "Outstanding Direction of a Play"
     year: 2025
     category: "Outstanding Direction of a Play"
@@ -715,7 +719,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
-  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-02"
     award: "Outstanding Direction of a Play"
     year: 2025
     category: "Outstanding Direction of a Play"
@@ -741,7 +745,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -940,13 +943,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+At a high school in a rural town in Georgia, an English class is studying The Crucible, but the students are more preoccupied with navigating young love, sex ed, and a few school scandals. As they delve into the American classic, the students begin to question the play’s perspective and the validity of naming John Proctor the show’s hero. With deep wells of passion and biting humor, John Proctor is the Villain is a new comedy from a major new American voice, capturing a generation in mid-transformation, running on pop music, optimism, and fury, and discovering that their future is not bound by the past.
+
+*Synopsis from [Playbill](https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -957,6 +961,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

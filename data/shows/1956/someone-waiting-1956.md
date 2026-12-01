@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321251"
 title: "Someone Waiting"
 slug: "someone-waiting-1956"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Someone Waiting is a 1953 thriller play by the British writer Emlyn Williams.\nIt premiered at the Royal Court Theatre, Liverpool before transferring to the Globe Theatre in London's West End where it ran for 156 performances between 25 November 1953 and 10 April 1954. The cast included Williams himself as well as Gabrielle Brune, Adrianne Allen, Gladys Henson, Campbell Cotts and John Stratton. It appeared at the John Golden Theatre on Broadway in February 1956 with Leo G. Carroll, Jessie Royce Landis and Norah Howard in the cast, but this lasted for only 15 shows.\nIn 1957 it was adapted into the film Time Without Pity directed by Joseph Losey.\nIn 1965 the play was staged by the Edinburgh Gateway Company, directed by Victor Carin."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-scenic-designer-02"
     award: "tony"

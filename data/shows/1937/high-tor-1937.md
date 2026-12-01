@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315990"
 title: "High Tor"
 slug: "high-tor-1937"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "High Tor is a 1936 play by Maxwell Anderson. It received the New York Drama Critics' Circle Award for Best Play of the 1936–37 season. Twenty years after the original production, Anderson adapted it into a television musical with Arthur Schwartz."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-315990-1937-best-american-play-00"
     award: "Best American Play"

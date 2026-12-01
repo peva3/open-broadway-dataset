@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11434"
 title: "Awake and Sing!"
 slug: "awake-and-sing-2006"
@@ -427,6 +427,10 @@ wikipedia:
   summary: "Awake and Sing! is a drama play written by American playwright Clifford Odets. The play was initially produced by The Group Theatre in 1935."
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amidst the poverty and shattered promises of the Great Depression. And three generations of the Berger family, trapped inside their cramped tenement, struggle to hold different visions of an American dream and the Jewish experience."
+  source: "playbill"
+  url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
 awards:
   - id: "tony-2006-actor-featured-role-play-03"
     award: "tony"
@@ -721,7 +725,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -960,12 +963,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amidst the poverty and shattered promises of the Great Depression. And three generations of the Berger family, trapped inside their cramped tenement, struggle to hold different visions of an American dream and the Jewish experience.
+
+*Synopsis from [Playbill](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -973,6 +977,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

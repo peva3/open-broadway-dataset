@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330720"
 title: "Forever Tango"
 slug: "forever-tango-2013"
@@ -469,6 +469,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Luis Bravo's dance show, which originated in Argentina, illustrates the history of the tango with a few songs and a lot of fancy footwork."
+  source: "playbill"
+  url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000014017"
 awards: []
 source_material:
   work: null
@@ -480,7 +484,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -671,12 +674,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Luis Bravo's dance show, which originated in Argentina, illustrates the history of the tango with a few songs and a lot of fancy footwork.
+
+*Synopsis from [Playbill](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000014017).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -686,4 +690,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000014017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

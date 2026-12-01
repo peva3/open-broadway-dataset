@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322597"
 title: "Life With Father"
 slug: "life-with-father-1939"
@@ -466,6 +466,10 @@ wikipedia:
   summary: "Life with Father is a 1939 play by Howard Lindsay and Russel Crouse, adapted from a humorous autobiographical book of stories compiled in 1935 by Clarence Day. The Broadway production ran for 3,224 performances over 401 weeks to become the longest-running non-musical play on Broadway, a record that it still holds. The play was adapted into a 1947 feature film and a television series."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

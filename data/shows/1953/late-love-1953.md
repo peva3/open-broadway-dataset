@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321195"
 title: "Late Love"
 slug: "late-love-1953"
@@ -151,6 +151,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321195-1954-theatre-world-award-00"
     award: "Theatre World Award"

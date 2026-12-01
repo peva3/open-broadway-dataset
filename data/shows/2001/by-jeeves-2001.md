@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3753"
 title: "By Jeeves"
 slug: "by-jeeves-2001"
@@ -438,6 +438,10 @@ wikipedia:
   summary: "By Jeeves, originally Jeeves, is a musical with music by Andrew Lloyd Webber, and lyrics and book by Alan Ayckbourn. It is based on the series of novels and short stories by P. G. Wodehouse that centre around the character of Bertie Wooster and his loyal valet, Jeeves.\nPremiering on April 22, 1975, at Her Majesty's Theatre in London, the show flopped initially, running for only a month. After an extensive rewrite, the show was produced in 1996 in both London and America, and premiered on Broadway in 2001."
   plot: null
   awards_text: null
+synopsis:
+  text: "P.G. Wodehouse's resourceful butler Jeeves and his employer, Bertie Wooster, are brought to musical life by Andrew Lloyd Webber and Alan Ayckbourn. When Bertie's banjo goes missing before a concert, Jeeves encourages him to tell stories about his high-society friends instead."
+  source: "playbill"
+  url: "https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705"
 awards:
   - id: "playbill-3753-2002-theatre-world-award-00"
     award: "Theatre World Award"
@@ -462,7 +466,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -702,12 +705,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+P.G. Wodehouse's resourceful butler Jeeves and his employer, Bertie Wooster, are brought to musical life by Andrew Lloyd Webber and Alan Ayckbourn. When Bertie's banjo goes missing before a concert, Jeeves encourages him to tell stories about his high-society friends instead.
+
+*Synopsis from [Playbill](https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -715,5 +719,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By Jeeves](https://en.wikipedia.org/wiki/By_Jeeves) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

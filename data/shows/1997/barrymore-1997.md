@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324078"
 title: "Barrymore"
 slug: "barrymore-1997"
@@ -350,6 +350,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1997-actor-play-00"
     award: "tony"
@@ -381,7 +385,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/barrymore-music-box-theatre-vault-0000002578"
-  - id: "playbill-324078-1997-outstanding-actor-in-a-play-00"
+  - id: "playbill-324078-1997-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1997
     category: "Outstanding Actor in a Play"

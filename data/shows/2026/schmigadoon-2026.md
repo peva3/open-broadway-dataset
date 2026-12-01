@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-schmigadoon-2026-04-05"
 title: "Schmigadoon!"
 slug: "schmigadoon-2026"
@@ -754,6 +754,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2026-best-musical-00"
     award: "tony"
@@ -965,7 +969,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
-  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -980,7 +984,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
-  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-02"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -995,7 +999,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
-  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-03"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2026
     category: "Outstanding Dancer in a Broadway Show"
@@ -1055,7 +1059,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
-  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-00"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-01"
     award: "Outstanding Featured Performance in a Musical"
     year: 2026
     category: "Outstanding Featured Performance in a Musical"
@@ -1175,7 +1179,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
-  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-00"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2026
     category: "Outstanding Choreography"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317390"
 title: "Black Limelight"
 slug: "black-limelight-1936"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "Black Limelight is a 1936 play by Gordon Sherry that in 1938 became a British crime film directed by Paul L. Stein and starring Joan Marion and Raymond Massey."
   plot: "\"It concerns itself with the murder of a vulgar young woman [Lily]. Suspicion rests on refined young married Peter, who has disappeared, and is known to have spent week-ends with the young woman in question, apparently with the full knowledge of his charming wife [Mary]. She, on hearing of the murder, does everything in her power to screen her spouse. There are, of course, police and detectives on the track, but while they are seemingly very active, they rarely turn up at psychological moments. Peter therefore easily gains access to his home, despite the fact that no one could mistake him, in his unhappy condition, as other than one fleeing from justice. Did he commit the murder?\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

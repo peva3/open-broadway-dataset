@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323570"
 title: "Secret Service"
 slug: "secret-service-1976"
@@ -340,6 +340,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323570-1976-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

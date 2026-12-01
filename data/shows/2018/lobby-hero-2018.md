@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332041"
 title: "Lobby Hero"
 slug: "lobby-hero-2018"
@@ -296,6 +296,10 @@ wikipedia:
   summary: "Lobby Hero is a play by Kenneth Lonergan. It premiered off-Broadway in 2001."
   plot: "The show follows a security guard in his late 20s, his strict supervisor, and an overbearing cop and his rookie female partner. The show is set in a foyer of a middle-income Manhattan apartment building in the middle of the night."
   awards_text: null
+synopsis:
+  text: "Four New Yorkers involved in a murder investigation - a slacker security guard in a Manhattan apartment building, his by-the-book boss, a rookie cop and her macho partner - face moral and ethical dilemmas that explore issues of racism and sexism, and whether it's ever honorable to do the wrong thing for the right reason, in this comic drama by the Academy Award-winning screenwriter of Manchester by the Sea."
+  source: "playbill"
+  url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
 awards:
   - id: "tony-2018-actor-featured-role-play-02"
     award: "tony"
@@ -402,7 +406,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
-  - id: "playbill-332041-2018-distinguished-performance-00"
+  - id: "playbill-332041-2018-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2018
     category: "Distinguished Performance"
@@ -648,6 +652,7 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lobby Hero](https://en.wikipedia.org/wiki/Lobby_Hero) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

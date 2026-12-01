@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4639"
 title: "Four Saints in Three Acts"
 slug: "four-saints-in-three-acts-1934"
@@ -465,6 +465,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Four Saints in Three Acts played 32 performances at the 44th Street Theatre. It played an additional 16 performance in its return engagement at the Empire Theatre."
+  source: "playbill"
+  url: "https://playbill.com/production/four-saints-in-three-acts-44th-street-theatre-vault-0000011452"
 awards: []
 source_material:
   work: null
@@ -480,7 +484,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -654,7 +657,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Four Saints in Three Acts played 32 performances at the 44th Street Theatre. It played an additional 16 performance in its return engagement at the Empire Theatre.
+
+*Synopsis from [Playbill](https://playbill.com/production/four-saints-in-three-acts-44th-street-theatre-vault-0000011452).*
 
 ## Data Gaps
 
@@ -662,7 +667,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -672,3 +676,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/four-saints-in-three-acts-44th-street-theatre-vault-0000011452): production synopsis.

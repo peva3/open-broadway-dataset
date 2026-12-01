@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2227"
 title: "Ziegfeld Follies of 1931"
 slug: "ziegfeld-follies-of-1931-1931"
@@ -1491,6 +1491,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

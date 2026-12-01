@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4158"
 title: "Cyrano"
 slug: "cyrano-1973"
@@ -555,6 +555,10 @@ wikipedia:
   summary: "Cyrano is a musical with a book and lyrics by Anthony Burgess and music by Michael J. Lewis.\nBased on Edmond Rostand's classic 1897 play of the same name, it focuses on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxana, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxana, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.\nIn the early 1960s, David Merrick had announced plans to produce a musical entitled Cyrano with a score by Leslie Bricusse and Anthony Newley, but nothing came of the project. Burgess had translated the Rostand play for the Guthrie in Minneapolis, and director Michael Langham suggested he adapt it for a musical version. Burgess joined forces with film composer Lewis, replacing dialogue in his play with musical numbers, and the completed work was staged at the Guthrie, again with Langham at the helm.\nFollowing a 6 week tryout in Boston's Colonial Theatre and five previews, the Broadway production, directed and choreographed by Michael Kidd, opened on May 13, 1973 at the Palace …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1974-actor-musical-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329659"
 title: "Long Day's Journey Into Night / Ah, Wilderness!"
 slug: "long-day-s-journey-into-night-ah-wilderness-1988"
@@ -56,6 +56,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

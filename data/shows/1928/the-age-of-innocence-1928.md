@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316484"
 title: "The Age of Innocence"
 slug: "the-age-of-innocence-1928"
@@ -243,6 +243,10 @@ wikipedia:
   summary: "The Age of Innocence is a play in five scenes by Margaret Ayer Barnes that was adapted from Edith Wharton's 1920 novel of the same name."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321280"
 title: "A Clearing in the Woods"
 slug: "a-clearing-in-the-woods-1957"
@@ -191,6 +191,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-director-play-or-musical-01"
     award: "tony"

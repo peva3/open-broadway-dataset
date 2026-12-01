@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322913"
 title: "No Time for Sergeants"
 slug: "no-time-for-sergeants-1955"
@@ -423,6 +423,10 @@ wikipedia:
   summary: "No Time for Sergeants is a 1954 novel by the American writer Mac Hyman, which was adapted into a teleplay on The United States Steel Hour, a popular Broadway play and 1958 motion picture, as well as a 1964 television series. The book chronicles the misadventures of a country bumpkin named Will Stockdale who is drafted into the U.S. Army during World War II and assigned to the U.S. Army Air Forces. Hyman was in the Army Air Forces during World War II."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-scenic-designer-00"
     award: "tony"

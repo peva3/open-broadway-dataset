@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6207"
 title: "Never Gonna Dance"
 slug: "never-gonna-dance-2003"
@@ -842,6 +842,10 @@ wikipedia:
   summary: "Never Gonna Dance is a Broadway musical featuring the music of Jerome Kern. The musical was based on the 1936 Fred Astaire/Ginger Rogers film Swing Time. Lyricists include Oscar Hammerstein, Ira Gershwin, P. G. Wodehouse, Bernard Dougall, Johnny Mercer, Jimmy McHugh, Otto Harbach, and Dorothy Fields.\nIt opened on Broadway in 2003."
   plot: "John \"Lucky\" Garnett is a dancer in vaudeville. His fiancée's father does not think Lucky can make a living without dancing.  Lucky is determined to prove that he can earn a living without dancing, and so goes to New York on a bet with his lucky quarter to make $25,000. There he meets and falls in love with Penny Carroll, a dance teacher. They enter a dance contest. Meanwhile, Penny's friend Mabel finds romance with a down-on-his-luck stockbroker, Alfred."
   awards_text: null
+synopsis:
+  text: "Dancer John \"Lucky\" Garnett comes to New York to prove himself worthy of his fiancée's father by doing anything other than dancing. Instead, footwork and romance with dance teacher Penny Carroll follow, in this musical inspired by the Fred Astaire-Ginger Rogers film Swing Time."
+  source: "playbill"
+  url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
 awards:
   - id: "tony-2004-actress-featured-role-musical-04"
     award: "tony"
@@ -918,7 +922,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
-  - id: "playbill-6207-2004-outstanding-choreography-00"
+  - id: "playbill-6207-2004-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2004
     category: "Outstanding Choreography"
@@ -1282,6 +1286,7 @@ John "Lucky" Garnett is a dancer in vaudeville. His fiancée's father does not t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Never Gonna Dance](https://en.wikipedia.org/wiki/Never_Gonna_Dance) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

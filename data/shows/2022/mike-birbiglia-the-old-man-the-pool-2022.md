@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-mikebirbigliatheoldmanthepool-2022-10-30"
 title: "Mike Birbiglia: The Old Man & the Pool"
 slug: "mike-birbiglia-the-old-man-the-pool-2022"
@@ -282,6 +282,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "On the heels of his award-winning Broadway show The New One, comedian and storyteller Mike Birbiglia returns with a tale of life, death, and a highly chlorinated YMCA pool. With his unique form of comedic storytelling, Birbiglia chronicles a coming-of-middle-age story that asks the big questions: Why are we here? What’s next? And what happens when the items at the doctor’s office that you thought were decorative become quite useful?"
+  source: "playbill"
+  url: "https://playbill.com/production/mike-birbiglia-the-old-man---the-pool-broadway-vivian-beaumont-theater-2022"
 awards:
   - id: "playbill-pb-mikebirbigliatheoldmanthepool-2022-10-30-2023-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -310,7 +314,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -470,13 +473,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On the heels of his award-winning Broadway show The New One, comedian and storyteller Mike Birbiglia returns with a tale of life, death, and a highly chlorinated YMCA pool. With his unique form of comedic storytelling, Birbiglia chronicles a coming-of-middle-age story that asks the big questions: Why are we here? What’s next? And what happens when the items at the doctor’s office that you thought were decorative become quite useful?
+
+*Synopsis from [Playbill](https://playbill.com/production/mike-birbiglia-the-old-man---the-pool-broadway-vivian-beaumont-theater-2022).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -487,5 +491,6 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/mike-birbiglia-the-old-man---the-pool-broadway-vivian-beaumont-theater-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

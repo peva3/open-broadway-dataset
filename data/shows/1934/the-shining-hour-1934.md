@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316412"
 title: "The Shining Hour"
 slug: "the-shining-hour-1934"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "The Shining Hour is a 1934 Broadway three-act drama written by Keith Winter, \nproduced by Max Gordon and staged by Raymond Massey with scenic design created by Aubrey Hammond. It ran for 121 performances from February 13, 1934, to May 1934 at the Booth Theatre. This was \nGladys Cooper's Broadway debut. Raymond Massey and Adrianne Allen were a married couple at this time.\nThe play was included in Burns Mantle's The Best Plays of 1933–1934.\nIt was adapted into the 1938 film The Shining Hour directed by Frank Borzage and starring Joan Crawford,\nRobert Young, Margaret Sullavan and Melvyn Douglas."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

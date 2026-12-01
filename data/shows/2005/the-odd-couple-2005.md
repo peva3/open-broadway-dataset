@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11439"
 title: "The Odd Couple"
 slug: "the-odd-couple-2005"
@@ -495,6 +495,10 @@ wikipedia:
   summary: "The Odd Couple is a play by Neil Simon. Following its premiere on Broadway in 1965, the characters were revived in a successful 1968 film and 1970s television series, as well as several other derivative works and spin-offs.  The plot concerns two mismatched roommates: the neat, uptight Felix Ungar and the slovenly, easygoing Oscar Madison.  Simon adapted the play in 1985 to feature a pair of female roommates (Florence Ungar and Olive Madison) in The Female Odd Couple.  An updated version of the 1965 show appeared in 2002 with the title Oscar and Felix: A New Look at the Odd Couple."
   plot: null
   awards_text: null
+synopsis:
+  text: "Two suddenly single pals — a sloppy sportswriter and a fastidious news writer — strain their friendship by turning roommates and unconsciously repeating the same mistakes they made in the marriages they just left."
+  source: "playbill"
+  url: "https://playbill.com/production/the-odd-couple-brooks-atkinson-theatre-vault-0000007985"
 awards: []
 source_material:
   work: null
@@ -504,7 +508,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -700,12 +703,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Two suddenly single pals — a sloppy sportswriter and a fastidious news writer — strain their friendship by turning roommates and unconsciously repeating the same mistakes they made in the marriages they just left.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-odd-couple-brooks-atkinson-theatre-vault-0000007985).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -714,4 +718,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-odd-couple-brooks-atkinson-theatre-vault-0000007985): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

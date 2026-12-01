@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314063"
 title: "Processional"
 slug: "processional-1937"
@@ -447,6 +447,10 @@ wikipedia:
   summary: "Processional: A Jazz Symphony of American Life (1925) is a four-act modernist comedy by the American playwright John Howard Lawson. It was first produced by the Theatre Guild at the Garrick Theatre in New York, opening on January 12, 1925 in a two-month run. Philip Moeller directed while Mordecai Gorelik designed the sets and costumes. Lee Strasberg played the minor role of First Soldier in the production; Sanford Meisner, too, played a minor part. It was revived by the Federal Theatre Project in 1937, at Maxine Elliott's Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

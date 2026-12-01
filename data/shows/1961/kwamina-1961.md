@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5491"
 title: "Kwamina"
 slug: "kwamina-1961"
@@ -662,6 +662,10 @@ wikipedia:
   summary: "Kwamina is a musical with the libretto by Robert Alan Aurthur and music and lyrics by Richard Adler."
   plot: "The son of an African tribal chief returns home after attending medical school in London and finds his modern methods conflict with his village's traditions. He also butts heads with the village's white female doctor, but he ultimately falls in love with her."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-choreographer-01"
     award: "tony"

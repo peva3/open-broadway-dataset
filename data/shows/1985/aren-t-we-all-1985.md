@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311766"
 title: "Aren't We All?"
 slug: "aren-t-we-all-1985"
@@ -360,6 +360,10 @@ wikipedia:
   summary: "Aren't We All? is a stage play in three acts by Frederick Lonsdale. The plot of this drawing room comedy concerns the Hon William Tatham, whose wife catches him kissing another woman at a party, but she had an extramarital kiss of her own; meanwhile a society lady works to secure the hand of William's father, Lord Grenham.\nThe play premiered in London in 1923, has been revived both in the West End and on Broadway, and has been adapted for film, radio and television."
   plot: "The Hon Willie Tatham is at a dance at his own house, hosted by Lady Frinton. He is surprised by the return of his wife Margot from a long trip to Egypt. She catches the lonely Willie with Kitty Lake just at the moment when the former actress gives him a consoling kiss. There is a serious row, and Margot adopts the tone of a deeply injured wife. Fortunately for Willie, his widowed father, Lord Grenham, who has a roving eye and wide worldly experience, finds a young Australian, John Willcocks, who had a flirtation with Margot in Egypt more romantic and possibly more passionate than a casual kiss at a jazz supper party. Margot has fled Egypt to avoid further temptation. Grenham arranges for Willcocks, who has come to London in search of her, to have a chance of rekindling the Egyptian romance. Willocks proves a gentleman and abandons his pursuit. Mutual forgiveness is the result.\nMeanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot, irritated by Grenham's efforts regarding Willcocks, assists in this by placing an announcement of Grenham's engagement to Frinton in The Times. This is all observed closely by the vicar, Lynton, and his wife, who is Grenham's sister. The Lyntons learn something, however, from Grenham's flexible attitude toward life. With the young couple reconciled and Lady Frinton triumphant, the vicar reproaches Grenham for calling him \"a bloody old fool\". Grenham responds by putting his arm round the vicar's shoulders and says, \"But aren't we all, old friend?\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311766-1985-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

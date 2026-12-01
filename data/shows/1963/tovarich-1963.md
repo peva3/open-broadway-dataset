@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2649"
 title: "Tovarich"
 slug: "tovarich-1963"
@@ -806,6 +806,10 @@ wikipedia:
   summary: "Tovarich is a 1963 stage musical in two acts with book by David Shaw; music by Lee Pockriss and lyrics by Anne Croswell; based on the comedy by Jacques Deval and Robert E. Sherwood."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actress-musical-00"
     award: "tony"

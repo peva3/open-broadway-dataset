@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2919"
 title: "Honky Tonk Nights"
 slug: "honky-tonk-nights-1986"
@@ -456,6 +456,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A black vaudeville troupe moves from Hell's Kitchen to Harlem, with its star duo getting some additional opportunities from white show business that require personal compromise and threaten to tear them apart."
+  source: "playbill"
+  url: "https://playbill.com/production/honky-tonk-nights-biltmore-theatre-vault-0000001527"
 awards: []
 source_material:
   work: null
@@ -466,7 +470,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -674,12 +677,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A black vaudeville troupe moves from Hell's Kitchen to Harlem, with its star duo getting some additional opportunities from white show business that require personal compromise and threaten to tear them apart.
+
+*Synopsis from [Playbill](https://playbill.com/production/honky-tonk-nights-biltmore-theatre-vault-0000001527).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -689,4 +693,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/honky-tonk-nights-biltmore-theatre-vault-0000001527): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

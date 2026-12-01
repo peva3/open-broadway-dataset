@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3849"
 title: "Carmelina"
 slug: "carmelina-1979"
@@ -515,6 +515,10 @@ wikipedia:
   summary: "Carmelina  is a musical with a book by Joseph Stein and Alan Jay Lerner, lyrics by Lerner, and music by Burton Lane."
   plot: "Based on the 1968 film Buona Sera, Mrs. Campbell, it focuses on an Italian woman who has raised her teenaged daughter Gia to believe her father was an American who died heroically in World War II. Supposedly she spurns the constant advances of local café owner Vittorio because her heart still belongs to the man she tragically lost. In reality, she had affairs with three different GIs and has no idea who fathered the girl. Trouble ensues when the three veterans decide to reunite in Carmelina's small hometown."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-original-musical-score-01"
     award: "tony"

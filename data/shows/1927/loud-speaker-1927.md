@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317050"
 title: "Loud Speaker"
 slug: "loud-speaker-1927"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "Loud Speaker is a play by American playwright John Howard Lawson. It was first produced by the New Playwrights' Theatre at the 52nd Street Theatre in New York, opening on March 2 1927. Harry Wagstaff Gribble directed, Mordecai Gorelik designed the sets, Eugene L. Berton composed its music, and Leonard Sillman choreographed its dances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

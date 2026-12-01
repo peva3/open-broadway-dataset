@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320841"
 title: "For Keeps"
 slug: "for-keeps-1944"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "For Keeps may refer to:\n\nFor Keeps (album), an album by The Field Mice\nFor Keeps (film), a 1988 film starring Randall Batinkoff and Molly Ringwald\nFor Keeps, a bookstore in Atlanta, Georgia\nFor Keeps, a 1944 Broadway play by F. Hugh Herbert\nFor Keeps, a 1994 book by film critic Pauline Kael\n\"For Keeps\", a song by Quavo\n\"For Keeps\", a song by Gossip\n\"For Keeps\", a song by Preston Pablo\n\"For Keeps\", a song by JID from God Does Like Ugly"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

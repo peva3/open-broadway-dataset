@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3223"
 title: "Annie Get Your Gun"
 slug: "annie-get-your-gun-1999"
@@ -1895,6 +1895,10 @@ wikipedia:
   summary: "Annie Get Your Gun is a 1946 musical with lyrics and music by Irving Berlin and a book by Dorothy Fields and her brother Herbert Fields. The story is a fictionalized version of the life of Annie Oakley (1860–1926), a sharpshooter who starred in Buffalo Bill's Wild West, and her romance with fellow sharpshooter Frank E. Butler (1847–1926).\nThe 1946 Broadway production was a hit, and the musical had long runs in both New York (1,147 performances) and London, spawning revivals, a 1950 film version and television versions. Songs that became hits include \"There's No Business Like Show Business\", \"Doin' What Comes Natur'lly\", \"You Can't Get a Man with a Gun\", \"They Say It's Wonderful\", and \"Anything You Can Do (I Can Do Better)\"."
   plot: "When the traveling Buffalo Bill's Wild West show visits Cincinnati, Ohio (\"Colonel Buffalo Bill\"),  Frank Butler, the show's handsome, womanizing star (\"I'm a Bad, Bad, Man\"), challenges anyone in town to a shooting match. Foster Wilson, a local hotel owner, doesn't appreciate the Wild West show taking over his hotel, so Frank gives him a side bet of one hundred dollars on the match. Annie Oakley enters and shoots a bird off Dolly Tate's hat, and then explains her simple backwoods ways to Wilson with the help of her siblings (\"Doin' What Comes Natur'lly\"). When Wilson learns she's a brilliant shot, he enters her in the shooting match against Frank Butler.\nWhile waiting for the match to start, Annie meets Frank Butler and is instantly smitten with him, not knowing he will be her opponent. When she asks Frank if he likes her, Frank explains that the girl he wants will \"wear satin... and smell of cologne\" (\"The Girl That I Marry\"). The rough and naive Annie comically laments that \"You Can't Get a Man with a Gun\". At the shooting match, Annie finds out that Frank is the \"big swollen-headed stiff\" from the Wild West show. She wins the contest, and Buffalo Bill and Charlie Davenport, the show's manager, invite Annie to join the Wild West Show. Annie agrees because she loves Frank even though she has no idea what \"show business\" is. Frank, Charlie, and Buffalo Bill explain that \"There's No Business Like Show Business\".\nOver the course of working together, Frank becomes enamored of the plain-spoken, honest, tomboyish Annie and, as they travel to Minneapolis, Minnesota, on a train, he explains to her what \"love\" is (\"They Say It's Wonderful\"). Buffalo Bill and Charlie discover that their rival, Pawnee Bill's Far East Show, will be playing in Saint Paul, Minnesota, while the Wild West show plays in nearby Minneapolis. They ask Annie to do a special shooting stunt on a motorcycle to draw Pawnee Bill's business away. Annie agrees because the trick will surprise Frank. She sings her siblings to sleep with the \"Moonshine Lullaby\".\nAs Annie and Frank prepare for the show, Frank plans to propose to Annie after the show and then ruefully admits that \"My Defenses Are Down\". When Annie performs her trick and becomes a star, Chief Sitting Bull adopts her into the Sioux tribe (\"I'm An Indian Too\"). Hurt and angry, Frank walks out on Annie and the show, joining the competing Pawnee Bill's show.\n\nReturning to New York from a tour of Europe with the Buffalo Bill show, Annie learns that the show has gone broke.  Sitting Bull, Charlie, and Buffalo Bill plot to merge Buffalo Bill's show with Pawnee Bill's as they believe that show is doing well financially. Annie, now well-dressed and more refined and worldly, still longs for Frank (\"I Got Lost in His Arms\").\nAt a grand reception for Buffalo Bill's troupe at the Hotel Brevoort, Pawnee Bill, Dolly, and Frank also plot a merger of the two companies, assuming Buffalo Bill's show made a fortune touring Europe. When they all meet, they soon discover both shows are broke. Annie, however, has received sharpshooting medals from all the rulers of Europe worth one hundred thousand dollars, and she decides to sell the medals to finance the merger, rejoicing in the simple things (\"I Got the Sun in the Mornin'\").  When Frank appears, he and Annie confess their love and decide to marry, although with comically different ideas: Frank wants \"some little chapel\", while Annie wants \"A wedding in a big church with bridesmaids and flower girls/ A lot of ushers in tail coats/ Reporters and photographers\" (\"An Old-Fashioned Wedding\"o). When Annie shows Frank her medals, Frank again has his pride hurt.  They call off the merger and the wedding, but challenge each other to one last shooting match to decide who is the best shot.\nOn the ferry to the Governors Island match site, Dolly attempts to ruin Annie's chances by tampering with her guns.  She is caught and stopped by Sitting Bull and Charlie.  However, they then decide to …"
   awards_text: "Mary Martin received a Special Tony Award in 1948 for \"Spreading Theatre to the Country While the Originals Perform in New York\" (1947-48 US Tour)\n(1947-48 US Tour)"
+synopsis:
+  text: "Sharp-shooting country girl Annie Oakley is such a natural with a gun that she ultimately becomes the star of Buffalo Bill's Wild West show — to the consternation of the man she loves but can out-shoot, Frank Butler."
+  source: "playbill"
+  url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
 awards:
   - id: "tony-1999-actor-musical-03"
     award: "tony"
@@ -2016,7 +2020,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
-  - id: "playbill-3223-1999-outstanding-actress-in-a-musical-00"
+  - id: "playbill-3223-1999-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 1999
     category: "Outstanding Actress in a Musical"
@@ -2031,7 +2035,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
-  - id: "playbill-3223-1999-outstanding-revival-of-a-musical-00"
+  - id: "playbill-3223-1999-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 1999
     category: "Outstanding Revival of a Musical"
@@ -2046,7 +2050,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
-  - id: "playbill-3223-1999-outstanding-actor-in-a-musical-00"
+  - id: "playbill-3223-1999-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1999
     category: "Outstanding Actor in a Musical"
@@ -2515,6 +2519,7 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

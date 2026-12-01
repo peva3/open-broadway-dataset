@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333008"
 title: "What the Constitution Means to Me"
 slug: "what-the-constitution-means-to-me-2019"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "What the Constitution Means to Me is a 2017 American play by Heidi Schreck. The play premiered on Broadway on March 31, 2019 at the Hayes Theater, with Schreck herself in the leading role. Over the course of the play, Schreck addresses themes such as women's rights, immigration, domestic abuse, and the history of the United States. Schreck varies the time period in which the play takes place, performing some scenes as her modern self and others as her fifteen-year-old self participating in Constitutional debate contests. What the Constitution Means to Me has received accolades such as a nomination for Best Play in the 73rd Tony Awards and a finalist spot for the 2019 Pulitzer Prize for Drama."
   plot: null
   awards_text: null
+synopsis:
+  text: "Fifteen-year-old Heidi earned her college tuition by winning constitutional debate competitions across the United States. In this hilarious, hopeful, and achingly human new play, she embodies her teenage self in order to trace the founding document’s profound impact on not just her own life, but the past four generations of women in her family, starting with the first to set foot in America: a mail-order bride. A Pulitzer Prize finalist and Tony Award nominee, this boundary-breaking play breathes new life into our Constitution and imagines how it will shape the next generation of Americans."
+  source: "playbill"
+  url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
 awards:
   - id: "tony-2019-best-play-04"
     award: "tony"
@@ -503,7 +507,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -692,12 +695,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Fifteen-year-old Heidi earned her college tuition by winning constitutional debate competitions across the United States. In this hilarious, hopeful, and achingly human new play, she embodies her teenage self in order to trace the founding document’s profound impact on not just her own life, but the past four generations of women in her family, starting with the first to set foot in America: a mail-order bride. A Pulitzer Prize finalist and Tony Award nominee, this boundary-breaking play breathes new life into our Constitution and imagines how it will shape the next generation of Americans.
+
+*Synopsis from [Playbill](https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -705,6 +709,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What the Constitution Means to Me](https://en.wikipedia.org/wiki/What_the_Constitution_Means_to_Me) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

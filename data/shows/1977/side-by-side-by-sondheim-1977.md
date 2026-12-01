@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7161"
 title: "Side by Side by Sondheim"
 slug: "side-by-side-by-sondheim-1977"
@@ -322,6 +322,10 @@ wikipedia:
   summary: "Side by Side by Sondheim is a musical revue featuring the songs of composer Stephen Sondheim. Its title is derived from the song \"Side by Side by Side\" from Company."
   plot: "The musical is in the form of a revue, with various sections tied together by being from a particular Sondheim musical, or having a common theme, and all of it is tied together by the Narrator. He explains what show the songs are from, and in some cases provides background on why a song was written. He also highlights comparable and contrasting Sondheim themes for the audience. As the cast enters, they sing \"Comedy Tonight\", and then \"Love Is in the Air\"; the Narrator explains that the latter song was the original opener for A Funny Thing Happened on the Way to the Forum, but was dropped in favor of the more explicit lyrics of \"Comedy Tonight\". The Narrator notes that a theme that Sondheim has explored in many of his works is marriage, which introduces the next set of songs. Next are the unknown songs, one cut and one from a television program (\"I Remember\"). The medley from Company follows, and Act One closes with Follies, with the Narrator pointing out the different musical styles Sondheim has used in these songs, such as Vaudeville (\"Buddy's Blues\"). The female trio sing \"You Could Drive a Person Crazy\" as the act ends."
   awards_text: null
+synopsis:
+  text: "Celebrate legendary composer and lyricist Stephen Sondheim as the Rep revisits some of his most poignant, powerful and witty contributions to the American musical theatre canon. This cabaret-style revue features a variety of Sondheim’s most notable songs, including a collection of rarely performed numbers straight from the cutting-room floor. Side by Side by Sondheim explores the breadth of Sondheim’s acclaimed career, including numbers from Follies, West Side Story, Company, A Funny Thing Happened on the Way to the Forum, Anyone Can Whistle, Pacific Overtures, Gypsy and more."
+  source: "playbill"
+  url: "https://playbill.com/production/side-by-side-by-sondheim-music-box-theatre-vault-0000002599"
 awards:
   - id: "tony-1977-actor-featured-role-musical-01"
     award: "tony"
@@ -660,5 +664,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side by Side by Sondheim](https://en.wikipedia.org/wiki/Side_by_Side_by_Sondheim) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/side-by-side-by-sondheim-music-box-theatre-vault-0000002599): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

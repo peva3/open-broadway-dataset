@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323175"
 title: "More Stately Mansions"
 slug: "more-stately-mansions-1967"
@@ -264,6 +264,10 @@ wikipedia:
   summary: "More Stately Mansions is a play by Eugene O'Neill.\nOriginally intended to be part of a nine-play cycle entitled A Tale of Possessors Self-Dispossessed, Mansions was an incomplete rough draft written between 1936 and 1939 that O'Neill did not want posthumously finished or produced. A sequel to A Touch of the Poet, it picks up four years later in 1832 Massachusetts, with Simon Harford, now married to Sara Melody, finding himself the pawn in a battle between his wife and his mother to control him through love.  Played out against the background of an industrial revolution, the struggle ultimately leads to tragedy and despair.\nThe title of the play was derived from the line \"Build thee more stately mansions, O my soul\" in the poem The Chambered Nautilus by Oliver Wendell Holmes.\nAgainst his wishes, O'Neill's widow, Carlotta Monterey, authorized Karl Ragnar Gierow of the Swedish Royal Dramatic Theatre to turn the unfinished work into an acting version. The play had its American premiere at the Ahmanson Theatre in Los Angeles, where it opened as the Center Theatre Group's first production at that theatre on September 12, 1967, in a production by Elliot Martin, with Ingrid Bergman, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-play-01"
     award: "tony"

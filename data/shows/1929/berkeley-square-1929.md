@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316483"
 title: "Berkeley Square"
 slug: "berkeley-square-1929"
@@ -203,6 +203,10 @@ wikipedia:
   summary: "Berkeley Square is a play in three acts by John L. Balderston (in collaboration with J. C. Squire) which tells the story of a young American who is transported back to London in the time of the American Revolution and meets his ancestors. The plot is loosely based on Henry James' posthumous 1917 novel The Sense of the Past.\nThe play premiered at the St Martin's Theatre in London's West End in 1926, where it ran for 179 performances. Its production on Broadway in 1929 was an enormous success with Leslie Howard (who also co-produced and co-directed the play with Gilbert Miller) in the role of time traveler Peter Standish and ran for 229 performances, a substantial run for its time. The costumes were designed by Helene Pons and B. J. Simmons & Co.\nThe play was later adapted into a 1933 film version with Howard repeating his stage role of Peter Standish, winning him an Academy Award nomination. The play was also produced for a 1959 BBC television production and the 1951 film The House in the Square (released in the United States as I'll Never Forget You). Burton Lane and Alan Jay Lerner adapted the basic plot for their 1965 musical, On a Clear Day You Can See Forever."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

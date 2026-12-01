@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318251"
 title: "The Merchant of Yonkers"
 slug: "the-merchant-of-yonkers-1938"
@@ -209,6 +209,10 @@ wikipedia:
   summary: "The Merchant of Yonkers is a 1938 play by Thornton Wilder."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

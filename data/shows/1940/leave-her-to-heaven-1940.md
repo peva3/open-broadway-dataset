@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320591"
 title: "Leave Her To Heaven"
 slug: "leave-her-to-heaven-1940"
@@ -223,6 +223,10 @@ wikipedia:
   summary: "Leave Her to Heaven is a 1940 play by the British writer John Van Druten. Actress Ruth Chatterton made her first appearance on Broadway in 15 years. She co-starred with Edmond O'Brien. It premiered at the Longacre Theatre on Broadway on 27 February 1940. Set in England, it was based on a true story about a woman who took her older husband's chauffeur as a lover, only for the younger man to kill her husband.\nIt is unrelated to the film of the same title, which is based on a 1944 novel by Ben Ames Williams."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

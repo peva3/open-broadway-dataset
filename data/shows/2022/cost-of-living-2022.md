@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-costofliving-2022-09-18"
 title: "Cost of Living"
 slug: "cost-of-living-2022"
@@ -243,6 +243,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In this wry and quietly observed play, Polish-born playwright Martyna Majok interweaves the stories of four lonely souls to examine the forces that bring people together and the ways we all need each other. Eddie, an unemployed truck driver, and his estranged ex-wife, Ani, find themselves unexpectedly reunited after she suffers a devastating accident. And John, a brilliant PhD student with cerebral palsy, hires Jess, a first-generation Princeton graduate who has fallen on desperate times, as his new aide. Together these powerful stories comment on the complexity of caring and being cared for, and “the various tendernesses of simply being human.” ( The Daily Beast )"
+  source: "playbill"
+  url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
 awards:
   - id: "tony-2023-best-play-03"
     award: "tony"
@@ -379,7 +383,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
-  - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-00"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -419,7 +423,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -608,12 +611,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In this wry and quietly observed play, Polish-born playwright Martyna Majok interweaves the stories of four lonely souls to examine the forces that bring people together and the ways we all need each other. Eddie, an unemployed truck driver, and his estranged ex-wife, Ani, find themselves unexpectedly reunited after she suffers a devastating accident. And John, a brilliant PhD student with cerebral palsy, hires Jess, a first-generation Princeton graduate who has fallen on desperate times, as his new aide. Together these powerful stories comment on the complexity of caring and being cared for, and “the various tendernesses of simply being human.” ( The Daily Beast )
+
+*Synopsis from [Playbill](https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -624,6 +628,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321279"
 title: "Small War on Murray Hill"
 slug: "small-war-on-murray-hill-1957"
@@ -292,6 +292,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1957-costume-designer-04"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331575"
 title: "Significant Other"
 slug: "significant-other-2017"
@@ -408,6 +408,10 @@ wikipedia:
   summary: "Significant Other is an American play written by Joshua Harmon, which premiered Off-Broadway in 2015, followed by a Broadway production at the Booth Theatre in Spring 2017."
   plot: "The play concerns the lives of four friends in their late 20s and their search for relationships in 21st century New York City. Playwright Joshua Harmon explained the premise by saying: “How do you make life work for yourself when you feel that you’re not living the life you’re supposed to be living or want to be living? And how do you deal with that when the changes that you need to make are in some ways outside of your control?”"
   awards_text: null
+synopsis:
+  text: "Meet Jordan Berman. He’s single. And he has a date with a co-worker to see a documentary about the Franco-Prussian war. At least, he thinks it’s a date. Significant Other follows Jordan and his three closest friends as they navigate love, friendship and New York in the twenty-something years."
+  source: "playbill"
+  url: "https://playbill.com/production/significant-other-booth-theatre-2016-2017"
 awards:
   - id: "playbill-331575-2017-distinguished-performance-00"
     award: "Distinguished Performance"
@@ -644,5 +648,6 @@ The play concerns the lives of four friends in their late 20s and their search f
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Significant Other (play)](https://en.wikipedia.org/wiki/Significant_Other_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/significant-other-booth-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

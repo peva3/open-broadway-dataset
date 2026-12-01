@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320113"
 title: "Ripples"
 slug: "ripples-1930"
@@ -735,6 +735,10 @@ wikipedia:
   summary: "Ripples was a “new musical extravaganza” (musical comedy) in two acts with book by William Anthony McGuire, lyrics by Irving Caesar and Graham John, and music by Oscar Levant and Albert Sirmay. The show was produced by Charles Dillingham at the New Amsterdam Theatre, and opened February 11, 1930.\nThe musical director was Gus Salzer, the show was staged by William Anthony McGuire and choreographed by Mary Read and William Holbrook, with scenic design by Joseph Urban and  costume design by Charles Le Maire.  It ran for 55 performances, closing on March 29, 1930.\nThe headline cast was the Stone family:  Fred Stone as Rip Van Winkle, Mrs. Fred Stone as Mrs. Willoughby, their daughter, Dorothy Stone, as Ripples, and in her stage debut, their other daughter, Paula Stone as Mary Willoughby.  It included Dorothy's future husband, Charles Collins as Richard Willoughby, and Eddie Foy, Jr. as Corporal Jack Sterling.\nThe plot concerns Rip (Fred Stone), who is the great-great-grandson of the original Rip, and a great big liar.  He is a serious drinker, like his forebear, and he drinks himself to sleep in the Catskills only to awake and find himself surrounded by dwarfs, who are bootleggers.  …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

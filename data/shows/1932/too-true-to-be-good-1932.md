@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316443"
 title: "Too True to Be Good"
 slug: "too-true-to-be-good-1932"
@@ -145,6 +145,10 @@ wikipedia:
   summary: "Too True to Be Good (1932) is a comedy written by playwright George Bernard Shaw at the age of 76. Subtitled \"A Collection of Stage Sermons by a Fellow of the Royal Society of Literature\", it moves from surreal allegory to the \"stage sermons\" in which characters discuss political, scientific and other developments of the day. The second act of the play contains a character based on Shaw's friend T. E. Lawrence."
   plot: "A talking Microbe complains that he is beginning to feel ill, since he has become infected by the sick Patient whom he himself infects. The Patient is the daughter of Mrs Mopply, whose children have been dying of the illness one by one. The Patient feels that her life is empty and pointless. When her nurse Susan and the nurse's boyfriend Aubrey are  discovered attempting to steal the Patient's jewels, the Patient is delighted. She suggests that they should sell the jewels and pretend to kidnap her so that she can experience life away from her stifling home. The three leave. The Microbe tells the audience that the actual plot of the play is now over, and that the rest will just be a lot of talking.\nThe three escapees arrive at a fort in a jungle, at an outpost of the British Empire governed by Colonel Tallboys. Susan pretends to be a Countess, arriving with her brother and maid. They soon discover that the real ruler of the area is the seemingly diffident Private Napoleon Alexander Trotsky Meek. When rebellious natives attack the fort, the Colonel merely paints a watercolour, leaving Meek to confront them. The trio now find that they too are infected by boredom, as life in the wild tropics is as empty as it was back in Britain.\nMrs Mopply and Aubrey's father, The Elder, come to the fort looking for the missing trio. The characters engage in lengthy philosophical discussions about science, religion and politics. The Elder, an atheist, debates religion with Sergeant Fielding, a soldier undergoing a crisis of faith. After the Colonel hits Mrs Mopply on the head with an umbrella, she fails to recognise her own daughter. As a result, she and the Patient become friends for the first time and leave together. Left alone, Aubrey concludes that \"we have outgrown our religion, outgrown our political system, outgrown our own strength of mind and character”."
   awards_text: null
+synopsis:
+  text: "How to describe a play in which the first character to speak is a microbe? Shaw’s ‘Political Extravaganza,’ written in 1932, foreshadows the insanity that was about to engulf the world. With a cavalier disregard for the unities of time and place, the play takes us on a surreal journey into the heart of the outdated public and private prejudices and errors that would soon be swept away – or would they?"
+  source: "playbill"
+  url: "https://playbill.com/production/too-true-to-be-good-guild-theatre-vault-0000005388"
 awards: []
 source_material:
   work: null
@@ -305,3 +309,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Too True to Be Good](https://en.wikipedia.org/wiki/Too_True_to_Be_Good) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/too-true-to-be-good-guild-theatre-vault-0000005388): production synopsis.

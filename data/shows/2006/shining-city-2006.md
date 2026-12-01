@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11424"
 title: "Shining City"
 slug: "shining-city-2006"
@@ -358,6 +358,10 @@ wikipedia:
   summary: "Shining City is a play by Conor McPherson, set in Dublin, which was first performed in the West End in 2004."
   plot: null
   awards_text: null
+synopsis:
+  text: "A recent widower who believes he sees his late wife wafting about their home consults a Dublin therapist who has his own set of delusions."
+  source: "playbill"
+  url: "https://playbill.com/production/shining-city-biltmore-theatre-vault-0000001517"
 awards:
   - id: "tony-2006-actor-play-03"
     award: "tony"
@@ -412,7 +416,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -629,12 +632,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A recent widower who believes he sees his late wife wafting about their home consults a Dublin therapist who has his own set of delusions.
+
+*Synopsis from [Playbill](https://playbill.com/production/shining-city-biltmore-theatre-vault-0000001517).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -642,6 +646,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shining City](https://en.wikipedia.org/wiki/Shining_City) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/shining-city-biltmore-theatre-vault-0000001517): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

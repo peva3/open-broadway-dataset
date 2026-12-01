@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331470"
 title: "The Present"
 slug: "the-present-2017"
@@ -410,6 +410,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Friends gather at an old country house to celebrate the birthday of the independent but compromised widow Anna Petrovna. At the center is the acerbic and witty Platonov with his wife, his former students and friends and their partners. They may appear comfortable, but boiling away inside is a mess of unfinished, unresolved relationships, fueled by twenty years of denial, regret and thwarted desire."
+  source: "playbill"
+  url: "https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017"
 awards:
   - id: "playbill-331470-2017-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"
@@ -449,7 +453,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -645,11 +648,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Friends gather at an old country house to celebrate the birthday of the independent but compromised widow Anna Petrovna. At the center is the acerbic and witty Platonov with his wife, his former students and friends and their partners. They may appear comfortable, but boiling away inside is a mess of unfinished, unresolved relationships, fueled by twenty years of denial, regret and thwarted desire.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017).*
 
 ## Data Gaps
 
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -658,5 +662,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4151"
 title: "Cry for Us All"
 slug: "cry-for-us-all-1970"
@@ -369,6 +369,10 @@ wikipedia:
   summary: "Cry for Us All is a musical with a book by William Alfred and Albert Marre, lyrics by William Alfred and Phyllis Robinson, and music by Mitch Leigh. The show ran on Broadway for nine performances in 1970."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1970-actor-musical-02"
     award: "tony"

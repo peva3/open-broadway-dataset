@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332137"
 title: "Straight White Men"
 slug: "straight-white-men-2018"
@@ -334,6 +334,10 @@ wikipedia:
   summary: "Straight White Men is a 2014 American play by Young Jean Lee. The play's 2018 production at the Hayes Theater made Lee the first Asian American woman to have a play produced on Broadway."
   plot: "The pre-show consists of \"loud hip-hop with sexually explicit lyrics by female rappers.\" The pre-show and scene transitions are guided by Stagehand-In-Charge (or Stagehands-In-Charge, as done on Broadway with Kate Bornstein and Ty Defoe), who is \"transgender or gender nonconforming.\"\nDuring the Christmas holidays, three brothers return to their family home in the Midwestern United States to keep their widowed father, Ed, company. Drew is a writer, Jake is a banker, and Matt - the oldest brother, and a Harvard graduate - has moved back in with Ed. The family begins to question the reason for Matt's lack of ambition, while Matt insists that he is content."
   awards_text: null
+synopsis:
+  text: "It’s Christmas Eve, and Ed has gathered his three adult sons to celebrate with matching pajamas, trash-talking, and Chinese takeout. But when a question they can’t answer interrupts their holiday cheer, they are forced to confront their own identities."
+  source: "playbill"
+  url: "https://playbill.com/production/straight-white-men-helen-hayes-theater-2018-2019"
 awards:
   - id: "playbill-332137-2019-distinguished-performance-00"
     award: "Distinguished Performance"
@@ -564,5 +568,6 @@ During the Christmas holidays, three brothers return to their family home in the
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Straight White Men](https://en.wikipedia.org/wiki/Straight_White_Men) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/straight-white-men-helen-hayes-theater-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

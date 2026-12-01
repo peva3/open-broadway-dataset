@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317911"
 title: "Evensong"
 slug: "evensong-1933"
@@ -442,6 +442,10 @@ wikipedia:
   summary: "Evensong is a 1932 British play by the writers Beverley Nichols and Edward Knoblock. It is based on the novel of the same name by Nichols, based on the life of opera singer Nellie Melba.\nIt ran for 213 performances at London's Queen's Theatre between 30 June and 31 December 1932. The cast included Edith Evans, Henry Wilcoxon and Wilfrid Lawson. Ernest Irving worked as the film's musical director. The following year it transferred to the Selwyn Theatre on Broadway for a run of 15 performances.\nAlong with the original novel, the play provided inspiration for the 1934 film version directed by Victor Saville and starring Evelyn Laye."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

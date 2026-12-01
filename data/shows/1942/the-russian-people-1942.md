@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320758"
 title: "The Russian People"
 slug: "the-russian-people-1942"
@@ -339,6 +339,10 @@ wikipedia:
   summary: "The Russian People is a 1942 play by Clifford Odets adapted from a Russian original by Konstantin Simonov. The play opened December 29, 1942."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

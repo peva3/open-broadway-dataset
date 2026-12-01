@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322739"
 title: "Edward, My Son"
 slug: "edward-my-son-1948"
@@ -207,6 +207,10 @@ wikipedia:
   summary: "Edward, My Son is a British play written by Noel Langley and Robert Morley. Its original West End run lasted for 782 performance between 30 May 1947 and 23 April 1949, initially at His Majesty's Theatre and then at the Lyric Theatre. The play portrays the moral decline of a business tycoon, Sir Arnold Holt, who has worked his way up from humble beginnings. Holt's efforts for social advancement are driven by his desire to provide the best for his only son, Edward of the title, who never actually appears. \nThe original cast included Morley himself as Arnold Holt alongside Peggy Ashcroft, Leueen MacGrath and Richard Caldicot. John Clements later took over the lead role from Morley. In 1948 it transferred to Broadway, lasting for 260 performances at the Martin Beck Theatre.  The play was selected as one of the best plays of 1948-1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314660"
 title: "Scarlet Pages"
 slug: "scarlet-pages-1929"
@@ -250,6 +250,10 @@ wikipedia:
   summary: "Scarlet Pages is a 1930 pre-Code American crime drama film with songs starring Elsie Ferguson and directed by Ray Enright. It was produced and distributed by First National Pictures, a subsidiary of Warner Bros. Pictures. The film stars Elsie Ferguson, John Halliday, Grant Withers and Marian Nixon. Scarlet Pages is based on a 1929 Broadway play of the same name that Ferguson also starred in. It is similar in theme to the better remembered Five Star Final, also by Warners released a year later. The film simultaneously marked the first time Ferguson appeared in a sound film and the last film she ever made."
   plot: "In 1911, being unable to care for her baby, Mary Bancroft, had to give her up for adoption. Years later, in 1930, Bancroft is now a successful lawyer in New York. She refuses to marry District Attorney John Remington, because she doesn't want to tell him about her unfortunate past.\nBancroft and Remington go to a nightclub one night where Nora Mason works as a singer and dancer. Nora Mason is actually Bancroft's biological daughter but neither of them knows it. Although Nora is tired of the work she is doing and wants to settle down and marry Robert Lawrence, her adoptive \"father\" Dr. Henry Mason has other plans for her. Dr. Mason wants to sell Nora to Gregory Jackson, who promises to star Nora in a lucrative show, as long as she gives herself to Jackson.\nWhen Nora hears of this sordid deal from the lips of Dr. Mason, she kills him with a gun her adoptive \"mother\" has recently bought. Lawrence, with a friend who is an acquaintance of Bancroft's, goes to the office of Bancroft to ask her to defend Nora. At first reluctant, Bancroft finally decides to take the case. Nora at first refuses to tell the reasons for killing her adoptive father Dr. Mason until it comes out in court that she has been adopted. Nora then informs the jury the entire details of what had occurred prior to the murder; it is obliquely stated that she had been molested by Dr. Mason. When Bancroft finds out her client is actually her own daughter she passes out in court. Nora is acquitted and eventually forgives her real mother for abandoning her as a child."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

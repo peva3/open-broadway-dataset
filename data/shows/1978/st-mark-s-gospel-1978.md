@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323379"
 title: "St. Mark's Gospel"
 slug: "st-mark-s-gospel-1978"
@@ -97,6 +97,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-actor-play-03"
     award: "tony"

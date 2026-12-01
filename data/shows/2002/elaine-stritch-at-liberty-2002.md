@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4379"
 title: "Elaine Stritch At Liberty"
 slug: "elaine-stritch-at-liberty-2002"
@@ -361,6 +361,10 @@ wikipedia:
   summary: "Elaine Stritch at Liberty is an autobiographical one-woman show written by Elaine Stritch and John Lahr, and produced by George C. Wolfe, based on Stritch's personal anecdotes, as well as showtunes and Broadway standards that reflect her life both on and off the stage."
   plot: "The show consists of spoken monologues from Stritch following her life and career, interspersed with showtunes and pop standards that complement her stories. Stritch had previously sung many of the songs in major productions, such as \"The Ladies Who Lunch\" from Company and \"Civilization\" from Angel in the Wings, which she originated on Broadway. Her experiences and relationship with show business are focal points, while she also explores more intimate, personal themes like her alcoholism and romantic relationships."
   awards_text: null
+synopsis:
+  text: "Elaine Stritch sings songs and tells stories about her long career in the theatre, her romances and her struggle with alcoholism, in this Tony Award-winning one-woman show. Elaine Stritch at Liberty played one additional performance on May 27, 2002 as a benefit for The Actors Fund."
+  source: "playbill"
+  url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
 awards:
   - id: "playbill-4379-2002-outstanding-orchestrations-00"
     award: "Outstanding Orchestrations"
@@ -467,7 +471,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
-  - id: "playbill-4379-2002-outstanding-solo-performance-00"
+  - id: "playbill-4379-2002-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2002
     category: "Outstanding Solo Performance"
@@ -725,5 +729,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Elaine Stritch at Liberty](https://en.wikipedia.org/wiki/Elaine_Stritch_at_Liberty) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

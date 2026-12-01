@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322676"
 title: "The Late George Apley"
 slug: "the-late-george-apley-1944"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "The Late George Apley is a 1937 novel by John Phillips Marquand. It is a satire of Boston's upper class in the late 19th and early 20th centuries. The title character is a Harvard University-educated WASP living on Beacon Hill in downtown Boston. The book is an epistolary novel, made up mostly of letters to and from the title character. It is subtitled \"A Novel in the Form of a Memoir\", because the letters and other personal documents are quoted by another character, Apley's biographer.\nThe book was acclaimed as the first \"serious\" work by Marquand, who had previously been known for his Mr. Moto spy novels and other popular fiction. It was a bestseller and won the Pulitzer Prize for the Novel in 1938. An article in The New Yorker decades later called the book the \"best-wrought fictional monument to the nation's Protestant elite that we know of.\"\nThe narrative begins in the early 1930s. Wealthy Bostonian John Apley engages a somewhat pompous literary man to produce a truthful book about his recently deceased father, George. This writer, named Willing, specializes in flowery, sanitized tributes to local luminaries, and he is disturbed by the young man's request for frankness, …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324620"
 title: "After Miss Julie"
 slug: "after-miss-julie-2009"
@@ -378,6 +378,10 @@ wikipedia:
   summary: "After Miss Julie is a 1995 play by Patrick Marber which relocates August Strindberg's naturalist tragedy, Miss Julie (1888), to an English country house in July 1945. The re-imagining of the events of Strindberg's original are transposed to the night of the British Labour Party's \"landslide\" election victory."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

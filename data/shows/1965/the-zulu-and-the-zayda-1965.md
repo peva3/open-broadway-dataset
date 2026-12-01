@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8008"
 title: "The Zulu and the Zayda"
 slug: "the-zulu-and-the-zayda-1965"
@@ -349,6 +349,10 @@ wikipedia:
   summary: "The Zulu and the Zayda is a musical play by Howard Da Silva and Felix Leon, with music and lyrics by Harold Rome (his last musical score to be produced on Broadway), and directed by Dore Schary.  It was based on a story by Dan Jacobson. Described as a comedy with music, the play has two acts and 18 scenes.\nProduced by Theodore Mann and Dore Schary, the Broadway production, opened on 10 November 1965 at the Cort Theatre, where it ran for 179 performances. The cast included Menasha Skulnik, Ossie Davis, and Louis Gossett.\nIt also featured Yaphet Kotto in his first Broadway appearance. The production's costumes were designed by Frank Thompson."
   plot: "Set in Johannesburg, South Africa, this comedy is about a lively Jewish grandfather (zayda is the Yiddish word for grandfather) who moves to Africa from London, whose family (the Grossmans) hires Paulus, a native (a member of the Zulu tribe), and brother of a family servant, as a companion, and \"grandfather sitter.\" The relationship between the zayda and Paulus, the Zulu, bridges the gulf between black and white, Africa and Europe, and age and youth, as Paulus teaches his new friend local Zulu phrases while he himself learns Yiddish expressions.  Eventually, local prejudices interfere, but there is a happy ending.\nThe play description written by C. Burr, included on the original cast album, notes:\n\nTHE ZULU AND THE ZAYDA is a play with music about two remarkably undiscouraged people living under very discouraging circumstances. The Zulu's circumstances are, as most of us know and feel, that he lives in a homeland taken over by white proprietors in which he must watch every step and every breath just to keep what little freedom he has left to him....\nA zayda, as we learn, is a Jewish grandfather. This particular zayda is 79 years old and has been twice uprooted in his life, first from Slutsk, his native village in Czarist Russia, and more recently from London, where for many years he was happily selling wares from a pushcart. Now he finds himself in Johannesburg, where his devoted son, who runs a prosperous hardware store and nervously tries to avoid trouble while raising a family, has brought him to live out the rest of his years."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

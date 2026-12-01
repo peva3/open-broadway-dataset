@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332660"
 title: "The Waverly Gallery"
 slug: "the-waverly-gallery-2018"
@@ -400,6 +400,10 @@ wikipedia:
   summary: "The Waverly Gallery is a play by Kenneth Lonergan. It is considered a \"memory play\". The show, first produced Off-Broadway in 2000, follows a grandson watching his grandmother slowly die from Alzheimer's disease. The play was a finalist for the Pulitzer Prize for Drama in 2001."
   plot: null
   awards_text: "The Waverly Gallery was a finalist for the Pulitzer Prize for Drama in 2001.\nAwards and Nominations: \n\nThe 2000 Drama Desk Awards - Outstanding Actress (Heckart) - Winner\nThe 1999–2000 Obie Award - Performance (Heckart) - Winner\nThe 2000 Lucille Lortel Award - Outstanding Actress (Heckart) - Winner\nThe 2000 Drama League Award - Distinguished Performance (Heckart) - Winner\nThe 2000 Outer Critics Circle Award, John Glassner Award (Lonergan) - Nominated\n\n2019 Drama Desk Awards\n\nOutstanding Revival of a Play - Winner\nOutstanding Actress in a Play (Elaine May) - Winner\n2019 Tony Awards\n\nTony Award for Best Revival of a Play - Nominated\nTony Award for Best Actress in a Play (Elaine May) - Winner\nOn June 9, 2019, May won the Tony Award for Best Actress in a Play for her performance as Gladys in the Broadway revival of Kenneth Lonergan's The Waverly Gallery. She also received a Drama League Award nomination and won a Drama Desk Award and an Outer Critics Circle Award for Outstanding Actress in a Play.[66] That same year, May's film A New Leaf was selected by the Library of Congress for preservation in the National Film Registry for being \"culturally, historically, or aesthetically significant\".[67]"
+synopsis:
+  text: "A feisty Greenwich Village art dealer must give up her beloved gallery due to her advancing years. As time rearranges her world, she must rely more then ever on her family’s love, loyalty, and devotion."
+  source: "playbill"
+  url: "https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-revival-of-a-play-04"
     award: "tony"
@@ -491,7 +495,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019"
-  - id: "playbill-332660-2019-outstanding-revival-of-a-play-00"
+  - id: "playbill-332660-2019-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2019
     category: "Outstanding Revival of a Play"
@@ -506,7 +510,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019"
-  - id: "playbill-332660-2019-outstanding-revival-of-a-play-00"
+  - id: "playbill-332660-2019-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2019
     category: "Outstanding Revival of a Play"
@@ -521,7 +525,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019"
-  - id: "playbill-332660-2019-outstanding-actress-in-a-play-00"
+  - id: "playbill-332660-2019-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2019
     category: "Outstanding Actress in a Play"
@@ -559,7 +563,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -759,12 +762,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A feisty Greenwich Village art dealer must give up her beloved gallery due to her advancing years. As time rearranges her world, she must rely more then ever on her family’s love, loyalty, and devotion.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -772,6 +776,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waverly Gallery](https://en.wikipedia.org/wiki/The_Waverly_Gallery) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

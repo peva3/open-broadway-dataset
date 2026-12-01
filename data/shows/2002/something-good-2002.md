@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311575"
 title: "Something Good"
 slug: "something-good-2002"
@@ -294,6 +294,10 @@ wikipedia:
   summary: "Something Good may refer to:\n\nSomething Good (Catherine Porter album), 2002\nSomething Good (Claire Rousay and Zander Raymond album), 2027\n\"Something Good\" (Bic Runga song), 2002\n\"Something Good\" (Utah Saints song), 1992\n\"Something Good\" (Alt-J song), 2012\n\"Something Good\" (Richard Rodgers song), 1965, a song from the film The Sound of Music\n\"Something Good\", by Estelle from True Romance\n\"Something Good\", by Pacific Avenue, 2019\n\"Something Good\", by Paul Haig, 1989\nSomething Good – Negro Kiss, 1898 short film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

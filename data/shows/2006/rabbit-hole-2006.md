@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11431"
 title: "Rabbit Hole"
 slug: "rabbit-hole-2006"
@@ -351,6 +351,10 @@ wikipedia:
   summary: "Rabbit Hole is a play written by David Lindsay-Abaire. It was the recipient of the 2007 Pulitzer Prize for Drama.  The play premiered on Broadway in 2006, and it has also been produced by regional theatres in cities such as Los Angeles, Philadelphia and Pittsburgh. The play had its Spanish language premiere in San Juan, Puerto Rico in the autumn of 2010.\nThe play deals with how family members survive a major loss and includes comedy as well as tragedy. Cynthia Nixon won the 2006 Tony Award for Best Performance by a Leading Actress in a Play for her performance as Becca in the New York production, and the play was nominated for several other Tony awards."
   plot: null
   awards_text: "Awards\nPulitzer Prize for Drama\nTony Award for Best Actress in a Play – Cynthia Nixon\nNominations\nTony Award for Best Play\nTony Award for Best Featured Actress in a Play – Tyne Daly\nTony Award for Best Direction of a Play – Daniel Sullivan\nTony Award for Best Scenic Design of a Play – John Lee Beatty"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2006-actress-play-00"
     award: "tony"

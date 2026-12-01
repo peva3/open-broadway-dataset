@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5068"
 title: "Here's Where I Belong"
 slug: "here-s-where-i-belong-1968"
@@ -601,6 +601,10 @@ wikipedia:
   summary: "Here's Where I Belong is a musical with a book by Alex Gordon (a nom de plume of the novelist Gordon Cotler) and Terrence McNally, lyrics by Alfred Uhry, and music by Robert Waldman. The musical closed after one performance on Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

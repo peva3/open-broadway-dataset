@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3380"
 title: "Barefoot Boy With Cheek"
 slug: "barefoot-boy-with-cheek-1947"
@@ -598,6 +598,10 @@ wikipedia:
   summary: "Barefoot Boy with Cheek is a 1947 comedic Broadway musical written by Max Shulman, with music by Sidney Lippman and lyrics by Sylvia Dee. The show, which satirizes college life at the \"fictitious\" University of Minnesota, is based on Shulman's 1943 novel of the same name. It premiered at the Martin Beck Theatre on April 3, 1947, and closed on July 5 of that year after 108 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-3380-1947-theatre-world-award-00"
     award: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11359"
 title: "The Seafarer"
 slug: "the-seafarer-2007"
@@ -386,6 +386,10 @@ wikipedia:
   summary: "The Seafarer is a 2006 play by Irish playwright Conor McPherson. It is set on Christmas Eve in Baldoyle, a coastal suburb north of Dublin city. The play centres on James \"Sharky\" Harkin, an alcoholic who has recently returned to live with his blind, ageing brother, Richard Harkin. As Sharky attempts to stay off the bottle during the holidays, he contends with the hard-drinking, irascible Richard and his own haunted conscience. It was nominated for multiple Tony Awards as well as the Olivier Award and Evening Standard Award for Best Play.\nThe name of the play links it to the Anglo-Saxon poem The Seafarer."
   plot: null
   awards_text: null
+synopsis:
+  text: "A hardened alcoholic returns to his Dublin home to care for his brother, who was recently blinded in a drunken fall. As he tries to stay sober for Christmas, a visit from a mysterious stranger forces him to confront his troubled conscience."
+  source: "playbill"
+  url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
 awards:
   - id: "tony-2008-actor-featured-role-play-00"
     award: "tony"
@@ -492,7 +496,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
-  - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2008
     category: "Outstanding Featured Actor in a Play"
@@ -515,7 +519,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -718,12 +721,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A hardened alcoholic returns to his Dublin home to care for his brother, who was recently blinded in a drunken fall. As he tries to stay sober for Christmas, a visit from a mysterious stranger forces him to confront his troubled conscience.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -731,6 +735,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seafarer (play)](https://en.wikipedia.org/wiki/The_Seafarer_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3785"
 title: "Call Me Madam"
 slug: "call-me-madam-1950"
@@ -893,6 +893,10 @@ wikipedia:
   summary: "Call Me Madam is a Broadway musical written by Howard Lindsay and Russel Crouse, with music and lyrics by Irving Berlin.\nThe musical is a satire on politics and foreign policy that spoofs postwar America's penchant for lending billions of dollars to needy countries. It centers on Sally Adams, a well-meaning but ill-informed socialite widow who is appointed ambassador to the fictional European country of Lichtenburg, where she charms the local gentry, especially Cosmo Constantine, while her press attaché Kenneth Gibson falls in love with Princess Maria."
   plot: "Sally Adams, a wealthy widow from Oklahoma, lives in Washington, D.C., where she is known as \"the hostess with the mostest,\" famed for throwing the best parties in town. Despite her complete lack of experience, she is tapped as ambassador to the tiniest country in Europe, the Grand Duchy of Lichtenburg. The young press attaché Kenneth Gibson accompanies her as her aide. Sally is disappointed to find that Lichtenburg's foreign minister, Cosmo Constantine, is a formal and standoffish person who refuses to accept America's offer of foreign aid. She hatches a plot to get Cosmo promoted to the office of prime minister, thinking that he can be replaced by a foreign minister more open to her American manners and way of thinking. Meanwhile, Kenneth meets Princess Maria, daughter of the duke and duchess. Her parents are planning to marry her to a wealthy suitor whose fortune will help the duchy financially. Despite the fact that she is forbidden to speak to commoners, the princess and Kenneth fall in love. \nCosmo learns of Sally's plans for him and resigns his position, opening the way for the country's first general election in twenty years. Sally openly campaigns for Cosmo to become prime minister, and is recalled to Washington for interfering in another country's internal affairs. However, the spirit of democracy has awakened in Lichtenburg: Cosmo is elected prime minister and the duke and duchess grant permission for Maria and Kenneth to marry."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1951-actress-musical-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323151"
 title: "Hostile Witness"
 slug: "hostile-witness-1966"
@@ -349,6 +349,10 @@ wikipedia:
   summary: "Hostile Witness is a 1968 British courtroom drama film based on a play by Jack Roffey, directed by Ray Milland (who had appeared in the play on Broadway) and starring Milland, Sylvia Syms, Raymond Huntley and Julian Holloway."
   plot: "A distinguished barrister finds himself on the wrong side of the law when accused of the murder of the motorist who killed his daughter."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

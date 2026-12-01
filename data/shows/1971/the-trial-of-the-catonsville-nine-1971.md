@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321692"
 title: "The Trial of the Catonsville Nine"
 slug: "the-trial-of-the-catonsville-nine-1971"
@@ -272,6 +272,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-director-play-02"
     award: "tony"

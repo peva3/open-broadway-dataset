@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321729"
 title: "The Last of Mrs. Lincoln"
 slug: "the-last-of-mrs-lincoln-1972"
@@ -291,6 +291,10 @@ wikipedia:
   summary: "The Last of Mrs. Lincoln is a play by James Prideaux depicting Mary Todd Lincoln in the 17 years following her husband's assassination.\nThe play ran on Broadway from December 12, 1972 to February 4, 1973, starring Julie Harris, with George Connolly, Kate Wilkinson, Tobias Haller, David Rounds, and Leora Dana. Harris and Dana won Tony awards for their performances on stage.\nHarris and Wilkinson reprised their roles in the 1976 television film adaptation of the play, which also featured Denver Pyle, for Hollywood Television Theatre on PBS."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-play-00"
     award: "tony"

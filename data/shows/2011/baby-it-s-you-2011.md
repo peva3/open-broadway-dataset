@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329921"
 title: "Baby It's You!"
 slug: "baby-it-s-you-2011"
@@ -759,6 +759,10 @@ wikipedia:
   summary: "Baby It's You! is a jukebox musical written by Floyd Mutrux and Colin Escott, featuring pop and rock hits of the 1960s, with a special emphasis on songs by the Shirelles and other acts signed to Scepter Records. The show \"tells the story of Florence Greenberg and Scepter Records, the label Greenberg started when she signed the Shirelles.\" After several tryouts and premieres, the show debuted on Broadway in April 2011, directed by Sheldon Epps."
   plot: "Florence Greenberg is an average New Jersey housewife. A talent show is held at her daughter's school, and a group of African-American girls are preparing to perform. Florence's daughter is surprised at their talent, quickly notifying her mother, and Florence decides to make the group recording artists. To accommodate them, she founds Scepter Records. After the success of the Shirelles, the new name of the group, Florence and Scepter Records go on to \"discover recording artists like the Kingsmen, the Isley Brothers and Dionne Warwick.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2011-actress-musical-01"
     award: "tony"
@@ -790,7 +794,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
-  - id: "playbill-329921-2011-outstanding-actress-in-a-musical-00"
+  - id: "playbill-329921-2011-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2011
     category: "Outstanding Actress in a Musical"

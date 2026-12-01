@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6097"
 title: "Movin' Out"
 slug: "movin-out-2002"
@@ -1775,6 +1775,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on 24 classic Billy Joel songs, Movin' Out follows six lifelong friends through two turbulent decades."
+  source: "playbill"
+  url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
 awards:
   - id: "tony-2003-actor-musical-04"
     award: "tony"
@@ -2046,7 +2050,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
-  - id: "playbill-6097-2003-outstanding-choreography-00"
+  - id: "playbill-6097-2003-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2003
     category: "Outstanding Choreography"
@@ -2085,7 +2089,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2449,12 +2452,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on 24 classic Billy Joel songs, Movin' Out follows six lifelong friends through two turbulent decades.
+
+*Synopsis from [Playbill](https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -2463,6 +2467,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

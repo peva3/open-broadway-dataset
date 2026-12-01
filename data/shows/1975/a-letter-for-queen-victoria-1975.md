@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2792"
 title: "A Letter for Queen Victoria"
 slug: "a-letter-for-queen-victoria-1975"
@@ -260,6 +260,10 @@ wikipedia:
   summary: "A Letter for Queen Victoria is a theatrical work written and directed by Robert Wilson with music by Alan Lloyd. Wilson called it \"an opera in four acts\". Others, such as critic Clive Barnes and literary scholar Charles Bernstein, have called it a play, while admitting that its genre was virtually impossible to define. It premiered at the Festival dei Due Mondi in Spoleto, Italy on 15 June 1974."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2792-1975-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

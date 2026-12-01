@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315979"
 title: "The American Way"
 slug: "the-american-way-1939"
@@ -2066,6 +2066,10 @@ wikipedia:
   summary: "The American Way is a play by American playwrights George S. Kaufman and Moss Hart."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

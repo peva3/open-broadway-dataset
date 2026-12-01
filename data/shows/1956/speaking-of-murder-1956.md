@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321276"
 title: "Speaking of Murder"
 slug: "speaking-of-murder-1956"
@@ -193,6 +193,10 @@ wikipedia:
   summary: "Speaking of Murder is a 1957 French crime film directed by Gilles Grangier and starring Jean Gabin. The original French title is Le rouge est mis, which means \"the red light is on\". The screenplay is based on a novel by Auguste Le Breton."
   plot: "Louis Bertain (Gabin) is the owner of a Paris garage which is the front for a robbery gang. He and his accomplices are careful to keep up a civic veneer by day, indulging in criminal activities only when \"the red light is on\" at night. This status quo is upset when one of the gang members becomes convinced that Louis' younger brother is a police informer."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

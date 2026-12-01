@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323353"
 title: "Vieux Carre"
 slug: "vieux-carre-1977"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "Vieux Carré (1977) is a play by Tennessee Williams. Referring to the French term for the French Quarter, it is a semi-autobiographical play set in New Orleans. Although he began writing the play shortly after moving to New Orleans from St. Louis in 1938, Williams did not complete it for nearly 40 years.\nDrawing on earlier writings, Williams wrote most of the play in 1976. He prepared revisions for its New York premiere in 1977 and for two productions in England in 1978. The revised text was published by New Directions in 1979."
   plot: "Set in the late 1930s in a dilapidated boarding house at 722 Toulouse Street in the French Quarter of New Orleans, the play focuses on a nameless writer, who has newly arrived from St. Louis. He is struggling as a young man with his writing career, poverty, loneliness, homosexuality, and a cataract. He gradually becomes involved with other residents, including Mrs. Wire, his manipulative landlady; Nightingale, an older, predatory, tubercular artist who refuses to accept his condition; Jane, a New Rochelle society girl dying of leukemia; her sexually ambiguous, drug-addicted lover Tye, who works as a bouncer in a strip club; Mary Maud and Miss Carrie, two eccentric, poor, elderly women, who are literally starving to death; and a gay photographer with a passion for orgies."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

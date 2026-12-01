@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329907"
 title: "Ghetto Klown"
 slug: "ghetto-klown-2011"
@@ -294,6 +294,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Queens homeboy returns with comic tales of growing up, family life and his chosen profession."
+  source: "playbill"
+  url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
 awards:
   - id: "playbill-329907-2011-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -310,7 +314,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
-  - id: "playbill-329907-2011-outstanding-solo-performance-00"
+  - id: "playbill-329907-2011-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2011
     category: "Outstanding Solo Performance"
@@ -336,7 +340,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -518,13 +521,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Queens homeboy returns with comic tales of growing up, family life and his chosen profession.
+
+*Synopsis from [Playbill](https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -533,5 +537,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

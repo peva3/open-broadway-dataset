@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7210"
 title: "Smile"
 slug: "smile-1986"
@@ -694,6 +694,10 @@ wikipedia:
   summary: "Smile is a musical about a fictitious beauty pageant in California, with music by Marvin Hamlisch and book and lyrics by Howard Ashman. It was originally produced on Broadway in 1986. The musical is based loosely on the 1975 comedy film of the same title, from a screenplay by Jerry Belson."
   plot: "Synopsis follows the plot of the revised licensed version."
   awards_text: "Tony Award for Best Book of a Musical - nominated\nDrama Desk Award for Outstanding Featured Actor in a Musical (O'Gorman) and Drama Desk Award for Outstanding Costume Design (William Ivey Long) - nominated"
+synopsis:
+  text: "An innocent beauty contestant and her savvy roommate witness the treachery and favoritism that goes on behind the scenes at the average American beauty pageant, in the musical adaptation of the 1975 film by Marvin Hamlisch and Howard Ashman."
+  source: "playbill"
+  url: "https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032"
 awards:
   - id: "tony-1987-book-musical-03"
     award: "tony"
@@ -1025,6 +1029,7 @@ Synopsis follows the plot of the revised licensed version.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Smile (musical)](https://en.wikipedia.org/wiki/Smile_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2769"
 title: "Tricks"
 slug: "tricks-1973"
@@ -403,6 +403,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-costume-designer-02"
     award: "tony"

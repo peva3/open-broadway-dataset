@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320615"
 title: "Russian Bank"
 slug: "russian-bank-1940"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Russian bank, crapette, tunj or touch, historically also called the wrangle, is a card game for two players from the patience family. It is played with two decks of 52 standard playing cards. The U.S. Playing Card Company, who first published its rules in 1898, called it \"probably the best game for two players ever invented\".\nThe goal of Russian bank, like many card games, is for the player to get rid of forty-eight cards before their opponent can rid themselves of theirs. At the same time, it is required to build \"piles\" of suits, ace through king, in the center of the board. If a rule regarding the placement of piles is broken, the opponent may call \"Stop!\" (or \"Tunj!\", \"Crapette!\" or \"Touch!\") to end one's turn.\nCommercially produced versions of Russian bank include Skip-Bo and Spite and Malice."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

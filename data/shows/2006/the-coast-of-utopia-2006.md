@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329656"
 title: "The Coast of Utopia"
 slug: "the-coast-of-utopia-2006"
@@ -206,6 +206,10 @@ wikipedia:
   summary: "The Coast of Utopia is a 2002 trilogy of plays: Voyage, Shipwreck, and Salvage, written by Tom Stoppard with focus on the philosophical debates in pre-revolution Russia between 1833 and 1866. Having won the 2007 Tony Award for Best Play, it ended up becoming the most Tony-winning play of all time in this ceremony, a record it holds to this day. The title comes from a chapter in Avrahm Yarmolinsky's book Road to Revolution: A Century of Russian Radicalism (1959).\nThe trilogy, nine hours in total, premiered with Voyage on 22 June 2002 at the National Theatre's Olivier auditorium in repertory, directed by Trevor Nunn. The openings of Shipwreck and Salvage followed on 8 July, and 19 July, completing its run on 23 November 2002. In 2006, directed by Jack O'Brien, the plays debuted on Broadway at the Vivian Beaumont Theater at Lincoln Center, New York City, where it closed on 13 May 2007 after a combined total of 124 performances.\nThe trilogy has also been performed in Russia; it opened at Moscow's Russian Academic Youth Theatre in October 2007, directed by Alexey Borodin.\nThe trilogy received its Japanese premiere at Theater Cocoon, Bunkamura in Tokyo on 12 September 2009 and completed …"
   plot: null
   awards_text: null
+synopsis:
+  text: "Comprising three sequential but self-contained plays: Voyage, Shipwreck and Salvage. They tell an epic story of romantics and revolutionaries caught up in the struggle for political freedom in an age of emperors."
+  source: "playbill"
+  url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
 awards:
   - id: "playbill-329656-2007-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"
@@ -432,7 +436,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
-  - id: "playbill-329656-2007-outstanding-director-of-a-play-00"
+  - id: "playbill-329656-2007-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2007
     category: "Outstanding Director of a Play"
@@ -477,7 +481,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
-  - id: "playbill-329656-2007-outstanding-costume-design-00"
+  - id: "playbill-329656-2007-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2007
     category: "Outstanding Costume Design"
@@ -537,7 +541,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
-  - id: "playbill-329656-2007-outstanding-actor-in-a-play-00"
+  - id: "playbill-329656-2007-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2007
     category: "Outstanding Actor in a Play"
@@ -567,7 +571,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
-  - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2007
     category: "Outstanding Featured Actor in a Play"
@@ -582,7 +586,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
-  - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2007
     category: "Outstanding Featured Actress in a Play"
@@ -626,7 +630,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -784,7 +787,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Comprising three sequential but self-contained plays: Voyage, Shipwreck and Salvage. They tell an epic story of romantics and revolutionaries caught up in the struggle for political freedom in an age of emperors.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764).*
 
 ## Data Gaps
 
@@ -793,7 +798,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -803,5 +807,6 @@ Flags: `no-cast`, `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Coast of Utopia](https://en.wikipedia.org/wiki/The_Coast_of_Utopia) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

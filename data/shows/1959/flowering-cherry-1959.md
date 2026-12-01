@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321360"
 title: "Flowering Cherry"
 slug: "flowering-cherry-1959"
@@ -166,6 +166,10 @@ wikipedia:
   summary: "The Flowering Cherry is a 1958 play written by Robert Bolt.\nThe play was performed on Broadway in 1959."
   plot: "In an English household, the father dreams of giving up his job selling insurance to run an apple orchard, the mother dreams of him giving up his dreams, and the two children have problems of their own ."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2911"
 title: "The News"
 slug: "the-news-1985"
@@ -325,6 +325,10 @@ wikipedia:
   summary: "The News is a rock musical with music and lyrics by Paul Schierhorn. It tells the story of the editor of a lurid tabloid newspaper and a serial killer whose actions the paper reports on.\nAfter tryouts in Florida and Connecticut, The News premiered on Broadway on November 7, 1985. It received extremely negative reviews and closed after just four performances. A 1986 production in London received a better response."
   plot: "None of the story's characters are named. They are referred to only by generic titles such as 'Girl' and 'Executive Editor'.\nThe stage is divided into three parts, with the newsroom in the center, Girl's bedroom on one side, and Killer's apartment on the other. The action takes place mostly in the newsroom of The Mirror, a fictional tabloid in an unnamed large city.\nExecutive Editor tries to drive readership with sensational reporting and outrageous headlines, such as \"Head Red Dead\", and \"Live Goat Found in Madonna's Stomach\". He is an inattentive father to a 15-year-old, Girl, speaking to her only over the phone.\nGirl makes a connection with a mysterious man, Killer, through a series of personal ads (\"Classifieds/Personals\"). She makes an off-handed remark to Killer that someone should kill all the unethical figures who work in the media. Killer takes Girl's remark to heart and resolves to go on a killing spree (\"Shooting Stars\").\nThe staff at The Mirror are excited to cover the subsequent spate of murders. They hold a contest inviting readers to name the serial killer.\nIn a climax which commentators have described as \"confusing\", and \"unbelievable\",  Killer and Girl meet in person, with Killer ultimately \"blow[ing] himself away\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-original-musical-score-01"
     award: "tony"

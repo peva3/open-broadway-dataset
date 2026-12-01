@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4159"
 title: "Cyrano - The Musical"
 slug: "cyrano-the-musical-1993"
@@ -756,6 +756,10 @@ wikipedia:
   summary: "Cyrano: The Musical is a musical with music by Ad van Dijk, an original book and lyrics (in Dutch) by Koen van Dijk. For the Broadway production, English lyrics were provided by Peter Reeves, with additional lyrics by Sheldon Harnick.\nProduced by Joop van den Ende, the original Dutch production Cyrano de Musical premiered in 1992 at the Stadsschouwburg (City Theatre) in Amsterdam. It is based on Edmond Rostand's classic 1897 play of the same name focusing on a love triangle involving the large-nosed poetic Cyrano de Bergerac, his beautiful cousin Roxane, and his classically handsome but inarticulate friend Christian de Neuvillette who, unaware of Cyrano's unrequited passion for Roxane, imposes upon him to provide the romantic words he can use to woo her successfully in mid-17th century Paris.\nAfter 38 previews, the Broadway production, directed by Eddy Habbema, opened on November 21, 1993, at the Neil Simon Theatre, where it ran for 137 performances. The cast included Bill van Dijk as Cyrano, Anne Runolfsson as Roxane, and Paul Anthony Stewart as Christian, with James Barbour and Jeff Gardner in supporting roles. Timothy Nolen played Comte de Guiche and later took over the role of …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1994-book-musical-03"
     award: "tony"

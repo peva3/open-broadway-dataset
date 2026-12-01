@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5014"
 title: "The Happy Time"
 slug: "the-happy-time-1968"
@@ -650,6 +650,10 @@ wikipedia:
   summary: "The Happy Time is a musical with music by John Kander, lyrics by Fred Ebb, and a book by N. Richard Nash loosely based on a 1950 hit Broadway play, The Happy Time by Samuel A. Taylor, which was in turn based on stories by Robert Fontaine.  The story had also been made into a 1952 film version.\nThe original 1967 Los Angeles and 1968 Broadway productions were directed and choreographed by Gower Champion, who won Tony Awards in each category."
   plot: "Jacques Bonnard is a prize-winning photographer who travels the world. He returns to his 1920s French-Canadian village, after five years away, seeking the happy time of his childhood. His cantankerous but lovable father (Grandpere), two brothers and their wives, and their children all welcome him (\"He's Back\"). His stories of his travels have a profound effect on his nephew Bibi, who is having trouble at school and going through an especially rough puberty, inspiring the boy to want to live life to the fullest. Jacques goes to a nightclub and takes Grandpere and Bibi, where they are entertained by the dancers (Six Angels) (\"Catch My Garter\"). After their night on the town, Bibi begs Jacques to \"Please Stay\".\nWhen Bibi takes Grandpere's \"naughty\" pictures to school and is discovered, his stern father Philippe forces him to apologize to his school-mates. Bibi is embarrassed and upset and tries to cajole Jacques into taking him away when he leaves. Although Jacques at first agrees, thinking that Bibi will be a companion, he quickly realizes that this would not be good for Bibi.\nMeanwhile, Jacques finds it difficult to commit to his former sweetheart Laurie (\"I Don't Remember You\").  The couple finally realize that they have opposite ideas about life and the future (\"Seeing Things\"), with Laurie understanding that Jacques is emotionally a boy, like her students. Grandpere, Jacques and Bibi playfully sing an ode to \"A Certain Girl\". Jacques finally realizes that he returned home searching for family and love (\"Running\"), and understands that he must set out alone again."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actor-musical-00"
     award: "tony"
@@ -816,7 +820,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-happy-time-broadway-theatre-vault-0000012274"
-  - id: "playbill-5014-1968-theatre-world-award-00"
+  - id: "playbill-5014-1968-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1968
     category: "Theatre World Award"

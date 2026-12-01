@@ -48,3 +48,23 @@ def test_parse_keeps_non_tony_awards_and_skips_tony_rows():
     assert rows[0]["award"] == "Pulitzer Prize for Drama"
     assert all("tony" not in row["award"].lower() for row in rows)
     assert len({row["id"] for row in rows}) == 4
+
+
+def test_award_ids_are_unique_when_one_award_has_many_winners():
+    page = """
+<table class="bsp-table playbill-awards">
+  <thead><tr><th>Theatre World Award</th></tr></thead>
+  <tbody>
+    <tr><td data-label="Year">1947</td><td data-label="Award">Theatre World Award</td>
+        <td data-label="Person"><a title="James Mitchell" href="#">James Mitchell</a></td>
+        <td data-label="Status">Winner</td></tr>
+    <tr><td data-label="Year">1947</td><td data-label="Award">Theatre World Award</td>
+        <td data-label="Person"><a title="George Keane" href="#">George Keane</a></td>
+        <td data-label="Status">Winner</td></tr>
+  </tbody>
+</table>
+"""
+    rows = parse_awards(page, "3687", "Brigadoon")
+
+    ids = [row["id"] for row in rows]
+    assert len(ids) == len(set(ids)) == 2

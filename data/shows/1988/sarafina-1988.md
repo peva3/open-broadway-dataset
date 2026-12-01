@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2943"
 title: "Sarafina!"
 slug: "sarafina-1988"
@@ -884,6 +884,10 @@ wikipedia:
   summary: "Sarafina! is a South African musical written and directed by Mbongeni Ngema with music by Hugh Masekela depicting students involved in the Soweto Riots in opposition to apartheid. It was also adapted into a 1992 film starring Whoopi Goldberg and Leleti Khumalo.\nSarafina! The play was first presented at The Market Theatre, Johannesburg, South Africa, in June 1987. Following that success, it premiered on Broadway on 28 January 1988, at the Cort Theatre, and closed on 2 July 1989, after 597 performances and 11 previews. The musical was conceived and directed by Mbongeni Ngema, who also wrote the book. He wrote the music and lyrics alongside Hugh Masekela. The cast included Leleti Khumalo as Sarafina.\nTwo separate casts toured Sarafina! in the US and Europe. The majority of the performers were South African teenagers that Ngema cast in Johannesburg, and for many, performing on Broadway was their first experience overseas. While not performing, the cast attended high school and college classes in New York.\nLeleti Khumalo received a Tony Award nomination for Best Featured Actress in a Musical, as well as an NAACP Image Award for her Broadway theatre portrayal of the title character. The …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1988-actress-featured-role-musical-01"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330818"
 title: "Violet"
 slug: "violet-2014"
@@ -593,6 +593,10 @@ wikipedia:
   summary: "Violet is a musical with music by Jeanine Tesori and libretto by Brian Crawley based on the short story \"The Ugliest Pilgrim\" by Doris Betts. It tells the story of a young disfigured woman who embarks on a journey by bus from her farm in Spruce Pine, North Carolina, all the way to Tulsa, Oklahoma in order to be healed.  The musical premiered Off-Broadway in 1997 and won the Drama Critics' Circle Award and Lucille Lortel Award as Best Musical."
   plot: "With a ticket, a suitcase, and a heart full of expectation, Violet Karl waits for a Greyhound bus in Spruce Pine, North Carolina. It is September 4, 1964. For a moment she sees herself as a young girl (Young Vi), carefree and singing a folk song (\"Water in the Well\"), before her face was horribly disfigured in an accident. A local's nosy question breaks Violet's reverie, prompting her to look forward to the healing she expects to receive from a televangelist in Tulsa that will help her transcend her provincial little town (\"Surprised\"). As the bus departs the station, the passengers muse as to where this journey might lead them (\"On My Way\").\nThe passengers pile off the bus to get some food at a rest stop in Kingsport, Tennessee (\"M&M's\"). In the grill Violet meets two poker-playing soldiers, Flick and Monty. Flick is a black sergeant in his early thirties, Monty a younger white corporal, a paratrooper. Both are bound for Fort Smith, Arkansas. Violet asks to join their game, and as they deal her in, she privately recalls how her father taught her to play (\"Luck of the Draw\").\nBack on the bus, Monty teases Violet about a preacher he obviously has no faith in (\"Question 'n' Answer\"). He takes a book she carries and plays keep-away with it, which triggers Violet's memory of the day she found the catechism in her father's bedside table. Later, in the Nashville station, Flick wants to know exactly what it is that Violet wants to change. With the help of movie magazines she shows the soldiers the physical features she'd like best (\"All to Pieces\"), but they offend her when their attention wanders. She sits apart from them as the journey continues, recalling once again her younger self singing the folk song, which turns out to have been the moment just before the accident (\"Water in the Well [Reprise]\"). Violet daydreams an encounter between herself as Young Vi and the Preacher (\"A Healing Touch\"). As they are approaching Memphis, Flick seeks Violet out to apologize for offending her earlier. He suggests she can take care of herself without the help of the Preacher (\"Let It Sing\"). Stopping in Memphis overnight, the trio pass a hooker on the way to a boarding house, where Almeta the landlady resists housing a white woman until Flick slips her some money (\"Anyone Would Do\"). While a song plays on the radio (\"Who'll Be the One [If Not Me]\"), Violet dozes, seeing herself as Young Vi trying to dance with her father, then practicing dancing with the old lady from the bus. Monty appears and dances with both women in turn. In reality, Monty has entered Violet's room. He finds her book and starts to read things Violet has written in it. She awakes and confronts him, prompting Monty to explain himself (\"You're Different\" or \"Last Time I Came to Memphis\" in the 2014 revival).\nFlick enters the room with some drinks to start the night off (\"Go to It\"). The threesome venture out to a Beale Street music hall, where the sight of Flick dancing with Violet attracts some unfriendly attention (\"Lonely Stranger\"). When Monty moves in and makes a pass at Violet, Flick leaves the hall. Violet follows him back to the boarding house; the landlady interrupts a tender moment between them.\nIn the middle of the night, Monty stumbles in through Violet's unlocked door. He wakes her, has sex with her, then falls asleep in her lap (\"Lay Down Your Head\").\nThe music hall singer, the landlady and the hooker cap the evening with a trio about unfulfilled desire (\"Anyone Would Do [Reprise]\"). Violet travels with the men to Fort Smith the next morning, on her way to Tulsa. Flick and Violet pledge to write each other, but Flick gets upset about the events of the night before (\"Hard to Say Goodbye\"). Violet escapes to the bus bathroom, where she rehearses what she will say to spurn Monty, afraid he'll otherwise reject her first. In the front of the bus Monty rehearses his own spiel, at Flick's direction. But when it comes time to part, Monty instead asks Violet to meet him …"
   awards_text: null
+synopsis:
+  text: "Violet tells the story of a young woman’s quest for beauty amidst the image-obsessed landscape of the 1960s. Facially disfigured in a childhood accident, Violet dreams of a miraculous transformation through the power of faith. Convinced that a televangelist in Oklahoma can heal her, she hops a Greyhound bus and starts the journey of a lifetime."
+  source: "playbill"
+  url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
 awards:
   - id: "tony-2014-actress-musical-02"
     award: "tony"
@@ -714,7 +718,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
-  - id: "playbill-330818-2014-outstanding-revival-of-a-musical-00"
+  - id: "playbill-330818-2014-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2014
     category: "Outstanding Revival of a Musical"
@@ -729,7 +733,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
-  - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
@@ -744,7 +748,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
-  - id: "playbill-330818-2014-outstanding-actress-in-a-musical-00"
+  - id: "playbill-330818-2014-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2014
     category: "Outstanding Actress in a Musical"
@@ -1065,6 +1069,7 @@ The music hall singer, the landlady and the hooker cap the evening with a trio a
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Violet (musical)](https://en.wikipedia.org/wiki/Violet_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

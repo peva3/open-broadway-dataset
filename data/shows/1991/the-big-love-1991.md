@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323968"
 title: "The Big Love"
 slug: "the-big-love-1991"
@@ -182,6 +182,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323968-1991-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2828"
 title: "A History of the American Film"
 slug: "a-history-of-the-american-film-1978"
@@ -271,6 +271,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-book-musical-01"
     award: "tony"

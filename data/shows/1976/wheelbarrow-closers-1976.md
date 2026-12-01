@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323328"
 title: "Wheelbarrow Closers"
 slug: "wheelbarrow-closers-1976"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "Wheelbarrow Closers is a 1976 play written by Louis La Russo II. The show opened at the Bijou Theatre on October 11, 1976 and closed on October 16, 1976 after 8 performances."
   plot: "In the present at the Grant household, a tough sales executive comes to grips with the problem of his own retirement."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4766"
 title: "The Gershwins' Fascinating Rhythm"
 slug: "the-gershwins-fascinating-rhythm-1999"
@@ -465,6 +465,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-4766-1999-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"

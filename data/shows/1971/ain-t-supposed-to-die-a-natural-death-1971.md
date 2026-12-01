@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3090"
 title: "Ain't Supposed to Die a Natural Death"
 slug: "ain-t-supposed-to-die-a-natural-death-1971"
@@ -280,6 +280,10 @@ wikipedia:
   summary: "Ain't Supposed to Die a Natural Death (Tunes from Blackness) is a musical with a book, music, and lyrics by Melvin Van Peebles.  The musical contains some material also on three of Van Peebles' albums, Brer Soul, Ain't Supposed to Die a Natural Death and As Serious as a Heart-Attack, some of which were yet to come out.\nThe musical is a series of 19 politically outspoken, darkly comic, and sexually charged musical monologues that explore the negative aspects of African-American street life and the ghetto experience. Each character has a painful story to tell in funk, soul, jazz and blues-inflected songs.  The innovative piece, presented in a confrontational, \"in your face\" style, is a precursor to choreopoem, spoken word, and rap music.  It \"contributed to the growing black presence on Broadway.\"\nIn 1970, Van Peebles decided to transform some of the albums he had recorded between 1968 and 1970 into a musical.  According to Van Peebles, \"The songs were mirroring the incidents that were happening in the streets.\"  Van Peebles marketed the musical to black audiences in churches \"all up and down the fucking East Coast. Ministers have congregations, and the congregations would come with …"
   plot: "In a poor Black neighborhood, nameless characters rail against a general malaise called \"the Man.\"  Each one begins his or her musical rant with the repetition of one or two signature phrases.  They sing of their frustrations, fears, regrets and pain.  The drama stems from the characters' words about their daily lives.  Act I follows a \"normal\" day in the ghetto, but Act II graphically depicts a particularly violent day, in which looting and several brutal killings occur.  The characters include a blind beggar, a Malcolm X lieutenant, a pimp, prostitutes, a drag queen, a lesbian, looters, lovers, junkies, a wino, a bag lady, corrupt cops, a disgruntled postal worker, sweatshop workers, and a death row prisoner.  The work begins with the \"Star Spangled Banner\" and ends with the accusatory \"Put a Curse on You.\""
   awards_text: "Original Broadway production"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actress-featured-role-musical-03"
     award: "tony"

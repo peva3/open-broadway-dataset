@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330393"
 title: "The Other Place"
 slug: "the-other-place-2013"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "The Other Place is a play by American playwright Sharr White. The play premiered Off-Broadway in 2011 and then ran on Broadway."
   plot: "Juliana is fifty two years old and a brilliant drug-company scientist.  She is giving a speech to a neurological convention.  As she speaks we cut away to scenes with her doctor, phone calls from her estranged daughter, and arguments with her husband who may or may not be divorcing her.  Through it all she constantly refers to \"the other place\", a cottage on Cape Cod that the family once owned, and a place where Juliana feels she may reunite with her missing daughter and find some peace of mind.  Juliana becomes argumentative with everyone around her and appears increasingly confused.  The phone calls from the missing daughter may be a delusion.  Juliana believes that she has a brain tumor and says that her mother and other relatives all died of brain tumors at an early age.\nEventually Juliana actually visits the other place and encounters the current owner whom she mistakenly believes to be her daughter.  The woman is initially hostile and has problems of her own.  But soon the two women find mutual comfort as Juliana's husband arrives to take her home.  In a poignant closing monologue she finally confronts what is really going on."
   awards_text: null
+synopsis:
+  text: "Juliana Smithton is a successful neurologist whose life seems to be coming unhinged. Her husband has filed for divorce, her daughter has eloped with a much older man and her own health is in jeopardy. Piece by piece, a mystery unfolds as fact blurs with fiction, past collides with present and the elusive truth about Juliana boils to the surface."
+  source: "playbill"
+  url: "https://playbill.com/production/the-other-place-samuel-j-friedman-theatre-vault-0000013967"
 awards:
   - id: "tony-2013-actress-play-01"
     award: "tony"
@@ -584,5 +588,6 @@ Eventually Juliana actually visits the other place and encounters the current ow
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Other Place (play)](https://en.wikipedia.org/wiki/The_Other_Place_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-other-place-samuel-j-friedman-theatre-vault-0000013967): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

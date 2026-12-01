@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10313"
 title: "Censored Scenes From King Kong"
 slug: "censored-scenes-from-king-kong-1980"
@@ -265,6 +265,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2274"
 title: "Fools Rush In"
 slug: "fools-rush-in-1934"
@@ -226,6 +226,10 @@ wikipedia:
   summary: "Fools Rush In may refer to:\n\n\"Fools rush in where angels fear to tread\", a line from the poem An Essay on Criticism by Alexander Pope\n\"Fools Rush In (Where Angels Fear to Tread)\", a 1940 popular song written by Johnny Mercer and Rube Bloom, covered by many artists\nFools Rush In (play), a 1946 play by Kenneth Horne\nFools Rush In (1949 film), a British comedy\nFools Rush In (1973 film), a British TV documentary\nFools Rush In (1997 film), an American romantic comedy\n\"Fools Rush In\" (Goodnight Sweetheart), a 1993 television episode\n\"Fools Rush In\" (Merseybeat), a 2001 television episode\n\"Fools Rush In\", a 2004 episode of All Grown Up!"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

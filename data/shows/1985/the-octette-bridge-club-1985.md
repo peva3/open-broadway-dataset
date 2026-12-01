@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323845"
 title: "The Octette Bridge Club"
 slug: "the-octette-bridge-club-1985"
@@ -235,6 +235,10 @@ wikipedia:
   summary: "The Octette Bridge Club is a play by P.J. Barry. Set in Providence, Rhode Island, it focuses on eight sisters of Irish descent who meet on alternate Friday evenings to play bridge and gossip. The first act, which opens with the women posing for a photograph for the Sunday rotogravure section of the local newspaper, takes place in October 1934, and the second act is set just prior to Halloween ten years later.\nAnn Conroy, married to a man who drinks too much, is a no-nonsense schoolteacher who hosts the bridge nights. Martha McDermitt, the widowed eldest sister, is known for her sense of responsibility and stern personality. Mary Margaret Donovan is a spinster who lives with younger sister Alice Monahan and her husband Walter, who have no children. In the second act, Mary Margaret uses a wheelchair and has a slight speech impediment due to a stroke. Nora Hiller is an easy-going woman devoted to her husband Lawrence and their children. Connie Emerson is always quick with a wisecrack. Lil Carmody is a free spirit who plays piano, and Betsy Bailey is the youngest, a melancholy married woman with two children who is struggling to find her own identity.\nThe play premiered at the Humana …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323845-1985-outstanding-costume-design-00"
     award: "Outstanding Costume Design"
@@ -281,7 +285,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
-  - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 1985
     category: "Outstanding Featured Actress in a Play"

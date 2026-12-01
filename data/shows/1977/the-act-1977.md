@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3052"
 title: "The Act"
 slug: "the-act-1977"
@@ -319,6 +319,10 @@ wikipedia:
   summary: "The Act is a musical with a book by George Furth, lyrics by Fred Ebb, and music by John Kander.\nIt was written to showcase the talents of Kander and Ebb favorite Liza Minnelli, who portrayed Michelle Craig, a fading film star attempting a comeback as a Las Vegas singer.  The musical premiered on Broadway in 1977."
   plot: null
   awards_text: null
+synopsis:
+  text: "A washed-up Hollywood film star performs an autobiographical nightclub act in Las Vegas."
+  source: "playbill"
+  url: "https://playbill.com/production/the-act-majestic-theatre-vault-0000007828"
 awards:
   - id: "tony-1978-actor-musical-02"
     award: "tony"
@@ -421,7 +425,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -619,14 +622,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A washed-up Hollywood film star performs an autobiographical nightclub act in Las Vegas.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-act-majestic-theatre-vault-0000007828).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -636,4 +640,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Act (musical)](https://en.wikipedia.org/wiki/The_Act_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-act-majestic-theatre-vault-0000007828): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

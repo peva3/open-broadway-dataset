@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323281"
 title: "Absurd Person Singular"
 slug: "absurd-person-singular-1974"
@@ -261,6 +261,10 @@ wikipedia:
   summary: "Absurd Person Singular is a 1972 play by Alan Ayckbourn. Divided into three acts, it documents the changing fortunes of three married couples. Each act takes place at a Christmas celebration at one of the couples' homes on successive Christmas Eves."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1975-actor-featured-role-play-01"
     award: "tony"

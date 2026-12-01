@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-ohmary-2024-06-30"
 title: "Oh, Mary!"
 slug: "oh-mary-2024"
@@ -1041,6 +1041,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Oh, Mary! is a dark comedy about a miserable, suffocated Mary Todd Lincoln in the weeks leading up to Abraham Lincoln’s assassination. Unrequited yearning, alcoholism and suppressed desires abound in this one-act play that finally examines the forgotten life and dreams of Mrs. Lincoln through the lens of an idiot (playwright Cole Escola). SCHEDULE: December 1–20: Tuesday @7:30pm, Wednesday @7:30pm, Thursday @7:30pm, Friday @7:30pm, Saturday @5pm and 8:30pm, Sunday @3pm and 6:30pm December 21–January 3: Monday @7:30pm, Tuesday @7:30pm, Wednesday @3pm and 7:30pm, Saturday @5pm and 8:30pm, Sunday @3pm and 6:30pm"
+  source: "playbill"
+  url: "https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024"
 awards:
   - id: "tony-2025-best-play-04"
     award: "tony"
@@ -1189,7 +1193,6 @@ gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1399,14 +1402,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Oh, Mary! is a dark comedy about a miserable, suffocated Mary Todd Lincoln in the weeks leading up to Abraham Lincoln’s assassination. Unrequited yearning, alcoholism and suppressed desires abound in this one-act play that finally examines the forgotten life and dreams of Mrs. Lincoln through the lens of an idiot (playwright Cole Escola). SCHEDULE: December 1–20: Tuesday @7:30pm, Wednesday @7:30pm, Thursday @7:30pm, Friday @7:30pm, Saturday @5pm and 8:30pm, Sunday @3pm and 6:30pm December 21–January 3: Monday @7:30pm, Tuesday @7:30pm, Wednesday @3pm and 7:30pm, Saturday @5pm and 8:30pm, Sunday @3pm and 6:30pm
+
+*Synopsis from [Playbill](https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1416,6 +1420,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/oh-mary-broadway-lyceum-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

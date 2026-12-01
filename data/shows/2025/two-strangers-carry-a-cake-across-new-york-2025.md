@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
 title: "Two Strangers (Carry a Cake Across New York)"
 slug: "two-strangers-carry-a-cake-across-new-york-2025"
@@ -594,6 +594,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Meet Dougal, an impossibly upbeat Brit who has just landed in New York City for the first time to attend the wedding of the father he’s never met. Meet Robin, the sister of the bride and a no-nonsense New Yorker with a lot of errands to do for the bride—including picking up the groom’s estranged son from the airport. These two strangers begin their journey together navigating New York City, secrets, and second chances."
+  source: "playbill"
+  url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
 awards:
   - id: "tony-2026-best-musical-03"
     award: "tony"
@@ -935,7 +939,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1148,12 +1151,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Meet Dougal, an impossibly upbeat Brit who has just landed in New York City for the first time to attend the wedding of the father he’s never met. Meet Robin, the sister of the bride and a no-nonsense New Yorker with a lot of errands to do for the bride—including picking up the groom’s estranged son from the airport. These two strangers begin their journey together navigating New York City, secrets, and second chances.
+
+*Synopsis from [Playbill](https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1164,6 +1168,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

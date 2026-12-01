@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317841"
 title: "Dear Octopus"
 slug: "dear-octopus-1939"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "Dear Octopus is a comedy by the playwright and novelist Dodie Smith. It opened at the Queen's Theatre, London on 14 September 1938. On the outbreak of the Second World War in September 1939, the run was halted after 373 performances; after a spell in the provinces in early 1940, the play was brought back to London, and played two further runs there until 31 August 1940.\nThe play depicts the relationships between three generations of a large family. The \"dear octopus\" of the title refers to the family itself, whose tentacles its members can never escape."
   plot: "As the critics pointed out, there is little plot in the play. The Times summarised the piece thus:\n\nThe fourth generation – or can we have lost count and this is the fifth? – remains unseen and unheard in the night nursery, but the other three are all present and correct. They are assembled to do honour to Charles and Dora's golden wedding, and all the honours are done. In the first act the Randolphs explain themselves in the hall; in the second, laid in the nursery, they explain themselves in greater detail, recalling the past … and in the third act they drink the family toast, proposed by Mr Gielgud, and the lady companion is sought in marriage by the eldest son – Mr Gielgud again."
   awards_text: null
+synopsis:
+  text: "When a golden wedding anniversary reunites the Randolph family on the eve of WWII, Dora and Charles must reckon with the adults their children have become. Their children, meanwhile, are haunted by the memory of the family they once were. As the weekend’s celebrations unfold, the family walks a tightrope between intimacy and estrangement, camaraderie and rivalry, love and hate."
+  source: "playbill"
+  url: "https://playbill.com/production/dear-octopus-broadhurst-theatre-vault-0000002124"
 awards: []
 source_material:
   work: null
@@ -373,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear Octopus](https://en.wikipedia.org/wiki/Dear_Octopus) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dear-octopus-broadhurst-theatre-vault-0000002124): production synopsis.

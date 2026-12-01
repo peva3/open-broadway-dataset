@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321826"
 title: "Are You Now or Have You Ever Been"
 slug: "are-you-now-or-have-you-ever-been-1979"
@@ -282,6 +282,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Using only the original transcripts, the play features the words of artists like Arthur Miller, Jerome Robbins, Paul Robeson, Elia Kazan, Lillian Hellman, Abe Burrows, and Lionel Stander as they faced impossible choices: defend their integrity, protect their careers, or betray their peers. And yet the probing, chilling questions posed by the committee are as powerful as the testimonies themselves, revealing a climate of intimidation and moral conflict that resonates far beyond its time."
+  source: "playbill"
+  url: "https://playbill.com/production/are-you-now-or-have-you-ever-been-century-theatre-vault-0000013404"
 awards: []
 source_material:
   work: null
@@ -297,7 +301,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -441,7 +444,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Using only the original transcripts, the play features the words of artists like Arthur Miller, Jerome Robbins, Paul Robeson, Elia Kazan, Lillian Hellman, Abe Burrows, and Lionel Stander as they faced impossible choices: defend their integrity, protect their careers, or betray their peers. And yet the probing, chilling questions posed by the committee are as powerful as the testimonies themselves, revealing a climate of intimidation and moral conflict that resonates far beyond its time.
+
+*Synopsis from [Playbill](https://playbill.com/production/are-you-now-or-have-you-ever-been-century-theatre-vault-0000013404).*
 
 ## Data Gaps
 
@@ -449,7 +454,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -459,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/are-you-now-or-have-you-ever-been-century-theatre-vault-0000013404): production synopsis.

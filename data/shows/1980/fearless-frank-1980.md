@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2855"
 title: "Fearless Frank"
 slug: "fearless-frank-1980"
@@ -313,6 +313,10 @@ wikipedia:
   summary: "Fearless Frank is a 1967 American fantasy comedy film written and directed by Philip Kaufman. It is notable as the film debut of Jon Voight. Voight plays a murdered drifter who gets reanimated and turned into a superhero by a scientist (Severn Darden).  Other notable cast members include Nelson Algren as a mobster named Needles, and Ken Nordine as the narrator, credited as \"The Stranger.\""
   plot: "Frank is an unsophisticated country boy who journeys to Chicago to find his fortune. Upon arrival he crosses the path of Plethora, who is on the run from a gangster known only as The Boss. The Boss's henchmen arrive, take Plethora and shoot Frank dead.\nHis body is discovered by The Good Doctor and his servant Alfred. Claude uses his invention to create what he believes will be a \"brave new man\", resurrecting Frank. Claude trains Frank to become an educated and benevolent citizen, before revealing to his pupil that the latter has supernatural powers. Frank then begins his career as a crime-fighter, having many adventures and misadventures along the way."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

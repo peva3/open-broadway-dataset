@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-stereophonic-2024-04-07"
 title: "Stereophonic"
 slug: "stereophonic-2024"
@@ -616,6 +616,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Stereophonic mines the agony and the ecstasy of creation as it zooms in on a music studio in 1976. Here, an up-and-coming rock band recording a new album finds itself suddenly on the cusp of superstardom. The ensuing pressures could spark their breakup — or their breakthrough."
+  source: "playbill"
+  url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
 awards:
   - id: "tony-2024-best-play-00"
     award: "tony"
@@ -1067,7 +1071,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
-  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-01"
     award: "Outstanding Direction of a Play"
     year: 2024
     category: "Outstanding Direction of a Play"
@@ -1097,7 +1101,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
-  - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-00"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -1202,7 +1206,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
-  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-02"
     award: "Outstanding Direction of a Play"
     year: 2024
     category: "Outstanding Direction of a Play"
@@ -1262,7 +1266,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
-  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2024
     category: "Theatre World Award"
@@ -1277,7 +1281,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
-  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-02"
     award: "Theatre World Award"
     year: 2024
     category: "Theatre World Award"
@@ -1303,7 +1307,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1539,13 +1542,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Stereophonic mines the agony and the ecstasy of creation as it zooms in on a music studio in 1976. Here, an up-and-coming rock band recording a new album finds itself suddenly on the cusp of superstardom. The ensuing pressures could spark their breakup — or their breakthrough.
+
+*Synopsis from [Playbill](https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1556,6 +1560,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

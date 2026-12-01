@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315147"
 title: "Nine Till Six"
 slug: "nine-till-six-1930"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Nine till Six is a 1932 British drama film directed by Basil Dean and starring Louise Hampton, Elizabeth Allan and Florence Desmond. It was written by John Paddy Carstairs, Beverley Nichols and Alma Reville based on the 1930 play of the same title by Aimée Stuart and Philip Stuart. Produced by Basil Dean's Associated Talking Pictures as a quota quickie, it was the first film made at Ealing Studios after the facility had been converted to sound."
   plot: "Two women of different social backgrounds work together in a dressmaker's."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

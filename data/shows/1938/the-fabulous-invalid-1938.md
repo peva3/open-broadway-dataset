@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320538"
 title: "The Fabulous Invalid"
 slug: "the-fabulous-invalid-1938"
@@ -627,6 +627,10 @@ wikipedia:
   summary: "The Fabulous Invalid is a 1938 stage play by George S. Kaufman and Moss Hart following the oscillating fortunes of a fictitious Broadway theater, the Alexandria, in the period between 1900 and 1930. The play's title has since entered the vernacular as a synonym for the theater."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

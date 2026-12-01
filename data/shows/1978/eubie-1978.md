@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2826"
 title: "Eubie!"
 slug: "eubie-1978"
@@ -481,6 +481,10 @@ wikipedia:
   summary: "Eubie! is a revue featuring the jazz and ragtime music of composer Eubie Blake, with lyrics by Noble Sissle, Andy Razaf, Johnny Brandon, F. E. Miller, and Jim Europe. The revue features no book, simply showcasing 23 of Eubie Blake's popular songs. The show was conceived by Julianne Boyd and opened in 1978, receiving positive reviews from Time, Newsweek, Variety, Backstage, and The Today Show."
   plot: null
   awards_text: null
+synopsis:
+  text: "Songs by the African-American composer Eubie Blake, best-known for the 1921 all-black revue Shuffle Along, are performed in this revue."
+  source: "playbill"
+  url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
 awards:
   - id: "tony-1979-actor-featured-role-musical-02"
     award: "tony"
@@ -602,7 +606,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
-  - id: "playbill-2826-1979-special-award-00"
+  - id: "playbill-2826-1979-special-award-01"
     award: "Special Award"
     year: 1979
     category: "Special Award"
@@ -641,7 +645,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -870,12 +873,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Songs by the African-American composer Eubie Blake, best-known for the 1921 all-black revue Shuffle Along, are performed in this revue.
+
+*Synopsis from [Playbill](https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992).*
 
 ## Data Gaps
 
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -885,5 +889,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eubie!](https://en.wikipedia.org/wiki/Eubie%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

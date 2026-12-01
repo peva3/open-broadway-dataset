@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331009"
 title: "The Curious Incident of the Dog in the Night-Time"
 slug: "the-curious-incident-of-the-dog-in-the-night-time-2014"
@@ -1016,6 +1016,10 @@ wikipedia:
   summary: "The Curious Incident of the Dog in the Night-Time is a play by Simon Stephens based on the novel of the same name by Mark Haddon. During its 2012 premiere run, the play tied the record for winning the most Olivier Awards (seven), including Best New Play at the 2013 ceremony (this record was surpassed by Harry Potter and the Cursed Child in 2017 with nine wins). The play is a National Theatre Production, in association with Frantic Assembly, who specialised in the movement direction.\nThe play premiered on 2 August 2012 in the Cottesloe Theatre at the Royal National Theatre in London before transferring to the Apollo Theatre in the West End on 12 March 2013. It won seven Olivier Awards in 2013 (including Best New Play), at the time equaling the record with Matilda the Musical in 2012, before both were surpassed by Harry Potter and the Cursed Child in 2017 with nine awards. During a performance on 19 December 2013, the ceiling of the Apollo Theatre collapsed, which forced the production to close. It reopened on 9 July 2014 at the Gielgud Theatre. The play closed at the Gielgud on 3 June 2017.\nThe Broadway production debuted at the Ethel Barrymore Theatre on 5 October 2014 and closed …"
   plot: "The play involves a significant reworking of the source material. Rather than present the story in the first-person narrative as the original novel did, the play is presented as a reading of Boone's own writing, read aloud in segments by his teacher. The result is that the play is presented as a play-within-a-play.\nSet in Swindon and London, the story concerns 15-year-old Christopher John Francis Boone, a mathematical genius with an autism spectrum disorder, although his condition is never specified in the play. The titular curious incident is the mystery surrounding the death of Wellington, his neighbour Mrs. Shears' poodle, after Christopher finds the dog speared with a garden fork.\nWhile trying to discover who killed Wellington, he encounters resistance from many neighbours, but mostly from his widowed father, Ed. Christopher argues to himself that many rules are made to be broken, so he continues to search for an answer. During his investigation, Christopher happens across letters from his mother, Judy, dated after her alleged death. Ed admits that Judy is alive and living in London with their neighbour with whom she had an affair; he had fabricated the story about her dying from a heart attack two years prior. He also admits that he killed Wellington in a fit of fury after an argument with Mrs. Shears.\nDistraught and fearing for his life, Christopher heads to London to find and live with his mother, traveling by himself for the first time in his life. He finds the journey overstimulating and stressful, but eventually succeeds and is welcomed by his mother. His ambitions lead him back to Swindon, where he wants to sit an A Level mathematics exam. Christopher achieves the best possible result and gradually reconciles with his father.\nIn a short scene after the curtain call, Christopher reappears to brilliantly solve his \"favourite question\" from the mathematics exam."
   awards_text: "The nominations for the 2013 Laurence Olivier Awards, which recognise excellence in professional productions staged in London, were announced on 26 March 2013. The production secured the most nominations with eight, including Best New Play, Best Director (Elliott), Best Actor (Treadaway), Best Actress in a Supporting Role, and other categories including Best Set Design, Best Lighting Design, Best Sound Design and Best Choreographer. The production eventually won seven Olivier awards, thereby equalling Matilda the Musical's record win total in 2012. The play was also acclaimed with the Best New Play on 17 February 2013 at the Whatsonstage Awards.\nThe Play also earned 6 Tony Award nominations in 2015, winning 5, the most of any play that year."
+synopsis:
+  text: "Fifteen-year-old Christopher has an extraordinary brain; he is exceptionally intelligent but ill-equipped to interpret everyday life. When he falls under suspicion for killing his neighbor’s dog, he sets out to identify the true culprit, which leads to an earth-shattering discovery and a journey that will change his life forever."
+  source: "playbill"
+  url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
 awards:
   - id: "tony-2015-actor-play-00"
     award: "tony"
@@ -1302,7 +1306,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
-  - id: "playbill-331009-2015-outstanding-lighting-design-00"
+  - id: "playbill-331009-2015-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2015
     category: "Outstanding Lighting Design"
@@ -1317,7 +1321,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
-  - id: "playbill-331009-2015-outstanding-actor-in-a-play-00"
+  - id: "playbill-331009-2015-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2015
     category: "Outstanding Actor in a Play"
@@ -1347,7 +1351,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052"
-  - id: "playbill-331009-2015-outstanding-director-of-a-play-00"
+  - id: "playbill-331009-2015-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2015
     category: "Outstanding Director of a Play"
@@ -1677,6 +1681,7 @@ In a short scene after the curtain call, Christopher reappears to brilliantly so
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Curious Incident of the Dog in the Night-Time (play)](https://en.wikipedia.org/wiki/The_Curious_Incident_of_the_Dog_in_the_Night-Time_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

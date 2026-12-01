@@ -1,4 +1,4 @@
-# Production record schema (version 3)
+# Production record schema (version 4)
 
 One markdown file per production, under `data/shows/<year>/<slug>-<year>.md`. The
 file is YAML front matter (delimited by `---`) followed by a human-readable body.
@@ -16,7 +16,7 @@ one-night cameo or walk-on never has to masquerade as a company credit.
 
 | Key | Type | Meaning |
 | --- | --- | --- |
-| `schema_version` | integer | `3` for this layout. |
+| `schema_version` | integer | `4` for this layout; 3 added guest appearances, 4 adds `synopsis`. |
 | `id` | string | Stable record id. `bway-<seed id>` for seed productions, `pb-<slug>-<first week>` for runs discovered from box office. |
 | `title` | string | Production title as catalogued. |
 | `slug` | string | Filename stem, `slugify(title)-<opening year>`; the year is omitted when unknown. |
@@ -126,6 +126,22 @@ wikipedia: {title, url, pageid, match_score, summary, plot, awards_text}
 All values are null when no article matched. Matching is conservative: a wrong
 article is worse than none, so `match_score` records the confidence and the
 `no-wikipedia-match` flag marks misses.
+
+## `synopsis`
+
+```yaml
+synopsis:
+  text: "Two families in 1870s Russia argue about the future."
+  source: "playbill"
+  url: "https://playbill.com/production/the-coast-of-utopia-..."
+```
+
+Playbill's own production synopsis, used when the matched Wikipedia article has
+no plot section (or no article matched at all). It is never merged into
+`wikipedia.plot`: the two texts have different provenance, and the renderer
+labels a Playbill synopsis with `*Synopsis from [Playbill](url).*`. All three
+values are null when Playbill printed no synopsis, and the file then keeps its
+"no summary or plot" gap.
 
 ## `awards`
 

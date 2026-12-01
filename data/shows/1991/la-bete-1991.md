@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323965"
 title: "La Bete"
 slug: "la-bete-1991"
@@ -297,6 +297,10 @@ wikipedia:
   summary: "La Bête is a 1991 comedy play by American playwright David Hirson. Written in rhymed couplets of iambic pentameter, the Molière-inspired story, set in 17th-century France, pits dignified, stuffy Elomire, the head of the royal court-sponsored theatre troupe, against the foppish, frivolous street entertainer Valere, whom the troupe's patron, Prince Conti, wishes them to bring aboard. Despite Elomire's violent objections, the company is forced to perform one of Valere's own plays, which results in dramatic changes to the future of Elomire, Valere, and the company itself."
   plot: null
   awards_text: "Awards\n1991 Outer Critics Circle Award for Best New Playwright\n1992 Olivier Award for Best Comedy of the Year\nNominations\nTony Award for Best Actor in Play (McGowan)\nTony Award for Best Featured Actor in a Play (Baker)\nTony Award for Best Scenic Design\nTony Award for Best Lighting Design\nTony Award for Best Direction of a Play\nDrama Desk Award for Outstanding New Play\nDrama Desk Award for Outstanding Actor in a Play (McGowan)\nDrama Desk Award for Outstanding Featured Actor in a Play (Baker)\nDrama Desk Award for Outstanding Director of a Play\nDrama Desk Award for Outstanding Costumes\nDrama Desk Award for Outstanding Set Design"
+synopsis:
+  text: "A vulgar street performer and a high-minded playwright compete for favors in the royal court in this 17th-century-set satire."
+  source: "playbill"
+  url: "https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703"
 awards:
   - id: "tony-1991-actor-play-02"
     award: "tony"
@@ -501,7 +505,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -705,12 +708,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A vulgar street performer and a high-minded playwright compete for favors in the royal court in this 17th-century-set satire.
+
+*Synopsis from [Playbill](https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -718,6 +722,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316070"
 title: "Kibitzer"
 slug: "kibitzer-1929"
@@ -310,6 +310,10 @@ wikipedia:
   summary: "Kibitzer is a Yiddish term for a spectator, usually one who offers advice or commentary. The term can be applied to any activity, but is most commonly used to describe spectators in games such as contract bridge, chess, Go, and Schafkopf.\nIn card games, a kibitzer simply refers to a spectator watching a player's hand; kibitzers are expected to remain silent and not impact the game.\nKibitz and kibitzer are derived from German kiebitzen, to look over a card-player's shoulder, perhaps derived from Kiebitz, a lapwing or peewit."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

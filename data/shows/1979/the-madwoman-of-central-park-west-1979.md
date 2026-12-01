@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8183"
 title: "The Madwoman of Central Park West"
 slug: "the-madwoman-of-central-park-west-1979"
@@ -176,6 +176,10 @@ wikipedia:
   summary: "The Madwoman of Central Park West is a semi-autobiographical one-woman musical with a book by Arthur Laurents and Phyllis Newman and songs by various composers and lyricists. It focuses on the difficulties faced by an older actress who tries to balance her career with her life as a wife and mother.\nAmong those whose songs are included in the production are Peter Allen, Leonard Bernstein, Jerry Bock, Martin Charnin, Betty Comden, Fred Ebb, Adolph Green, Sheldon Harnick, John Kander, Ed Kleban, Barry Manilow, Joe Raposo, Mary Rodgers, Carole Bayer Sager, and Stephen Sondheim."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

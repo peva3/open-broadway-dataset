@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8272"
 title: "The Megilla of Itzik Manger"
 slug: "the-megilla-of-itzik-manger-1968"
@@ -239,6 +239,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

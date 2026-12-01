@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6683"
 title: "Platinum"
 slug: "platinum-1978"
@@ -298,6 +298,10 @@ wikipedia:
   summary: "Platinum is a stage musical with a book by Will Holt and Bruce Vilanch, music by Gary William Friedman, and lyrics by Holt.\nSet in a Hollywood recording studio, it centers on Lila Halliday, a star of 1940s and 1950s movie musicals who is attempting a comeback. In the process, she falls for a young rock star named Dan Danger."
   plot: null
   awards_text: "1978 Tony Award nominations\nBest Actress – Alexis Smith\nBest Featured Actor – Richard Cox\n1978 Drama Desk Award nominations\nBest Featured Actress – Lisa Mordente\nBest Featured Actor – Richard Cox"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-actress-musical-03"
     award: "tony"

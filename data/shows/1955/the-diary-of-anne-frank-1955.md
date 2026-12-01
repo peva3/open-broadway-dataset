@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11345"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1955"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "The Diary of Anne Frank is a stage adaptation of the posthumously published 1947 book The Diary of a Young Girl by Anne Frank. It premiered on Broadway at the Cort Theatre in 1955. Its script also primarily formed the basis of the Academy Award-winning 1959 film adaptation."
   plot: null
   awards_text: "The play received the Tony Award for Best Play and was nominated for Best Actress (Susan Strasberg), Best Scenic Design (Boris Aronson), Best Costume Design (Helene Pons), Best Director (Garson Kanin). The play received the Pulitzer Prize for Drama for Albert Hackett and Frances Goodrich. Susan Strasberg won the 1956 Theatre World Award. The play received the 1956 New York Drama Critics Circle award for best play."
+synopsis:
+  text: "Frances Goodrich and Albert Hackett's play is based on the true story of a young Jewish girl who kept a diary of her time hiding from the Nazis in an attic of her father's office during World War II."
+  source: "playbill"
+  url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
 awards:
   - id: "tony-1956-actress-play-05"
     award: "tony"
@@ -453,7 +457,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -640,7 +643,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Frances Goodrich and Albert Hackett's play is based on the true story of a young Jewish girl who kept a diary of her time hiding from the Nazis in an attic of her father's office during World War II.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548).*
 
 ## Data Gaps
 
@@ -648,7 +653,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -658,5 +662,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

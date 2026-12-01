@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324005"
 title: "Redwood Curtain"
 slug: "redwood-curtain-1993"
@@ -245,6 +245,10 @@ wikipedia:
   summary: "Redwood Curtain is an American drama television film that premiered on ABC on April 23, 1995, as part of the Hallmark Hall of Fame anthology series. The film is directed by John Korty from a teleplay by Ed Namzug, based on the play of the same name by Lanford Wilson. It stars Jeff Daniels, Lea Salonga, Debra Monk, Catherine Hicks, and John Lithgow, with Daniels and Monk reprising their roles from the original 1993 Broadway production. The film earned a Primetime Emmy Award nomination for its sound mixing. The film was shot in Santa Cruz, California."
   plot: "In her search for her biological father, an Amerasian piano prodigy comes to California's redwood forests to an area populated by Vietnam veterans unable to reintegrate into society."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actress-featured-role-play-00"
     award: "tony"
@@ -321,7 +325,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
-  - id: "playbill-324005-1993-outstanding-actress-in-a-play-00"
+  - id: "playbill-324005-1993-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1993
     category: "Outstanding Actress in a Play"

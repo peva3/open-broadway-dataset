@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317491"
 title: "Richelieu"
 slug: "richelieu-1929"
@@ -219,6 +219,10 @@ wikipedia:
   summary: "Richelieu; Or the Conspiracy (generally shortened to Richelieu) is an 1839 historical play by the British writer Edward Bulwer-Lytton. It portrays the life of the Seventeenth Century French statesman Cardinal Richelieu. It premiered at the Theatre Royal, Covent Garden on 7 March 1839. The original cast featured William Macready as Richelieu, Edward William Elton as Louis XIII, James Prescott Warde as Baradas, Frederick Vining as Sieur De Beringhen, Samuel Phelps as Joseph, George John Bennett as Huguet, Henry Howe as Francois and Helena Faucit as Julie De Mortemar.\nThe play has become best known for its line \"The pen is mightier than the sword\", spoken by the Cardinal in Act II, Scene II."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

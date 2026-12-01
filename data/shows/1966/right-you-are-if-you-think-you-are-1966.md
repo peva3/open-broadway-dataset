@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314043"
 title: "Right You Are If You Think You Are"
 slug: "right-you-are-if-you-think-you-are-1966"
@@ -383,6 +383,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

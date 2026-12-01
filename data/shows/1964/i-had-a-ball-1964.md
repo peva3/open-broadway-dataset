@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5181"
 title: "I Had a Ball"
 slug: "i-had-a-ball-1964"
@@ -595,6 +595,10 @@ wikipedia:
   summary: "I Had a Ball is a musical with a book by Jerome Chodorov and music and lyrics by Jack Lawrence and Stan Freeman. It starred Buddy Hackett, and featured Richard Kiley and Karen Morrow."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1965-actress-featured-role-musical-01"
     award: "tony"

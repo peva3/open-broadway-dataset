@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330346"
 title: "Lucky Guy"
 slug: "lucky-guy-2013"
@@ -552,6 +552,10 @@ wikipedia:
   summary: "Lucky Guy is a play by Nora Ephron that premiered in 2013, the year after her death. It was Ephron's final work and marked Tom Hanks's Broadway debut, in which he earned a Theatre World Award and a Tony nomination. It depicts the story of journalist Mike McAlary beginning in 1985 and ending with his death at the age of 41 in 1998. The plot covers the high points and tribulations of McAlary's career as he traverses the clubby atmosphere of the New York City tabloid industry in what some regard as its heyday. The play includes his near fatal automobile accident and devotes a large portion to his recovery.\nOriginally conceived as a television film in 1999, the play spent years under revision before finally opening on Broadway in 2013. Regarded as an elegy, the story harkens back to the days of tabloid journalism before the 24-hour news reporting cycle. The production received six nominations for Tony Awards, winning two, including Courtney B. Vance for Tony Award for Best Featured Actor in a Play. The play received considerable critical comment, partly because it was Ephron's last play and partly because of Hanks's debut. Critical reaction was generally warm to mixed, and the limited …"
   plot: "Act I\nMike McAlary, from 1985 to 1993, bounds from one New York City newsroom to another as he achieves career success, covering such stories as the tainted Tylenol case and the Buddy Boys of the 7-7 scandal. His salary increases as he ascends from being a cub reporter to star crime reporter to star columnist. In 1993, McAlary's suffers a near-fatal auto accident that leaves him physically impaired.\n\nAct II\nMcAlary recovers from the accident and writes two defining stories of his career: the Jane Doe rape case, during which he is sued for libel after his column questions the truthfulness of the victim, and the Abner Louima story, for which he wins the Pulitzer. Eight months after he publishes the Louima story, on Christmas Day 1998, he succumbs to cancer at age 41."
   awards_text: "The play received six Tony Awards nominations for the 67th Tony Awards to be held on June 9. Courtney B. Vance won the Tony Award for Best Featured Actor in a Play The Best Lighting Design of a Play award went to Jules Fisher and Peggy Eisenhauer. Tom Hanks received a Theatre World Award for Outstanding Broadway or Off-Broadway Debut Performance.\nThe production received Drama League Award nominations for Outstanding Production of a Broadway or Off-Broadway Play and distinguished Performance Award nominations for both Tom Hanks and Courtney B. Vance. The production received two Outer Critics Circle Award nominations, but did not win: Outstanding New Broadway Play and Outstanding Actor in a Play (Tom Hanks). Hanks received the play's only Drama Desk nomination."
+synopsis:
+  text: "Lucky Guy dramatizes the story of tabloid columnist Mike McAlary's meteoric rise, fall and rise again, ending with his coverage of the Abner Louima case, for which he won the Pulitzer Prize."
+  source: "playbill"
+  url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
 awards:
   - id: "tony-2013-actor-play-01"
     award: "tony"
@@ -673,7 +677,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
-  - id: "playbill-330346-2013-outstanding-actor-in-a-play-00"
+  - id: "playbill-330346-2013-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2013
     category: "Outstanding Actor in a Play"
@@ -975,6 +979,7 @@ McAlary recovers from the accident and writes two defining stories of his career
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lucky Guy (play)](https://en.wikipedia.org/wiki/Lucky_Guy_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3267"
 title: "Are You With It?"
 slug: "are-you-with-it-1945"
@@ -544,6 +544,10 @@ wikipedia:
   summary: "Are You with It? is an American musical with music by Harry Revel and lyrics by Arnold B. Horwitt. The musical book by Sam Perrin and George Balzer is based on the novel Slightly Perfect by George Malcolm-Smith. The production opened on Broadway at the New Century Theatre where it ran from November 10, 1945, through April 27, 1946. The show then moved to the Shubert Theatre where it played from April 30 through June 29, 1946, closing after a total of 264 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

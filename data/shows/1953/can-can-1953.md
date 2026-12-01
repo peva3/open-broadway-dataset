@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3809"
 title: "Can-Can"
 slug: "can-can-1953"
@@ -765,6 +765,10 @@ wikipedia:
   summary: "Can-Can is a musical with music and lyrics by Cole Porter, and a book by Abe Burrows. The story concerns the showgirls of the Montmartre dance halls during the 1890s.\nThe original Broadway production ran for over two years beginning in 1953, and the 1954 West End production was also a success. Gwen Verdon, in only her second Broadway role, and choreographer Michael Kidd won Tony Awards and were praised, but both the score and book received tepid reviews, and revivals generally have not fared well."
   plot: "In Paris in 1893, the dance-hall in Montmartre owned by La Môme Pistache, Bal du Paradis, is being threatened with closing by a self-righteous judge, Aristide Forestier. He is offended by the scandalous but popular dance that the attractive dancers perform at the dance-hall, the \"Can-Can.\" The judge sends the police to harass the owner and dancers, but the police like the dancers so much that they are reluctant to testify against them in court. The judge decides to gather evidence himself, and takes a trip to the club. Once there, he and the owner, La Môme, fall in love. He tries to keep his identity a secret but the girls recognize him. He sees the Can-Can and gets photographic evidence of its scandalousness. La Môme and the dancers are sent to jail.\nOne of the dancers, Claudine, a laundry girl by day, has been pursued by Hilaire, an art critic, who plans to host an elaborate ball at the club. Claudine, who loves a sculptor, Boris, arranges to have dinner with Hilaire so that her sculptor will receive a favourable review. Now, with the proprietress and dancers locked up, the ball cannot go forward. The judge is struggling with the conflict between his moral scruples and his love for La Môme. Eventually, he concedes that \"obscenity is in the eye of the beholder\". He urges her to escape, but a journalist gets a photograph of him kissing her – a scandal for him!\nHilaire criticises Boris's sculptures, and the cowardly artist manages to challenge the critic to a duel before fainting. Eventually, Hilaire writes a gushing review of Boris's work. Judge Aristide loses his judgeship and is disbarred, but La Môme and the girls all go to court with him and all win their cases."
   awards_text: "Tony Awards\n\nBest Featured Actress in a Musical - Gwen Verdon [winner]\nBest Choreography - Michael Kidd [winner]\n\nTheatre World Award\n\nGwen Verdon [winner]\n\nTony Awards\n\nBest Scenic Design - David Mitchell [nominee]\nBest Costume Design - Franca Squarciapino [nominee]\nBest Choreography - Roland Petit [nominee]"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1954-actress-featured-role-musical-00"
     award: "tony"

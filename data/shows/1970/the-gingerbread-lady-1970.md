@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323236"
 title: "The Gingerbread Lady"
 slug: "the-gingerbread-lady-1970"
@@ -222,6 +222,10 @@ wikipedia:
   summary: "The Gingerbread Lady is a play by Neil Simon.  It was widely believed to have been written specifically for actress Maureen Stapleton, who won both the Tony Award and Drama Desk Award for her performance.  But in a later autobiography, Simon wrote that he'd feared Stapleton might be \"hurt\" if she assumed the character's flaws and personal damage were a direct dramatization of her life.  Simon said that it was director Mike Nichols' suggestion to cast Stapleton in the role, and that Simon responded, \"This is not really Maureen. It's ten, twenty different actresses I've met over the years.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1971-actress-play-00"
     award: "tony"

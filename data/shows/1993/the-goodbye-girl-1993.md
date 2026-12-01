@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4872"
 title: "The Goodbye Girl"
 slug: "the-goodbye-girl-1993"
@@ -892,6 +892,10 @@ wikipedia:
   summary: "The Goodbye Girl is a musical with a book by Neil Simon, lyrics by David Zippel, and music by Marvin Hamlisch, based on Simon's original screenplay for the 1977 film of the same name."
   plot: "Egotistical actor Elliot Garfield sublets a friend's Manhattan apartment only to discover it is still occupied by his friend's ex-girlfriend Paula, a former dancer, and her precocious pre-teen daughter Lucy. Initially suspicious and antagonistic, Elliot and Paula arrive at an uneasy truce. Paula, fed up with being hurt by boyfriend-actors, rashly vows never to become involved again (\"No More\"), while Elliot sets down the rules for the living arrangements (\"My Rules/Elliot Garfield Grant\").  Paula decides to return to work as a dancer, but during dance class finds it difficult (\"A Beat Behind\").\nWhile attempting to cohabit as peacefully as possible, despite their differences of opinion and temperament, Elliot and Paula find themselves attracted to each other (\"Paula (An Improvised Love Song)\"). Although Elliot finds a job out-of-town, Paula realizes that this is the true love she has been seeking, and they reach a happy ending (\"What a Guy\")."
   awards_text: null
+synopsis:
+  text: "A dancer and single mother discovers that her boyfriend has abandoned her and sublet their New York apartment to an obnoxious Chicago actor. The conflicts and growing affection that result are musicalized by Marvin Hamlisch, David Zippel and Neil Simon, based on Simon's 1977 film."
+  source: "playbill"
+  url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
 awards:
   - id: "tony-1993-actor-musical-03"
     award: "tony"
@@ -1043,7 +1047,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
-  - id: "playbill-4872-1993-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4872-1993-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1993
     category: "Outstanding Actor in a Musical"
@@ -1394,6 +1398,7 @@ While attempting to cohabit as peacefully as possible, despite their differences
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye Girl (musical)](https://en.wikipedia.org/wiki/The_Goodbye_Girl_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

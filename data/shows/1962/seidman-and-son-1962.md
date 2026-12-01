@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321428"
 title: "Seidman and Son"
 slug: "seidman-and-son-1962"
@@ -328,6 +328,10 @@ wikipedia:
   summary: "Seidman and Son is a 1958 novel by Elick Moll, adapted by Moll into a 1962 play.\nThe story centers on Morris Seidman, a Jewish garment manufacturer in New York City, and his relationships with his wife, son, and daughter.  The novel debuted at number 12 on the New York Times Best Seller list on June 15, 1958, and remained on the list for 15 weeks.  After the success of the novel, Moll adapted it into a play that debuted on Broadway in October 1962 at the Belasco Theatre, produced by Theatre Guild Productions, Joel W. Schenker and Michael Kanin in association with Elliot Martin. The Carmen Capalbo directed production starring Broadway star Sam Levene ran for 216 performances through April 20, 1963. Sam Levene headlined and directed the one year U.S. national tour of Seidman and Son.\nMoll also wrote two sequel novels, Mr. Seidman and the Geisha (1962), and The Perilous Spring of Morris Seidman (1972)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

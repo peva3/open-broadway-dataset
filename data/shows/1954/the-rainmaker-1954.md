@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322883"
 title: "The Rainmaker"
 slug: "the-rainmaker-1954"
@@ -159,6 +159,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Plain Lizzie Curry finds herself falling, against her better judgment, for a traveler who promises to bring rain to her family's ever-dry Texas town."
+  source: "playbill"
+  url: "https://playbill.com/production/the-rainmaker-cort-theatre-vault-0000003552"
 awards: []
 source_material:
   work: null
@@ -174,7 +178,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -308,7 +311,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Plain Lizzie Curry finds herself falling, against her better judgment, for a traveler who promises to bring rain to her family's ever-dry Texas town.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-rainmaker-cort-theatre-vault-0000003552).*
 
 ## Data Gaps
 
@@ -316,7 +321,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -326,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-rainmaker-cort-theatre-vault-0000003552): production synopsis.

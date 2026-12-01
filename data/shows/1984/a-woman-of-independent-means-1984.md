@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311762"
 title: "A Woman of Independent Means"
 slug: "a-woman-of-independent-means-1984"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "A Woman of Independent Means is a 1995 American period drama television miniseries directed and produced by Robert Greenwald from a teleplay by Cindy Myers, based on the 1978 book of the same name by Elizabeth Forsythe Hailey. The miniseries stars Sally Field (who also served as an executive producer), with Ron Silver, Tony Goldwyn, Jack Thompson, Sheila McCarthy, Brenda Fricker, and Charles Durning in supporting roles. It follows for some seven decades the story of Bess Alcott, from her Dallas marriage to her fourth-grade sweetheart Robert Steed to the birth of three children to the fussings with grandchildren.\nThe miniseries received four Primetime Emmy Award nominations, including Outstanding Miniseries and Outstanding Lead Actress in a Miniseries or a Special for Field, winning one for its costume design. Field was also nominated for a Golden Globe Award and a Screen Actors Guild Award for her performance."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

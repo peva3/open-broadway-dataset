@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-purlievictorious-2023-09-10"
 title: "Purlie Victorious"
 slug: "purlie-victorious-2023"
@@ -438,6 +438,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A black man dreams of being a preacher and works to take control of the church in his small Georgia community despite the community's difficult relationships with neighboring whites, in Ossie Davis's comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
 awards:
   - id: "tony-2024-best-revival-of-a-play-02"
     award: "tony"
@@ -604,7 +608,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2024
     category: "Outstanding Revival of a Play"
@@ -634,7 +638,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-purlievictorious-2023-09-10-2024-distinguished-performance-00"
+  - id: "playbill-pb-purlievictorious-2023-09-10-2024-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2024
     category: "Distinguished Performance"
@@ -664,7 +668,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-direction-of-a-play-01"
     award: "Outstanding Direction of a Play"
     year: 2024
     category: "Outstanding Direction of a Play"
@@ -694,7 +698,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-featured-performer-in-a-broadway-play-00"
+  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-featured-performer-in-a-broadway-play-01"
     award: "Outstanding Featured Performer in a Broadway Play"
     year: 2024
     category: "Outstanding Featured Performer in a Broadway Play"
@@ -709,7 +713,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023"
-  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-purlievictorious-2023-09-10-2024-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2024
     category: "Outstanding Revival of a Play"
@@ -735,7 +739,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -932,13 +935,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A black man dreams of being a preacher and works to take control of the church in his small Georgia community despite the community's difficult relationships with neighboring whites, in Ossie Davis's comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -949,6 +953,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/purlie-victorious-broadway-music-box-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

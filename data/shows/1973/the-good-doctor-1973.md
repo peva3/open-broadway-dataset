@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321746"
 title: "The Good Doctor"
 slug: "the-good-doctor-1973"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "The Good Doctor is a comedy with music written by Neil Simon. It is a series of short plays based on short stories and other works of Russian writer Anton Chekhov, framed by a writer commenting on them."
   plot: null
   awards_text: null
+synopsis:
+  text: "A writer suggesting Anton Chekhov creates several stories of human eccentricities and frailties, preceded by a music concert, in Neil Simon's adaptation of several actual Chekhov stories."
+  source: "playbill"
+  url: "https://playbill.com/production/the-good-doctor-eugene-oneill-theatre-vault-0000004723"
 awards:
   - id: "tony-1974-actor-featured-role-play-01"
     award: "tony"
@@ -248,7 +252,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -402,14 +405,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A writer suggesting Anton Chekhov creates several stories of human eccentricities and frailties, preceded by a music concert, in Neil Simon's adaptation of several actual Chekhov stories.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-good-doctor-eugene-oneill-theatre-vault-0000004723).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -419,4 +423,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Doctor (play)](https://en.wikipedia.org/wiki/The_Good_Doctor_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-good-doctor-eugene-oneill-theatre-vault-0000004723): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

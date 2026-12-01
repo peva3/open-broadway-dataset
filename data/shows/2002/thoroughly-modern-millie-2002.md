@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7521"
 title: "Thoroughly Modern Millie"
 slug: "thoroughly-modern-millie-2002"
@@ -1814,6 +1814,10 @@ wikipedia:
   summary: "Thoroughly Modern Millie is a musical with music by Jeanine Tesori, lyrics by Dick Scanlan, and a book by Richard Morris and Scanlan. It is based on the 1967 film of the same name, which itself was based on the British musical Chrysanthemum, which opened in London in 1956. Thoroughly Modern Millie tells the story of a small-town girl, Millie Dillmount, who comes to New York City to marry for money instead of love – a thoroughly modern aim in 1922, when women were just entering the workforce. Millie soon begins to take delight in the flapper lifestyle, but problems arise when she checks into a hotel owned by the leader of a white slavery ring in China. The style of the musical is comic pastiche. Like the film on which it is based, it interpolates new tunes with some previously written songs.\nAfter previews at the La Jolla Playhouse in San Diego, California, in October 2000, the show opened on Broadway on April 18, 2002. The production subsequently won six 2002 Tony Awards, including Best Musical. Due to the success of the original Broadway production, there was both a United States tour and a West End production launched in 2003, followed by a United Kingdom tour in 2005. The …"
   plot: "Act I\nIn 1922, Millie Dillmount arrives in New York City from Salina, Kansas. Determined to be successful, she tears up her return ticket (\"Not for the Life of Me\"). She bobs her hair for a modern \"flapper\" look (\"Thoroughly Modern Millie\"). She is soon mugged, losing her hat, scarf, purse and a shoe. Seeking help and in a panic, she trips bypasser Jimmy Smith, a handsome, carefree young man who goes through life on whims and wits. He lectures Millie on why she should return home: she is just another girl with false hopes who does not belong in the big city. Almost taking his advice, she changes her mind and yells after him, \"Who needs a hat? Who needs a purse? And who needs YOU, mister whoever-you-are?!\" and soon takes a room at the Hotel Priscilla for Single Women (\"Not For the Life of Me [reprise]\").\nA week later, Millie is confronted by the mysterious and sinister Mrs. Meers, the hotel proprietress. A former actress, Meers now works for a white slavery ring in Hong Kong, kidnapping orphaned girls and shipping them to the Orient, which she has just done to Millie's hall mate, Ethel Peas. Mrs. Meers declares that Millie \"has two minutes to pack, or find her things on the street!\"  Millie then meets the wealthy Miss Dorothy, who wants to learn how the poorer half lives (\"How the Other Half Lives\"), and asks to rent a hotel room. Millie suggests Miss Dorothy can room with her until another room become available, but only if Miss Dorothy pays the rent.  Mrs. Meers says Millie can get a rent extension and Miss Dorothy can take room next to Millie's that just became available. When Millie asks what happened to Ethel, the former occupant, Mrs. Meers claims she got an acting job in the Orient.\nIn the hotel laundry room, two Chinese immigrants, Ching Ho and Bun Foo, are working for Mrs. Meers to earn enough money to bring their mother from Hong Kong over to the US (\"Not for the Life of Me [reprise]\").\nAfter researching some of the richest and most eligible bachelors in the world, Millie comes to Sincere Trust, looking for a job and also to set her sights on the company's boss, Trevor Graydon III (\"The Speed Test\"). Her lightning speed stenography easily lands her the job. Meanwhile, Ching Ho attempts to capture Miss Dorothy for Mrs. Meers with a drugged apple but when he sees her, he falls in love with her instantly and wants to save her from Mrs. Meers. Before Dorothy eats the drugged apple, Millie arrives (Mrs. Meers has to act like she was getting a stain out of the carpet with \"soy sauce\") with the good news that she has found a job and a boss to marry. As the girls rush off to their rooms, Mrs. Meers thinks about how stupid the girls are never to realize her evil plan to ship them to Southeast Asia (\"They Don't Know\"). To celebrate their success the girls go to a speakeasy, where they meet Jimmy, but the club is raided by the police. While waiting for his release in the jail cell, Jimmy realizes that he loves Millie (\"What Do I Need with Love\").\nJimmy asks Millie to a party hosted by famous singer Muzzy van Hossmere, and she accepts. Before the party, Muzzy sings of her love for New York (\"Only in New York\"). At the party, Millie spills wine on Dorothy Parker's dress, which Millie tries to get out with soy sauce, following Mrs. Meers' example. After the party, Millie explains to Jimmy how she is going to marry Trevor. She also tells him off for being a \"skirt chaser\" and \"womanizer.\" As they argue, Jimmy suddenly grabs Millie and kisses her, then runs away. Millie realizes that she loves Jimmy (\"Jimmy\"). Millie returns to the hotel and overhears a conversation between Miss Dorothy and Jimmy, \"I really want to tell her, she's my best friend\" followed by \"You know we can't\". Millie sees Jimmy sneaking out of Miss Dorothy's room after what appears to be a late-night tryst; confused and horrified, Millie decides she never wants anything to do with Jimmy ever again.\nAct II\nAt Sincere Trust, Millie tells the other stenographers that …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-actor-musical-01"
     award: "tony"
@@ -2205,7 +2209,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-costume-design-00"
+  - id: "playbill-7521-2002-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2002
     category: "Outstanding Costume Design"
@@ -2220,7 +2224,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-director-of-a-musical-00"
+  - id: "playbill-7521-2002-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2002
     category: "Outstanding Director of a Musical"
@@ -2250,7 +2254,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
@@ -2265,7 +2269,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2002
     category: "Outstanding Featured Actress in a Musical"
@@ -2295,7 +2299,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-choreography-00"
+  - id: "playbill-7521-2002-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2002
     category: "Outstanding Choreography"
@@ -2310,7 +2314,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
-  - id: "playbill-7521-2002-outstanding-actress-in-a-musical-00"
+  - id: "playbill-7521-2002-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2002
     category: "Outstanding Actress in a Musical"

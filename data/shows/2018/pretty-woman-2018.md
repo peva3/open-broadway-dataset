@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332135"
 title: "Pretty Woman"
 slug: "pretty-woman-2018"
@@ -621,6 +621,10 @@ wikipedia:
   summary: "Pretty Woman is a musical with music and lyrics by Bryan Adams and Jim Vallance, and a book by Garry Marshall and J. F. Lawton. The musical is based on the 1990 film of the same name written by Lawton and directed by Marshall. It centers on the relationship that develops between Vivian Ward, a free-spirited Hollywood prostitute, and Edward Lewis, a wealthy businessman who hires her for a week to be his escort for several business and social functions.\nThe original production of Pretty Woman premiered at the Oriental Theatre, Chicago in March 2018, with direction and choreography by Jerry Mitchell, and starring Samantha Barks and Steve Kazee, as Vivian and Edward. It made its Broadway debut at the David T. Nederlander Theatre on August 16, 2018, and closed one year later on August 18, 2019."
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on the hit film, Pretty Women is a modern Cinderella story. A businessman hires an escort to spend the weekend with him, but before long, the two learn that their connection goes beyond a simple transaction."
+  source: "playbill"
+  url: "https://playbill.com/production/pretty-woman-the-musicalnederlander-theatre-2018-2019"
 awards: []
 source_material:
   work: null
@@ -632,7 +636,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -898,13 +901,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on the hit film, Pretty Women is a modern Cinderella story. A businessman hires an escort to spend the weekend with him, but before long, the two learn that their connection goes beyond a simple transaction.
+
+*Synopsis from [Playbill](https://playbill.com/production/pretty-woman-the-musicalnederlander-theatre-2018-2019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -915,3 +919,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pretty Woman (musical)](https://en.wikipedia.org/wiki/Pretty_Woman_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/pretty-woman-the-musicalnederlander-theatre-2018-2019): production synopsis.

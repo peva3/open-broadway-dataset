@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7111"
 title: "Shelter"
 slug: "shelter-1973"
@@ -282,6 +282,10 @@ wikipedia:
   summary: "Shelter is a 1973 stage musical with book and lyrics by Gretchen Cryer, and music by Nancy Ford. The musical tells the story of a man who takes shelter from the real world in the virtual world and how his unhealthy relationship with his computer affects his real-life relationships. Marcia Rodd was nominated for the Tony Award for Best Actress in a Musical for her performance as Maud in the Broadway production.\nIn 2017, a concert production was staged at 54 Below starring Cryer's son, Jon Cryer."
   plot: "Michael is a television writer, who writes commercials, lives in a studio, which is really a special apartment for TV commercials, and shares it with a computer named Arthur. Arthur can sing, do strange things with back projections so that Michael can command his environment, from day to night, from country scene to moonlit stratosphere, and does party tricks. Michael has a wife and seven children. He tries to keep Maud, a distressed actress who has just lost her husband, from growing more distressed. She stays the night, but when morning comes, so does the beautiful cleaning girl who is madly in love with Michael, and then, too, his wife shows up."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1973-actress-musical-03"
     award: "tony"

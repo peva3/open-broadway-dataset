@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323620"
 title: "The Roast"
 slug: "the-roast-1980"
@@ -294,6 +294,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323620-1980-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

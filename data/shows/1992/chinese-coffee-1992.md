@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324394"
 title: "Chinese Coffee"
 slug: "chinese-coffee-1992"
@@ -183,6 +183,10 @@ wikipedia:
   summary: "Chinese Coffee is a 2000 American independent drama film starring Al Pacino and Jerry Orbach. It is directed by Pacino and written by Ira Lewis, adapted from his play. Two longtime friends in New York City struggle with their relationship, which has become contentious after years of mistrust and resentment over professional and personal failures.\nIt premiered at the 2000 Telluride Film Festival, and was also screened at the 2000 Tribeca Film Festival, where it was introduced by Robert De Niro."
   plot: "In 1982 Greenwich Village, Harry Levine is a struggling writer barely eking out a living as a doorman. When he is fired, he visits his friend Jake Manheim, an arts photographer, to collect an old debt. When Jake says that he does not have the money, the two engage in an all-night conversation about their respective art, past and present loves, and the directions that their lives are heading."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

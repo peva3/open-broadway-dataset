@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322012"
 title: "Mary Rose"
 slug: "mary-rose-1951"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Mary Rose is a play by J. M. Barrie, who is best known for Peter Pan. It was first produced in April 1920 at the Haymarket Theatre, London, with incidental music specially composed by Norman O'Neill. The play was produced in New York that year. Its most recent revival in New York was in 2007 and in London in 2012."
   plot: "This is the fictional story of Mary Rose, a girl who vanishes twice. As a child, Mary Rose was taken by her father to a remote Scottish island. While she is briefly out of her father's sight, Mary Rose vanishes. The entire island is searched exhaustively. Twenty-one days later, Mary Rose reappears as mysteriously as she disappeared ... but she shows no effects of having been gone for three weeks, and she has no knowledge of any gap or missing time.\nYears later, as a young wife and mother, the adult Mary Rose persuades her husband to take her to the same island. Again she vanishes: this time for a period of decades. When she is found again, she is not a single day older and has no awareness of the passage of time. In the interim, her son has grown to adulthood and is now physically older than his mother."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322012-1951-theatre-world-award-00"
     award: "Theatre World Award"

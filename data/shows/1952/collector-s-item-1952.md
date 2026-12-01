@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321155"
 title: "Collector's Item"
 slug: "collector-s-item-1952"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "Collector's Item may refer to:\n\nCollectable, an item that is collected\nCollector's Item (Apo Hiking Society album)\nCollector's Item (Twelfth Night album)\nCollector's Item (EP), an EP by King Diamond\nCollectors' Item: All Their Greatest Hits!, album by Harold Melvin and the Blue Notes\nCollector's Item (Babes in Toyland album), an album by Babes in Toyland\nCollector's Item (1958 TV series), a TV series that was not picked up.  The pilot, \"The Left Fist of David\" was directed by Buzz Kulik\nThe Trap (1985 film) (La gabbia), an Italian film also known as Collector's Item\nCollector's Item (play), a 1952 Broadway play featuring Erik Rhodes\n\"Collector's Item\" (short story), original title of Man from the South"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

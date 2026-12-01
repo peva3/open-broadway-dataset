@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5554"
 title: "Leave It to Me!"
 slug: "leave-it-to-me-1939"
@@ -801,6 +801,10 @@ wikipedia:
   summary: "Leave It to Me! is a 1938 musical produced by Vinton Freedley with music and lyrics by Cole Porter. The book was a collaborative effort by Samuel and Bella Spewack, the former of whom also directed the Broadway production. The musical was based on the play Clear All Wires by the Spewacks, which was performed on Broadway for 93 performances in 1932, and which was filmed in 1933, starring Lee Tracy, Benita Hume, Una Merkel and James Gleason.\nIt was set in Stalinist Russia in the 1930s, with Stalin himself appearing at the end. But its comic treatment of Soviets and Nazis seemed misplaced during the Cold War, and the show was not revived until the late 1980s.\nMary Martin made her Broadway debut in this musical, which introduced the songs \"Get Out of Town\" and \"My Heart Belongs to Daddy.\""
   plot: "In the late 1930s, aging businessman Alonzo \"Stinky\" Goodhue has become the American ambassador to the Soviet Union. The job was secured for him by his social-climbing wife, Leora, who helped to fund Franklin Roosevelt's re-election campaign. However, \"Stinky\" has no desire to live in Stalinist Russia. He is longing for the pleasures of his home in Topeka, Kansas, especially banana splits. He hopes his tenure as ambassador will be a short one. Meanwhile, an ambitious newspaper reporter, Buckley J. \"Buck\" Thomas, is employed to discredit Goodhue by his publisher who wants to be the ambassador himself. When Thomas and Goodhue realise they both have the same aims, they work together.\nGoodhue plans to make major diplomatic gaffes, which will be publicised by Thomas. He delivers an inflammatory speech, but is hailed for his courage. He kicks the Ambassador of Nazi Germany, to the delight of the Soviets. He then attempts to shoot a Soviet official, but hits a counter-revolutionary aristocrat instead. Each time he ends up being hailed as a hero (in a parody of diplomatic speak, the British ambassador says \"Britain views your deed [kicking the Nazi] with pride and alarm, congratulates and condemns you, and will now perform its breathtaking triple loop, suspended by a single wire, sitting in a tub of water.\"). His recall seems further away than ever.\nIn a subplot, Buck Thomas is involved with his boss's \"protégée\", the free-spirited Dolly Winslow. He falls in love with Colette, one of Goodhue's daughters. He has to extract himself from Dolly to win Colette. Dolly eventually finds herself stranded at a railroad station in Siberia. She slowly takes off her furs to admirers as she sings of her flirtations, but insists \"My Heart Belongs to Daddy\", referring to her \"sweet millionaire\" sugar-daddy.\nThe ambassador finally resolves to give up his tricks and tries to promote good relations between the United States and the Soviet Union; however his sincere attempts to improve matters now go disastrously wrong. He finally gets his wish to be recalled back to Topeka."
   awards_text: null
+synopsis:
+  text: "Leave It to Me! played 291 performances at the Imperial Theatre, Nov. 9, 1938 through Jul. 15, 1939. Following a summer hiatus, it played an additional 16 performances, Sept. 4 through 16, 1939."
+  source: "playbill"
+  url: "https://playbill.com/production/leave-it-to-me-imperial-theatre-vault-0000006074"
 awards: []
 source_material:
   work: null
@@ -1072,3 +1076,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leave It to Me!](https://en.wikipedia.org/wiki/Leave_It_to_Me%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/leave-it-to-me-imperial-theatre-vault-0000006074): production synopsis.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321501"
 title: "The Sign in Sidney Brustein's Window"
 slug: "the-sign-in-sidney-brustein-s-window-1964"
@@ -271,6 +271,10 @@ wikipedia:
   summary: "The Sign in Sidney Brustein's Window is the second and last staged play by playwright Lorraine Hansberry, author of A Raisin in the Sun.  The play focuses on events that occur after Sidney hangs a political sign urging an end to bossism in the window of his Greenwich Village apartment. Chaos ensues in his marriage and personal relationships and raises questions about Bohemian culture, Judaism, race, suicide, homosexuality, political corruption, interracial love, and prostitution. \nThe play premiered October 15, 1964 and received mixed reviews. Hansberry, who was ill at the time, died two days after the final performance of the show’s run. The original production starred Gabriel Dell and Rita Moreno as Sidney and Iris Brustein respectively. The play was revived on Broadway in 1972 and 2023."
   plot: "The Sign in Sidney Brustein's Window depicts Sidney, an intellectual writer and his wife, Iris, who are in a difficult marriage. Sidney struggles through life in New York City's Greenwich Village neighborhood as an unsuccessful artist.  His ideals cause him to avoid politics and its corruption while facing a painful home life.  Iris is a struggling actress who, during the course of the play, leaves her antagonistic husband to enter the television scene.  Both Sidney and Iris attack each other's self-confidence through extensive dialogue, despite their affection for each other.\nAlton Scales is an African-American activist and Sidney's friend who falls in love with Iris' beautiful sister Gloria, a supposed international model. He is able to persuade Sidney to support the candidacy of Wally O’Hara despite Sidney's initial refusal to incorporate politics into his newly established artistic newspaper. Wally is a local reform politician who is appalled by the extensive drug use in Greenwich Village and the surrounding area. Sidney agrees to support him but later learns of O’Hara’s corruption; afterwards Sidney harbors significant hatred for the reform politician.\nGloria's idealistic image is shattered when Alton learns that she is a prostitute and not an international model as she and her sister Iris had insisted. Wrought with anguish at the idea of his beloved being used as a commodity, and tying it to the same ideology used to justify the African slave trade (to which he traces his roots), Alton leaves Gloria. In an act of desperation and shame, she dies by suicide.\nAttributing Gloria's suicide to the campaigning slogans of Wally, Sidney develops a position in opposition to the politician. This creates problems that reconcile Sidney and Iris. The play ends with a scene of Sidney and Iris in a devastated embrace at the loss of Gloria. Iris indicates with her last lines of the play that she wants to come home. Sidney makes a silent agreement that they will figure everything out. Despite the constant dark bickering that the two had throughout the play, it closes while the two are interlocked as the sun rises.\nThe play is presented in various ways through its acts: Act I consists of dialogue, Act II consists of multiple monologues tying together Acts I and Act II, while Act III ends tragically, concluding the play."
   awards_text: null
+synopsis:
+  text: "Set in 1960s Greenwich Village, Hansberry paints a portrait of the couple's marriage, and their progressive circle of friends whose ideals do not always match reality. Will those ideals, which Sidney clings to, cost the couple their marriage?"
+  source: "playbill"
+  url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-longacre-theatre-vault-0000013580"
 awards:
   - id: "tony-1965-actress-featured-role-play-00"
     award: "tony"
@@ -484,4 +488,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-sign-in-sidney-brusteins-window-longacre-theatre-vault-0000013580): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

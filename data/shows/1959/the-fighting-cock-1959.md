@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321362"
 title: "The Fighting Cock"
 slug: "the-fighting-cock-1959"
@@ -238,6 +238,10 @@ wikipedia:
   summary: "The Fighting Cock is a 1963 Australian television play. It is an adaptation of a play by Jean Anouilh whose original French title was L'Hurluberlu.  In English, it had a run on Broadway, starring Rex Harrison.\nIt was made at a time Australian drama was relatively rare."
   plot: "A postwar general tries to escape everyday realities by retreating into fantasy."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actor-featured-role-play-00"
     award: "tony"

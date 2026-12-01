@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2560"
 title: "By the Beautiful Sea"
 slug: "by-the-beautiful-sea-1954"
@@ -684,6 +684,10 @@ wikipedia:
   summary: "By the Beautiful Sea is a musical with a book by Herbert Fields and Dorothy Fields, lyrics by Dorothy Fields, and music by Arthur Schwartz. Like Schwartz's previous musical, A Tree Grows in Brooklyn, also starring Shirley Booth, the musical is set in Brooklyn just after the start of the 20th century (1907).  By the Beautiful Sea played on Broadway in 1954."
   plot: "In 1907, Lottie Gibson is a vaudeville performer, who also owns a theatrical boarding house in Coney Island; that is, \"by the sea\". Her clientele are show people. On one of her vaudeville tours she falls in love with a Shakespearean actor, Dennis Emery. When he is to appear in Brighton, Lottie gets him to stay at her boarding house, where his divorced wife—and stage mother—Flora Busch and daughter \"Baby Betsy\" (although Baby is 17) are also residents.  Baby Betsy is infatuated with Mickey Powers, a singing waiter. Mickey thinks that Baby is really as young as her mother forces her to dress, and so, although he has feelings for her, thinks that she is too young.\nTo add to her troubles, Lottie discovers that her father, Carl Gibson, has taken her money to invest in a Midway attraction. Since she wants to lend the money to Dennis, Lottie decides to try to win the prize for making a parachute jump. Although she wins the prize, the money is not enough. But happily, another prize has been awarded to a man who had been shot out of a cannon, who is revealed as her father, and Lottie has all the money for Dennis. Lottie performs her specialty act, \"Lottie Gibson Specialty\" as an obnoxious child who refuses to share her parents with a baby brother. She ruefully complains about the awful assortment of men who had been in her life (\"I’d Rather Wake Up by Myself\").\nJealous Baby Betsy tries to break up the romance between her father and Lottie. Lottie declares that she will give up Dennis, not wanting to come between father and daughter. But, she gives Baby Betsy one of her dresses, and Baby turns into a more appropriate teen-ager. Lottie succeeds in winning over the affections of the young lady, and they go off to the midway where they find Mickey and Dennis, with a happy romantic ending."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

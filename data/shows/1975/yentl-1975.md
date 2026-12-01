@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323298"
 title: "Yentl"
 slug: "yentl-1975"
@@ -471,6 +471,10 @@ wikipedia:
   summary: "Yentl (1975) is a play by Leah Napolin and Isaac Bashevis Singer. It premiered in New York City.\nBased on Singer's short story \"Yentl the Yeshiva Boy\" (first published in September 1962 in Commentary magazine and later included in the 1963 collection Short Friday and Other Stories), it centers on a young woman who defies tradition by discussing and debating Jewish law and theology with her rabbi father. \n(This story was also adapted as an American film Yentl.  Released in 1983, it was produced, directed by, and starred Barbra Streisand.)\nAfter her father dies, the young woman cuts her hair, dresses as a man, and sets out to find a yeshiva where she can continue to study Talmud and live secretly as a male named Anshel. When her study partner Avigdor discovers the truth, she is conflicted about pursuing a relationship with him because it will compromise her higher calling. The play focuses on the spiritual equality of women in a segregated Jewish society that does not consider women as equals to men, but at the same time prioritizes religion and relationship to God above all else. More generally, the play's conflict is between one's need for self-actualization and the demands of …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1976-actress-play-01"
     award: "tony"
@@ -562,7 +566,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
-  - id: "playbill-323298-1975-special-award-00"
+  - id: "playbill-323298-1975-special-award-01"
     award: "Special Award"
     year: 1975
     category: "Special Award"
@@ -592,7 +596,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/yentl-eugene-oneill-theatre-vault-0000004721"
-  - id: "playbill-323298-1976-theatre-world-award-00"
+  - id: "playbill-323298-1976-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1976
     category: "Theatre World Award"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5976"
 title: "Merlin"
 slug: "merlin-1983"
@@ -588,6 +588,10 @@ wikipedia:
   summary: "Merlin is a musical based on a concept by popular illusionist Doug Henning and Barbara De Angelis, written by Richard Levinson and William Link, with music (and incidental music) written by Elmer Bernstein and lyrics by Don Black."
   plot: "The story focuses on the legendary wizard Merlin, not as an elderly man as he is usually depicted, but as a young apprentice still learning the rules of magic. Merlin must overcome the evil Queen and her attempts to install her son Fergus as the King of England over the rightful future King Arthur."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1983-actress-musical-02"
     award: "tony"
@@ -679,7 +683,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
-  - id: "playbill-5976-1983-outstanding-special-effects-00"
+  - id: "playbill-5976-1983-outstanding-special-effects-01"
     award: "Outstanding Special Effects"
     year: 1983
     category: "Outstanding Special Effects"
@@ -694,7 +698,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
-  - id: "playbill-5976-1983-outstanding-special-effects-00"
+  - id: "playbill-5976-1983-outstanding-special-effects-02"
     award: "Outstanding Special Effects"
     year: 1983
     category: "Outstanding Special Effects"
@@ -709,7 +713,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
-  - id: "playbill-5976-1983-outstanding-special-effects-00"
+  - id: "playbill-5976-1983-outstanding-special-effects-03"
     award: "Outstanding Special Effects"
     year: 1983
     category: "Outstanding Special Effects"
@@ -724,7 +728,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
-  - id: "playbill-5976-1983-outstanding-special-effects-00"
+  - id: "playbill-5976-1983-outstanding-special-effects-04"
     award: "Outstanding Special Effects"
     year: 1983
     category: "Outstanding Special Effects"
@@ -739,7 +743,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
-  - id: "playbill-5976-1983-outstanding-special-effects-00"
+  - id: "playbill-5976-1983-outstanding-special-effects-05"
     award: "Outstanding Special Effects"
     year: 1983
     category: "Outstanding Special Effects"

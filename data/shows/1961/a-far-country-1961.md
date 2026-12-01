@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323043"
 title: "A Far Country"
 slug: "a-far-country-1961"
@@ -258,6 +258,10 @@ wikipedia:
   summary: "A Far Country is a play by Henry Denker. The work premiered on Broadway at the Music Box Theatre on April 4, 1961, where it closed on November 25, 1961, after 271 performances. Produced by Roger L. Stevens and Joel Schenker, the production was directed by Alfred Ryder and used sets by Donald Oenslager and costumes by Ann Roth. Lead actress Kim Stanley (Ryder's wife at the time) was nominated for a Tony Award for her portrayal of Elizabeth von Ritter."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actress-play-03"
     award: "tony"

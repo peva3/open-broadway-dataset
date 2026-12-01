@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317009"
 title: "The Vegetable"
 slug: "the-vegetable-1929"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "The Vegetable or From President to Postman, more commonly known simply as The Vegetable,  is a 1923 play by American writer F. Scott Fitzgerald. It is his only play and is based on one of his short stories."
   plot: "The play concerns the misadventures of the middle-class striver Jerry Frost. He is a 35-year-old \"clerk for the railroad at $3,000 a year. He possesses no eyebrows, but nevertheless he constantly tries to knit them.\" He is constantly criticized by his wife Charlotte, and their marriage is dull. We learn in the first act that Jerry wanted to be a postman, but that he somehow blames his wife for missing on this ambition."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

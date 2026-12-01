@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321552"
 title: "Mark Twain Tonight!"
 slug: "mark-twain-tonight-1966"
@@ -91,6 +91,10 @@ wikipedia:
   summary: "Mark Twain Tonight! is a one-man play devised by Hal Holbrook, in which he depicted Mark Twain giving a dramatic recitation selected from several of Twain's writings, with an emphasis on the comic ones."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1966-actor-play-00"
     award: "tony"

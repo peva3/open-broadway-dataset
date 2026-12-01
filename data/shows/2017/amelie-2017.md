@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331551"
 title: "Amelie"
 slug: "amelie-2017"
@@ -531,6 +531,10 @@ wikipedia:
   summary: "Amélie is a musical based on the 2001 romantic comedy film of the same name with music by Daniel Messé, lyrics by Messé and Nathan Tysen and a book by Craig Lucas. The musical premiered at Berkeley Repertory Theatre in September 2015. The musical began previews on Broadway on March 9, 2017 at the Walter Kerr Theatre, before opening April 3, 2017. It closed after 83 performances on May 21, 2017.\nA substantially transformed production, with new orchestrations, an expanded repertoire of songs, and new staging in the actor/muso style, opened on the West End in December 2019, at the Other Palace. Critics praised its improvements on the Broadway version, with The Guardian describing it as \"a triumph of adaptation\" \"high on imagination\", while The Daily Telegraph lauded the \"wonderful, wistful evening\" it made. It was nominated for three awards at the 2020 Laurence Olivier Awards: Best New Musical, Best Original Score or New Orchestrations, and Best Actress in a Musical (for Audrey Brisson as Amélie)."
   plot: "NOTE: The Broadway synopsis is based on its first preview. Changes to the plot were implemented in 2019 with the development of the UK production; the revisions are now what is licensed via Concord Theatricals and are therefore described here."
   awards_text: null
+synopsis:
+  text: "Amélie is an extraordinary young woman who lives quietly in the world, but loudly in her mind. She covertly improvises small, but surprising acts of kindness that bring joy to those around her. But when a chance at love comes her way, Amélie realizes that to find happiness she’ll have to risk everything and say what’s in her heart."
+  source: "playbill"
+  url: "https://playbill.com/production/amelie-a-new-musicalwalter-kerr-theatre-2016-2017"
 awards:
   - id: "playbill-331551-2017-outstanding-musical-00"
     award: "Outstanding Musical"
@@ -841,4 +845,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amélie (musical)](https://en.wikipedia.org/wiki/Am%C3%A9lie_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/amelie-a-new-musicalwalter-kerr-theatre-2016-2017): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

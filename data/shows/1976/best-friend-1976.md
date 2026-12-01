@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323329"
 title: "Best Friend"
 slug: "best-friend-1976"
@@ -193,6 +193,10 @@ wikipedia:
   summary: "Best Friend was a 1976 Broadway play written by Michael Sawyer that premiered at the Lyceum Theatre on October 19, 1976 and closed on October 23, 1976 after 8 performances."
   plot: "It's a character study of a neurotic woman disrupting her friend's romance by falsely claiming to have a lesbian relationship with her."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

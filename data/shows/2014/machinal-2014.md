@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330794"
 title: "Machinal"
 slug: "machinal-2014"
@@ -558,6 +558,10 @@ wikipedia:
   summary: "Machinal is a 1928  play by American playwright and journalist Sophie Treadwell, inspired by the real-life case of convicted and executed murderer Ruth Snyder. Its Broadway premiere, directed by Arthur Hopkins, is considered one of the highpoints of Expressionist theatre in history of the American stage.\nMachinal has appeared on a variety of lists of the greatest plays."
   plot: "A young woman works as a low-level stenographer and lives with her mother. She follows the rituals that society expects of a woman, however resistant she may feel about them. She subsequently marries her boss, whom she finds repulsive. After having a baby with him, she has an affair with a younger man who fuels her lust for life. Driven to murder her husband, she is convicted of the crime and is executed in the electric chair."
   awards_text: null
+synopsis:
+  text: "Inspired by the infamous 1926 case of Ruth Snyder, a woman sent to the electric chair for murdering her husband, Machinal follows this woman’s rebellion against a world of crushing conformity—where passion, desperation, and defiance collide in a shocking act of violence. Nearly a century after its debut, this play remains a strikingly relevant meditation on gender, power, and the oppression of “the machine.”"
+  source: "playbill"
+  url: "https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018"
 awards:
   - id: "tony-2014-costume-design-play-02"
     award: "tony"
@@ -992,6 +996,7 @@ A young woman works as a low-level stenographer and lives with her mother. She f
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Machinal](https://en.wikipedia.org/wiki/Machinal) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

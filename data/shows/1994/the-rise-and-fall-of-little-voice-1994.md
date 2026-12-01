@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324020"
 title: "The Rise and Fall of Little Voice"
 slug: "the-rise-and-fall-of-little-voice-1994"
@@ -320,6 +320,10 @@ wikipedia:
   summary: "The Rise and Fall of Little Voice is a 1992 play written by English dramatist Jim Cartwright."
   plot: null
   awards_text: null
+synopsis:
+  text: "Alone in the sanctuary of her small bedroom, Little Voice fills the air with pitch‑perfect renditions of her deceased dad’s prized record collection of the great divas, from Judy Garland to Billie Holiday. But when her mother Mari’s latest fling, local wheeler dealer Ray, hears her sing he’s certain he’s struck gold. Will Little Voice be pushed into a spotlight she never asked for?"
+  source: "playbill"
+  url: "https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856"
 awards:
   - id: "playbill-324020-1994-outstanding-debut-performance-00"
     award: "Outstanding Debut Performance"
@@ -344,7 +348,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -541,12 +544,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Alone in the sanctuary of her small bedroom, Little Voice fills the air with pitch‑perfect renditions of her deceased dad’s prized record collection of the great divas, from Judy Garland to Billie Holiday. But when her mother Mari’s latest fling, local wheeler dealer Ray, hears her sing he’s certain he’s struck gold. Will Little Voice be pushed into a spotlight she never asked for?
+
+*Synopsis from [Playbill](https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -554,5 +558,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rise and Fall of Little Voice](https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Little_Voice) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315776"
 title: "Suspense"
 slug: "suspense-1930"
@@ -221,6 +221,10 @@ wikipedia:
   summary: "Suspense is a 1930 play by the Irish writer Patrick MacGill. Set during the First World War it focuses on a small group of soldiers who are aware that the Germans are building a mine under their trench and have to sit waiting for the enemy to detonate it.\nIt ran for 64 performances at the Duke of York's Theatre in London's West End. The cast included Robert Douglas, Roland Culver and Gordon Harker. It was produced by Reginald Denham.\nThe same year it was adapted into a film Suspense directed by Walter Summers and starring Cyril McLaglen, Jack Raine and Hay Petrie."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

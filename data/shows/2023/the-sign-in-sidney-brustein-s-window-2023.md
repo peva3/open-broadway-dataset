@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thesigninsidneybrusteinswindow-2023-04-30"
 title: "The Sign in Sidney Brustein's Window"
 slug: "the-sign-in-sidney-brustein-s-window-2023"
@@ -388,6 +388,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Set in 1960s Greenwich Village, Hansberry paints a portrait of the couple's marriage, and their progressive circle of friends whose ideals do not always match reality. Will those ideals, which Sidney clings to, cost the couple their marriage?"
+  source: "playbill"
+  url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
 awards:
   - id: "tony-2023-best-revival-of-a-play-03"
     award: "tony"
@@ -479,7 +483,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
-  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-00"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -504,7 +508,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -687,12 +690,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Set in 1960s Greenwich Village, Hansberry paints a portrait of the couple's marriage, and their progressive circle of friends whose ideals do not always match reality. Will those ideals, which Sidney clings to, cost the couple their marriage?
+
+*Synopsis from [Playbill](https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -703,6 +707,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

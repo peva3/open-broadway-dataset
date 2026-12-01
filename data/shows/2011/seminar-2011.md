@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329989"
 title: "Seminar"
 slug: "seminar-2011"
@@ -419,6 +419,10 @@ wikipedia:
   summary: "Seminar is a play by Theresa Rebeck which premiered on Broadway in 2011."
   plot: "Set in present-day New York City, Seminar follows four young writers — Kate, Martin, Douglas, and Izzy — and their professor, Leonard. Each student has paid Leonard $5,000 for a ten-week writing seminar to be held in Kate's Upper West Side apartment. As tensions arise and romance falls, they clash over their writing, their relations, and their futures."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-329989-2012-distinguished-production-of-a-play-00"
     award: "Distinguished Production of a Play"

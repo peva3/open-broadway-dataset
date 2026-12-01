@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331413"
 title: "Eclipsed"
 slug: "eclipsed-2016"
@@ -385,6 +385,10 @@ wikipedia:
   summary: "Eclipsed is a play written by Danai Gurira. It takes place in 2003 and tells the story of five Liberian women and their tale of survival near the end of the Second Liberian Civil War. It became the first play with an all-black and female cast and creative team to premiere on Broadway.\nEclipsed premiered at Woolly Mammoth Theatre Company in Washington, DC in 2009, then opened in London at the Gate Theatre in April 2015 in a production starring Letitia Wright. An American Off-Broadway production followed shortly afterwards at The Public Theater in October 2015 with positive reviews and ran until November 2015. The following year, it transferred to Broadway, premiering at the John Golden Theatre with an opening on March 6, 2016. Its Broadway run closed on June 19, 2016."
   plot: "Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one room shack, which serves as an army camp for the rebel group called Liberians United for Reconciliation and Democracy (LURD), which aimed to depose Charles Taylor, the then president of Liberia. The unseen Commanding Officer kidnaps two young women (Helena & Bessie) and makes them his \"wives\" by forcing them to have sex with him whenever he wants it. The women are helping to care for a bright 15-year-old (The Girl), who has also been abducted and raped after being discovered by the C.O.. Soon, Maima returns from the battlefield, where she was fighting as a soldier. She tries to convince The Girl to leave the C.O. and become a soldier with her. Rita, who works for a peace organization, makes occasional visits at the compound to end conflict. The Girl now seems to resign herself to her new life in the compound with limited options to choose from—stay with an abusive C.O. or become a soldier, while the others will try to make sense of this difficult situation."
   awards_text: null
+synopsis:
+  text: "Amid the chaos of the Liberian Civil War, the captive wives of a rebel officer band together to form a fragile community – until the balance of their lives is upset by the arrival of a new girl."
+  source: "playbill"
+  url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
 awards:
   - id: "tony-2016-actress-play-02"
     award: "tony"
@@ -536,7 +540,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
-  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
@@ -551,7 +555,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
-  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-02"
     award: "Outstanding Featured Actress in a Play"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
@@ -566,7 +570,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146"
-  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331413-2016-outstanding-featured-actress-in-a-play-03"
     award: "Outstanding Featured Actress in a Play"
     year: 2016
     category: "Outstanding Featured Actress in a Play"
@@ -825,6 +829,7 @@ Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one ro
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eclipsed (play)](https://en.wikipedia.org/wiki/Eclipsed_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

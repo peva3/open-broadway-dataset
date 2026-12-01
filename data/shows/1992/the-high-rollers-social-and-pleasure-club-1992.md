@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5087"
 title: "The High Rollers Social and Pleasure Club"
 slug: "the-high-rollers-social-and-pleasure-club-1992"
@@ -339,6 +339,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1992-actress-featured-role-musical-02"
     award: "tony"

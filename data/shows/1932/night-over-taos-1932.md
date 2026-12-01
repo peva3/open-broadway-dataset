@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317448"
 title: "Night Over Taos"
 slug: "night-over-taos-1932"
@@ -285,6 +285,10 @@ wikipedia:
   summary: "Night Over Taos was a 1932 Broadway three-act drama written by Maxwell Anderson,\nproduced by the Group Theatre and staged by Lee Strasberg. It was the Group Theatre's\nthird production. It ran for 13 performances from March 9, 1936 closing that month at the 48th Street Theatre.\nIt was revived off Broadway in 2007, directed by Estelle Parsons."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

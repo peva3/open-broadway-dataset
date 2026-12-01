@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323056"
 title: "Gideon"
 slug: "gideon-1961"
@@ -415,6 +415,10 @@ wikipedia:
   summary: "Gideon, a play by Paddy Chayefsky, is a seriocomic treatment of the story of Gideon, a judge in the Old Testament. The play had a successful Broadway run in 1961 and was broadcast on NBC in 1971 as a Hallmark Hall of Fame special."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actor-play-01"
     award: "tony"

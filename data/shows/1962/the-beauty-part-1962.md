@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323082"
 title: "The Beauty Part"
 slug: "the-beauty-part-1962"
@@ -386,6 +386,10 @@ wikipedia:
   summary: "The Beauty Part is a 1962 stage play by S. J. Perelman."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1963-actor-play-03"
     award: "tony"

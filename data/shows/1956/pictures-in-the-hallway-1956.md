@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321261"
 title: "Pictures in the Hallway"
 slug: "pictures-in-the-hallway-1956"
@@ -123,6 +123,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321261-1957-vernon-rice-award-00"
     award: "Vernon Rice Award"

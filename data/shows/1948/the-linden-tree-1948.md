@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321029"
 title: "The Linden Tree"
 slug: "the-linden-tree-1948"
@@ -161,6 +161,10 @@ wikipedia:
   summary: "The Linden Tree is a 1947 play by the English dramatist J. B. Priestley. It was first produced at the Duchess Theatre, London on 15 August 1947 and ran for 422 performances. The play had a brief run on Broadway in March 1948, lasting only seven performances, in a production directed by George Schaefer, using costumes designed by Frank Thompson, and starring Boris Karloff as Professor Linden. It also was performed in Ottawa, Canada in August 1949 with Rex Linden portrayed by Christopher Plummer."
   plot: "The play takes place in 1947 England in the home of Professor Robert Linden, who holds the chair of modern history at the provincial University of Burmanley. Rationing and austerity seem to have fostered opportunism, escapism and confrontation within the Linden family, who have gathered to celebrate Professor Linden's 65th birthday and each of whom is struggling with their own crises. Linden wants only to continue teaching in a world that no longer seems to share his quiet ideals. The new vice-chancellor of the university is pressing Linden to retire, and family itself divides along political lines, the worldly versus the idealists. The critic Michael Billington summarises it thus: \"Linden's put-upon wife, super-spiv son and expatriate daughter all press him to opt for retirement. But his other daughters – a dedicated NHS doctor and a 17-year-old cello-playing student – urge him to fight on.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

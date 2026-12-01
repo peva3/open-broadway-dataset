@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321504"
 title: "I Was Dancing"
 slug: "i-was-dancing-1964"
@@ -205,6 +205,10 @@ wikipedia:
   summary: "I Was Dancing is a play by Edwin O'Connor. The work premiered on Broadway at the Lyceum Theatre on November 3, 1964, and closed after 21 performances on November 21, 1964. The production was directed by Garson Kanin and starred Orson Bean, David Doyle, Barnard Hughes, Pert Kelton, Burgess Meredith, and Eli Mintz."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

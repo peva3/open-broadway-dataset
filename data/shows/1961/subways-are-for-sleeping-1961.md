@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7358"
 title: "Subways Are for Sleeping"
 slug: "subways-are-for-sleeping-1961"
@@ -618,6 +618,10 @@ wikipedia:
   summary: "Subways Are for Sleeping is a musical produced by David Merrick with book and lyrics by Betty Comden and Adolph Green and music by Jule Styne.  The original Broadway production played in 1961–62.\nThe musical was inspired by an article about subway homelessness in the March 1956 issue of Harper's magazine and a subsequent 1957 book based on it, both by Edmund G. Love, who slept on subway trains throughout the 1950s and encountered many unique individuals. With the profits from his book, Love then embarked on an extraordinary hobby: over the course of several years, he ate dinner at every restaurant listed in the Manhattan yellow pages directory, visiting them in alphabetical order. A previous adaptation of the Harper's article was aired August 3, 1956 on CBS Radio Workshop."
   plot: "Angie McKay is a magazine writer assigned to write a story about a group of well-dressed homeless people sleeping in the New York subway system. Their leader is Tom Bailey, a one-man employment agency who finds other drifters odd jobs and sleeping quarters. To help research her story, Angie goes undercover and pretends to be a stranded girl from out-of-town. Trouble ensues when Tom discovers her real identity."
   awards_text: null
+synopsis:
+  text: "A magazine writer goes undercover for a story about well-dressed men who lead happy homeless lives in New York City, eventually falling for their leader, in Jule Styne, Betty Comden and Adolph Green's musical comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/subways-are-for-sleeping-st-james-theatre-vault-0000004203"
 awards:
   - id: "tony-1962-actor-featured-role-musical-01"
     award: "tony"
@@ -936,4 +940,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Subways Are for Sleeping](https://en.wikipedia.org/wiki/Subways_Are_for_Sleeping) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/subways-are-for-sleeping-st-james-theatre-vault-0000004203): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

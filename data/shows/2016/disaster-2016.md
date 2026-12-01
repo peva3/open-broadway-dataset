@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331410"
 title: "Disaster!"
 slug: "disaster-2016"
@@ -557,6 +557,10 @@ wikipedia:
   summary: "Disaster! is a jukebox musical comedy created by Seth Rudetsky and written by Rudetsky and Jack Plotnick. Earthquakes, tidal waves, piranhas, infernos and the songs of the '70s take center stage in this comedic homage to 1970s disaster films.\nThe show debuted at The Box on March 23, 2011. A second production at Triad Theatre, with choreography by Denis Jones and music supervision by Steve Marzullo, opened on January 22, 2012, and ran through March 25. A third production ran from November 2013 through April 2014 at New York's St. Luke's Theatre. The show opened on Broadway at the Nederlander Theatre on March 8, 2016, with previews beginning on February 9, 2016. The show starred Rudetsky, along with Roger Bart, Kerry Butler, Kevin Chamberlin, Adam Pascal, Faith Prince, Rachel York, Max Crumm and Jennifer Simard. Baylee Littrell and Lacretta Nicole made their Broadway debuts. The show closed on May 8, 2016, after playing 32 previews and 72 regular performances.\nThe plot follows a group of New Yorkers that attend the opening of a floating casino and discothèque that quickly succumbs to multiple disasters. These calamities correlate with plots of various disaster films of the 1970s, …"
   plot: "Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, the first floating casino and discothèque in New York. The characters gather to gamble and dance, unaware of impending natural disasters, and the building's lack of safety measures compounds these catastrophes. Notably, the casino's structure was built on a fault line, which causes earthquakes throughout the show. The plot follows several characters' dynamics and interactions throughout the opening night as they deal with various plot elements reminiscent of 1970s disaster cult films such as The Poseidon Adventure and Airport 1975."
   awards_text: null
+synopsis:
+  text: "Earthquakes, tidal waves, infernos and rampant wildlife can’t stop an outrageous cast of characters from dancing, gambling and singing the night away aboard New York’s first floating casino and discothèque."
+  source: "playbill"
+  url: "https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149"
 awards:
   - id: "tony-2016-actress-featured-role-musical-03"
     award: "tony"
@@ -588,7 +592,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149"
-  - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2016
     category: "Outstanding Featured Actor in a Musical"
@@ -883,6 +887,7 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Disaster! (musical)](https://en.wikipedia.org/wiki/Disaster%21_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

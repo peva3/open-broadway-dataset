@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2353"
 title: "Right This Way"
 slug: "right-this-way-1938"
@@ -436,6 +436,10 @@ wikipedia:
   summary: "Right This Way is a Broadway production that opened at the 46th Street Theatre on January 5, 1938, and ran for fifteen performances.  It was categorized as an original musical comedy and was set in Paris and Boston. It starred Joe E. Lewis as Spaulding, Leonard Elliott as Bomboski, and Leona Stephens as Lissa.\nThe interpolated song \"I'll Be Seeing You\", written by Irving Kahal and Sammy Fain, was featured in the production and has since been recognized as a jazz standard, covered by many musicians."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

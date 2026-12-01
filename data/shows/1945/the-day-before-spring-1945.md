@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2465"
 title: "The Day Before Spring"
 slug: "the-day-before-spring-1945"
@@ -525,6 +525,10 @@ wikipedia:
   summary: "The Day Before Spring is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2465-1946-theatre-world-award-00"
     award: "Theatre World Award"

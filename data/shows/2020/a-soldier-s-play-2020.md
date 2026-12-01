@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333313"
 title: "A Soldier's Play"
 slug: "a-soldier-s-play-2020"
@@ -389,6 +389,10 @@ wikipedia:
   summary: "A Soldier's Play is a play by American playwright Charles Fuller. Set on a US Army installation in the segregation-era South, the play is a loose adaptation of Herman Melville's novella Billy Budd, and follows the murder investigation of the Sergeant in an all-black unit. The play uses a murder mystery to explore the complicated feelings of anger and resentment that some African Americans have toward one another, and the ways in which many black Americans have absorbed white racist attitudes.\nThe drama won the 1982 Pulitzer Prize for Drama, among other accolades. It was the basis for a 1984 feature film adaptation, A Soldier's Story, for which Fuller wrote the screenplay."
   plot: null
   awards_text: null
+synopsis:
+  text: "In 1944, on a Louisiana Army base, two shots ring out. A Black sergeant is murdered. And a series of interrogations triggers a gripping barrage of questions about sacrifice, service, and identity in America."
+  source: "playbill"
+  url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
 awards:
   - id: "tony-2020-best-revival-of-a-play-00"
     award: "tony"
@@ -540,7 +544,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
-  - id: "playbill-333313-2020-outstanding-revival-of-a-play-00"
+  - id: "playbill-333313-2020-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2020
     category: "Outstanding Revival of a Play"
@@ -570,7 +574,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
-  - id: "playbill-333313-2020-distinguished-performance-00"
+  - id: "playbill-333313-2020-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2020
     category: "Distinguished Performance"
@@ -593,7 +597,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -812,12 +815,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In 1944, on a Louisiana Army base, two shots ring out. A Black sergeant is murdered. And a series of interrogations triggers a gripping barrage of questions about sacrifice, service, and identity in America.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -825,6 +829,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

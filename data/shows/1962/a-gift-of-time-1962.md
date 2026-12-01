@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323064"
 title: "A Gift of Time"
 slug: "a-gift-of-time-1962"
@@ -418,6 +418,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actor-featured-role-play-02"
     award: "tony"

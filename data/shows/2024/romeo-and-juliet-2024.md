@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-romeoandjuliet-2024-09-29"
 title: "Romeo and Juliet"
 slug: "romeo-and-juliet-2024"
@@ -451,6 +451,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Two young lovers with feuding families navigate their budding relationship as uncontrollable circumstances lead to a tragic end. Love leads to loss, then grace, in this everlasting tale that has captivated audiences throughout history."
+  source: "playbill"
+  url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
 awards:
   - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-fight-choreography-00"
     award: "Outstanding Fight Choreography"
@@ -497,7 +501,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024"
-  - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-romeoandjuliet-2024-09-29-2025-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2025
     category: "Outstanding Revival of a Play"
@@ -553,7 +557,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -750,13 +753,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Two young lovers with feuding families navigate their budding relationship as uncontrollable circumstances lead to a tragic end. Love leads to loss, then grace, in this everlasting tale that has captivated audiences throughout history.
+
+*Synopsis from [Playbill](https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -767,5 +771,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-broadway-circle-in-the-square-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

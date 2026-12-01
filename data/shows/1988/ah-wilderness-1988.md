@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311586"
 title: "Ah, Wilderness!"
 slug: "ah-wilderness-1988"
@@ -306,6 +306,10 @@ wikipedia:
   summary: "Ah, Wilderness! is a comedy play by American playwright Eugene O'Neill that premiered on Broadway at the Guild Theatre on October 2, 1933. It differs from a typical O'Neill play in its happy ending for the central character, and depiction of a happy family in turn-of-the-century America.  It is O'Neill's only well-known comedy.\nThe play was successful in its first Broadway production and the touring production that followed. It has since become a staple of community repertory."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-revival-01"
     award: "tony"

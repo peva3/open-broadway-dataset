@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3725"
 title: "Brooklyn"
 slug: "brooklyn-2004"
@@ -707,6 +707,10 @@ wikipedia:
   summary: "Brooklyn the Musical is a musical with a book, lyrics, and music by Mark Schoenfeld and Barri McPherson. It was acquired for licensing by Broadway Licensing."
   plot: "Using the play within a play structure, Brooklyn focuses on a group of five ragtag homeless musicians known as the City Weeds. The group periodically transforms a street corner under the foot of the Brooklyn Bridge into a stage where they present their play about a Parisian singer, Brooklyn, named after the New York City borough from which her wayward father Taylor hailed. Orphaned when her depressed mother Faith hangs herself, the girl  is sent in quick succession to live in a convent, where she discovers her vocal talents, becomes a star, performs at Carnegie Hall, sets out in search of her father (who she discovers is a drug-addicted Vietnam War vet), and engages in a competition with local diva Paradice at Madison Square Garden.\nFrom the original Broadway souvenir program:\nOnce upon a time, a famous young Parisian came to America to search for the Father she never knew. Her only clue, her name... Brooklyn. The \"Reigning Diva of the Decade\", Ms. Paradice is threatened by Brooklyn's new-found fame. She challenges Brooklyn to a \"Battle Of The Divas\" at Madison Square Garden. Brooklyn accepts to deliver the Father she has yet to find. Feeling the soul of the city that bears her name, Brooklyn is moved by a street performer who plays a rusty old crowbar as if it were a Golden Saxophone. The Streetsinger leads Brooklyn to her father. She learns the truth of who he is and where he's been. Although our \"Wicked Witch Of The Hood\" Ms. Paradice is about to wreak havoc with our heroine and her father, she doesn't mind if you love to hate her, because after all that's still love. Moments before showtime, the wicked Ms. Paradice confronts Brooklyn's Father she comes bearing gifts. The \"Battle Of The Divas\" begins. Ms. Paradice takes the stage. She warns America not to turn its back on her now or they call \"Kiss My Black Ass!\" Brooklyn finds herself center stage, abandoned by her Father. The crowd roared, the votes poured in. Paradice Won! Brooklyn was just another face in the crowd. However, in that crowd was another face. \"So you gotta ask yourself, do you believe in happy endings?\""
   awards_text: null
+synopsis:
+  text: "A group of homeless musicians tell the story of a young singer named Brooklyn who journeys from Paris to New York to hone her vocal talents and search for her long-lost father."
+  source: "playbill"
+  url: "https://playbill.com/production/brooklyn-plymouth-theatre-vault-0000009544"
 awards: []
 source_material:
   work: null
@@ -984,4 +988,5 @@ Once upon a time, a famous young Parisian came to America to search for the Fath
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brooklyn (musical)](https://en.wikipedia.org/wiki/Brooklyn_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/brooklyn-plymouth-theatre-vault-0000009544): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

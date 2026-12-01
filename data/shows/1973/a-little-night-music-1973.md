@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5657"
 title: "A Little Night Music"
 slug: "a-little-night-music-1973"
@@ -320,6 +320,10 @@ wikipedia:
   summary: "A Little Night Music is a musical with music and lyrics by Stephen Sondheim and book by Hugh Wheeler. Inspired by the 1955 Ingmar Bergman film Smiles of a Summer Night, it involves the romantic lives of several couples. Its title is a literal English translation of the German name for Mozart's Serenade No. 13, K. 525, Eine kleine Nachtmusik. The musical includes the popular song \"Send In the Clowns\", written for Glynis Johns.\nSince its original 1973 Broadway production, the musical has enjoyed professional productions in the West End, by opera companies, in a 2009 Broadway revival, and elsewhere, and it is a popular choice for regional groups. It was adapted for film in 1977, with Harold Prince directing and Elizabeth Taylor, Len Cariou, Lesley-Anne Down, and Diana Rigg starring."
   plot: "The setting is Sweden, around the turn of the 20th century. One by one, the Quintet – five singers who comment like a Greek chorus throughout the show – enter, tuning up. Gradually, their vocalizing becomes an overture blending fragments of \"Remember,\" \"Soon,\" and \"The Glamorous Life.\" The other characters enter waltzing, each uncomfortable with their partner (\"Night Waltz\"). After they drift back off, the aging and sardonic Madame Leonora Armfeldt, a wealthy former courtesan, and her solemn granddaughter, Fredrika, enter. Madame Armfeldt tells Fredrika that the summer night \"smiles\" three times: first on the young, second on fools, and third on the old. Fredrika vows to watch the smiles occur.\nMiddle-aged, successful lawyer Fredrik Egerman has recently married an 18-year-old trophy wife, Anne, a naive girl who loves Fredrik but is not attracted to him. The two have been married for eleven months, and Anne still protects her virginity. Upon coming home from work, Fredrik surprises Anne with tickets to a play, starring Desiree Armfeldt, a glamorous actress whom Anne greatly admires. Anne giddily fantasizes about what it would be like to be as beautiful and beloved as Desiree, and starts talking at Fredrik about her day. Fredrik, distracted by his lust, considers various ways he might seduce his wife but ultimately rules each one out and elects to take a nap instead (\"Now\"). Meanwhile, his son Henrik, a seminary student a year older than his stepmother, is frustrated and ignored (\"Later\"). Anne promises her husband that shortly she will consent to have sex even though she can't help recoiling at his touch (\"Soon\"), and all three of them lament at once. The number concludes with Fredrik sighing Desiree's name in his sleep, which Anne overhears. Anne's maidservant Petra, an experienced and forthright girl, slightly older than the teen herself, offers her worldly but crass advice.\nDesiree Armfeldt, although once prominent, is now a fading flower clinging onto what's left of her past fame. Desiree tours in small, obscure towns with her theatre troupe. Madame Armfeldt, Desiree's mother, has taken over the care of Desiree's daughter Fredrika. Fredrika misses her mother, but Desiree continually delays seeing her, preferring, somewhat ironically, her life on tour (\"The Glamorous Life\"). As Fredrik and Anne take their seats at Desiree's play, Anne's previous excitement quickly devolves into anxiety, suspicious that Fredrik and Desiree have a romantic history that he never disclosed to her. The play begins and Desiree immediately notices Fredrik in the audience, and the Quintet reveals their shared memories and passionate relationship (\"Remember\"). Desiree, ironically playing a sexually irresistible countess, exchanges amorous glances with Fredrik and delivers her lines in an overtly suggestive tone, confirming Anne's suspicions as true. Anne, upset and overwhelmed, demands that Fredrik take her home. Meanwhile, Petra tries to seduce a nervous and petulant Henrik.\nThat night, as Fredrik remembers his past with Desiree, he sneaks out to see her. The two have a happy but strained reunion, reflecting on their new lives. Desiree sarcastically boasts of her own adultery, as she has been seeing the married dragoon, Count Carl-Magnus Malcolm. Following, Fredrik tries to explain how much he loves Anne, fending off Desiree's interjecting quips, but he ultimately reveals his sexual frustration (\"You Must Meet My Wife\"). Upon learning that Fredrik has gone for eleven months without sex, she agrees to accommodate him as a favor for an old friend.\nMadame Armfeldt offers advice to young Fredrika. The elderly woman reflects poignantly on her own checkered past and wonders what happened to prior refined styles of living (\"Liaisons\"). In Desiree's apartment, Count Carl-Magnus Malcolm proclaims his unannounced arrival in his usual booming tones. Fredrik and Desiree fool the Count with an innocent explanation for their disheveled appearance, but he is …"
   awards_text: null
+synopsis:
+  text: "In honor of its 50th Anniversary, the Playhouse is proud to present this unsung sensation in its full, original, and soaring orchestration. Boasting one of the most singular and sumptuous scores in Broadway history, Sondheim’s enchanting, hilarious romantic farce is a bona fide classic of American musical theater. Sondheim's 1973 musical, based on the Ingmar Bergman film Smiles of a Summer Night, follows aging actress Desiree Armfeldt, her mother Madame Armfeldt, and a series of interwoven love affairs during one eventful weekend in the country. Recipient of three Tony Awards including Best Musical, Best Book of a Musical, and Best Original Score, A Little Night Music is “heady, civilized, sophisticated and enchanting.” – New York Times"
+  source: "playbill"
+  url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
 awards:
   - id: "tony-1973-actor-musical-01"
     award: "tony"
@@ -561,7 +565,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
-  - id: "playbill-5657-1973-outstanding-performance-00"
+  - id: "playbill-5657-1973-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1973
     category: "Outstanding Performance"
@@ -651,7 +655,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
-  - id: "playbill-5657-1973-theatre-world-award-00"
+  - id: "playbill-5657-1973-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1973
     category: "Theatre World Award"
@@ -666,7 +670,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
-  - id: "playbill-5657-1973-theatre-world-award-00"
+  - id: "playbill-5657-1973-theatre-world-award-02"
     award: "Theatre World Award"
     year: 1973
     category: "Theatre World Award"
@@ -958,5 +962,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

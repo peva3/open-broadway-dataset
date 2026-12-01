@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317876"
 title: "The Distaff Side"
 slug: "the-distaff-side-1934"
@@ -184,6 +184,10 @@ wikipedia:
   summary: "The Distaff Side is a 1933 comedy play by the British writer John Van Druten. It premiered at the King's Theatre, Edinburgh before beginning a 102-performance run at the Apollo Theatre in London between 5 September and 2 December 1933. It was produced by Gilbert Miller. The original cast included Sybil Thorndike, Martita Hunt, Clifford Evans, Edgar Norfolk and Viola Keats. Its New York run began in September 1934 and lasted for 177 performances at the Booth Theatre."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

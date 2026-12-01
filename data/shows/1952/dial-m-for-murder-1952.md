@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322832"
 title: "Dial 'M' for Murder"
 slug: "dial-m-for-murder-1952"
@@ -173,6 +173,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "What is it about a murder mystery? This classic thriller has been brilliantly adapted by playwright Jeffrey Hatcher, who has created even more surprises and diabolic twists than the celebrated Hitchcock film!"
+  source: "playbill"
+  url: "https://playbill.com/production/dial-m-for-murder-plymouth-theatre-vault-0000009624"
 awards:
   - id: "tony-1953-actor-featured-role-play-00"
     award: "tony"
@@ -203,7 +207,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -350,7 +353,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+What is it about a murder mystery? This classic thriller has been brilliantly adapted by playwright Jeffrey Hatcher, who has created even more surprises and diabolic twists than the celebrated Hitchcock film!
+
+*Synopsis from [Playbill](https://playbill.com/production/dial-m-for-murder-plymouth-theatre-vault-0000009624).*
 
 ## Data Gaps
 
@@ -358,7 +363,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -367,4 +371,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/dial-m-for-murder-plymouth-theatre-vault-0000009624): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2745"
 title: "Johnny Johnson"
 slug: "johnny-johnson-1971"
@@ -344,6 +344,10 @@ wikipedia:
   summary: "Johnny Johnson is a musical with a book and lyrics by Paul Green and music by Kurt Weill. It premiered in 1936 on  Broadway.\nBased on Jaroslav Hašek's 1921–1923 satiric novel The Good Soldier Švejk, the musical focuses on a naive and idealistic young man who, despite his pacifist views, leaves his sweetheart Minny Belle Tompkins to fight in Europe in World War I. He first tries to stop the war after meeting a young German sniper of the same name, who believes that the soldiers must unite. However, the commanders of the allied forces intend to use the discontent with the war among the German soldiers as a perfect time to advance in the war. Johnny then manages to bring the skirmish to a temporary halt by incapacitating a meeting of the generals with laughing gas, but once they recover they promptly reinstate the war, resulting in hundreds of thousands of fatalities. Meanwhile, Johnny finds himself committed to an asylum for ten years. He returns home to discover Minny Belle has married a capitalist, and he settles down as a toymaker who will create anything except tin soldiers, his personal gesture of peace in an increasingly warlike society.\nThe musical was written and composed by …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

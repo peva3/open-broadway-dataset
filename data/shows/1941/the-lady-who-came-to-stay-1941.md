@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320648"
 title: "The Lady Who Came to Stay"
 slug: "the-lady-who-came-to-stay-1941"
@@ -157,6 +157,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

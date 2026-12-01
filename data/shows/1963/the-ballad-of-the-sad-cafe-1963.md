@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323097"
 title: "The Ballad of the Sad Cafe"
 slug: "the-ballad-of-the-sad-cafe-1963"
@@ -396,6 +396,10 @@ wikipedia:
   summary: "The Ballad of the Sad Café, first published in 1951, is a book by Carson McCullers comprising a novella of the same title along with six short stories: \"Wunderkind\", \"The Jockey\", \"Madame Zilensky and the King of Finland\", \"The Sojourner\", \"A Domestic Dilemma\", and \"A Tree, a Rock, a Cloud\".\nThe first edition of the book also included McCullers' previously published novels The Heart Is a Lonely Hunter, Reflections in a Golden Eye, and The Member of the Wedding.\nThe American playwright Edward Albee adapted the novella as a stage play in 1963, which itself was adapted into a 1991 film of the same name starring Vanessa Redgrave and Keith Carradine."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actress-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321347"
 title: "Requiem for a Nun"
 slug: "requiem-for-a-nun-1959"
@@ -213,6 +213,10 @@ wikipedia:
   summary: "Requiem for a Nun (French: Requiem pour une nonne) is a play by Albert Camus, adapted from William Faulkner's 1951 novel of the same name. The play was published in 1962.\nThe play was performed in Paris at the Théâtre des Mathurins during the 1956/1957 season.   Catherine Sellers portrayed the pivitol role of Temple Drake. The performers were: Michel Auclair, François Perrot, Marc Cassot, François Dalou, Jacques Gripel, Michel Maurette, Tatiana Moukhine.\nCamus had a great admiration for Faulkner. In his play, he changed the dialogues substantially. According to John Philip Couch \"In Requiem pour une nonne Camus achieved an unusual density and tension appropriate to tragedy... One may conclude that for the first time in his career Camus was capable of writing a serious play worthy of his accomplishments in the novel.\"\nThe English Stage Company at the Royal Court Theatre presented William Faulkner's adaptation from the novel (although the Random House edition of the play gives some credit to Ruth Ford in developing the performance script).  The play opened in London on November 27, 1957 with Ruth Ford as Temple and a cast that included Zachary Scott and Bertice Reading.  It was …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actress-featured-role-play-04"
     award: "tony"

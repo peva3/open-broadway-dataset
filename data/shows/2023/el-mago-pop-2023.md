@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-elmagopop-2023-08-20"
 title: "El Mago Pop"
 slug: "el-mago-pop-2023"
@@ -148,6 +148,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Inspired by the idea of challenging the limits of the impossible, El Mago Pop takes a journey through the extraordinary. Through a show defined by surprise, fantasy, sensibility, rhythm and emotion, patrons experience Antonio Diaz’s close-up magic and his most unusual & spectacular illusions. El Mago Pop is a tribute to life and to the hope it instills in us. At its core, El Mago Pop is an existential reminder of all those dreams and illusions that awakened our consciousness in the earliest stages of our lives, so that we never forget who we are."
+  source: "playbill"
+  url: "https://playbill.com/production/el-mago-pop-broadway-ethel-barrymore-theatre-2023"
 awards: []
 source_material:
   work: null
@@ -161,7 +165,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -304,13 +307,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Inspired by the idea of challenging the limits of the impossible, El Mago Pop takes a journey through the extraordinary. Through a show defined by surprise, fantasy, sensibility, rhythm and emotion, patrons experience Antonio Diaz’s close-up magic and his most unusual & spectacular illusions. El Mago Pop is a tribute to life and to the hope it instills in us. At its core, El Mago Pop is an existential reminder of all those dreams and illusions that awakened our consciousness in the earliest stages of our lives, so that we never forget who we are.
+
+*Synopsis from [Playbill](https://playbill.com/production/el-mago-pop-broadway-ethel-barrymore-theatre-2023).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -322,4 +326,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/el-mago-pop-broadway-ethel-barrymore-theatre-2023): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

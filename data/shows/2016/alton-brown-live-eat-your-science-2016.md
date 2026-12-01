@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331649"
 title: "Alton Brown Live: Eat Your Science"
 slug: "alton-brown-live-eat-your-science-2016"
@@ -109,6 +109,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A culinary variety show where Brown mixes science, music and food into two hours of pure entertainment."
+  source: "playbill"
+  url: "https://playbill.com/production/alton-brown-live-eat-your-science-ethel-barrymore-theatre-2016-2017"
 awards: []
 source_material:
   work: null
@@ -121,7 +125,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -265,13 +268,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A culinary variety show where Brown mixes science, music and food into two hours of pure entertainment.
+
+*Synopsis from [Playbill](https://playbill.com/production/alton-brown-live-eat-your-science-ethel-barrymore-theatre-2016-2017).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -281,4 +285,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/alton-brown-live-eat-your-science-ethel-barrymore-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

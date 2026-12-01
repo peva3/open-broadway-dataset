@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323234"
 title: "Sleuth"
 slug: "sleuth-1970"
@@ -249,6 +249,10 @@ wikipedia:
   summary: "Sleuth is a 1970 play written by Anthony Shaffer. The Broadway production received the Tony Award for Best Play, and Anthony Quayle and Keith Baxter received the Drama Desk Award for Outstanding Performance. The play was adapted for feature films in 1972, 2007 and 2014."
   plot: "The play is set in the Wiltshire manor house of Andrew Wyke, an immensely successful mystery writer. Wyke's home reflects his obsession with the inventions and deceptions of fiction and his fascination with games and game-playing. He lures his wife's lover Milo Tindle to the house and persuades him to stage a robbery of her jewellery. This proposal sets off a chain of events that leaves the audience trying to decipher where Wyke's imagination ends and reality begins.\nShaffer said the play was partially inspired by one of his friends, composer Stephen Sondheim, whose intense interest in game-playing is mirrored by the character of Wyke, and by mystery writer John Dickson Carr, whose stories featured complex plots and seemingly \"impossible\" crimes."
   awards_text: "Sleuth received the 1971 Tony Award for Best Play, and received nominations for Best Direction of a Play (Clifford Williams) and Best Lighting Design (William Ritman). Anthony Quayle and Keith Baxter received the Drama Desk Award for Outstanding Performance. Sleuth also received the Mystery Writers of America Edgar Award for Best Play."
+synopsis:
+  text: "The ultimate game of cat and mouse is played out in a cozy English country house owned by a celebrated mystery writer."
+  source: "playbill"
+  url: "https://playbill.com/production/sleuth-music-box-theatre-vault-0000002605"
 awards:
   - id: "tony-1971-director-play-03"
     award: "tony"
@@ -325,7 +329,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/sleuth-music-box-theatre-vault-0000002605"
-  - id: "playbill-323234-1971-outstanding-performance-00"
+  - id: "playbill-323234-1971-outstanding-performance-01"
     award: "Outstanding Performance"
     year: 1971
     category: "Outstanding Performance"
@@ -548,5 +552,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sleuth (play)](https://en.wikipedia.org/wiki/Sleuth_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/sleuth-music-box-theatre-vault-0000002605): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323102"
 title: "The Passion of Josef D."
 slug: "the-passion-of-josef-d-1964"
@@ -575,6 +575,10 @@ wikipedia:
   summary: "The Passion of Josef D is a play by Paddy Chayefsky based on the life of Josef Stalin. It only had a short run on Broadway in 1964 despite being directed by Chayefsky himself and featuring a cast including Luther Adler and Peter Falk. This experience deterred Chayefsky from having his plays produced on Broadway for the rest of his career.  David Amram composed acappella vocal music for the play and hired two perfect pitch singers to get the ensemble started on key.  Tyrone Guthrie was scheduled to direct but when he became unavailable Chayefsky decided he would direct it himself, his first and last time directing. Many years later, when asked by original cast member Robert Aberdeen if he had any unproduced plays that he would consider having produced, Chayefsky replied, \"Bob, I'm not interested in theater.  There's no money in Theater.\" Jerome Robbins came in as a \"show doctor\" try to help to no avail.  David Amram said of the play, \"If Guthrie and not Chayefsky had directed it, we'd still be running.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

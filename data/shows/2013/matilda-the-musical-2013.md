@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330273"
 title: "Matilda the Musical"
 slug: "matilda-the-musical-2013"
@@ -2287,6 +2287,10 @@ wikipedia:
   summary: "Roald Dahl's Matilda, also known simply as Matilda and Matilda the Musical, is a musical with music and lyrics by Tim Minchin and a book by Dennis Kelly. It is based on the 1988 novel Matilda by Roald Dahl. The musical's narrative centres on Matilda Wormwood, a precocious five-year-old girl with the gift of telekinesis, who loves reading, overcomes obstacles caused by her family and school, and helps her teacher to reclaim her life. After a twelve-week trial run staged by the Royal Shakespeare Company (RSC) at Stratford-upon-Avon from November 2010 to January 2011, it received its West End premiere on 24 November 2011 at the Cambridge Theatre and its Broadway premiere on 11 April 2013 at the Shubert Theatre.\nMatilda the Musical has received widespread critical acclaim and box-office popularity, winning seven 2012 Olivier Awards, including Best New Musical—at the time, the highest number of such awards ever won by a single show. Cleo Demetriou, Kerry Ingram, Eleanor Worthington-Cox and Sophia Kiely shared a Laurence Olivier Award for Best Actress in a Leading Role in a Musical. Ten-year-old Worthington-Cox became the youngest winner of the award in any category. At the 2013 Tony …"
   plot: "Mrs. Wormwood gives birth to Matilda, but the new mother is only worried about a ballroom dancing contest she has missed. Similarly shallow, Mr. Wormwood—a used-car salesman and scam artist dismisses the child when he realizes she is a girl (\"Miracle\"). Five years later, Matilda is an avid reader and lives unhappily with her parents and her older brother Michael. The Wormwoods are oblivious to her genius and frequently mock and verbally abuse her. They prefer to watch TV over reading. Matilda adds some of her mother's peroxide to her father's hair oil, leaving Mr. Wormwood with bright green hair (\"Naughty\").\nAt the library, Matilda spends time with the kind librarian Mrs. Phelps and makes up a story about a world famous acrobat and escapologist who cannot have children. Out of despair, the couple decide to put on a show containing a very dangerous act (\"Once Upon a Time\"). Matilda has her first day at school (\"School Song\"). Her teacher Miss Honey instantly sees that Matilda is exceptionally intelligent and decides to request that Matilda be moved to the top class (\"Pathetic\"). However, the child-hating and tyrannical headmistress Miss Trunchbull dismisses Miss Honey's suggestion. Miss Trunchbull explains that Matilda is better off in Miss Honey's class. Miss Trunchbull doesn't feel that Matilda is ready to be in the top class. (\"The Hammer\")\nMatilda's father takes out his career frustration on Matilda, so she puts superglue around the rim of his hat. At school, Matilda is told of Miss Trunchbull's cruel punishments, including The Chokey: a tiny cupboard lined with sharp objects in which she locks disobedient children for hours (\"The Chokey Chant\"). After Matilda meets her best friend Lavender and saves their friend Nigel from Miss Truncbhull when he's accused of putting syrup on her chair, Miss Trunchubll throws their classmate Amanda Thripp over the fence by her hair as punishment for wearing pigtails. Later, Miss Honey meets Mrs. Wormwood and her dance partner Rudolpho. Mrs. Wormwood mocks Matilda's interest in books and intellect (\"Loud\"). Miss Honey is desperate to help Matilda but feels powerless to do so (\"This Little Girl\").\nContinuing her story, Matilda explains that the escapologist announces that their act is canceled because the acrobat is pregnant, but her sister refuses to cancel the show and refund tickets, and produces a contract legally binding them to perform the act or go to prison (\"The Great Day Arrived\"). At school, Miss Trunchbull attempts to accuse Matilda of eating a chocolate cake she had been saving, but quickly learns that the student who ate the cake was Bruce Bogtrotter. As punishment, she forces him to eat an entire chocolate cake as the rest of the students watch him, half of them anticipating that he'll eat the entire cake, while the others are doubtful (\"Bruce\"). Even though Bruce manages to finish the entire cake, Miss Trunchbull still sends him to The Chokey.\n\nMr. Wormwood advises the audience against reading in favour of watching television (\"Telly\"). Matilda's classmates sing about their hopes for the future (\"When I Grow Up\"). Matilda tells Mrs. Phelps more of the story of the acrobat and the escapologist. Legally bound by their contract, they perform their act. The acrobat is fatally injured, living just long enough to give birth to a girl. The acrobat asks her husband to take care of their daughter and love her. After giving birth, the acrobat dies from her injuries. The escapologist invites the acrobat's sister to move in and look after his daughter. The girl's aunt is secretly cruel to her niece. The aunt blames the girl for her sister's death (\"The Trick Started Well\").\nMr. Wormwood is pleased because he tricked his Russian customers (\"I'm So Clever\"). Matilda scolds him, so he locks her in her bedroom. Matilda continues the story of the acrobat and escapologist's daughter. The aunt locks her in the cellar, where the father finds her crying. Filled with rage, he goes to confront the …"
   awards_text: null
+synopsis:
+  text: "Matilda is an extraordinary girl with a vivid imagination and a sharp mind whose talents are constantly belittled by her cruel parents and headmistress. Dreaming of a better life for herself, she dares to take a stand against these oppressive forces and takes her destiny into her own hands."
+  source: "playbill"
+  url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
 awards:
   - id: "tony-2013-actor-musical-01"
     award: "tony"
@@ -2633,7 +2637,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
-  - id: "playbill-330273-2013-outstanding-set-design-00"
+  - id: "playbill-330273-2013-outstanding-set-design-01"
     award: "Outstanding Set Design"
     year: 2013
     category: "Outstanding Set Design"
@@ -2678,7 +2682,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970"
-  - id: "playbill-330273-2013-outstanding-book-of-a-musical-00"
+  - id: "playbill-330273-2013-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2013
     category: "Outstanding Book of a Musical"
@@ -3231,6 +3235,7 @@ Mr. Wormwood is pleased because he tricked his Russian customers ("I'm So Clever
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Matilda the Musical](https://en.wikipedia.org/wiki/Matilda_the_Musical) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

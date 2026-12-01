@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320512"
 title: "Professor Mamlock"
 slug: "professor-mamlock-1937"
@@ -258,6 +258,10 @@ wikipedia:
   summary: "Professor Mamlock is a theater play written by Friedrich Wolf in 1933. Portraying the hardships a Jewish doctor named Hans Mamlock experiences under the Hitler regime, it is one of the earliest works dealing with Nazi antisemitism."
   plot: "Before the May 1932 elections, in Mamlock's clinic.\nThe personnel and patients in the clinic discuss the political situation. Ruof and Hellpach support Adolf Hitler, while Hirsch and Seidel believe his rise to power will lead to war. Mamlock arrives and forbids conversation about politics in the institute.\n\n28 February 1933. Mamlock's house.\nRolf claims the Nazis staged the Reichstag fire; after a heated argument with his father, who disapproves of his political stance, Rolf must move out of the residence. Simon arrives and announces that the SA are searching the clinic for 'non-Aryan' doctors. The government decrees that all communists, pacifists, Jews and other opponents of the new regime will be banned from practicing medicine and holding other offices. Ruoff declares she will not be willing to work under a Jew; Hellpach leaves the clinic to join the SS.\n\nApril 1933. Mamlock's house.\nMamlock is not allowed to enter his clinic by law, while his daughter Ruth is attacked at school. Ruth and Ellen realize that their early, idealistic support of the Nazis was misguided. When Mamlock attempts to talk with Hellpach, who now runs the institute, he encounters a group of SA men who molest him. He returns home a broken man, carrying a Yellow badge.\n\nThe next day, in the clinic.\nA new government decree lifts the working ban from all veterans of the First World War. Mamlock and Hirsch return to the clinic. There, Hellpach announces that all 'non-Aryans' who are not subject to the decree will be dismissed. Simon loses his work. Mamlock is revolted by this, and demands justice. He organizes a petition in which he calls upon the government to treat all citizens equally. Hellpach is enraged, and demands from all other personnel to sign an affidavit according to which Mamlock is guilty of various crimes.  Mamlock is shocked to see that they all agree to do so – except Ruoff, who rejects her Nazi convictions. He realizes that his friends have abandoned him. Exasperated and despaired, Mamlock tells Inge that she and his son should fight for a better future. Then, he commits suicide."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

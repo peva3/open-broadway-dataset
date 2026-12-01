@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2794"
 title: "Me and Bessie"
 slug: "me-and-bessie-1975"
@@ -220,6 +220,10 @@ wikipedia:
   summary: "Me and Bessie is a musical revue about the life and career of blues singer Bessie Smith. The basically one-woman show, conceived and written by Will Holt and Linda Hopkins and performed by Hopkins, features songs by Lil Green, Clarence Williams, Henry Creamer, Andy Razaf, and Jimmy Cox, among others.\nIt originally was presented at Ford's Theatre in Washington, D.C. from November 1–17, 1974, then produced by the Center Theatre Group and staged by Robert Greenwald at the Mark Taper Forum from April 4 through May 3, 1975.\nThe Broadway production was directed by Greenwald, with special dance sequences choreographed by Lester Wilson for two characters, identified only as Man and Woman (Lester Wilson and Gerri Dean). Howlett Smith and Lenny Hambro were co-Musical Directors. Donald Harris was responsible for scenic design.\nFollowing two previews, it opened at the Ambassador Theatre on October 22, 1975. It transferred to the Edison Theatre on December 3, 1975 and remained there until December 5, 1976, running for a total of 453 performances. Between September 24 and its closing, it ran in repertory with Oh! Calcutta!\nIn and Around Town, a weekly critical guide for entertainment in New …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-2794-1976-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

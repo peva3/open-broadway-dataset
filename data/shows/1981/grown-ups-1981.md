@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323761"
 title: "Grown Ups"
 slug: "grown-ups-1981"
@@ -230,6 +230,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323761-1982-outstanding-new-play-00"
     award: "Outstanding New Play"

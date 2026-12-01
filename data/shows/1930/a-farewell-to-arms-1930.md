@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315145"
 title: "A Farewell to Arms"
 slug: "a-farewell-to-arms-1930"
@@ -327,6 +327,10 @@ wikipedia:
   summary: "A Farewell to Arms is a novel by American writer Ernest Hemingway, set during the Italian campaign of World War I. First published in 1929, it is a first-person account of an American, Frederic Henry, serving as a lieutenant (Italian: tenente) in the ambulance corps of the Italian Army. The novel describes a love affair between the American expatriate and an English nurse, Catherine Barkley.\nIts publication ensured Hemingway's place as a modern American writer of considerable stature. The book became his first best-seller and has been called \"the premier American war novel from [...] World War I\". The title was taken from a 16th‑century poem of the same name by the English dramatist George Peele.\nThe novel has been adapted a number of times: initially for the stage in 1930; as a film in 1932, and again in 1957; and as a three-part television miniseries in 1966. The film In Love and War, made in 1996, depicts Hemingway's life in Italy as an ambulance driver in events prior to his writing of A Farewell to Arms.\nSince 2025, A Farewell to Arms has been in the public domain."
   plot: "The novel is divided into five sections, or \"books\". Frederic Henry narrates the story in the first person."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

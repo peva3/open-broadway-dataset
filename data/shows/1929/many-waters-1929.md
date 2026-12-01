@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314163"
 title: "Many Waters"
 slug: "many-waters-1929"
@@ -295,6 +295,10 @@ wikipedia:
   summary: "Many Waters is a play by the Irish writer Monckton Hoffe. It was first performed in 1926 under the title The Unnamed Play lasting for one performance at the Stand Theatre in London. Revised and under its new title it enjoyed a much longer West End run at the Ambassadors Theatre, lasting for 313 performances between 18 July 1928 and 20 April 1929. The 1928 cast included Nicholas Hannen, Marda Vanne, Milton Rosmer, Reginald Denham, Aubrey Dexter and Robert Douglas in his West End debut. The title is from the expression \"Many waters cannot quench love\" (Song of Solomon 8:7)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

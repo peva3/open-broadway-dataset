@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322901"
 title: "Bus Stop"
 slug: "bus-stop-1955"
@@ -194,6 +194,10 @@ wikipedia:
   summary: "Bus Stop  is a 1955 play by American playwright William Inge. Produced on Broadway, it was nominated for four Tony Awards in 1956. It received major revivals in the United States and United Kingdom in 2010 and 2011.\nBus Stop was adapted as a 1956 film of the same name, directed by Joshua Logan and starring Marilyn Monroe and Don Murray; none of the original Broadway cast repeated their roles for the film. The play was also adapted as a 26-episode TV series which aired on ABC from 1961–1962. A special theater production broadcast from the Claremont Theater in California was aired in 1982 on HBO."
   plot: "The play is set in a diner about 25 miles west of Kansas City in early March 1955. A freak snowstorm has halted the bus, and the eight characters (five on the bus) have a weather-enforced layover in the diner from approximately 1 am to 5 am. Romantic or quasi-romantic relationships include Grace and Carl, Professor Lyman and Elma, and Cherie and Bo. Virgil and Will are the older authority figures outside the relationships."
   awards_text: null
+synopsis:
+  text: "On a snowy night in Kansas, a diner can be an oasis, a prison, a place to hide, or a place to discover yourself. When a bus is forced to take shelter from stormy weather outside, a mismatched group of dreamers and cowboys, waitresses and outcasts find unexpected warmth in one another. In William Inge’s 1955 classic, this great playwright of the Midwest gives voice to memorable characters who’ll linger like the perfect cup of diner coffee."
+  source: "playbill"
+  url: "https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641"
 awards:
   - id: "tony-1956-actress-featured-role-play-03"
     award: "tony"
@@ -494,5 +498,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

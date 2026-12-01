@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311567"
 title: "Escape: 6 Ways to Get Away (2)"
 slug: "escape-6-ways-to-get-away-2-2005"
@@ -163,6 +163,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

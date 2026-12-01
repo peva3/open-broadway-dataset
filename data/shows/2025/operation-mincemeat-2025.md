@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-operationmincemeat-2025-02-16"
 title: "Operation Mincemeat"
 slug: "operation-mincemeat-2025"
@@ -913,6 +913,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s 1943, and the Allied Forces are on the ropes. Luckily, they’ve got a trick up their sleeve. Well, not up their sleeve, per se, but rather inside the pocket of a stolen corpse. Equal parts farce, thriller, and Ian Fleming-style spy caper (with an assist from Mr. Fleming himself), Operation Mincemeat tells the wildly improbable and hilarious true story of the covert operation that turned the tide of WWII. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm, Thursday @7pm, Friday @7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm December 28–January 3: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Friday @7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm"
+  source: "playbill"
+  url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
 awards:
   - id: "tony-2025-best-musical-04"
     award: "tony"
@@ -1214,7 +1218,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
-  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-00"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-01"
     award: "Outstanding Direction of a Musical"
     year: 2025
     category: "Outstanding Direction of a Musical"
@@ -1289,7 +1293,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
-  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-00"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-04"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1304,7 +1308,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
-  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-01"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-05"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1319,7 +1323,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
-  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-02"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-06"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1334,7 +1338,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
-  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-03"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-07"
     award: "Outstanding Book of a Musical"
     year: 2025
     category: "Outstanding Book of a Musical"
@@ -1405,7 +1409,6 @@ flags:
 gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1646,13 +1649,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s 1943, and the Allied Forces are on the ropes. Luckily, they’ve got a trick up their sleeve. Well, not up their sleeve, per se, but rather inside the pocket of a stolen corpse. Equal parts farce, thriller, and Ian Fleming-style spy caper (with an assist from Mr. Fleming himself), Operation Mincemeat tells the wildly improbable and hilarious true story of the covert operation that turned the tide of WWII. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @2pm, Thursday @7pm, Friday @7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm December 21–27: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm December 28–January 3: Monday @7pm, Tuesday @7pm, Wednesday @2pm and 7:30pm, Friday @7:30pm, Saturday @2pm and 7:30pm, Sunday @2pm and 7:30pm
+
+*Synopsis from [Playbill](https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1662,6 +1666,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

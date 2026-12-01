@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323744"
 title: "Lunch Hour"
 slug: "lunch-hour-1980"
@@ -178,6 +178,10 @@ wikipedia:
   summary: "Lunch Hour is a 1962 British romantic comedy drama film directed by James Hill and starring Shirley Anne Field, Robert Stephens and Kay Walsh. Written by John Mortimer based on his 1960 one-act play of the same name, it is about a man and a woman who attempt to conduct their affair during their lunch hour, but are continually interrupted."
   plot: "A recently graduated art school designer at a wallpaper manufacturing company catches the eye of a married middle manager. They begin a workplace affair during their lunchtime breaks but their attempts to find privacy are continually thwarted.\nThe man eventually locates a small hotel where he books a room for just one hour, but feels the need to invent a hugely complicated tale to tell the hotel manageress about a troubled marriage and a wife travelling down from Scarborough for a heart-to-heart.\nThe still-suspicious hotel manageress continually interrupts the couple and, as the man tells the same story to his would-be lover, she starts to believe the fantasy and sees herself as the stay-at-home wife, ironing the man's shirts, and she starts to have sympathy with the wife. The couple then argue over the woman's imagined life, and when their hour in the hotel ends, they depart separately to return to their work roles. There, the man appears sullen and unhappy, while the woman smiles quietly to herself as she works."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323744-1981-outstanding-lighting-design-00"
     award: "Outstanding Lighting Design"

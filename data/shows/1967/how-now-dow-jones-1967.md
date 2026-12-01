@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5150"
 title: "How Now, Dow Jones"
 slug: "how-now-dow-jones-1967"
@@ -676,6 +676,10 @@ wikipedia:
   summary: "How Now, Dow Jones is a musical comedy by Academy Award winner Elmer Bernstein, Tony Award nominee Carolyn Leigh and Max Shulman. The original Broadway production opened in December 1967. A critically acclaimed revised version premiered off-Broadway in August 2009.\nHow Now, Dow Jones, set in Wall Street, follows Kate who announces the Dow Jones numbers. Her fiancé will not marry her until the Dow Jones Industrial Average hits 1,000."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actor-musical-02"
     award: "tony"

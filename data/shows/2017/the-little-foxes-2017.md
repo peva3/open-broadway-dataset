@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331695"
 title: "The Little Foxes"
 slug: "the-little-foxes-2017"
@@ -419,6 +419,10 @@ wikipedia:
   summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
   plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
   awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
+synopsis:
+  text: "Southern belle Regina Giddens and her brothers scheme to outwit Regina's husband Horace, who opposes their attempts to profit from a cotton factory in partnership with a Chicago businessman, in Lillian Hellman's look at the power of money to destroy lives."
+  source: "playbill"
+  url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
 awards:
   - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"
@@ -540,7 +544,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-distinguished-performance-00"
+  - id: "playbill-331695-2017-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2017
     category: "Distinguished Performance"
@@ -555,7 +559,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
+  - id: "playbill-331695-2017-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2017
     category: "Outstanding Revival of a Play"
@@ -570,7 +574,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
+  - id: "playbill-331695-2017-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2017
     category: "Outstanding Revival of a Play"
@@ -585,7 +589,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2017
     category: "Outstanding Featured Actress in a Play"
@@ -615,7 +619,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-outstanding-actress-in-a-play-00"
+  - id: "playbill-331695-2017-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2017
     category: "Outstanding Actress in a Play"
@@ -645,7 +649,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
-  - id: "playbill-331695-2017-outstanding-director-of-a-play-00"
+  - id: "playbill-331695-2017-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2017
     category: "Outstanding Director of a Play"
@@ -906,5 +910,6 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

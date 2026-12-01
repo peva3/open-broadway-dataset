@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322939"
 title: "Intermezzo"
 slug: "intermezzo-1957"
@@ -202,6 +202,10 @@ wikipedia:
   summary: "In music, an intermezzo (, Italian pronunciation: [interˈmɛddzo], plural form: intermezzi), in the most general sense, is a composition which fits between other musical or dramatic entities, such as acts of a play or movements of a larger musical work. In music history, the term has had several different usages, which fit into two general categories: the opera intermezzo and the instrumental intermezzo."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

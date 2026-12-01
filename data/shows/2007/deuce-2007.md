@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11367"
 title: "Deuce"
 slug: "deuce-2007"
@@ -379,6 +379,10 @@ wikipedia:
   summary: "Deuce is a play by Terrence McNally which ran on Broadway in 2007."
   plot: "Two former successful tennis partners, now retired, reunite to be honored at a women's quarterfinals match at the US Open. As the two women watch the match, they reminisce about athletes including Althea Gibson and Babe Didrikson Zaharias and complain about the lack of form and scanty dress of the players, while commentators Kelly Short and Ryan Becker share patter, and a starstruck middle-aged fan offers soliloquies about his idols."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2007-actress-play-03"
     award: "tony"

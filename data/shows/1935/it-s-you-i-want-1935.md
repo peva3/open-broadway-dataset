@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317886"
 title: "It's You I Want"
 slug: "it-s-you-i-want-1935"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "It's You I Want is a 1936 British comedy film directed by Ralph Ince and starring Seymour Hicks, Marie Lohr and Hugh Wakefield. It was written by Cyril Campion based on the 1935 play by Maurice Braddell and was made at Beaconsfield Studios with sets designed by Norman Arnold."
   plot: "Ladies man Victor Delaney rents his luxury apartment to fellow ne'er-do-well Otto Gilbert, who installs Melisande, his latest conquest. Otto's wife Constance arrives on the scene, followed by Melisande's husband, and a catalogue of farcial situations ensue."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

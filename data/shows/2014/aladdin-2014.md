@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330623"
 title: "Aladdin"
 slug: "aladdin-2014"
@@ -4542,6 +4542,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on the hit animated film, Disney's Aladdin tells the story of a street-smart urchin whose life changes suddenly when he meets a magical genie who can grant him three wishes. What he really wants is the hand of Princess Jasmine, but will that mean becoming something he's not? And can he elude the dangers that lurk around every corner? SCHEDULE: December 1–6: Tuesday @7pm, Wednesday @1pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 8–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 22–27: Tuesday @7pm, Wednesday @2pm and 7pm, Thursday @1pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 28–January 3: Monday @2pm, Tuesday @2pm and 7pm, Wednesday @2pm and 7pm, Thursday @1pm, Saturday @2pm and 7:30pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
 awards:
   - id: "tony-2014-actor-featured-role-musical-00"
     award: "tony"
@@ -4798,7 +4802,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
-  - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2014
     category: "Outstanding Featured Actor in a Musical"
@@ -4843,7 +4847,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
-  - id: "playbill-330623-2014-outstanding-book-of-a-musical-00"
+  - id: "playbill-330623-2014-outstanding-book-of-a-musical-01"
     award: "Outstanding Book of a Musical"
     year: 2014
     category: "Outstanding Book of a Musical"
@@ -4973,7 +4977,6 @@ flags:
 gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -5469,13 +5472,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on the hit animated film, Disney's Aladdin tells the story of a street-smart urchin whose life changes suddenly when he meets a magical genie who can grant him three wishes. What he really wants is the hand of Princess Jasmine, but will that mean becoming something he's not? And can he elude the dangers that lurk around every corner? SCHEDULE: December 1–6: Tuesday @7pm, Wednesday @1pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 8–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 22–27: Tuesday @7pm, Wednesday @2pm and 7pm, Thursday @1pm, Saturday @2pm and 7:30pm, Sunday @1pm and 6:30pm December 28–January 3: Monday @2pm, Tuesday @2pm and 7pm, Wednesday @2pm and 7pm, Thursday @1pm, Saturday @2pm and 7:30pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -5484,6 +5488,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

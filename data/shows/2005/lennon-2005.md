@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5562"
 title: "Lennon"
 slug: "lennon-2005"
@@ -531,6 +531,10 @@ wikipedia:
   summary: "Lennon is a musical with music and lyrics by John Lennon and book by Don Scardino, who also directed its premiere. The musical is about the life of Lennon and is notable for Scardino's choice to be almost exclusively based on Lennon's own words and to focus on Lennon's solo career, with no songs from the Lennon–McCartney catalogue.\nThe \"$7 million bio-musical\" first opened in San Francisco, California, in April 2005.  After what The Times described as \"a troubled try-out in San Francisco, a cancelled run in Boston and a radical rewrite\", it had 42 previews and 49 performances on Broadway at the Broadhurst Theatre from 14 August to 24 September 2005.  The role of Lennon is played by performers of both sexes and different ages and skin colours, an approach Scardino said was inspired by \"I Am the Walrus\" where Lennon writes, \"I am he, as you are he, as you are me, and we are all together.\" This use of multiple actors was scaled back after the San Francisco production, with the final rewrite having a single actor narrating Lennon's story.\nYoko Ono was actively involved in the production, retaining final script approval and requiring the show's Broadway producers to complete the script …"
   plot: null
   awards_text: null
+synopsis:
+  text: "John Lennon's life and songs after his Beatles heyday are explored in this jukebox musical, where he is depicted by performers of both sexes and different ages and ethnicities."
+  source: "playbill"
+  url: "https://playbill.com/production/lennon-broadhurst-theatre-vault-0000001993"
 awards: []
 source_material:
   work: null
@@ -539,7 +543,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -801,11 +804,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+John Lennon's life and songs after his Beatles heyday are explored in this jukebox musical, where he is depicted by performers of both sexes and different ages and ethnicities.
+
+*Synopsis from [Playbill](https://playbill.com/production/lennon-broadhurst-theatre-vault-0000001993).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -814,4 +818,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lennon (musical)](https://en.wikipedia.org/wiki/Lennon_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/lennon-broadhurst-theatre-vault-0000001993): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

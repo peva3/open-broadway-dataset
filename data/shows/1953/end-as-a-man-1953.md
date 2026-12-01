@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321196"
 title: "End as a Man"
 slug: "end-as-a-man-1953"
@@ -204,6 +204,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321196-1954-theatre-world-award-00"
     award: "Theatre World Award"

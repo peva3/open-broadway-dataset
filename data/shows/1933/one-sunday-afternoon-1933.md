@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314585"
 title: "One Sunday Afternoon"
 slug: "one-sunday-afternoon-1933"
@@ -226,6 +226,10 @@ wikipedia:
   summary: "One Sunday Afternoon may refer to:\n\nOne Sunday Afternoon (1933 film), an American pre-Code romantic comedy-drama film\nOne Sunday Afternoon (1948 film), a musical film"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

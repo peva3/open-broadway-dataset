@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5572"
 title: "Lew Leslie's Blackbirds"
 slug: "lew-leslie-s-blackbirds-1930"
@@ -192,6 +192,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

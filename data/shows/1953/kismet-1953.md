@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5455"
 title: "Kismet"
 slug: "kismet-1953"
@@ -1000,6 +1000,10 @@ wikipedia:
   summary: "Kismet is a musical adapted by Charles Lederer and Luther Davis from the play Kismet (1911) by Edward Knoblock, with lyrics and musical adaptation (as well as some original music) by Robert Wright and George Forrest. The music was mostly adapted from several pieces composed by Alexander Borodin. The story concerns a wily poet who talks his way out of trouble several times; meanwhile, his beautiful daughter meets and falls in love with the young caliph.\nThe musical was first produced on Broadway in 1953 and won the Tony Award for best musical in 1954. It was also successful in London's West End and has been given several revivals.  A 1955 film version was produced by Metro-Goldwyn-Mayer."
   plot: "Kismet is set in a fictional Baghdad in the times of The Arabian Nights."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1954-actor-musical-00"
     award: "tony"

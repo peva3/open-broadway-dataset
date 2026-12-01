@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thewiz-2024-03-31"
 title: "The Wiz"
 slug: "the-wiz-2024"
@@ -862,6 +862,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Based on L. Frank Baum’s children’s book, “The Wonderful Wizard of Oz”, The Wiz takes one of the world’s most enduring (and enduringly white) American fantasies, and transforms it into an all-Black musical extravaganza for the ages."
+  source: "playbill"
+  url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
 awards:
   - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
     award: "Outstanding Dancer in a Broadway Show"
@@ -878,7 +882,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
-  - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-01"
     award: "Outstanding Dancer in a Broadway Show"
     year: 2024
     category: "Outstanding Dancer in a Broadway Show"
@@ -938,7 +942,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
-  - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-00"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-01"
     award: "Theatre World Award"
     year: 2024
     category: "Theatre World Award"
@@ -963,7 +967,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1227,12 +1230,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Based on L. Frank Baum’s children’s book, “The Wonderful Wizard of Oz”, The Wiz takes one of the world’s most enduring (and enduringly white) American fantasies, and transforms it into an all-Black musical extravaganza for the ages.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1243,5 +1247,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

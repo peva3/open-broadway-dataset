@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317368"
 title: "Rocket to the Moon"
 slug: "rocket-to-the-moon-1938"
@@ -151,6 +151,10 @@ wikipedia:
   summary: "Rocket to the Moon is a 1938 play by the American playwright Clifford Odets. Originally produced by the Group Theatre at Broadway's Belasco Theatre, directed by Harold Clurman, starring Morris Carnovsky, Luther Adler and Eleanor Lynn."
   plot: "In 1938 New York City, a dentist finds his business and marriage failing as he embarks on a love affair with a young dental assistant."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

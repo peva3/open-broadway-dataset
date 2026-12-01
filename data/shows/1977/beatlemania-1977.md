@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2816"
 title: "Beatlemania"
 slug: "beatlemania-1977"
@@ -288,6 +288,10 @@ wikipedia:
   summary: "Beatlemania was a Broadway musical revue focused on the music of the Beatles as it related to the events and changing attitudes of the tumultuous 1960s. A \"rockumentary,\" advertised as \"Not the Beatles, but an incredible simulation,\" it ran from May 1977 to October 1979 for a total of 1,006 performances."
   plot: "Beatlemania took the form of a roughly chronological history of the Beatles via their music. A total of 29 songs were performed during the show. Other than some unscripted onstage banter, there was very little dialogue during the production, which consisted mostly of exact re-enactments of the Beatles' music. The multimedia production was notable for its extensive use of backdrops, projected images on multiple screens, film, newspaper headlines, and video footage to evoke the 1960s and iconic Beatle moments."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1978-lighting-designer-01"
     award: "tony"

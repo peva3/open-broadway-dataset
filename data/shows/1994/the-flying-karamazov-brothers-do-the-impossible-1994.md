@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324034"
 title: "The Flying Karamazov Brothers \"Do The Impossible\""
 slug: "the-flying-karamazov-brothers-do-the-impossible-1994"
@@ -150,6 +150,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

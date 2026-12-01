@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4034"
 title: "The Civil War"
 slug: "the-civil-war-1999"
@@ -862,6 +862,10 @@ wikipedia:
   summary: "The Civil War is a musical written by Gregory Boyd and Frank Wildhorn, with lyrics by Jack Murphy and music by Wildhorn. The musical centers on the American Civil War, with the musical numbers portraying the war through Union, Confederate, and slave viewpoints.  The musical was nominated for two Tony Awards, including the Tony Award for Best Musical.  Its styles include gospel, folk, country, rock, and rhythm and blues."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1999-musical-01"
     award: "tony"
@@ -1043,7 +1047,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
-  - id: "playbill-4034-1999-outstanding-lighting-design-00"
+  - id: "playbill-4034-1999-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 1999
     category: "Outstanding Lighting Design"
@@ -1058,7 +1062,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
-  - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 1999
     category: "Outstanding Featured Actress in a Musical"
@@ -1073,7 +1077,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
-  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"
@@ -1088,7 +1092,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
-  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 1999
     category: "Outstanding Featured Actor in a Musical"

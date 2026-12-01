@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311804"
 title: "An Almost Holy Picture"
 slug: "an-almost-holy-picture-2002"
@@ -274,6 +274,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311804-2002-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"

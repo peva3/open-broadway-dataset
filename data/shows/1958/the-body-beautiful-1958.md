@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3618"
 title: "The Body Beautiful"
 slug: "the-body-beautiful-1958"
@@ -662,6 +662,10 @@ wikipedia:
   summary: "The Body Beautiful is a musical with a book by Joseph Stein and Will Glickman, lyrics by Sheldon Harnick, and music by Jerry Bock.\nThe first collaboration by Harnick and Bock, and the only one to have a contemporary setting, its plot focuses on a wealthy Dartmouth College graduate who aspires to be a prize-winning boxer and the girl he loves who disapproves of his ambitions.  His fight manager must cope with uninspired fighters, two ex-wives and a new girlfriend.\nAfter a tryout at the Erlanger Theatre in Philadelphia, Pennsylvania, the Broadway production, directed by George Schaefer and choreographed by Herbert Ross, opened on January 23, 1958, at The Broadway Theatre, where it ran for 60 performances. The cast included Mindy Carson, Steve Forrest, Jack Warden, Barbara McNair, William Hickey, Brock Peters, and Alan Weeks.\nJournalist Dorothy Kilgallen and her husband Richard Kollmar co-produced the short-run musical, along with Albert W. Selden. Kilgallen, very visible due to her appearances as a panelist on network TV's What's My Line?, and her fellow panelists made mention of The Body Beautiful on various episodes of the game show during this time period.\nIn fact, during one …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

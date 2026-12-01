@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5069"
 title: "Herman Van Veen: All of Him"
 slug: "herman-van-veen-all-of-him-1982"
@@ -147,6 +147,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10764"
 title: "High Fidelity"
 slug: "high-fidelity-2006"
@@ -670,6 +670,10 @@ wikipedia:
   summary: "High Fidelity is a musical with music by Tom Kitt, lyrics by Amanda Green, and a book by David Lindsay-Abaire.\nBased primarily on the 1995 Nick Hornby novel of the same name, the plot focuses on Rob Gordon, a Brooklyn record shop owner in his thirties obsessed with making top five lists for everything, always observing rather than participating in life. When his girlfriend Laura leaves him, he goes through a painful re-evaluation of his life and lost loves (with a little help from his music) and he slowly learns that he has to grow up and let go of his self-centered view of the world before he can find real happiness.\nPremiering in Boston in 2006, the musical eventually moved to Broadway, opening on December 7, 2006, at the Imperial Theatre. The show received mixed reviews, and closed on December 17, 2006, after 18 previews and 13 performances.\nUpon closing, Broadway Licensing acquired the rights for stock and amateur performance rights."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2007-scenic-design-musical-02"
     award: "tony"

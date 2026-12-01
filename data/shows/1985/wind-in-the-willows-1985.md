@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2915"
 title: "Wind in the Willows"
 slug: "wind-in-the-willows-1985"
@@ -464,6 +464,10 @@ wikipedia:
   summary: "Wind in the Willows is a musical based on the novel of the same name, with music by William P. Perry, lyrics by Roger McGough and Perry, and a book by Jane Iredale.\nThe musical premiered in August 1983, at the Folger Theatre in Washington, D.C.\nThe Broadway production opened at the Nederlander Theatre on December 19, 1985, and closed after only four performances. Directed by Tony Stevens and choreographed by Margery Beddow, the cast featured Nathan Lane as Toad, David Carroll as Rat, Vicki Lewis as Mole, and P. J. Benjamin as Chief Weasel.\nWind in the Willows was nominated for two Tony Awards: Best Book of a Musical and Best Original Score."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-book-musical-03"
     award: "tony"

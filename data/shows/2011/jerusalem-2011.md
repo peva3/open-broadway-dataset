@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329902"
 title: "Jerusalem"
 slug: "jerusalem-2011"
@@ -547,6 +547,10 @@ wikipedia:
   summary: "Jerusalem (2009) is a play by Jez Butterworth; it opened in the Jerwood Theatre of the Royal Court Theatre in London. The production starred Mark Rylance as Johnny \"Rooster\" Byron and Mackenzie Crook as Ginger. After receiving rave reviews, its run was extended. In January 2010 it was transferred to the Apollo Theatre; it played on Broadway in the summer of 2011.\nThe play has achieved wide acclaim: it has been described as \"the greatest British play of the [21st] century\" and one of the \"best plays of all time\"."
   plot: "On St George's Day, morning of the local county fair in Wiltshire, Johnny \"Rooster\" Byron, local 'waster' and modern-day Pied Piper, is a wanted man. The council officials want to serve him an eviction notice, his young son wants him to take him to the fair, Troy Whitworth wants to give him a serious kicking, and a motley crew of mates want his ample supply of drugs and alcohol."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2011-actor-play-00"
     award: "tony"
@@ -683,7 +687,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
-  - id: "playbill-329902-2011-outstanding-actor-in-a-play-00"
+  - id: "playbill-329902-2011-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2011
     category: "Outstanding Actor in a Play"

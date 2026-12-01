@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6738"
 title: "Prettybelle"
 slug: "prettybelle-1971"
@@ -276,6 +276,10 @@ wikipedia:
   summary: "Prettybelle is a musical with a book and lyrics by Bob Merrill and music by Jule Styne. It was adapted from Jean Arnold's darkly comic novel Prettybelle: A Lively Tale of Rape and Resurrection (Dial Press, 1970). It starred Angela Lansbury, but never was produced on Broadway and closed in Boston in 1971."
   plot: "A spectral Folksinger sings the ballad of one Prettybelle Sweet...  In 1968: Prettybelle is writing her memoirs from an insane asylum (\"Manic-Depressives\"). She was the ladylike wife of Leroy Sweet, a bigoted sheriff in the Jim Crow South. He was blatantly unfaithful to her (\"You Ain't Hurtin' Your Ole Lady None\"), and when he suddenly dies, she ambivalently mourns him (\"To a Small Degree\"). Leroy's ghost returns (\"Back from the Great Beyond\"), and boasts of his hate crimes against African Americans. She is horrified (\"How Could I Know?\"), and attempts to make amends by writing checks to the NAACP and offering herself sexually to Mexicans and African American men (\"I Never Did Imagine\").  Prettybelle becomes involved with Mason Miller, a liberal lawyer (\"I Met a Man\").  As a result, the Ku Klux Klan attacks Prettybelle's house.  However, the local hippies help her clean her house up (\"God's Garden\").  But, then, at the climax, Mason shockingly betrays Prettybelle and she goes into hiding at the state asylum (\"Prettybelle\" reprise)."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

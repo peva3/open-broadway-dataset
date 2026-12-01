@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331282"
 title: "A View from the Bridge"
 slug: "a-view-from-the-bridge-2015"
@@ -421,6 +421,10 @@ wikipedia:
   summary: "A View from the Bridge is a play by American playwright Arthur Miller. It was first staged on September 29, 1955, as a one-act verse drama with A Memory of Two Mondays at the Coronet Theatre on Broadway. The run was unsuccessful, and Miller subsequently revised and extended the play to contain two acts; this version is the one with which audiences are most familiar. The two-act version premiered in the New Watergate theatre club in London's West End under the direction of Peter Brook on October 11, 1956.\nThe play is set in 1950s America, in an Italian-American neighborhood near the Brooklyn Bridge in New York. It employs a chorus and narrator in the character of Alfieri. Eddie, the tragic protagonist, has an improper love for, and almost an obsession with, Catherine, his wife Beatrice's orphaned niece, so he does not approve of her courtship of Beatrice's cousin Rodolpho. Miller's interest in writing about the world of the New York docks originated with an unproduced screenplay that he developed with Elia Kazan in the early 1950s (titled The Hook) that addressed corruption on the Brooklyn docks. Kazan later directed On the Waterfront, which dealt with the same subject."
   plot: "The action is narrated by Alfieri, who was raised in 1900s Italy but is now working as an American lawyer, thereby representing the \"Bridge\" between the two cultures."
   awards_text: null
+synopsis:
+  text: "Eddie Carbone, a Brooklyn laborer, holds family and honor above all else. He and his wife have raised a niece as their own. But his possessive love of his niece drives him to actions that betray his family and his ideals."
+  source: "playbill"
+  url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
 awards:
   - id: "tony-2016-actor-play-04"
     award: "tony"
@@ -572,7 +576,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
-  - id: "playbill-331282-2016-outstanding-actor-in-a-play-00"
+  - id: "playbill-331282-2016-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2016
     category: "Outstanding Actor in a Play"
@@ -587,7 +591,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
-  - id: "playbill-331282-2016-outstanding-actress-in-a-play-00"
+  - id: "playbill-331282-2016-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2016
     category: "Outstanding Actress in a Play"
@@ -602,7 +606,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
-  - id: "playbill-331282-2016-outstanding-director-of-a-play-00"
+  - id: "playbill-331282-2016-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2016
     category: "Outstanding Director of a Play"
@@ -617,7 +621,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
-  - id: "playbill-331282-2016-outstanding-revival-of-a-play-00"
+  - id: "playbill-331282-2016-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2016
     category: "Outstanding Revival of a Play"
@@ -874,6 +878,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

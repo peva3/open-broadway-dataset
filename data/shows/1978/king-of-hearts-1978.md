@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5449"
 title: "King of Hearts"
 slug: "king-of-hearts-1978"
@@ -518,6 +518,10 @@ wikipedia:
   summary: "King of Hearts is a 1978 musical with a book by Joseph Stein, lyrics by Jacob Brackman, and music by Peter Link, orchestrated by Bill Brohn. It is based on the 1966 anti-war cult film of the same name."
   plot: "Set in the fictional French town of DuTemps in September 1918, shortly before the end of World War I, its protagonist is Private Johnny Perkins, whose mission is to defuse a bomb intended to destroy the entire village. All the local residents have fled, leaving behind only the cheerful inmates of the insane asylum, who happily take over the town and proclaim Johnny their King of Hearts. The show raises the question of who is more insane, the asylum's patients or those who wage war."
   awards_text: null
+synopsis:
+  text: "An American soldier in World War I stays in a deserted French town which proves to be occupied by carefree, escaped inmates from the local asylum."
+  source: "playbill"
+  url: "https://playbill.com/production/king-of-hearts-minskoff-theatre-vault-0000002358"
 awards:
   - id: "tony-1979-actress-featured-role-musical-02"
     award: "tony"
@@ -841,5 +845,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King of Hearts (musical)](https://en.wikipedia.org/wiki/King_of_Hearts_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/king-of-hearts-minskoff-theatre-vault-0000002358): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

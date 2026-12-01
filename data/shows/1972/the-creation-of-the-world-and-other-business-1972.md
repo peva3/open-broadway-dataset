@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321728"
 title: "The Creation of the World and Other Business"
 slug: "the-creation-of-the-world-and-other-business-1972"
@@ -231,6 +231,10 @@ wikipedia:
   summary: "The Creation of the World and Other Business is a play by Arthur Miller first performed in 1972."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

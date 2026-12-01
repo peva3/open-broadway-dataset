@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322773"
 title: "The Innocents"
 slug: "the-innocents-1950"
@@ -143,6 +143,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1950-scenic-designer-00"
     award: "tony"

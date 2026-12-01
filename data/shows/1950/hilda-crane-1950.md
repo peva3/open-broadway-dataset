@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322786"
 title: "Hilda Crane"
 slug: "hilda-crane-1950"
@@ -172,6 +172,10 @@ wikipedia:
   summary: "Hilda Crane (also known as The Many Loves of Hilda Crane) is a 1956 American drama film made by 20th Century Fox. It was directed by Philip Dunne and produced by Herbert B. Swope Jr. from a screenplay adapted by Dunne from the play by Samson Raphaelson. The music score was by David Raksin and the cinematography by Joseph MacDonald. The film was made in Technicolor and Cinemascope.\nThe film stars Jean Simmons, Guy Madison, and Jean-Pierre Aumont, with Evelyn Varden and Peggy Knudsen."
   plot: "In the five years since she left Winona, her hometown, Hilda Crane has been divorced twice and acquired quite a dubious reputation. She returns from New York to a scolding mother, who hopes Hilda will have the good sense to marry successful builder Russell Burns and finally settle down.\nA former professor and lover, Jacques DeLisle, is still holding a grudge because Hilda left him for an athlete. Although she doesn't love Russell, she resists and resents Jacques' aggressive romantic advances. She accepts a proposal of marriage from Russell, who intends to build her a new house.\nWarned by a friend about Russell's possessive mother, including her way of feigning a heart condition, Hilda declines a $50,000 bribe from Mrs. Burns to leave town. She leaves the elderly woman slumped in a chair and proceeds to the church for the wedding. Mrs. Burns was not pretending this time, however, and has died.\nMonths later, still living in her mother-in-law's house, Hilda has begun to drink while Russell becomes indifferent to her and morose. A day comes when Hilda's mother castigates her again and she can't take any more. Hilda swallows a bottle of sleeping pills, intent on committing suicide. But she survives and is cheered by Russell's promise to restore their love and start building their new house."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

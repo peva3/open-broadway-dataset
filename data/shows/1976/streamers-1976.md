@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324604"
 title: "Streamers"
 slug: "streamers-1976"
@@ -188,6 +188,10 @@ wikipedia:
   summary: "Streamers is a play by David Rabe. It was included by Harold Bloom in his list of works constituting the Western Canon."
   plot: null
   awards_text: "Source: Playbill Vault\n\nAwards\n1976 Drama Desk Award for Outstanding Play\n1976 New York Drama Critics' Circle Award for Best American Play\nNominations\n1977 Tony Award for Best Play\n1977 Tony Award, Direction of a Play (Mike Nichols)\n1976 Drama Desk Award, Outstanding Actor in a Play (Peter Evans)\n1976 Drama Desk Award, Outstanding Director of a Play (Mike Nichols)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1977-director-play-03"
     award: "tony"

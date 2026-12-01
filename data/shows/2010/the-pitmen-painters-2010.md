@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329666"
 title: "The Pitmen Painters"
 slug: "the-pitmen-painters-2010"
@@ -389,6 +389,10 @@ wikipedia:
   summary: "The Pitmen Painters is a play by Lee Hall based on the Ashington Group of painters. Following a sellout run at both the Live Theatre, Newcastle upon Tyne in 2007 and its transfer to the Royal National Theatre, it returned to the National for a limited season before heading out on a UK Tour. A Broadway production opened on 30 September 2010 following previews from 14 September 2010 at the Samuel J. Friedman Theatre and played a limited run until 12 December 2010; it featured the original cast. The Pitmen Painters opened in London's West End in October 2011 at the Duchess Theatre. The Canadian premiere of The Pitmen Painters ran in February 2012 at Theatre Aquarius in Hamilton, Ontario."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Pitmen Painters tells the story of a group of Ashington coal miners who, in 1934, hire a professor to teach an evening class in art appreciation."
+  source: "playbill"
+  url: "https://playbill.com/productions/the-pitmen-paintersbroadway-samuel-j-friedman-theatre-2010"
 awards: []
 source_material:
   work: null
@@ -398,7 +402,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -606,12 +609,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Pitmen Painters tells the story of a group of Ashington coal miners who, in 1934, hire a professor to teach an evening class in art appreciation.
+
+*Synopsis from [Playbill](https://playbill.com/productions/the-pitmen-paintersbroadway-samuel-j-friedman-theatre-2010).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -620,4 +624,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pitmen Painters (play)](https://en.wikipedia.org/wiki/The_Pitmen_Painters_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/the-pitmen-paintersbroadway-samuel-j-friedman-theatre-2010): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

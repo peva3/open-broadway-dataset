@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11507"
 title: "Joe Egg"
 slug: "joe-egg-1985"
@@ -250,6 +250,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "A married couple struggle to deal with their disabled daughter, inventing conversations, characteristics and a full imaginary life for her as their own marriage falls apart."
+  source: "playbill"
+  url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
 awards:
   - id: "tony-1985-actor-play-01"
     award: "tony"
@@ -371,7 +375,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
-  - id: "playbill-11507-1985-outstanding-revival-00"
+  - id: "playbill-11507-1985-outstanding-revival-01"
     award: "Outstanding Revival"
     year: 1985
     category: "Outstanding Revival"
@@ -386,7 +390,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
-  - id: "playbill-11507-1985-outstanding-actor-in-a-play-00"
+  - id: "playbill-11507-1985-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1985
     category: "Outstanding Actor in a Play"
@@ -411,7 +415,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -591,12 +594,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A married couple struggle to deal with their disabled daughter, inventing conversations, characteristics and a full imaginary life for her as their own marriage falls apart.
+
+*Synopsis from [Playbill](https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876).*
 
 ## Data Gaps
 
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -605,5 +609,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

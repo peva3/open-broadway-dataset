@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312375"
 title: "Rowan Atkinson at the Atkinson"
 slug: "rowan-atkinson-at-the-atkinson-1986"
@@ -164,6 +164,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

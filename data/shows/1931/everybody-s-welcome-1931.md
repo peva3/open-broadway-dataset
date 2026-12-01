@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2201"
 title: "Everybody's Welcome"
 slug: "everybody-s-welcome-1931"
@@ -476,6 +476,10 @@ wikipedia:
   summary: "Everybody's Welcome is a musical comedy with a book by Lambert Carroll, lyrics by Irving Kahal, and music by Sammy Fain. The musical has two acts and a prologue. Based on Up Pops the Devil by Frances Goodrich and Albert Hackett, the musical's plot centers on an un-married couple, Ann Cathway and Steve Merrick, living in Greenwich Village. The musical is best known for originating the song \"As Time Goes By\", with music and lyrics by Herman Hupfeld. The song was part of the \"additional material\" provided for the musical by songwriters other than Kahal and Fain. It is the only music from this work that has not been lost.\nThe musical ran at the Shubert Theater in New York City from October 31, 1931, to February 13, 1932, for a total of 139 performances.  The musical starred Harriette Lake as Ann Cathway, Oscar Shaw as Steve Merrick, Ann Pennington as Louella Carroll, Jack Sheehan as Biny Hatfield and Frances Williams as Polly Bascom.  It was directed by William Mollison and choreographed by William Holbrook."
   plot: "Setting: The rehearsal hall in \"Biny\" Hatfield's Dancing Academy, New York City; a studio apartment in Greenwich Village; and Proxy's Theatre, Broadway.\nSteve, an aspiring novelist, is suffering from writer's block. His live-in girlfriend Ann is a former chorus girl who decides to go back to work on the stage in order to give her partner space to work on his writing. Both eventually come to suspect the other of having an affair. Eventually their problems resolve after Ann announces she is pregnant with their child."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

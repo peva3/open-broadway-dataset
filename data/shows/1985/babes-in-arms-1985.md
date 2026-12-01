@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-9343"
 title: "Babes in Arms"
 slug: "babes-in-arms-1985"
@@ -175,6 +175,10 @@ wikipedia:
   summary: "Babes in Arms is a 1937 coming-of-age musical comedy with music by Richard Rodgers, lyrics by Lorenz Hart, and book by Rodgers and Hart. It concerns a group of small-town Long Island teenagers who put on a show to avoid being sent to a work farm by the town sheriff. Several songs in Babes in Arms became pop standards, including the title song, \"Where or When\", \"The Lady Is a Tramp\", and \"My Funny Valentine\". The film version, released in 1939, starred Judy Garland and Mickey Rooney and was directed by Busby Berkeley."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

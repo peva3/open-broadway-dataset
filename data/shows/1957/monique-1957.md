@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321306"
 title: "Monique"
 slug: "monique-1957"
@@ -191,6 +191,10 @@ wikipedia:
   summary: "Monique is a drama in two acts and six scenes by Dorothy and Michael Blankfort that is based on the novel She Who Was No More by Boileau-Narcejac. It premiered on October 10, 1957, at The Playhouse on Rodney Square in Wilmington, Delaware. It transferred to Broadway's John Golden Theatre where it opened on October 22, 1957. A murder mystery thriller, the play was produced and directed by Shepard Traube and starred Denholm Elliott as Fernand Ravinel and Patricia Jessel as Dr. Monique Rigaud. The costumes were designed by Helene Pons."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4231"
 title: "The Desert Song"
 slug: "the-desert-song-1973"
@@ -469,6 +469,10 @@ wikipedia:
   summary: "The Desert Song is an operetta with music by Sigmund Romberg and book and lyrics by Oscar Hammerstein II, Otto Harbach and Frank Mandel. It was inspired by the 1925 uprising of the Riffs, a group of Berber fighters, against French colonial rule in Morocco. It was also inspired by stories of Lawrence of Arabia aiding native guerrillas. Many tales romanticizing Saharan North Africa were in vogue, including Beau Geste and The Son of the Sheik.\nOriginally titled \"Lady Fair\", after successful out-of-town tryouts in Wilmington, Delaware, and Boston, Massachusetts, the original Broadway production opened at the Casino Theatre on November 30, 1926, and ran for 471 performances. The piece enjoyed a London production and was revived on Broadway in 1946 and 1973.  In the 1980s, it was played regularly by the Light Opera of Manhattan and revived by the New York City Opera. It is a popular piece for community light opera groups.\nThe story is a version of plots such as The Scarlet Pimpernel, Zorro and later Superman, where a hero adopts a mild-mannered disguise to keep his true identity a secret. He loves a beautiful and spirited girl, who loves his hero persona but does not know his real …"
   plot: "French General Birabeau has been sent to Morocco to root out and destroy the Riffs, a band of desert rebels, who threaten the safety of the French outpost in the Moroccan desert.  Their dashing, daredevil leader is the mysterious \"Red Shadow\", a Frenchman. The Red Shadow, his Berber lieutenant, Sid El Kar, and their wealthy host, Ali Ben Ali, discuss the relative merits of the Eastern tradition of love for a harem of women (like having a garden full of fragrant flowers), and the Western ideal of loving one woman for life. Margot Bonvalet, a lovely, sassy French girl, is soon to be married at the French fort to Birabeau's right-hand man, Captain Fontaine.  Birabeau's son Pierre, in reality the Red Shadow, loves Margot, but pretends to be a milksop to preserve his secret identity.  Meanwhile, Benny, a reporter, and Susan, the girl who loves him, provide comic relief.\nMargot tells Pierre that she secretly yearns to be swept into the arms of some bold, dashing sheik, perhaps even the Red Shadow himself.  Pierre, as the Red Shadow, kidnaps Margot and declares his love for her.  To her surprise, Margot's mysterious abductor treats her with every Western consideration.  Benny and Susan are captured too.  When the Red Shadow comes face to face with General Birabeau, the old man challenges the rebel leader to a duel.  Of course Pierre will not kill his own father, so he refuses to fight, losing the respect of the Riffs.  Azuri, a sinuous and secretive native dancing girl, who knows the secret of the Red Shadow's true identity, might be persuaded to reveal the information if she could capture the attention of Captain Fontaine. Eventually, the Red Shadow's identity is discovered, a deal is struck with the Riffs, and Pierre and Margot live happily ever after."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6150"
 title: "My Favorite Year"
 slug: "my-favorite-year-1992"
@@ -797,6 +797,10 @@ wikipedia:
   summary: "My Favorite Year is a musical with a book by Joseph Dougherty, music by Stephen Flaherty, and lyrics by Lynn Ahrens. It is based on the 1982 film of the same name."
   plot: "In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live television variety show starring King Kaiser (a Sid Caesar-type). Signed for a guest appearance is Alan Swann (an Errol Flynn-type), a one-time movie idol whose career was disrupted by his addiction to alcohol and loose women. The task of keeping him sober and celibate until airtime falls to Benjy, who soon finds himself involved in a sequence of shenanigans. Various characters, including Benjy's pushy mother Belle Steinberg Carroca and Alan Swann's estranged daughter Tess, complicate Benjy's task. The other writers, Sy, Alice and Herb, add to the chaos."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1993-actor-musical-01"
     award: "tony"

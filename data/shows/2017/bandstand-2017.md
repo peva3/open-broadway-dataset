@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331414"
 title: "Bandstand"
 slug: "bandstand-2017"
@@ -867,6 +867,10 @@ wikipedia:
   summary: "Bandstand: The New American Musical (or simply Bandstand) is an original musical composed by Richard Oberacker with book and lyrics by Oberacker and Robert Taylor.\nThe first musical certified by the organization Got Your 6 tells the story of a group of veterans returning home to the United States after World War II.  Struggling to fit into their old lives while dealing with the lingering effects of the war – including post-traumatic stress and survivor's guilt – they form a band composed solely of veterans to compete in a national patriotic radio contest in New York City.  The winning song will be performed in a new Hollywood by the band, which will make them household names. This group of veterans play their hearts out while also providing post-war America a look into the effects the Second World War had on America's heroes.\nThe original production of Bandstand, directed by Andy Blankenbuehler and starring Laura Osnes, Corey Cott and Beth Leavel, premiered at the Paper Mill Playhouse in Millburn in October 2015 and opened on Broadway on April 26, 2017, closing on September 17, 2017."
   plot: "Newly back from the front lines, the young vet, pianist, and singer/songwriter Donny Novitski returns home from the war to Cleveland, Ohio in 1945, to find an America eager to get back to life (\"Just Like It Was Before\"). Unable to find a place in post-war Cleveland for himself, Donny hears of a National Radio Swing Band Competition in Tribute to the Troops, and hatches a plan to create a band composed entirely of fellow vets for a shot at instant fame and Hollywood fortune (\"Donny Novitski\"). With a statewide competition to win first, Donny puts his band together: Jimmy Campbell on saxophone and clarinet, Davy Zlatic on bass, Nick Radel on trumpet, Wayne Wright on trombone, and Johnny Simpson on drums (\"I Know a Guy\"). Each of the members of the band have struggled with the adjustment from military life to life at home, but they find friendship and commonality over this shared goal.\nFollowing their first performance (\"Ain't We Proud\"), Donny makes good on a promise to check in on Julia Trojan, the young widow of the man who had been his best friend in the war, Michael. Meanwhile, the vets in Donny's new band try desperately to readjust to civilian life (\"Proud Riff\"). As Julia prepares to host Donny for dinner in the hope of learning more about her husband's death, she confides in her mother, June Adams, that she just wants to be who she was before her husband's death (\"Who I Was\"). During dinner, Donny avoids discussing the death of Julia's husband. Later, haunted by the memories of war, the band members play their instruments, and Donny arrives at the church where Julia sings (\"Counterpoint/Pie Jesu\"). Impressed by her voice, Donny invites Julia to hear the band he's put together. Excitedly, Julia's mother hopes that all will soon be \"Just Like It Was Before (Reprise)\".\nAt the club, Donny invites Julia to sing a standard with the band (\"First Steps First\"). After the performance, Donny convinces a hesitant Julia to join the band, and they begin rehearsing in earnest (\"Breathe\") for their first gig together, trying out a new tune, \"You Deserve It\". When Donny's confidence in winning the competition falters, Julia offers him a journal of poems she has written. Inspired by Julia's take on post-war life, Donny composes a melody for one of her poems that he is convinced will win them the preliminary in Ohio which guarantees them a slot on the final broadcast in New York City. The Ohio broadcast is in full swing (\"Dwight Anson & Jean Ann\"), as the Donny Nova Band featuring Julia Trojan takes the stage with \"Love Will Come and Find Me Again\". The band wins the state preliminary, but are told they have to pay their own way to New York and are required to compete in a second round of elimination to secure their spot in the final broadcast. From disbelief and despair, Donny rallies his band of brothers with a vision of a world where they are recognized for their sacrifices and talents (\"Right This Way\").\n\nWith renewed determination that (\"Nobody\") tells them 'no', the Band begins playing every available club in Cleveland. Their growing number of fans celebrate that (\"The Boys Are Back\"). Julia and Donny continue their songwriting collaboration with (\"I Got a Theory\") about Cleveland itself, raising more money and hometown support. With the New York trip imminent, and the bond between them growing stronger, Julia presses Donny for the truth of her husband's death in battle. Horrified by the revelation that Donny accidentally caused Michael's death in a friendly fire incident, Julia abandons the band. After expressing her feelings to her mother, June tells Julia that sometimes (\"Everything Happens\") without reason or fault. After deep reflection, Julia returns to Donny with a new poem as an apology, which paints a raw and truthful portrait of Donny and the Band members: Johnny was severely injured and suffers from chronic pain, amnesia, and cognitive issues; Nick was a prisoner of war, giving him anger and trust issues; Davy liberated …"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2017-choreographer-00"
     award: "tony"
@@ -913,7 +917,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
-  - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-01"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2017
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -943,7 +947,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
-  - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2017
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1168,7 +1172,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
-  - id: "playbill-331414-2017-outstanding-orchestrations-00"
+  - id: "playbill-331414-2017-outstanding-orchestrations-02"
     award: "Outstanding Orchestrations"
     year: 2017
     category: "Outstanding Orchestrations"
@@ -1183,7 +1187,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
-  - id: "playbill-331414-2017-outstanding-orchestrations-01"
+  - id: "playbill-331414-2017-outstanding-orchestrations-03"
     award: "Outstanding Orchestrations"
     year: 2017
     category: "Outstanding Orchestrations"

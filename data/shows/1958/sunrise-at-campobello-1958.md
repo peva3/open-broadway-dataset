@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322957"
 title: "Sunrise at Campobello"
 slug: "sunrise-at-campobello-1958"
@@ -439,6 +439,10 @@ wikipedia:
   summary: "Sunrise at Campobello is a 1958 play by American producer and writer Dore Schary based on U.S. President Franklin Delano Roosevelt's struggle with polio. The film version was released in 1960."
   plot: "The play starred Ralph Bellamy as Roosevelt. Others in the cast included Henry Jones as Louis Howe, Mary Fickett as Eleanor Roosevelt; Anne Seymour as Sara Delano Roosevelt and, in his Broadway debut, James Earl Jones. Bellamy repeated his role in the film version of the play.\n\nCampobello Island was Roosevelt's summer home in New Brunswick, Canada. Early scenes in the play's actions take place there, where we see Roosevelt afflicted with paralysis of his legs, before the play's story shifts to Roosevelt's home in New York City, where he struggles to overcome the paralysis. The play ends with the 1924 Democratic National Convention speech, which catapulted him back into politics after an absence of several years.\nThe Scenic and Lighting Design were by Ralph Alswang; the costumes by Virginia Volland."
   awards_text: "Awards\n1958 Tony Award for Best Play\n1958 Tony Award for Best Actor in Play - Ralph Bellamy\n1958 Tony Award for Best Featured Actor in a Play - Henry Jones\n1958 Tony Award for Best Director - Smajo Salcin\nNominations\n1958 Tony Award for Best Featured Actress in a Play - Mary Fickett"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actor-play-00"
     award: "tony"

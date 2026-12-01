@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6160"
 title: "My One and Only"
 slug: "my-one-and-only-1983"
@@ -702,6 +702,10 @@ wikipedia:
   summary: "My One and Only is a musical with a book by Peter Stone and Timothy S. Mayer and music and lyrics by George and Ira Gershwin. The musical ran on Broadway and in the West End."
   plot: null
   awards_text: null
+synopsis:
+  text: "In 1927, aviator Billy Buck Chandler falls for English swimmer Edythe Herbert, yearns to become the first American to make a nonstop trans-Atlantic flight to Paris, and sings and dances to classic George and Ira Gershwin tunes."
+  source: "playbill"
+  url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
 awards:
   - id: "tony-1983-actor-musical-00"
     award: "tony"
@@ -913,7 +917,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
-  - id: "playbill-6160-1983-outstanding-choreography-00"
+  - id: "playbill-6160-1983-outstanding-choreography-02"
     award: "Outstanding Choreography"
     year: 1983
     category: "Outstanding Choreography"
@@ -984,7 +988,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1285,14 +1288,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In 1927, aviator Billy Buck Chandler falls for English swimmer Edythe Herbert, yearns to become the first American to make a nonstop trans-Atlantic flight to Paris, and sings and dances to classic George and Ira Gershwin tunes.
+
+*Synopsis from [Playbill](https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1302,5 +1306,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My One and Only (musical)](https://en.wikipedia.org/wiki/My_One_and_Only_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2045"
 title: "The Five O'Clock Girl"
 slug: "the-five-o-clock-girl-1927"
@@ -700,6 +700,10 @@ wikipedia:
   summary: "The Five O'Clock Girl is a musical with a book by Guy Bolton and Fred Thompson, music by Harry Ruby, and lyrics by Bert Kalmar. Set in New York City and South Hampton, Long Island, it focuses on wealthy Beekman Place playboy Gerald Brooks and impoverished shopgirl Patricia Brown, who become acquainted with each other via a series of anonymous five o'clock phone conversations.\nThe original Broadway production opened at the 44th Street Theatre on October 10, 1927. On April 16, 1928, it transferred to the Shubert Theatre, where it completed its total run of 280 performances on June 2. Directed by John Harwood and choreographed by Jack Haskell, it starred Oscar Shaw as Gerald Brooks, Mary Eaton as Patricia Brown, Pert Kelton as Susan Snow, and Danny Dare as Ronnie Webb. Costume design was by Charles LeMaire, and Norman Bel Geddes was the scenic designer.\nA West End production opened at the London Hippodrome on March 21, 1929.\nThe musical was staged at the Goodspeed Opera House in East Haddam, Connecticut and the Walnut Street Theatre in Philadelphia before returning to Broadway, where it ran for six previews and 14 performances at the Helen Hayes Theatre between January 22 and …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

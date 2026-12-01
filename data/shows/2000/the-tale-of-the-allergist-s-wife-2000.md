@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311576"
 title: "The Tale Of The Allergist's Wife"
 slug: "the-tale-of-the-allergist-s-wife-2000"
@@ -826,6 +826,10 @@ wikipedia:
   summary: "The Tale of the Allergist's Wife is a play by Charles Busch.\nIn his first play written for a mainstream audience, Busch explores the Upper West Side milieu of aspiring intellectual and middle-aged upper class matron Marjorie Taub, who lives comfortably with her doctor husband Ira in an expensively furnished condo near Zabar's and spends her days and evenings pursuing culture at various museums and the theatre. Her ongoing effort to improve her mind and soul has brought Marjorie to the conclusion she never will be more than mediocre, a feeling enhanced by her elderly mother's constant complaints about her shortcomings and her husband's altruistic dedication to serving the needs of the homeless. Following an emotional outburst in a Disney Store resulting in considerable breakage, Marjorie retires to the safety of her home to wallow in a mid-life crisis. Unexpectedly invading her depression is flamboyant childhood friend Lee who, much like The Man Who Came to Dinner, becomes entrenched in the Taub household as a seemingly permanent guest, not only drawing Marjorie out of her dark mood, but affecting her marriage as well.\nThe original Manhattan Theatre Club production opened on …"
   plot: null
   awards_text: "Outer Critics Circle Award for Outstanding Off-Broadway Play (nominee)\nOuter Critics Circle John Gassner Award for Outstanding Playwrighting (Charles Busch, winner)\nTony Award for Best Play (nominee)\nTony Award for Best Performance by a Leading Actress in a Play (Linda Lavin, nominee)\nTony Award for Best Performance by a Featured Actress in a Play (Michele Lee, nominee)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actress in a Play (Lavin, nominee)"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2001-actress-play-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323940"
 title: "Shirley Valentine"
 slug: "shirley-valentine-1989"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Shirley Valentine is a one-character play by Willy Russell. Taking the form of a monologue by a middle-aged, working class Liverpool housewife, it focuses on her life before and after a transforming holiday abroad."
   plot: "Wondering what has happened to her youth and feeling stagnant and in a rut, Shirley feels as if her family treats her more like a servant and she finds herself regularly alone and talking to the wall while preparing an evening meal of \"chips and egg\" for her emotionally distant husband. When her best friend wins a competition for two to Greece, she packs her bags, leaves a note on the cupboard door in the kitchen, and heads for a fortnight of rest and relaxation. In Greece, with just a little effort on her part, she rediscovers everything she had been missing about her existence in England. She finds so much happiness, in fact, that when the vacation is over she decides not to return, ditching her friend at the airport and going back to the hotel where she'd been staying to ask for a job and to live a newly self-confident life in which she is at last true to herself."
   awards_text: "Awards\n1988 Laurence Olivier Award for Best New Comedy\n1988 Laurence Olivier Award for Best Actress\n1989 Drama Desk Award for Outstanding Actress in a Play\n1989 Outer Critics Circle Award for Best Actress\n1989 Tony Award for Best Performance by a Leading Actress in a Play\n1989 Theatre World Award for Outstanding Broadway Debut\nNominations\n1989 Drama Desk Award for Outstanding New Play\n1989 Drama Desk Award for Outstanding Director of a Play\n1989 Tony Award for Best Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1989-actress-play-00"
     award: "tony"
@@ -422,7 +426,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
-  - id: "playbill-323940-1989-outstanding-actress-in-a-play-00"
+  - id: "playbill-323940-1989-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 1989
     category: "Outstanding Actress in a Play"

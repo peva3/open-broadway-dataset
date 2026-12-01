@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323243"
 title: "Lenny"
 slug: "lenny-1971"
@@ -507,6 +507,10 @@ wikipedia:
   summary: "Lenny is a 1971 play by Julian Barry about the life and career of American stand-up comedian Lenny Bruce. It opened on Broadway at the Brooks Atkinson Theatre on May 26, 1972; where it ran for 453 performances. Lead actor Cliff Gorman won a Tony Award and a Drama Desk Award for his portrayal of Bruce. The play was adapted into the 1974 film of the same name starring Dustin Hoffman.\nThe play's narrative is structured around controversial stand-up comedian Lenny Bruce's own nightclub routines, spanning from his early career in 1951 to his death from a drug overdose in 1966."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1972-actor-play-00"
     award: "tony"

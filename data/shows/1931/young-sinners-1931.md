@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316465"
 title: "Young Sinners"
 slug: "young-sinners-1931"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "Young Sinners is a comedic play by Elmer Harris that first premiered at the Morosco Theatre in New York on November 28, 1929. The three act play was first revived at the New Yorker Theatre on April 20, 1931. It was then revived again at the Ambassador Theatre in New York on March 6, 1933. The cast changed during each revival, but Dorothy Appleby played Constance Sinclair in the original and the two revivals. The 1931 film Young Sinners is based on the play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

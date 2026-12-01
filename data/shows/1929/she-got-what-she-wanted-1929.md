@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316071"
 title: "She Got What She Wanted"
 slug: "she-got-what-she-wanted-1929"
@@ -113,6 +113,10 @@ wikipedia:
   summary: "She Got What She Wanted is a 1930 American pre-Code early talking film comedy-drama directed by James Cruze and starring his actress wife Betty Compson. The film was made for Tiffany Pictures with Cruze and Compson having recently completed The Great Gabbo (1929)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

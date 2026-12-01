@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316464"
 title: "Peter Ibbetson"
 slug: "peter-ibbetson-1931"
@@ -362,6 +362,10 @@ wikipedia:
   summary: "Peter Ibbetson is a play by John N. Raphael based on George du Maurier's 1891 novel of the same name.  It debuted in London in 1915 for a single charity event performance, but did not receive a proper run in the West End until 1920. It ran on Broadway in 1917 and was revived on the New York stage in 1931."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

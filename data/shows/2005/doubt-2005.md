@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11450"
 title: "Doubt"
 slug: "doubt-2005"
@@ -627,6 +627,10 @@ wikipedia:
   summary: "Doubt, A Parable is a dramatic stage play written by American playwright John Patrick Shanley. Originally staged off-Broadway at the Manhattan Theatre Club on November 23, 2004, the production transferred to the Walter Kerr Theatre on Broadway in March 2005 and closed on July 2, 2006, after 525 performances and 25 previews. The play won the 2005 Pulitzer Prize for Drama and 2005 Tony Award for Best Play.\nIn 2008, the play was adapted as a feature film titled Doubt."
   plot: "The play is set in the fictional St. Nicholas Church School, in the Bronx, during the fall of 1964. It opens with a sermon by Father Flynn, a beloved and progressive parish priest, addressing the importance of uncertainty: \"Doubt can be a bond as powerful and sustaining as certainty.\" The school's principal, Sister Aloysius, a rigidly conservative nun who is vowed to her order, the Sisters of Charity, insists upon constant vigilance. During a meeting with a younger nun, Sister James, Aloysius reveals a deep mistrust toward her students, her fellow teachers, and society in general. Naïve and impressionable, James is easily upset by Aloysius's severe manner and harsh criticism.\nAloysius and Flynn are put into direct conflict when she learns from James that the priest had a one-to-one meeting with Donald Muller, St. Nicholas's first African-American student. Mysterious circumstances lead her to believe that sexual misconduct occurred. In a private meeting, purportedly regarding the Christmas pageant, Aloysius, in the presence of  James, openly confronts Flynn with her suspicions. He angrily denies wrongdoing by insisting that he was disciplining Donald for drinking altar wine and claims to have been protecting the boy from harsher punishment. James is relieved by the explanation. Flynn's next sermon is on the evils of gossip.\nAloysius, dissatisfied with Flynn's story, meets with Donald's mother, Mrs. Muller. Despite Aloysius's attempts to shock her, Mrs. Muller says she supports her son's relationship with Flynn. She ignores Aloysius's accusations. Before departing, she hints that Donald may be \"that way\", which may cause her husband to be beating him.\nFlynn eventually threatens to remove Aloysius from her position if she does not back down. Aloysius informs him that she phoned the last parish to which he was assigned and that she discovered a history of past infringements. After declaring his innocence, the priest begins to plead with her, but she blackmails him and demands that he resign immediately, or she will publicly disgrace him with his history. Disgusted, she leaves the office. Flynn calls the bishop to apply for a transfer, and is subsequently promoted to pastor of a nearby parochial school.\nAfter hearing the news, Aloysius reveals to Sister James that the decisive phone call to Flynn's previous parish was a fabrication and that she has no evidence of past wrongdoing. As a result, Aloysius is left with ambiguous doubt, and the audience is left to wonder if the doubt is in either herself or the Church. With no proof of Father Flynn's guilt or innocence, the audience is left with its own doubt."
   awards_text: null
+synopsis:
+  text: "Sister Aloysius, the prickly principal of a Catholic school in a working-class part of the Bronx, is feared by students and colleagues alike. But when she suspects nefarious relations between the charismatic priest Father Flynn and a student, she’s forced to wrestle with what’s fact, what’s fiction, and how much she’ll risk to expose the difference—all the while wrestling with her own bone-deep doubts."
+  source: "playbill"
+  url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
 awards:
   - id: "tony-2005-actor-play-04"
     award: "tony"
@@ -868,7 +872,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
@@ -883,7 +887,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-new-broadway-play-00"
+  - id: "playbill-11450-2005-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2005
     category: "Outstanding New Broadway Play"
@@ -898,7 +902,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-actor-in-a-play-00"
+  - id: "playbill-11450-2005-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 2005
     category: "Outstanding Actor in a Play"
@@ -913,7 +917,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-actress-in-a-play-00"
+  - id: "playbill-11450-2005-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2005
     category: "Outstanding Actress in a Play"
@@ -928,7 +932,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-02"
     award: "Outstanding Featured Actress in a Play"
     year: 2005
     category: "Outstanding Featured Actress in a Play"
@@ -943,7 +947,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
-  - id: "playbill-11450-2005-outstanding-director-of-a-play-00"
+  - id: "playbill-11450-2005-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2005
     category: "Outstanding Director of a Play"
@@ -1248,6 +1252,7 @@ After hearing the news, Aloysius reveals to Sister James that the decisive phone
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doubt: A Parable](https://en.wikipedia.org/wiki/Doubt%3A_A_Parable) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

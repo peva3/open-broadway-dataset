@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318329"
 title: "Success Story"
 slug: "success-story-1932"
@@ -153,6 +153,10 @@ wikipedia:
   summary: "Success Story was a 1932 Broadway three-act drama written by John Howard Lawson, \nproduced by the Group Theatre and staged by Lee Strasberg with Scenic design by\nMordecai Gorelik. It ran for 121 performances from September 26, 1932, to January 1933 at the \nMaxine Elliott's Theatre. This was actor Russell Collins' Broadway debut. Actors\nWilliam Challee and Ruth Nelson were a married couple."
   plot: "In 1928 young Sol Ginsberg joins a Madison Avenue advertising agency. Formerly a radical idealist his \nphilosophy changes to money as being the culmination of the American Dream. He starts to compromise his former \nideals to advance his career, risking losing the faith of his childhood sweetheart and in himself."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5633"
 title: "Little Johnny Jones"
 slug: "little-johnny-jones-1982"
@@ -403,6 +403,10 @@ wikipedia:
   summary: "Little Johnny Jones is a musical by George M. Cohan.  The show introduced Cohan's tunes \"Give My Regards to Broadway\" and \"The Yankee Doodle Boy.\" The Johnny Jones character was inspired by real-life  Hall of Fame jockey Tod Sloan."
   plot: "Settings: Act I - Courtyard of Cecil Hotel, London; Act II - American Line dock at Southampton; Act III - Chinatown, San Francisco\nA brash, patriotic American jockey, Johnny Jones, goes to England to ride his horse, Yankee Doodle, in the English Derby. Jones falls in love with Goldie Gates, a San Francisco copper heiress, who follows him to Britain, disguising herself as a man to discover if Jones really loves her. Anthony Anstey, an American who runs a Chinese gambling establishment in San Francisco, offers Jones a bribe to lose the race deliberately, but he refuses. After Jones loses, Anstey spreads rumors that he threw the race intentionally. Jones' detective, pretending to be a drunkard, searches for evidence to clear Johnny's name and finds out that it was Anstey that framed Jones. Jones tells his friends who are returning to America, \"Give My Regards to Broadway,\" but he stays in London to try to regain his reputation. Jones returns to America with his name cleared, eager to propose marriage to Goldie, but he finds that Anstey has kidnapped her. He and his detective search for her in San Francisco's Chinatown, eventually finding her."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311682"
 title: "Russell Simmons Def Poetry Jam"
 slug: "russell-simmons-def-poetry-jam-2002"
@@ -390,6 +390,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311682-2003-unique-theatrical-experience-00"
     award: "Unique Theatrical Experience"

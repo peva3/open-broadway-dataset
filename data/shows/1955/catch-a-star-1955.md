@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3898"
 title: "Catch a Star"
 slug: "catch-a-star-1955"
@@ -432,6 +432,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1956-actress-featured-role-musical-02"
     award: "tony"

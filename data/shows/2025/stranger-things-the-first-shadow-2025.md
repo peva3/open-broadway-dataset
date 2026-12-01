@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-strangerthingsthefirstshadow-2025-03-30"
 title: "Stranger Things: The First Shadow"
 slug: "stranger-things-the-first-shadow-2025"
@@ -1305,6 +1305,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Hawkins, 1959: a regular town with regular worries. Young Jim Hopper’s car won’t start, Bob Newby’s sister won’t take his radio show seriously and Joyce Maldonado just wants to graduate and get the hell out of town. When new student Henry Creel arrives, his family finds that a fresh start isn’t so easy… and the shadows of the past have a very long reach. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 22–27: Tuesday @7pm, Wednesday @1pm and 7pm, Thursday @1pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm"
+  source: "playbill"
+  url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
 awards:
   - id: "tony-2025-best-performance-by-an-actor-in-a-leading-role-in-a-play-05"
     award: "tony"
@@ -1606,7 +1610,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
-  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-00"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-02"
     award: "Outstanding Direction of a Play"
     year: 2025
     category: "Outstanding Direction of a Play"
@@ -1621,7 +1625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
-  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-01"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-03"
     award: "Outstanding Direction of a Play"
     year: 2025
     category: "Outstanding Direction of a Play"
@@ -1692,7 +1696,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -2005,13 +2008,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Hawkins, 1959: a regular town with regular worries. Young Jim Hopper’s car won’t start, Bob Newby’s sister won’t take his radio show seriously and Joyce Maldonado just wants to graduate and get the hell out of town. When new student Henry Creel arrives, his family finds that a fresh start isn’t so easy… and the shadows of the past have a very long reach. SCHEDULE: December 1–20: Tuesday @7pm, Wednesday @7pm, Thursday @7pm, Friday @7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 22–27: Tuesday @7pm, Wednesday @1pm and 7pm, Thursday @1pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm December 28–January 3: Monday @7pm, Tuesday @7pm, Wednesday @1pm and 7pm, Saturday @1pm and 7pm, Sunday @1pm and 7pm
+
+*Synopsis from [Playbill](https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -2022,6 +2026,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

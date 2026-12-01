@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321777"
 title: "The Island"
 slug: "the-island-1974"
@@ -128,6 +128,10 @@ wikipedia:
   summary: "The Island is a play written by Athol Fugard, John Kani, and Winston Ntshona.\nThe apartheid-era drama, inspired by a true story, is set in an unnamed prison clearly based on South Africa's notorious Robben Island prison, where Nelson Mandela was held for twenty-seven years. The Island focuses on two cellmates, one whose successful appeal means that his release draws near and one who must remain in prison for many years to come. They spend their days performing futile physical labour and nights rehearsing in their cell for a performance of Sophocles' Antigone in front of the other prisoners. One takes the part of Antigone, who defies the laws of the state to bury her brother, and the other takes the part of her uncle Creon, who sentences her to die for her crime of conscience. The play draws parallels between Antigone's situation and the situation of black political prisoners. Tensions arise as the performance approaches, especially when one of the prisoners learns that he has won an early release and the men's friendship is tested."
   plot: "John and Winston share a prison cell on an unnamed Island. After another day of hard labour and having been forced to run while shackled and then beaten, they return to their cell. They tend each other's wounds, share memories of times at the beach and rehearse for the prisoner-performed concert which is imminent. They are going to perform a scene from an abridged version of Antigone by Sophocles. John will play Creon and Winston will play Antigone.\nWhen he sees himself in his costume, Winston tries to pull out of playing a female role, fearing he will be humiliated. John is called to the governor's office. He returns with news that his appeal was successful and his ten-year sentence has been commuted to three years: he will be free in three months. Winston is happy for him. As they imagine what leaving prison and returning home will be like, Winston begins to unravel. He doubts why he ever made a stand against the regime, why he even exists. Having said it, he experiences a catharsis, and accepts that he must endure.\nThe final scene is their performance of Antigone. After John-as-Creon sentences Winston-as-Antigone to be walled up in a cave for having defied him and done her duty towards her dead brother, Winston pulls off Antigone's wig and yells \"Gods of Our Fathers! My Land! My Home! Time waits no longer. I go now to my living death, because I honored those things to which honour belongs\". The final image is of John and Winston, chained together once more, running hard as the siren wails."
   awards_text: null
+synopsis:
+  text: "John and Winston are political prisoners on South Africa’s infamous Robben Island, spending their days toiling at grueling, futile tasks in the prison’s quarry. At night, they secretly rehearse a two-man version of Antigone and find solace and strength in their burgeoning friendship. The Island is at once a sobering glimpse into the social, physical, and psychological wounds of Apartheid; a lesson in the complex work of liberation; and a testament to the transformative power of theatre."
+  source: "playbill"
+  url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
 awards:
   - id: "playbill-321777-1975-outstanding-actor-in-a-play-00"
     award: "Outstanding Actor in a Play"
@@ -144,7 +148,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-island-edison-theatre-vault-0000013407"
-  - id: "playbill-321777-1975-outstanding-actor-in-a-play-00"
+  - id: "playbill-321777-1975-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1975
     category: "Outstanding Actor in a Play"
@@ -377,4 +381,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Island (play)](https://en.wikipedia.org/wiki/The_Island_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-island-edison-theatre-vault-0000013407): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

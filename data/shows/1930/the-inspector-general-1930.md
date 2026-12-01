@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314159"
 title: "The Inspector General"
 slug: "the-inspector-general-1930"
@@ -275,6 +275,10 @@ wikipedia:
   summary: "The Inspector General may refer to:\n\nan alternate title of The Government Inspector, an 1842 play written by Nikolai Gogol\nThe Inspector General (1949 film), a comedy based on Gogol's play and starring Danny Kaye\nThe Inspector General (1933 film), a Czech historical comedy film based on Gogol's play"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

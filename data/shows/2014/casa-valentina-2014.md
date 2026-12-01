@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330822"
 title: "Casa Valentina"
 slug: "casa-valentina-2014"
@@ -420,6 +420,10 @@ wikipedia:
   summary: "Casa Valentina is a 2014 American play written by Harvey Fierstein which premiered on Broadway in April 2014 and opened in London in September 2015. It tells the story of men who spend weekends at a resort in the Catskill mountains, dressed as women."
   plot: "Casa Valentina is a small hotel in the resort area of the Catskill Mountains in New York. In the early 1960s, Casa Valentina has, as guests, heterosexual men who dress and act as women. They are faced with a decision whether to become an official organization."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2014-actor-featured-role-play-01"
     award: "tony"

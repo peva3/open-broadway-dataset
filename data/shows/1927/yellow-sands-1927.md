@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315203"
 title: "Yellow Sands"
 slug: "yellow-sands-1927"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Yellow Sands is a play which opened at the Haymarket Theatre, London on 3 November 1926, where it ran for 610 performances, and at the Fulton Theatre, New York City on 10 September 1927, where it ran for 25 performances, closing in October 1927.\nYellow Sands was written by Eden Phillpotts and his daughter Adelaide Phillpotts, produced by Sir Barry Jackson and directed by H. K. Ayliff.\nThe production marked the London debut of Sir Ralph Richardson.\nIt was adapted for a film, Yellow Sands, in 1938."
   plot: "A wealthy dying woman's relatives gather, unaware that they have all been cut out of her will."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323040"
 title: "The Devil's Advocate"
 slug: "the-devil-s-advocate-1961"
@@ -304,6 +304,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1961-actor-play-02"
     award: "tony"

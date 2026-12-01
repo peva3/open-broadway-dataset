@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6227"
 title: "The New Moon"
 slug: "the-new-moon-1928"
@@ -891,6 +891,10 @@ wikipedia:
   summary: "The New Moon is an operetta with music by Sigmund Romberg, lyrics by Oscar Hammerstein II and book by Oscar Hammerstein II, Frank Mandel, and Laurence Schwab. The show was the third in a string of Broadway hits for Romberg (after The Student Prince (1924) and The Desert Song (1926)) written in the style of Viennese operetta. Set around the time of the French Revolution, the story centers on a young French aristocrat in disguise, who has fled his country and falls in love with the daughter of a prominent New Orleans planter.\nIt premiered in Philadelphia in 1927 and played on Broadway in 1928. It spawned a number of revivals and two film adaptations, and it remains popular with light opera companies. The piece turned out to be \"Broadway's last hit operetta\", as World War II and the Golden Age of musicals approached, heralding a change in musical theatre genres."
   plot: "Robert is a young French aristocrat whose revolutionist inclinations force him to flee his country. Under an assumed name, he sells himself as a bond-servant to planter and ship-owner Monsieur Beaunoir and his family in New Orleans in 1792. Because the Paris police are looking everywhere for him, Robert cannot tell Beaunoir or Beaunoir's beautiful daughter Marianne, with whom he has fallen in love, that he is of noble blood. Eventually he is tracked down by Vicomte Ribaud, the detective villain, and put aboard a ship, the New Moon, so that he can be returned to France. Robert thinks he has been betrayed by Marianne, who has gained her father's consent to travel on the same ship, pretending that she is in love with the ship's captain, Duval. A mutiny occurs, and Robert and the bond-servants come into power. Everyone goes ashore on the Isle of Pines, and a new republic is founded.\nThe republic flourishes under Robert's guidance, but Marianne, her pride hurt, at first refuses to marry Robert. French ships arrive, apparently to reclaim the island. Vicomte Ribaud expects them to conquer the island for the King of France. But the French Commander reveals that there has been a revolution in France, and that all aristocrats must die unless they renounce their titles. Ribaud, a Royalist, heads for execution, but republican Robert renounces his title. All ends happily for him and Marianne."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11476"
 title: "Prymate"
 slug: "prymate-2004"
@@ -272,6 +272,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-11476-2004-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

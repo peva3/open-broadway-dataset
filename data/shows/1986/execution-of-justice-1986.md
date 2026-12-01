@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323866"
 title: "Execution of Justice"
 slug: "execution-of-justice-1986"
@@ -497,6 +497,10 @@ wikipedia:
   summary: "Execution of Justice is an ensemble play by Emily Mann chronicling the case of Dan White, who assassinated San Francisco mayor George Moscone and openly gay city supervisor Harvey Milk in November 1978. The play was originally commissioned by the Eureka Theatre Company, but premiered at Arena Stage on May 10, 1985.\nIn the play, the trial itself is on trial in the court of theater, and is found guilty of a miscarriage of justice. In the actual trial, White was convicted only of a lesser charge of voluntary manslaughter, rather than two counts of first-degree murder; he was sentenced to less than eight years in prison. The dialogue mentions the urban legend that White's defense strategy was primarily the so-called \"Twinkie defense\"—painting his junk food consumption as a significant factor in his capacity for murder.\nThe play's Broadway premiere was on March 13, 1986. John Spencer played the role of Dan White. Also among the cast were Wesley Snipes, Stanley Tucci, Mary McDonnell, and Earle Hyman. The set was designed by Ming Cho Lee, costumes by Jennifer von Mayrhauser, lighting by Pat Collins."
   plot: null
   awards_text: "Execution of Justice won the HBO New Plays USA award, the Helen Hayes Award, the Bay Area Critics Circle Award. It was nominated for a Drama Desk and Outer Critics Circle Award."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323866-1986-outstanding-new-play-00"
     award: "Outstanding New Play"

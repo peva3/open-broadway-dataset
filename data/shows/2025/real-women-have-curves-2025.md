@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-realwomenhavecurves-2025-04-06"
 title: "Real Women Have Curves"
 slug: "real-women-have-curves-2025"
@@ -626,6 +626,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Ana García dreams of flying away. But when her family’s East Los Angeles garment business receives a make-or-break order for 200 dresses, Ana finds herself juggling her own ambitions, her mother Carmen’s expectations, and a community of women all trying to make it work against the odds."
+  source: "playbill"
+  url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
 awards:
   - id: "tony-2025-best-original-score-music-and-or-lyrics-written-for-the-theatre-04"
     award: "tony"
@@ -807,7 +811,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
-  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-00"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2025
     category: "Distinguished Performance"
@@ -877,7 +881,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -1121,12 +1124,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Ana García dreams of flying away. But when her family’s East Los Angeles garment business receives a make-or-break order for 200 dresses, Ana finds herself juggling her own ambitions, her mother Carmen’s expectations, and a community of women all trying to make it work against the odds.
+
+*Synopsis from [Playbill](https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -1137,6 +1141,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

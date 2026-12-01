@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11378"
 title: "Journey's End"
 slug: "journey-s-end-2007"
@@ -377,6 +377,10 @@ wikipedia:
   summary: "Journey's End is a 1928 dramatic play by English playwright R. C. Sherriff, set in the trenches near Saint-Quentin, Aisne, towards the end of the First World War. The story plays out in the officers' dugout of a British Army infantry company from 18 to 21 March 1918, providing a glimpse of the officers' lives in the last few days before Operation Michael.\nThe play was first performed at the Apollo Theatre in London by the Incorporated Stage Society on 9 December 1928, starring a young Laurence Olivier, and soon moved to other West End theatres for a two-year run. It was included in Burns Mantle's The Best Plays of 1928–1929. The piece quickly became internationally popular, with numerous productions and tours in English and other languages. A 1930 film version was followed by other adaptations, and the play set a high standard for other works dealing with similar themes, and influenced playwrights including Noël Coward. It was Sherriff's seventh play. He considered calling it Suspense or Waiting, but eventually found a title in the closing line of a chapter of an unidentified book, \"It was late in the evening when we came at last to our journey's end.\""
   plot: "Monday, 18 March 1918: evening. In the British trenches facing Saint-Quentin, Captain Hardy converses with Lieutenant Osborne, an older man and public school master, who has come to relieve him. Hardy jokes about the behaviour of Captain Stanhope, who has turned to alcohol to cope with the stress that the war has caused him. While Hardy jokes, Osborne defends Stanhope and describes him as \"the best company commander we've got\".\nPrivate Mason, a servant cook, often forgets about ingredients and key parts of the food that he prepares for the officers. He is really part of the infantry but the company has let him be a part-time cook.\nSecond Lieutenant Trotter is an overweight officer commissioned from the ranks who likes his food; he cannot stand the war and counts down each hour that he serves in the front line by drawing circles onto a piece of paper and then colouring them in.\nSecond Lieutenant James \"Jimmy\" Raleigh is a young and naive officer who joins the company. Raleigh knew Stanhope from school, where Stanhope was skipper at rugby; Raleigh refers to Stanhope as Dennis. He also has a sister whom Stanhope is dating.\nRaleigh admits that he requested to be sent to Stanhope's company. Osborne hints to Raleigh that Stanhope will not be the same person he knew from school, as the experiences of war have changed him; however, Raleigh does not seem to understand.\nStanhope is angry that Raleigh has been allowed to join him and describes the boy as a hero-worshipper. As Stanhope is in a relationship with Raleigh's sister Madge, he is concerned that Raleigh will write home and inform his sister of Stanhope's drinking. Stanhope tells Osborne that he will censor Raleigh's letters so this will not happen; Osborne does not approve.\nStanhope has a keen sense of duty and feels that he must continue to serve rather than take leave to which he is entitled. He criticises another soldier, Second Lieutenant Hibbert, whom he thinks is faking neuralgia in the eye so that he can be sent home instead of continuing fighting.\nOsborne puts a tired and somewhat drunk Stanhope to bed. Stanhope, as well as the other officers, refers to Osborne as \"Uncle\".\n\nTuesday, 19 March 1918: morning. Trotter and Mason converse about the bacon rashers which the company has to eat. Trotter talks about how the start of spring makes him feel youthful; he also talks about the hollyhocks which he has planted. These conversations are a way of escaping the trenches and the reality of the war.\nOsborne and Raleigh discuss how slowly time passes at the front, and the fact that both of them played rugby before the war and that Osborne was a schoolmaster before he signed up to fight. While Raleigh appears interested, Osborne points out that it is of little use now.\nOsborne describes the madness of war when describing how German soldiers allowed the British to rescue a wounded soldier in no man's land, while the next day the two sides shelled each other heavily. He describes the war as \"silly\".\nStanhope announces that the barbed wire around the trenches needs to be mended. Information gathered from a captured German indicates that an enemy attack is planned to begin on Thursday morning, only two days away.\nStanhope confiscates a letter from Raleigh, insisting on his right to censor it. Stanhope is in a relationship with Raleigh's sister and is worried that, in the letter, Raleigh will reveal Stanhope's growing alcoholism. Full of self-loathing, Stanhope accedes to Osborne's offer to read the letter for him. The letter is, in fact, full of praise for Stanhope. The scene ends with Stanhope quietly demurring from Osborne's suggestion to re-seal the envelope.\n\nTuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is announced that the attack is taking place on Thursday. Stanhope and the Sergeant-Major discuss battle plans. The Colonel relays orders that the General wants a raid to take place on the German trench prior to the attack, \"a surprise daylight raid\", …"
   awards_text: "Awards\nDrama Desk Award for Outstanding Revival of a Play\nTony Award for Best Revival of a Play"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2007-actor-play-01"
     award: "tony"
@@ -543,7 +547,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
-  - id: "playbill-11378-2007-outstanding-revival-of-a-play-00"
+  - id: "playbill-11378-2007-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2007
     category: "Outstanding Revival of a Play"
@@ -558,7 +562,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
-  - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-00"
+  - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-01"
     award: "Outstanding Featured Actor in a Play"
     year: 2007
     category: "Outstanding Featured Actor in a Play"

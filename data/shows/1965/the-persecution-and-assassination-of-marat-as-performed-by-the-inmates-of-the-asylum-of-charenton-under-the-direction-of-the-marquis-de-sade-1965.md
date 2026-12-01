@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2680"
 title: "The Persecution and Assassination of Marat as Performed by the Inmates of the Asylum of Charenton Under the Direction of the Marquis de Sade"
 slug: "the-persecution-and-assassination-of-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-1965"
@@ -370,6 +370,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

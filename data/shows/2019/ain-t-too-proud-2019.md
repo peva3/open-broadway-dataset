@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-332192"
 title: "Ain't Too Proud"
 slug: "ain-t-too-proud-2019"
@@ -788,6 +788,10 @@ wikipedia:
   summary: "Ain't Too Proud: The Life and Times of The Temptations is a 2017 jukebox musical with music and lyrics by The Temptations and a book by Dominique Morisseau. Based on the story of The Temptations, the musical had a series of regional productions and opened at Broadway's Imperial Theatre in March 2019."
   plot: null
   awards_text: null
+synopsis:
+  text: "Follow The Temptations’ extraordinary journey from the streets of Detroit to the Rock & Roll Hall of Fame—how they met, how they rose, the groundbreaking heights they hit, and how personal and political conflicts threatened to tear the group apart as the United States fell into civil unrest."
+  source: "playbill"
+  url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
 awards:
   - id: "tony-2019-best-musical-01"
     award: "tony"
@@ -1014,7 +1018,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
-  - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-00"
+  - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-01"
     award: "Outstanding Male Dancer in a Broadway Show"
     year: 2019
     category: "Outstanding Male Dancer in a Broadway Show"
@@ -1074,7 +1078,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
-  - id: "playbill-332192-2019-distinguished-performance-00"
+  - id: "playbill-332192-2019-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2019
     category: "Distinguished Performance"
@@ -1144,7 +1148,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1435,13 +1438,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Follow The Temptations’ extraordinary journey from the streets of Detroit to the Rock & Roll Hall of Fame—how they met, how they rose, the groundbreaking heights they hit, and how personal and political conflicts threatened to tear the group apart as the United States fell into civil unrest.
+
+*Synopsis from [Playbill](https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1451,5 +1455,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Too Proud](https://en.wikipedia.org/wiki/Ain%27t_Too_Proud) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311827"
 title: "Morning's at Seven"
 slug: "morning-s-at-seven-2002"
@@ -456,6 +456,10 @@ wikipedia:
   summary: "Morning's at Seven is a play by Paul Osborn. Its plot focuses on four aging sisters living in a small Midwestern town in 1928, and it deals with ramifications within the family when two of them begin to question their lives and decide to make some changes before it’s too late.\nThe original Broadway production, directed by Joshua Logan, opened on November 30, 1939, at the Longacre Theatre, where it ran for 44 performances. Director Logan chose to set it in 1938, which at the end of the Depression and the beginning of World War II seemed to make it less palatable to the audiences of that time. The cast included Dorothy Gish, Jean Adair, Enid Markey, and Kate McComb.\nForty years later, a Broadway revival opened on April 10, 1980, after sixteen previews at the Lyceum Theatre. It was directed by Vivian Matalon and the cast included Nancy Marchand, Maureen O'Sullivan, Elizabeth Wilson, Teresa Wright, Lois de Banzie, and David Rounds. This production, set back to its original 1920s period, was a great success, running for 564 performances and receiving numerous Tony Awards and Drama Desk Awards.\nAfter 27 previews, the second Broadway revival, directed by Daniel Sullivan, opened on April …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2002-actor-featured-role-play-02"
     award: "tony"
@@ -682,7 +686,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
-  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
@@ -697,7 +701,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
-  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-02"
     award: "Outstanding Featured Actress in a Play"
     year: 2002
     category: "Outstanding Featured Actress in a Play"
@@ -712,7 +716,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
-  - id: "playbill-311827-2002-outstanding-revival-of-a-play-00"
+  - id: "playbill-311827-2002-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2002
     category: "Outstanding Revival of a Play"

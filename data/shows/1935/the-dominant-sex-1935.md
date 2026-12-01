@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316930"
 title: "The Dominant Sex"
 slug: "the-dominant-sex-1935"
@@ -142,6 +142,10 @@ wikipedia:
   summary: "The Dominant Sex is a 1937 British comedy film directed by Herbert Brenon and starring Phillips Holmes, Diana Churchill and Romney Brent. It was written by John Fernald and Vina de Vesci based on a play by Michael Egan, and was made by British International Pictures at its main Elstree Studios. The film's art direction was by Cedric Dawe."
   plot: "Young married couple Dick and Angela Shale are always arguing. Dick wants to market his invention, to pay for him to farm his own land, whereas Angela wants him to get a safe job in a big company. Angela works in an office, whereas Dick wants her to stop working and start a family. Angela agrees to do as Dick wants, as long as Dick does what she wants."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5687"
 title: "Little Women"
 slug: "little-women-2005"
@@ -691,6 +691,10 @@ wikipedia:
   summary: "Little Women is a musical with a book by Allan Knee, lyrics by Mindi Dickstein, and music by Jason Howland.\nBased on Louisa May Alcott's 1868–69 semi-autobiographical two-volume novel, it focuses on the four March sisters— traditional Meg, wild, aspiring writer Jo, timid Beth and romantic Amy,— and their beloved Marmee, at home in Concord, Massachusetts, while their father is away serving as a Union Army chaplain during the Civil War. Intercut with the vignettes in which their lives unfold are several recreations of the melodramatic short stories Jo writes in her attic studio."
   plot: "In 1865, Josephine March (Jo) receives a notice of rejection from a publisher; it is her twenty-second rejection. Jo asks Professor Bhaer, another boarder at Mrs. Kirk's boarding house, his opinion on her story (\"An Operatic Tragedy\"). The professor is not impressed by her story, telling her that he thinks that she can write something better. Jo, taken aback and angry at Bhaer's reaction, asks him what he knows to give him the right to criticize her and insults him by calling him old. He reacts by saying that he is stating his opinion and leaves. Jo, left alone, wonders what could be better than the story she has written, then muses that perhaps her writing was better when she was at home in Concord, Massachusetts (\"Better\").\nTwo years earlier in her attic studio, Jo assembles her sisters, Meg, Beth, and Amy, to tell them that she will be putting on a show of her own called the \"Operatic Tragedy\". The sisters beg Jo to not make the show but Jo convinces them that this play will be a hit and will make for the best Christmas ever (\"Our Finest Dreams\"). Marmee, their mother, comes in with a letter from their father, who is away as a Union army chaplain in the American Civil War. As Marmee writes a response, she reflects on how hard it is to be the pillar of strength in the March home (\"Here Alone\").\nAunt March, the sisters' wealthy aunt, asks Jo to change from being a tomboy to a model lady of society. She tells Jo she is considering bringing her along to Europe. Jo begs to go with her, but Aunt March says that she will take her only if she changes. Jo, who has always dreamed of seeing Europe, agrees (\"Could You?\"). Meanwhile, Meg has one of her own dreams realized: she and Jo are invited to Annie Moffat's Valentine's Day Ball. On the day of the ball, while the two sisters are getting ready, Meg decides that she cannot go. She asks Marmee what she should say when one of her potential suitors asks her to dance. Marmee tells Meg to just smile and say \"I'd be delighted\" (\"Delighted\"). Amy, who cares about society life more than Jo, rushes down in Jo's old ball gown to join them in going to the ball, but Jo stops her as she is not invited. Spiteful, Amy burns Jo's manuscript in the fireplace.\nAt the ball, Jo accidentally sits on Laurie, who is a neighbor of the Marches' along with his grumpy grandfather, Mr. Laurence. Laurie's tutor, Mr. Brooke, comes in and scolds Laurie for not meeting important people, which will make Mr. Laurence angry. Mr. Brooke accidentally takes Meg's dance card; when he returns it, he sees how beautiful she is, asks her to dance, and Meg agrees. Meg and Mr. Brooke are smitten with each other at first sight. Laurie confesses to Jo his need for friends and asks Jo to dance with him. Jo replies that she doesn't dance but Laurie keeps trying (\"Take A Chance On Me\").\nBack at the Marches' after the ball, Jo and Amy have a confrontation after Jo discovers what Amy has done to her manuscript. Marmee sends Amy to bed and apologizes to Jo, but tells her that Amy is just a child and wants to be like Jo. Jo rushes up to the attic to rewrite her story (\"Better (Reprise)\"). Laurie invites Jo to a skating race, which she at first refuses but eventually agrees to. Amy wants to go with them but has already outgrown her skates. Beth, who intends to stay home, offers Amy her old skates.\nBeth is sitting at the family's old piano when Mr. Laurence comes in looking for Laurie. Mr. Laurence discovers Beth's talent at the piano and they sing a duet (\"Off to Massachusetts\"). Jo and Laurie come in from the skating race with Laurie carrying Amy because she fell through the ice while skating. Jo and Amy reconcile, and Jo makes Laurie an honorary member of the March family (\"Five Forever\").\nMarmee receives a letter informing her that her husband has contracted pneumonia and she must go to Washington to be with him. As Marmee prepares to leave and Amy packs her things to stay with Aunt March, Jo returns with money for Marmee to travel, …"
   awards_text: null
+synopsis:
+  text: "Jo March and her sisters Meg, Beth and Amy grow up, find themselves and find love during and after the Civil War, in this musical based on the classic Louisa May Alcott novel."
+  source: "playbill"
+  url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
 awards:
   - id: "tony-2005-actress-musical-03"
     award: "tony"
@@ -752,7 +756,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
-  - id: "playbill-5687-2005-outstanding-actress-in-a-musical-00"
+  - id: "playbill-5687-2005-outstanding-actress-in-a-musical-01"
     award: "Outstanding Actress in a Musical"
     year: 2005
     category: "Outstanding Actress in a Musical"
@@ -1073,6 +1077,7 @@ Marmee receives a letter informing her that her husband has contracted pneumonia
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Women (musical)](https://en.wikipedia.org/wiki/Little_Women_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/little-women-virginia-theatre-vault-0000005227): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

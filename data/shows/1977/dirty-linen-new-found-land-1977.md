@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323342"
 title: "Dirty Linen & New-Found-Land"
 slug: "dirty-linen-new-found-land-1977"
@@ -236,6 +236,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323342-1977-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

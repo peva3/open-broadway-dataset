@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323059"
 title: "Take Her, She's Mine"
 slug: "take-her-she-s-mine-1961"
@@ -333,6 +333,10 @@ wikipedia:
   summary: "Take Her, She's Mine is a 1963 American coming-of-age comedy film, starring James Stewart and Sandra Dee and based on a 1961 Broadway comedy written by the husband-and-wife team of Henry and Phoebe Ephron. The film was directed by Henry Koster with a screenplay written by Nunnally Johnson. It features an early film score by prolific composer Jerry Goldsmith. The character of Mollie, played by Elizabeth Ashley on Broadway and in the film by Dee, was based on the Ephrons' 22-year-old daughter Nora Ephron. The supporting cast features Robert Morley, John McGiver and Bob Denver.\nIn the film, a Californian lawyer happens to be an overprotective father to his teenage daughter. When she starts her college studies, her letters to him mention her beatnik friends and her conversion into an activist. The concerned father travels to Paris."
   plot: "Los Angeles attorney Frank Michaelson is overprotective concerning his teenage daughter Mollie as she leaves home for college and to study art in Paris. Concerned over the letters that Mollie has written describing her beatnik friends and activist beliefs, Frank travels to Paris to investigate her living situation."
   awards_text: null
+synopsis:
+  text: "A father must accept losing his daughter to the college life and boys, in Phoebe and Henry Ephron's play."
+  source: "playbill"
+  url: "https://playbill.com/production/take-her-shes-mine-biltmore-theatre-vault-0000001559"
 awards:
   - id: "tony-1962-actress-featured-role-play-00"
     award: "tony"
@@ -574,5 +578,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Her, She's Mine](https://en.wikipedia.org/wiki/Take_Her%2C_She%27s_Mine) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/take-her-shes-mine-biltmore-theatre-vault-0000001559): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-herethereareblueberries-2026-11-08"
 title: "Here There Are Blueberries"
 slug: "here-there-are-blueberries-2026"
@@ -369,6 +369,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "2007. A mysterious photo album arrives at the U.S. Holocaust Memorial Museum. Nazi-era images unlike any that have been seen before. A relentless search begins into the history trapped in the lens. As the album makes headlines, questions surface that ignite a worldwide reckoning. Based on true events, Here There Are Blueberries tells the story of these historical photographs—what they reveal about the perpetrators of the Holocaust, and our own humanity. SCHEDULE: December 2–6: Wednesday @2pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7pm, Sunday @3pm December 7–20: Monday @7pm, Wednesday @2pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7pm, Sunday @3pm December 21–27: Monday @7pm, Wednesday @2pm and 7pm, Thursday @2pm and 7pm, Saturday @2pm and 7pm, Sunday @3pm December 28–January 3: Monday @2pm and 7pm, Wednesday @2pm and 7pm, Saturday @2pm and 7pm, Sunday @3pm"
+  source: "playbill"
+  url: "https://playbill.com/production/here-there-are-blueberries-broadway-ethel-barrymore-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -381,7 +385,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -547,13 +550,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+2007. A mysterious photo album arrives at the U.S. Holocaust Memorial Museum. Nazi-era images unlike any that have been seen before. A relentless search begins into the history trapped in the lens. As the album makes headlines, questions surface that ignite a worldwide reckoning. Based on true events, Here There Are Blueberries tells the story of these historical photographs—what they reveal about the perpetrators of the Holocaust, and our own humanity. SCHEDULE: December 2–6: Wednesday @2pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7pm, Sunday @3pm December 7–20: Monday @7pm, Wednesday @2pm and 7pm, Thursday @7pm, Friday @7pm, Saturday @2pm and 7pm, Sunday @3pm December 21–27: Monday @7pm, Wednesday @2pm and 7pm, Thursday @2pm and 7pm, Saturday @2pm and 7pm, Sunday @3pm December 28–January 3: Monday @2pm and 7pm, Wednesday @2pm and 7pm, Saturday @2pm and 7pm, Sunday @3pm
+
+*Synopsis from [Playbill](https://playbill.com/production/here-there-are-blueberries-broadway-ethel-barrymore-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -565,4 +569,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/here-there-are-blueberries-broadway-ethel-barrymore-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

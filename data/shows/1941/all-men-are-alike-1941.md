@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320679"
 title: "All Men Are Alike"
 slug: "all-men-are-alike-1941"
@@ -187,6 +187,10 @@ wikipedia:
   summary: "Women Aren't Angels is a 1941 play by the British writer Vernon Sylvaine and featured Robertson Hare, Alfred Drayton and Judy Kelly in its original cast.\nIt ran at the Strand Theatre in London for only 65 performances, considerably shorter than other Sylvaine farces featuring Hare and Drayton during the decade. On Broadway it was known as All Men Are Alike."
   plot: "The proprietors of a music shop try to conceal the presence of a young woman at one of their homes from their domineering wives. They also become involved in a German espionage plot while serving with the Home Guard."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

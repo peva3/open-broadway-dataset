@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5884"
 title: "Marilyn"
 slug: "marilyn-1983"
@@ -686,6 +686,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-5884-1984-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"

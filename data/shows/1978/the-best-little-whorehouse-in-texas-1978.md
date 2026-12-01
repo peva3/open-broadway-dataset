@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3480"
 title: "The Best Little Whorehouse in Texas"
 slug: "the-best-little-whorehouse-in-texas-1978"
@@ -875,6 +875,10 @@ wikipedia:
   summary: "The Best Little Whorehouse in Texas is a musical with a book by Texas author Larry L. King and Peter Masterson and music and lyrics by Carol Hall. It is based on King’s 1974 Playboy article “The Best Little Whorehouse in Texas”, on the closure of the Chicken Ranch in La Grange, Texas."
   plot: "It is the late 1970s, and a brothel has been operating outside of fictional Gilbert, Texas (based on La Grange) for more than a century. It is currently under the proprietorship of Miss Mona Stangley, who inherited it from original owner Miss Wulla Jean. While caring for her girls, she is also on good terms with local sheriff Ed Earl Dodd, and donates to the greater community. When crusading television reporter Melvin P. Thorpe (based on real-life Houston news personality Marvin Zindler) decides to publicize the illegal activity, the ensuing political ramifications eventually cause the business to be closed down."
   awards_text: null
+synopsis:
+  text: "Miss Mona, the madam of a beloved Texas whorehouse, finds her business suddenly under attack from a television evangelist and local politicians, with even the local sheriff unable to do much to stop the sudden switch in public opinion."
+  source: "playbill"
+  url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
 awards:
   - id: "tony-1979-actor-featured-role-musical-00"
     award: "tony"
@@ -1101,7 +1105,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
-  - id: "playbill-3480-1978-outstanding-director-of-a-musical-00"
+  - id: "playbill-3480-1978-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 1978
     category: "Outstanding Director of a Musical"
@@ -1468,5 +1472,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

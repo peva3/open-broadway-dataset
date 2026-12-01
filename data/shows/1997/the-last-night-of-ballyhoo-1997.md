@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324088"
 title: "The Last Night of Ballyhoo"
 slug: "the-last-night-of-ballyhoo-1997"
@@ -722,6 +722,10 @@ wikipedia:
   summary: "The Last Night of Ballyhoo is a play by Alfred Uhry that premiered in 1996 in Atlanta. The play is a comedy/drama, which is set in Atlanta, Georgia, in December 1939."
   plot: "The play is set in the upper class German-Jewish community living in Atlanta, Georgia in December 1939. Hitler has recently conquered Poland, Gone with the Wind is about to premiere, and Adolph Freitag (owner of the Dixie Bedding Company), his sister Boo, and sister-in-law Reba, along with nieces Lala and Sunny – a Jewish family so highly assimilated they have a Christmas tree in the front parlor – are looking forward to Ballyhoo, a lavish cotillion ball sponsored by their restrictive country club. Adolph's employee Joe Farkas is an attractive eligible bachelor and an Eastern European Jew, familiar with prejudice but unable to fathom its existence within his own religious community. His presence prompts college student Sunny to examine intra-ethnic bias, her Jewish identity (or lack thereof), and the beliefs with which she has been raised."
   awards_text: "1997 Tony Award for Best Play (winner)\n1997 Tony Award, Best Featured Actor in a Play, Terry Beaver (nominee)\n1997 Tony Award, Best Featured Actress in a Play, Dana Ivey (nominee)\n1997 Tony Award,  Best Featured Actress in a Play, Celia Weston (nominee)\nOuter Critics Circle Award for Best Broadway Play (winner)\n1997 Drama Desk Award for Outstanding New Play (nominee)\n1997 Drama Desk Award, Outstanding Featured Actress in a Play, Dana Ivey  (winner)\n1997 Drama Desk Award, Outstanding Featured Actress in a Play, Celia Weston (nominee)\n1997 Pulitzer Prize for Drama – finalist"
+synopsis:
+  text: "Alfred Uhry's Tony Award-winning look at anti-semitism in the South centers on the planning of the Atlanta Jewish community's annual Ballyhoo ball during the excitement surrounding the premiere of Gone with the Wind."
+  source: "playbill"
+  url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
 awards:
   - id: "tony-1997-actor-featured-role-play-01"
     award: "tony"
@@ -813,7 +817,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
-  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
@@ -858,7 +862,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
-  - id: "playbill-324088-1997-outstanding-new-broadway-play-00"
+  - id: "playbill-324088-1997-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 1997
     category: "Outstanding New Broadway Play"
@@ -888,7 +892,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
-  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-02"
     award: "Outstanding Featured Actress in a Play"
     year: 1997
     category: "Outstanding Featured Actress in a Play"
@@ -1214,6 +1218,7 @@ The play is set in the upper class German-Jewish community living in Atlanta, Ge
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Night of Ballyhoo](https://en.wikipedia.org/wiki/The_Last_Night_of_Ballyhoo) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

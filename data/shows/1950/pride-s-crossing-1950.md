@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321115"
 title: "Pride's Crossing"
 slug: "pride-s-crossing-1950"
@@ -139,6 +139,10 @@ wikipedia:
   summary: "Pride's Crossing is a play by Tina Howe. It received the New York Drama Critics Circle Award for Best American Play and was a finalist for the 1997 Pulitzer Prize for Drama.\nThe play focuses on 90-year-old Mabel Tidings Bigelow, who as a young woman was the first female to swim the English Channel from England to France. In her introduction to the play, Howe wrote, \"For some time now I've wanted to write about the passion of old ladies.\""
   plot: null
   awards_text: "Tina Howe won the New York Drama Critics' Circle Award for Best American Play. The play was a finalist for the 1997 Pulitzer Prize for Drama (there was no winner for 1997). The pulitzer jury said: \"a play that moves around the Twentieth Century with an elegance that is the hallmark of this... work.\"\nCherry Jones won the Drama Desk Award for Outstanding Actress in a Play, the Outer Critics Circle Award for Outstanding Actress in a Play, and the Lucille Lortel Award for Outstanding Actress. Kenneth Posner won the Lucille Lortel Award for Outstanding Lighting Design.\nHowe was a finalist for the 1998 Susan Smith Blackburn Prize (which includes a cash award of $500)."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

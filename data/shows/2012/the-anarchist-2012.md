@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330120"
 title: "The Anarchist"
 slug: "the-anarchist-2012"
@@ -232,6 +232,10 @@ wikipedia:
   summary: "The Anarchist is a two-person play by David Mamet that opened on Broadway in 2012, starring Patti LuPone and Debra Winger. The play shows an interrogation between a female prison parole review officer and a female former domestic terrorist. The title character, though fictional, is based on two female members of the 1970s American militant organization Weather Underground, Judith Alice Clark and Kathy Boudin, who both took part in the fatal 1981 Brink's robbery."
   plot: "The play is set in the office of a prison parole review officer who is seen questioning and conducting an extended interview with a long-term prisoner incarcerated for a Weather Underground-type crime during which she killed two police officers. The outcome denies the long-term prisoner access to parole based on the harsh nature of the crime and the lack of remorse shown for her crimes."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

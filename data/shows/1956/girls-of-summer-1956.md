@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322931"
 title: "Girls of Summer"
 slug: "girls-of-summer-1956"
@@ -179,6 +179,10 @@ wikipedia:
   summary: "\"Girls of Summer\" is a single by American hard rock band Aerosmith. Released in May 2002 as the only single from the band's 2002 greatest hits album, O, Yeah! Ultimate Aerosmith Hits, the song was written by lead singer Steven Tyler, guitarist Joe Perry, and professional songwriter Marti Frederiksen in Hawaii, following the end of the Just Push Play Tour.\n\"Girls of Summer\" reached number 25 on the US Billboard Mainstream Rock Tracks chart. The song was nominated for a Grammy Award in 2003 in the category Best Rock Performance by a Duo or Group with Vocal. The Girls of Summer Tour, which occurred in the latter half of 2002 and featured Aerosmith with Kid Rock and Run-DMC as openers, was named after the single."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

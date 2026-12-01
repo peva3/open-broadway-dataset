@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315158"
 title: "Soldiers and Women"
 slug: "soldiers-and-women-1929"
@@ -194,6 +194,10 @@ wikipedia:
   summary: "Soldiers and Women is a 1930 American pre-Code mystery crime film directed by Edward Sloman and starring Aileen Pringle, Grant Withers and Walter McGrail. Produced by Columbia Pictures, it is based on a 1929 stage play by Paul Hervey Fox and George Tilton. A print is preserved by the Library of Congress."
   plot: "As described in a film review, Captain Clive Branch of the United States Marine Corps is stationed with the garrison in Haiti, where he is conducting affairs with the wives of two fellow officers. When one of the husbands, after threatening to expose Branch, is mysteriously murdered in the dark, he comes under suspicion of the killing. However, the audience is led to believe that one of the wives is the murderer and the wrong man will pay the penalty. General Mitchell arrives to investigate, and blunders his way from one clue to another, each suggesting a motive indicating one person and then another. Finally, the clues show that the general's own daughter was the jealous person who fired the shot to save exposure from her own love affair. The kindly but sometimes dumb general, holds steadfast to justice and redeems his character."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

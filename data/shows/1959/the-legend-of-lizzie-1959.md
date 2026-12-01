@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321349"
 title: "The Legend of Lizzie"
 slug: "the-legend-of-lizzie-1959"
@@ -400,6 +400,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-scenic-designer-02"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5119"
 title: "Hold on to Your Hats"
 slug: "hold-on-to-your-hats-1940"
@@ -574,6 +574,10 @@ wikipedia:
   summary: "Hold On To Your Hats is a musical comedy in two acts by Guy Bolton, Matt Brooks, and Eddie Davis, with lyrics by E. Y. Harburg and music by Burton Lane.  The show was lavishly staged by Edgar MacGregor, with dances by Catherine Littlefield, musical direction by Al Goodman, and colorful settings and costumes by Raoul Pene Du Bois.  It was produced by Al Jolson and George Hale at the Shubert Theatre on September 11, 1940.  It ran for 158 performances, closing on February 1, 1941.\nThe cast included Jolson, Martha Raye, Jinx Falkenburg, Arnold Moss, Jack Whiting, Russ Brown, and John Randolph. It was the last show in which Jolson appeared."
   plot: "With scenes in Route 66, Sunshine Valley Rancho, New York City, and Mexico, a posse of cowboys comes in from the West looking for The Lone Rider (Al Jolson) of the radio drama, to go west and round up the notorious bandit Fernando (Arnold Moss). He finally sings his way out of trouble after several narrow escapes."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-topdogunderdog-2022-10-02"
 title: "Topdog/Underdog"
 slug: "topdog-underdog-2022"
@@ -250,6 +250,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Suzan-Lori Parks’ Topdog/Underdog, a darkly comic fable of brotherly love and family identity, tells the story of two brothers, Lincoln and Booth, names given to them as a joke by their father. Haunted by the past and their obsession with the street con game, three-card monte, the brothers come to learn the true nature of their history."
+  source: "playbill"
+  url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
 awards:
   - id: "tony-2023-best-revival-of-a-play-00"
     award: "tony"
@@ -341,7 +345,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
-  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-00"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2023
     category: "Distinguished Performance"
@@ -356,7 +360,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
-  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2023
     category: "Outstanding Revival of a Play"
@@ -441,7 +445,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -616,12 +619,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Suzan-Lori Parks’ Topdog/Underdog, a darkly comic fable of brotherly love and family identity, tells the story of two brothers, Lincoln and Booth, names given to them as a joke by their father. Haunted by the past and their obsession with the street con game, three-card monte, the brothers come to learn the true nature of their history.
+
+*Synopsis from [Playbill](https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -632,6 +636,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324085"
 title: "Golden Child"
 slug: "golden-child-1998"
@@ -389,6 +389,10 @@ wikipedia:
   summary: "Golden Child is a play by American playwright David Henry Hwang. Produced off-Broadway in 1996, it was produced on Broadway in 1998. It explores an early twentieth-century Chinese family being faced with Westernization. It was nominated for a Tony Award for Best Play."
   plot: "In the present, Andrew Kwong is visited in his sleep by his dead grandmother, Eng Ahn. Andrew's wife Elizabeth is pregnant and Andrew is conflicted about it.\nAhn tells him about his great-grandfather, Eng Tieng-Bin, who was a Chinese businessman in 1918. After spending time in the Philippines with Westerners, Tieng-Bin desires a modern life. He has returned to his home in rural China, where he has three wives—Eng Siu-Yong, Eng Luan, and Eng Eling—and a daughter, Eng Ahn, who calls herself the \"Golden Child.\" Tieng-Bin, who has been meeting with a Christian missionary, Rev. Anthony Baines, wishes to convert to Christianity and adopt a more Westernized lifestyle, but that puts him at odds against his family and traditions. After arguing about it with his wives, Tieng-Bin orders that Ahn's feet be unbound, considering it to be a backward and inhumane practice.\nIn Act II, Tieng-Ban has Ahn and his wives meeting with Rev. Baines to learn about Christianity. Eng Luan embraces the religion as she hopes to become Tieng-Ban's only wife when he converts and has to choose among the three. Tieng-Bin feels most fondly for Eling, who is now pregnant, but she is conflicted about leaving the old traditions behind. Siu-Yong, addicted to opium, rejects Tieng-Bin's wishes to convert, and has Ahn spy on her husband's sessions with the reverend. When Tieng-Bin learns this, he destroys Siu-Yong's family altar. Luan and Eling are baptized along with Tieng-Bin, but Siu-Yong dies of an opium overdose. The ghost of Siu-Yong visits Eling and convinces her she will never be able to become fully Western like Tieng-Bin wants, and so Eling sacrifices herself and her unborn child. Ahn confronts a devastated Tieng-Bin and encourages him to continue pursuing a Western life for the benefit of the family.\nBack in the present, Andrew is afraid he'll fail as a father and husband like Tieng-Bin, but Ahn explains that despite his suffering, Tieng-Bin did bring his family into the future. His actions allowed her to come to America, become educated, choose her own husband and be a Christian. Andrew resolves to write about his family history and finally starts to feel a fondness for his unborn child."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1998-actress-featured-role-play-03"
     award: "tony"

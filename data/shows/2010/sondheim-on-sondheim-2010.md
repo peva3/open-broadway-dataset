@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324697"
 title: "Sondheim on Sondheim"
 slug: "sondheim-on-sondheim-2010"
@@ -532,6 +532,10 @@ wikipedia:
   summary: "Sondheim on Sondheim is a musical revue consisting of music and lyrics written by Stephen Sondheim for his many shows.  It is conceived and directed by James Lapine.  The revue had a limited run on Broadway in 2010."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2010-actress-featured-role-musical-01"
     award: "tony"
@@ -608,7 +612,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
-  - id: "playbill-324697-2010-outstanding-new-broadway-musical-00"
+  - id: "playbill-324697-2010-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2010
     category: "Outstanding New Broadway Musical"

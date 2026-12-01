@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323012"
 title: "Toys in the Attic"
 slug: "toys-in-the-attic-1960"
@@ -251,6 +251,10 @@ wikipedia:
   summary: "Toys in the Attic is a euphemism for insanity; it may also refer to:\n\nToys in the Attic (play), a play by Lillian Hellman\nToys in the Attic (1963 film), the film adaptation of the Hellman play\nToys in the Attic (2009 film), a stop-motion family film\nToys in the Attic (album), a 1975 album by American band Aerosmith\n\"Toys in the Attic\" (song), the title track from the album\n\"Toys in the attic\", a famous line from Pink Floyd song \"The Trial\"\n\"Toys in the Attic\", a song by the Dutch band Omnia\n\"Toys in the Attic\", an episode of Rugrats\n\"Toys in the Attic\", an episode of the anime series Cowboy Bebop\nThe Mask: Toys in the Attic, a 1998 comic book limited series published by Dark Horse Comics"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1960-actor-play-02"
     award: "tony"

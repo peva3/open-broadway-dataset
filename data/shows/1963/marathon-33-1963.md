@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321473"
 title: "Marathon '33"
 slug: "marathon-33-1963"
@@ -448,6 +448,10 @@ wikipedia:
   summary: "Marathon ‘33 is a play written by June Havoc which opened on December 22, 1963 and closed on February 1, 1964 at Anta Theatre. The play is based on June Havoc’s memoir Early Havoc and is based on her experience with dance marathons. The play is set in 1933 when dance marathon contests were a large part of the American zeitgeist, and was performed at the ANTA Washington Square Theatre. Although critics loved the play and it received high praise including a few Tony nominations, Marathon ‘33 was not a popular success and only ran for 48 performances. In the play, the character June and her partner Patsy join the dance marathons that were widespread during the Depression era. The stage of the play does not have a curtain and some of the cast members begin the play by being a part of the audience, adding to the sense of a real dance marathon. The play is similar to the movie They Shoot Horses, Don't They?,  based on a book of the same name by Horace McCoy. Like the movie, the play provides a look into the harsh condition performers at marathons had to endure.  \nThe play launched the career of actor Joe Don Baker."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1964-actress-play-03"
     award: "tony"

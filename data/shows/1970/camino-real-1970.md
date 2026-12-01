@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322110"
 title: "Camino Real"
 slug: "camino-real-1970"
@@ -510,6 +510,10 @@ wikipedia:
   summary: "Camino Real is a 1953 play by Tennessee Williams."
   plot: "The division of the play includes a prologue followed by 16 scenes or “blocks” and monologues.\nSancho Panza has left Don Quixote, who then falls asleep, and Quixote's dream, which ensues, becomes the play. Quixote needs someone to replace Panza, so he selects Kilroy, a dispirited American soldier, who had appeared on the plaza. Kilroy has been courageous in his boxing career, but now he feels lost, and needs to sell his golden gloves.\nThe cruel Gutman, builds The Seven Seas Hotel above the town's water source. Other characters appear in dreams, including Camille, Lord Byron, Esmeralda, La Madrecita (a blind singer), and Baron de Charlus, the sexual seeker who is murdered. Some characters find partners and some do not.\nResurrections occur: Esmeralda regains her virginity, the singer’s eyesight is restored, Kilroy and Lord Byron are transformed.\nMarguerite tells Casanova that she has outlived the tenderness of her heart, and that \"tenderness, the violets in the mountains—can't break the rocks!\" Casanova falls in love and has the last line of the play: \"The violets in the mountains have broken the rocks.\""
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

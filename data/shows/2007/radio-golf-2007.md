@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11372"
 title: "Radio Golf"
 slug: "radio-golf-2007"
@@ -347,6 +347,10 @@ wikipedia:
   summary: "Radio Golf is a play by American playwright, August Wilson, the final installment in his ten-part series, The Century Cycle, and his final work overall. It was first performed in 2005 by the Yale Repertory Theatre in New Haven, Connecticut and had its Broadway premiere in 2007 at the Cort Theatre."
   plot: "Harmond Wilks, an Ivy League-educated man who has inherited a real estate agency from his father, his ambitious wife Mame, and his friend Roosevelt Hicks want to redevelop the Hill District in Pittsburgh, Pennsylvania. The project, called the Bedford Hills Redevelopment Project, includes two high-rise apartment buildings and high-end chain stores like Starbucks, Whole Foods, and Barnes & Noble. Harmond is also about to declare his candidacy to be Pittsburgh's first black mayor. Roosevelt has just been named a vice-president of Mellon Bank and has been tapped by a Bernie Smith to help him acquire a local radio station at less than market value, which is possible through a minority tax incentive.\nA complication arises when Harmond discovers that the house at 1839 Wylie, slated for demolition, was acquired illegally. Harmond offers the owner of the property market value for the house, but the owner refuses to sell. Harmond decides the only way to proceed is to build around the house, which will require minor modifications to the planned development, and calls the demolition company to cancel the demolition. Roosevelt sees no reason to delay since no one but Harmond, Roosevelt, Mame, and the house's owner know the truth, a view Mame supports. When, on the day of the demolition, which Roosevelt has put back into motion, Harmond refuses to be swayed from his stand, Roosevelt announces he will be buying Harmond out and Bernie Smith will be helping him. Harmond accuses Roosevelt of being Smith's \"black face\" and the two argue over the consequences of Harmond demanding changes in the development plans and if Roosevelt is allowing himself to be used by Bernie Smith.  Harmond tells Roosevelt to leave the Bedford Hills Redevelopment office, which is owned by Wilks Realty. The scene ends with Harmond leaving the office to join the group of Hill residents at 1839 Wylie protesting the demolition."
   awards_text: "Awards\n2007 New York Drama Critics' Circle Award for Best American Play\nNominations\n2007 Tony Award for Best Play\n2007 Tony Award for Best Featured Actor in a Play -- Anthony Chisholm\n2007 Tony Award for Best Featured Actor in a Play -- John Earl Jelks\n2007 Drama Desk Award for Outstanding Play\n2007 Drama League Award for Distinguished Production of a Play\n2007 Outer Critics Circle Award for Outstanding New Broadway Play"
+synopsis:
+  text: "In this exploration of Pulitzer Prize winner August Wilson’s 1990s entry in his American Century Cycle, a Black mayoral candidate on the verge of the business breakthrough of a lifetime must choose between his integrity and a revered historical site. With humor and courage Radio Golf challenges the steep price “progress” can exact upon the soul."
+  source: "playbill"
+  url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
 awards:
   - id: "tony-2007-actor-featured-role-play-01"
     award: "tony"
@@ -735,6 +739,7 @@ A complication arises when Harmond discovers that the house at 1839 Wylie, slate
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Radio Golf](https://en.wikipedia.org/wiki/Radio_Golf) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

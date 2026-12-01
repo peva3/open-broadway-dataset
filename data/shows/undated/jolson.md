@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8647"
 title: "Jolson"
 slug: "jolson"
@@ -65,6 +65,10 @@ wikipedia:
   summary: "Jolson is a musical with a book by Francis Essex and Rob Bettinson and a score composed of tunes by some of the all-time greatest songwriters of Tin Pan Alley."
   plot: "Based on the life of singer Al Jolson, one of America's most popular entertainers, it spans thirty years of his career. Out of the limelight, the plot emphasizes his personal faults as much as it does his professional successes. Other major characters include his wife Ruby Keeler and his longtime friend and agent Louis Epstein."
   awards_text: "Jolson won the American Express Laurence Olivier Award for Best New Musical.\nNom - Conley for Best Actor in a Musical.\nNom - Bennett for Best Supporting Performance in a Musical."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

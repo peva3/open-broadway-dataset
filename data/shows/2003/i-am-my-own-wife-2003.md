@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11480"
 title: "I Am My Own Wife"
 slug: "i-am-my-own-wife-2003"
@@ -425,6 +425,10 @@ wikipedia:
   summary: "I Am My Own Wife is a play by Doug Wright based on his conversations with the German antiquarian Charlotte von Mahlsdorf. The one-person play premiered Off-Broadway in 2003 at Playwrights Horizons. It opened on Broadway later that year. The play was developed with Moisés Kaufman and his Tectonic Theater Project, and Kaufman also acted as director. Jefferson Mays starred in the Broadway and Off-Broadway productions, playing some forty roles. Wright received the 2004 Pulitzer Prize for Drama for the work.\nWith his play I Am My Own Wife, Wright tied in with the film I Am My Own Woman by avant-garde director Rosa von Praunheim (1992). Film and play are based on von Mahlsdorf's autobiography, first issued in 1992, translated in 1995."
   plot: null
   awards_text: "2004: Drama Desk Award for Best New Play\n2004: Drama League Award for Best Play\n2004: Lucille Lortel Awards Outstanding Solo Show\n2004: Pulitzer Prize for Drama\n2004: Tony Award for Best Play (Won)\n2004: Tony Award for Best Lead Actor in a Play (Jefferson Mays) (Won)\n2004: Tony Award for Best Direction of a Play\n2004: Lambda Literary Award for Drama"
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-2004-actor-play-00"
     award: "tony"
@@ -591,7 +595,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
-  - id: "playbill-11480-2004-outstanding-new-broadway-play-00"
+  - id: "playbill-11480-2004-outstanding-new-broadway-play-01"
     award: "Outstanding New Broadway Play"
     year: 2004
     category: "Outstanding New Broadway Play"
@@ -606,7 +610,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
-  - id: "playbill-11480-2004-outstanding-solo-performance-00"
+  - id: "playbill-11480-2004-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2004
     category: "Outstanding Solo Performance"
@@ -621,7 +625,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
-  - id: "playbill-11480-2004-outstanding-lighting-design-00"
+  - id: "playbill-11480-2004-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2004
     category: "Outstanding Lighting Design"
@@ -636,7 +640,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/i-am-my-own-wife-lyceum-theatre-vault-0000007091"
-  - id: "playbill-11480-2004-outstanding-director-of-a-play-00"
+  - id: "playbill-11480-2004-outstanding-director-of-a-play-01"
     award: "Outstanding Director of a Play"
     year: 2004
     category: "Outstanding Director of a Play"

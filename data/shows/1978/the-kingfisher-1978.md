@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323380"
 title: "The Kingfisher"
 slug: "the-kingfisher-1978"
@@ -185,6 +185,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323380-1979-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2094"
 title: "Chee-Chee"
 slug: "chee-chee-1928"
@@ -346,6 +346,10 @@ wikipedia:
   summary: "Chee-Chee is a musical by Richard Rodgers and Lorenz Hart based on the 1927 book, The Son of the Grand Eunuch, by Charles Pettit. Chee-Chee opened on Broadway September 25, 1928, and the show closed after 31 performances.\nIn 1963 vocalist Betty Comden released an album that included some of the songs from the musical."
   plot: "In 1928 Herbert Fields wrote a libretto based on Pettit's book in which the Grand Eunuch's son, Li-Pi, and his wife, Chee-Chee, are forced into exile when the Grand Eunuch announces his plan for Li-Pi to become a eunuch and take his father's place as the Grand Eunuch. Chee-Chee is captured and rescued, and Li-Pi is captured and rescued, and finally the musical ends happily."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

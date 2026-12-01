@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320329"
 title: "The Old Lady Shows Her Medals"
 slug: "the-old-lady-shows-her-medals-1928"
@@ -120,6 +120,10 @@ wikipedia:
   summary: "The Old Lady Shows Her Medals is a play by J. M. Barrie. It was first published in his collection Echoes of the War in 1918, which also included the stories The New Word, Barbara's Wedding and A Well-Remembered Voice. It is set on the home front of World War I.\nIt was adapted as the film Seven Days' Leave (1930), starring Gary Cooper, whilst elements from it also appeared in the film Lady for a Day (1933). It was later adapted for television under its original title in 1937 by Moultrie Kelsall.\nDavid Rogers, with composer Mark Bucci, adapted the play into a one-act musical that was published in 1960 by Samuel French."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

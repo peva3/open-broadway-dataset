@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5670"
 title: "The Little Prince and the Aviator"
 slug: "the-little-prince-and-the-aviator"
@@ -269,6 +269,10 @@ wikipedia:
   summary: "The Little Prince and the Aviator is a musical with a book by Hugh Wheeler, lyrics by Don Black, and music by John Barry.\nBased on the book by Antoine de Saint-Exupéry, the musical deviates from the original in that aviator Toni, whose plane crashes in the Sahara Desert, explicitly is real-life author Saint-Exupéry, and the plot alternates flashbacks to actual events in his life with his interaction with the fictional Little Prince, a refugee from Asteroid B-612.\nUndaunted by the critical and commercial failure of the 1974 musical screen adaptation by Lerner and Loewe, A. Joseph Tandet, a co-producer of the movie who owned the rights to the story, proceeded with his plans for a Broadway production. To save money, he decided to forgo an out-of-town tryout.\nPreviews were originally scheduled to begin on December 31, 1981, at the Alvin Theatre. The first preview was canceled at the last minute, after a change in both director and choreographer late in the rehearsal period; the production actually began previews on January 1, 1982. Late in rehearsals, Robert Kalfin was replaced as director by Jerry Adler and Billy Wilson replaced original choreographer Dania Krupska. The production …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

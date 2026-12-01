@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320528"
 title: "Three Waltzes"
 slug: "three-waltzes-1937"
@@ -624,6 +624,10 @@ wikipedia:
   summary: "Three Waltzes (French: Les trois valses) is a 1938 French historical musical film directed by Ludwig Berger and starring Yvonne Printemps, Pierre Fresnay and Henri Guisol. It is an operetta film, based on music by Oscar Straus. The film's sets were designed by the art directors Jean d'Eaubonne, Raymond Gabutti and Jacques Gut."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

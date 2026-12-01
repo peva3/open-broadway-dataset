@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321042"
 title: "Sundown Beach"
 slug: "sundown-beach-1948"
@@ -286,6 +286,10 @@ wikipedia:
   summary: "Sundown Beach is a 1948 play in two acts by American playwright Bessie Breuer. Directed by Elia Kazan, the play opened on Broadway at the Belasco Theatre on September 7, 1948, closing after seven performances on September 11, 1948. The cast notably included Julie Harris, who won a Theatre World Award for her portrayal of Ida Mae, as well as Cloris Leachman and child actor Joey Fallon making their respective Broadway debuts."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321042-1949-theatre-world-award-00"
     award: "Theatre World Award"

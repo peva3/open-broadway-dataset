@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-329982"
 title: "Other Desert Cities"
 slug: "other-desert-cities-2011"
@@ -529,6 +529,10 @@ wikipedia:
   summary: "Other Desert Cities is a play by Jon Robin Baitz. The play premiered Off-Broadway in January 2011 and transferred to Broadway in November 2011, marking the Broadway debut of a Baitz play. The play was a finalist for the 2012 Pulitzer Prize for Drama. Other Desert Cities involves a family with differing political views and a long-held family secret."
   plot: "The play's name refers to a control city guide sign on eastbound Interstate 10 in California, which indicates that the freeway is headed towards Indio, California, and \"Other Desert Cities\" (that is, the rest of the Coachella Valley and onward towards Phoenix, Arizona).\nThe play's events occur around Christmas Eve 2004, when the family of Polly and Lyman Wyeth gather in Palm Springs, California. Their daughter Brooke Wyeth returns home after six years in New York writing magazine pieces. Polly's sister Silda is also visiting, out of a time spent in rehab. Polly and Lyman are Republicans, while Silda is a liberal who has fallen into alcoholism. The sisters co-wrote a series of MGM comedies in the 1960s, but have since become estranged chiefly due to Silda's resenting Polly for shifting social worldviews over time.\nBrooke announces and presents to her family a memoir recounting a pivotal and tragic event in the family's history: the suicide of her late brother Henry, who had been involved with the radical underground subculture in Venice, and a horrific incident resulting from their advocacy.\nDuring the course of the story, Brooke experiences bitter conflict between her yearning for independent understanding and reliance, and her parents' doting yet secretive motives towards her. During this, she also comes to terms with her family's sorrowing frustration in dealing with her post-divorce depressive episode, even years after Henry's disappearance. Nonetheless, after absorbing the family's perspectives, Brooke insists the memoir is vital for her continuing on in life, whether her family continues to embrace her or not.\nIn an act of submission from Lyman, he and Polly finally recount the specifics surrounding the recruitment center bombing Henry was implicated in, after years of personal clashes and rejection from both parents and son. Henry showed up disheveled, begging for help and insisting he was unaware of his friends' terrorism. When Lyman insisted Henry turn himself in nonetheless, another argument broke out and Lyman slapped him. Henry disappeared into the night, and wasn't found until three weeks later by Polly. She reveals that she made an interstate trip with Lyman and her son to the northern border, and the ferry he disappeared from. But Lyman painfully reveals they had also doctored Henry's suicide note themselves, and stuck it in his shoes with a tearful goodbye. With their darkest secret unearthed, Lyman and Polly come to terms with their grief, and give Brooke their consent for publishing.\nBrooke, in the play's penultimate moment, launches all the pages of her memoir into the air in anguish, screaming of her internal suffering since Henry left her life, and trying to spare her parents the potential pain of her suicide despite her continual grief. Lyman embraces his daughter in remorse.\nAn epilogue reveals Brooke at her memoir's publishing, years after Polly and Lyman's passing, per their initial request. She recounts a memory of her brother, wondering when she will see him again."
   awards_text: null
+synopsis:
+  text: "On Christmas Eve, the sunlit Palm Springs home of a politically connected family becomes a battleground of memory, loyalty, and legacy when a daughter returns with a memoir and the power to expose the explosive truth they’ve kept hidden. With cutting insight and razor-sharp wit, they excavate old wounds and long-buried secrets. As the past comes into focus, the question isn’t just what happened, but who owns a family’s story and what is the cost to tell it."
+  source: "playbill"
+  url: "https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753"
 awards:
   - id: "tony-2012-actress-play-02"
     award: "tony"
@@ -635,7 +639,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753"
-  - id: "playbill-329982-2012-outstanding-featured-actress-in-a-play-00"
+  - id: "playbill-329982-2012-outstanding-featured-actress-in-a-play-01"
     award: "Outstanding Featured Actress in a Play"
     year: 2012
     category: "Outstanding Featured Actress in a Play"
@@ -906,6 +910,7 @@ An epilogue reveals Brooke at her memoir's publishing, years after Polly and Lym
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Other Desert Cities](https://en.wikipedia.org/wiki/Other_Desert_Cities) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

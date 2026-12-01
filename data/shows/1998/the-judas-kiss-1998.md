@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311885"
 title: "The Judas Kiss"
 slug: "the-judas-kiss-1998"
@@ -307,6 +307,10 @@ wikipedia:
   summary: "The Judas Kiss is a 1998 British play by David Hare about Oscar Wilde's scandal and disgrace at the hands of his young lover Bosie (Lord Alfred Douglas)."
   plot: "Act 1: London, 1895\nOscar Wilde's spoiled and impetuous young lover Bosie has succeeded in instigating Wilde to sue Bosie's father in court for insulting him as a \"sodomite\". The loss of the suit opens the way for Wilde being criminally indicted for gross indecency. Wilde has tacit government permission to flee the country to avoid arrest, trial, and imprisonment, but the childish Bosie insists that he stay and defend their honour.\nAct 2: Italy, 1897\nWilde is doing the one thing his friends wanted him to avoid, namely reuniting with the unbelievably selfish Bosie after his difficult two-year incarceration. Wilde, a broken man, is holed up in exile from the UK in a rat-infested hotel in Naples."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

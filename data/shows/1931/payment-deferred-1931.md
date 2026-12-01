@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314617"
 title: "Payment Deferred"
 slug: "payment-deferred-1931"
@@ -152,6 +152,10 @@ wikipedia:
   summary: "Payment Deferred is a crime novel by C.S. Forester, first published in 1926.\nWilliam Marble is a bank clerk living in south London with a wife, Annie, and two teenage children, Winifred ('Winnie') and John, desperately worried about money.  One evening without warning they are visited by his recently orphaned and very rich young nephew, James Medland, who has a large amount of cash on him.  Unable to resist the opportunity put in his way, William Marble sends his wife to bed early that night, saying that he wants to talk business and suggests she pleads a headache so as not to seem unsociable. He then slips poison in his nephew's drink, killing him, and William buries him in the back garden under cover of darkness that night.\nSome lucky foreign-currency speculation with his ill-gotten gains brings William Marble untold fortune.  Annie assumes at first that her husband was given or lent the money by James, and she says that now they can afford it, she wants them to move to a better house with an attractive garden.  He is unable to move for fear of anyone discovering the terrible secret, hardly dares to leave the premises for fear that somebody will disturb the garden, and his …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

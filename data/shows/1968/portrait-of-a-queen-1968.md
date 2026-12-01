@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323186"
 title: "Portrait of a Queen"
 slug: "portrait-of-a-queen-1968"
@@ -254,6 +254,10 @@ wikipedia:
   summary: "Portrait of a Queen is a play about the life of Queen Victoria based on her letters. Dorothy Tutin played the role of Victoria on the West End and Broadway.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1968-actress-play-03"
     award: "tony"

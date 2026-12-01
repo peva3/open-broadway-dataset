@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311870"
 title: "Ring Round the Moon"
 slug: "ring-round-the-moon-1999"
@@ -488,6 +488,10 @@ wikipedia:
   summary: "Ring Round the Moon is a 1950 adaptation by the English dramatist Christopher Fry of Jean Anouilh's Invitation to the Castle (1947). Peter Brook commissioned Fry to adapt the play and the first production of Ring Round the Moon was given at the Globe Theatre. The production starred Paul Scofield, Claire Bloom and Margaret Rutherford."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1999-actress-play-02"
     award: "tony"

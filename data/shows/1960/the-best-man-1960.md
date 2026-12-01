@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323016"
 title: "The Best Man"
 slug: "the-best-man-1960"
@@ -372,6 +372,10 @@ wikipedia:
   summary: "The Best Man is a 1960 play by American playwright Gore Vidal. The play premiered on Broadway in 1960 and was nominated for six Tony Awards, including Best Play. Vidal adapted it into a film with the same title in 1964.\nLee Tracy, playing Art Hockstader, repeated his performance in the 1964 film adaptation."
   plot: null
   awards_text: null
+synopsis:
+  text: "A well-born, womanizing idealist and an ambitious member of the working class compete for the office of President of the United States in Gore Vidal's satire of campaign double-dealings."
+  source: "playbill"
+  url: "https://playbill.com/production/the-best-man-morosco-theatre-vault-0000002426"
 awards:
   - id: "tony-1960-actor-play-00"
     award: "tony"
@@ -474,7 +478,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -669,14 +672,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A well-born, womanizing idealist and an ambitious member of the working class compete for the office of President of the United States in Gore Vidal's satire of campaign double-dealings.
+
+*Synopsis from [Playbill](https://playbill.com/production/the-best-man-morosco-theatre-vault-0000002426).*
 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -686,4 +690,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Man (play)](https://en.wikipedia.org/wiki/The_Best_Man_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-morosco-theatre-vault-0000002426): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

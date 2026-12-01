@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320344"
 title: "The Man Who Married a Dumb Wife"
 slug: "the-man-who-married-a-dumb-wife-1930"
@@ -205,6 +205,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

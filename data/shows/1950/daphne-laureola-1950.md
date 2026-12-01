@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322779"
 title: "Daphne Laureola"
 slug: "daphne-laureola-1950"
@@ -247,6 +247,10 @@ wikipedia:
   summary: "Daphne Laureola is a comic play by James Bridie about a young Polish refugee's infatuation with a middle-aged English woman. 'Egalitarianism is at the heart of this vision, but idealism may be just a liability.'"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

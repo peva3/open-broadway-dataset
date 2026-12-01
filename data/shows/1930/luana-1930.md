@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2178"
 title: "Luana"
 slug: "luana-1930"
@@ -801,6 +801,10 @@ wikipedia:
   summary: "Luana may refer to:\n\nLuana, Iowa, a town in the United States\nLuana, an Italian singer-songwriter, co-founder of Belladonna\nCountess Luana of Orange-Nassau, Jonkvrouwe van Amsberg, member of the Dutch royal family\nLuana the Jungle Girl a.k.a. Luana, the Girl Tarzan (1968), Italian-German film with Mei Chen as Luana, a jungle girl\nLuana/Susan Wilson from Daughter of the Jungle (1982), Italian film with Sabrina Siani as Luana/Susan Wilson\nLuana, by Alan Dean Foster, a 1974 novel based on a film\nLuana, a 1930 Broadway musical by Rudolf Friml\nLuana (footballer), a Brazilian football player\nLuana (given name)"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

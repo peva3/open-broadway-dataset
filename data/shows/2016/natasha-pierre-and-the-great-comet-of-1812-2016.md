@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331435"
 title: "Natasha, Pierre and the Great Comet of 1812"
 slug: "natasha-pierre-and-the-great-comet-of-1812-2016"
@@ -331,6 +331,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

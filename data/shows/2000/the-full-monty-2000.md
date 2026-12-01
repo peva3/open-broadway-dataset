@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4683"
 title: "The Full Monty"
 slug: "the-full-monty-2000"
@@ -1198,6 +1198,10 @@ wikipedia:
   summary: "The Full Monty is a musical with book by Terrence McNally and score by David Yazbek.\nIn this Americanized musical stage version adapted from the 1997 British film of the same name, six unemployed Buffalo steelworkers, low on both cash and prospects, decide to present a strip act at a local club after seeing their wives' enthusiasm for a touring company of Chippendales. As they prepare for the show, working through their fears, self-consciousness, and anxieties, they overcome their inner demons and find strength in their camaraderie."
   plot: "While relocated to Buffalo, New York, the musical closely follows the film."
   awards_text: null
+synopsis:
+  text: "Six unemployed steelworkers try to make some quick cash by taking off their clothes. Their unlikely new job strengthens their self-esteem and friendship in this musical version of the Academy Award-nominated 1997 film."
+  source: "playbill"
+  url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
 awards:
   - id: "tony-2001-actor-musical-04"
     award: "tony"
@@ -1394,7 +1398,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
@@ -1529,7 +1533,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-choreography-00"
+  - id: "playbill-4683-2001-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2001
     category: "Outstanding Choreography"
@@ -1544,7 +1548,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-02"
     award: "Outstanding Featured Actor in a Musical"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
@@ -1559,7 +1563,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-03"
     award: "Outstanding Featured Actor in a Musical"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
@@ -1589,7 +1593,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4683-2001-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2001
     category: "Outstanding Actor in a Musical"
@@ -1619,7 +1623,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
-  - id: "playbill-4683-2001-outstanding-director-of-a-musical-00"
+  - id: "playbill-4683-2001-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2001
     category: "Outstanding Director of a Musical"
@@ -1982,6 +1986,7 @@ While relocated to Buffalo, New York, the musical closely follows the film.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Full Monty (musical)](https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

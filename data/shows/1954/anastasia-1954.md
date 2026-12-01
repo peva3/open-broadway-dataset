@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322894"
 title: "Anastasia"
 slug: "anastasia-1954"
@@ -247,6 +247,10 @@ wikipedia:
   summary: "Anastasia is a 1952 historical drama stage play written by French dramatist Marcelle Maurette, which is in turn inspired by the story of Anna Anderson, the best known of the many Anastasia impostors who emerged after the Imperial family were murdered in July 1918. Anastasia premiered in French in France, and caught the attention of Guy Bolton who wanted to adapt it to English."
   plot: "A former Cossack 'prince', now taxi-driver Bounine, discovers Anna an amnesiac in a Berlin asylum. Anna is mixed up in a plot to exploit Anastasia's inheritance of $10 million pounds, which is being held in a trust for any surviving heirs of the Romanov dynasty. As the scheme grows and the conspiracy prospers, Anna is trained for the last test of meeting the Imperial Grand Empress Maria, Anastasia's grandmother. Her acceptance of Anna is an essential obstacle in pulling off the conspiracy to obtain the money."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

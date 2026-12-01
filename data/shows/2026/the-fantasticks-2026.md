@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-thefantasticks-2026-10-25"
 title: "The Fantasticks"
 slug: "the-fantasticks-2026"
@@ -337,6 +337,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320149"
 title: "Brown Buddies"
 slug: "brown-buddies-1930"
@@ -317,6 +317,10 @@ wikipedia:
   summary: "Brown Buddies was a musical comedy staged with dancer Bill Bojangles and singer Adelaide Hall starring. It opened on Broadway at the Liberty Theatre where it ran for four months before commencing a road tour in the United States. Dubbed by the press \"a musical comedy in sepia\", the core of the music was composed by Millard Thomas. Songs by Shelton Brooks, Ned Reed, Porter Grainger, J. C. Johnson, J. Rosamond Johnson, George A. Little, Arthur Sizemore and Edward G. Nelson also featured. After an out-of-town try-out, the musical opened on October 7, 1930, at the Liberty Theatre, New York, where it ran a fairly solid run of 111 performances until January 10, 1931."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

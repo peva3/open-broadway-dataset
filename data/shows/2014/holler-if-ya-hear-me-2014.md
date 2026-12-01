@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330861"
 title: "Holler If Ya Hear Me"
 slug: "holler-if-ya-hear-me-2014"
@@ -607,6 +607,10 @@ wikipedia:
   summary: "Holler If Ya Hear Me is a jukebox musical written by Todd Kreidler featuring the hip-hop music of Tupac Shakur.\nAccording to Playbill, the musical is \"a non-biographical story about friendship, family, revenge, change and hope. Inner city lives struggle for peace against the daily challenges they face in this entertaining and original musical\"."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

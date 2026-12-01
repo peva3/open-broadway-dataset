@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321141"
 title: "Lace on Her Petticoat"
 slug: "lace-on-her-petticoat-1951"
@@ -143,6 +143,10 @@ wikipedia:
   summary: "Lace on Her Petticoat is a play by the British writer Aimée Stuart. It takes place in a cottage on an island off the southwest coast of Scotland in the late Victorian era.\nIt premiered at the Connaught Theatre in Worthing before transferring to the Ambassadors Theatre in London's West End where it ran for 188 performances between 14 December 1950 and 26 June 1951. The original West End cast included Ellis Irving, David Keir, Muriel Aked, Perlita Neilson and Sophie Stewart. A 1951 production at the Booth Theatre on Broadway lasted for 79 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

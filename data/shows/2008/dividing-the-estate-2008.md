@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311668"
 title: "Dividing The Estate"
 slug: "dividing-the-estate-2008"
@@ -376,6 +376,10 @@ wikipedia:
   summary: "Dividing the Estate is a play by Horton Foote. The play premiered at the McCarter Theatre in 1989 and Off-Broadway in 2007, winning the Outer Critics Circle Award for Outstanding New Off-Broadway Play."
   plot: null
   awards_text: null
+synopsis:
+  text: "The Gordons of Harrison, Texas, have enjoyed years of leisure, wealth and privilege. But the family fortune suddenly seems uncertain in light of unexpected taxes and plunging property values, and siblings begin to squabble over inheritance from their still-living matriarch."
+  source: "playbill"
+  url: "https://playbill.com/production/dividing-the-estate-booth-theatre-vault-0000001654"
 awards:
   - id: "tony-2009-actress-featured-role-play-01"
     award: "tony"
@@ -415,7 +419,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -618,12 +621,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The Gordons of Harrison, Texas, have enjoyed years of leisure, wealth and privilege. But the family fortune suddenly seems uncertain in light of unexpected taxes and plunging property values, and siblings begin to squabble over inheritance from their still-living matriarch.
+
+*Synopsis from [Playbill](https://playbill.com/production/dividing-the-estate-booth-theatre-vault-0000001654).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -631,5 +635,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dividing the Estate](https://en.wikipedia.org/wiki/Dividing_the_Estate) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/dividing-the-estate-booth-theatre-vault-0000001654): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

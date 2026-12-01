@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4530"
 title: "Fiorello!"
 slug: "fiorello-1959"
@@ -867,6 +867,10 @@ wikipedia:
   summary: "Fiorello! is a musical about New York City mayor Fiorello La Guardia, a reform Republican, which debuted on Broadway in 1959, and tells the story of how La Guardia took on the Tammany Hall political machine. The book is by Jerome Weidman and George Abbott, drawn substantially from the 1955 volume Life with Fiorello by Ernest Cuneo, with lyrics by Sheldon Harnick, and music by Jerry Bock. It won the three major theatre awards - Tony Award (shared with The Sound of Music), the New York Drama Critics Circle award, and the Pulitzer Prize for Drama. It is one of only ten musicals to win the latter award."
   plot: "The story follows the life of Fiorello H. La Guardia during World War I and ten years later. As Mayor of New York City La Guardia reforms city politics by helping end Tammany Hall's vaunted political machine."
   awards_text: null
+synopsis:
+  text: "Fiorello LaGuardia's life, including his years as an anti-Tammany Hall political crusader, through World War I, and onto his election as mayor of New York City, is the subject of this Pulitzer Prize and Tony Award-winning musical by Jerry Bock, Sheldon Harnick, George Abbott and Jerome Weidman."
+  source: "playbill"
+  url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
 awards:
   - id: "tony-1960-actor-featured-role-musical-00"
     award: "tony"
@@ -1437,5 +1441,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiorello!](https://en.wikipedia.org/wiki/Fiorello%21) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

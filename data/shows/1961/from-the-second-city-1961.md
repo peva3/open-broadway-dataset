@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2611"
 title: "From the Second City"
 slug: "from-the-second-city-1961"
@@ -225,6 +225,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1962-actor-featured-role-musical-02"
     award: "tony"

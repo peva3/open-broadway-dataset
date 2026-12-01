@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316040"
 title: "Five Star Final"
 slug: "five-star-final-1930"
@@ -277,6 +277,10 @@ wikipedia:
   summary: "Five Star Final is a play written by Louis Weitzenkorn. The story is a melodrama about the evils of tabloid journalism. Producer A. H. Woods staged it on Broadway, where it was a hit, running for 175 performances."
   plot: "An unscrupulous newspaper publisher decides to boost circulation by reviving an old scandal involving Nancy Voorhees, a woman who was accused of murdering her lover twenty years before. Although she was acquitted by a jury, Nancy fears the damage a revival of the story could cause her family. She is married and has a daughter who is about to have her own wedding to a wealthy young man whose family would not approve of Nancy's past. Nancy begs the assigned reporter not to pursue the story, but he refuses. When the story is published on their daughter's wedding day, Nancy and her husband commit suicide. The daughter seeks out the reporter to kill him for vengeance, but discovers that he is wracked with guilt over what he has done."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

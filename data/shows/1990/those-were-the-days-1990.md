@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7524"
 title: "Those Were the Days"
 slug: "those-were-the-days-1990"
@@ -387,6 +387,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1991-actor-featured-role-musical-01"
     award: "tony"

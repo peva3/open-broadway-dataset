@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320516"
 title: "Room Service"
 slug: "room-service-1937"
@@ -185,6 +185,10 @@ wikipedia:
   summary: "Room Service is a farce written by Allen Boretz and John Murray."
   plot: "The setting is in Gordon Miller's room in the White Way Hotel.\n\nA nimble-witted producer, living on credit with several actors in a Broadway hotel, is desperately in need of an angel with $15,000."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

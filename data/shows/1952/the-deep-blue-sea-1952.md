@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322833"
 title: "The Deep Blue Sea"
 slug: "the-deep-blue-sea-1952"
@@ -158,6 +158,10 @@ wikipedia:
   summary: "The Deep Blue Sea is a British stage play by Terence Rattigan from 1952.  Rattigan based his story and characters in part on his secret relationship with Kenny Morgan, and the aftermath of the end of their relationship.  The play was first performed in London on 6 March 1952, directed by Frith Banbury, and won praise for actress Peggy Ashcroft, who co-starred with Kenneth More.  In the US, the Plymouth Theater staged the play in October 1952, with Margaret Sullavan.   The play with Sullavan subsequently transferred to Broadway, with its Broadway premiere on 5 November 1953, and running for 132 performances.\nPrior to Rattigan's coding of his relationship with Morgan into the heterosexual relationship between Hester and Freddie, his first draft of the play more specifically treated the relationship between the lead characters as a homosexual relationship. It also hinted that the reason for the striking off of Miller, the ex-doctor in the play, from the medical register was Miller's homosexuality."
   plot: "Taking place over the course of one day, the play begins with the discovery of Hester Collyer in her flat by her neighbours, after Hester has failed in an attempt to take her own life by gassing herself.  In flashback, sometime before, Hester left her husband, Sir William Collyer, a respectable High Court judge, for Freddie Page, a semi-alcoholic former RAF pilot. Their relationship was physical and passionate, but his ardour eventually cooled, leaving her emotionally stranded and desperate. Initially unemployed, Freddie eventually takes a post in South America. The aftershocks of her attempted suicide unravel even the remnants of this relationship.  \nBy the end of the day, Hester is brought to a hard decision to live, partly through the intercession of another resident of the tenement house, Mr. Miller, an ex-doctor who has been struck off the register for an undisclosed reason. These two outcasts find a curious kinship."
   awards_text: null
+synopsis:
+  text: "A married woman leaves her husband for a passionate but ultimately tragic relationship with a young pilot."
+  source: "playbill"
+  url: "https://playbill.com/production/the-deep-blue-sea-morosco-theatre-vault-0000002440"
 awards: []
 source_material:
   work: null
@@ -330,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Deep Blue Sea (play)](https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-deep-blue-sea-morosco-theatre-vault-0000002440): production synopsis.

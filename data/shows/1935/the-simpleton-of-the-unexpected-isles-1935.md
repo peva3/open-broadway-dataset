@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-317409"
 title: "The Simpleton of the Unexpected Isles"
 slug: "the-simpleton-of-the-unexpected-isles-1935"
@@ -181,6 +181,10 @@ wikipedia:
   summary: "The Simpleton of the Unexpected Isles: A Vision of Judgement is a 1934 play by George Bernard Shaw. The play is a satirical allegory about an attempt to create a utopian society on a Polynesian island that has recently emerged from the sea.\nThe play divided critics. Edmund Wilson described it as Shaw's only \"silly play\", in which the action seems to be purely whimsical. In contrast, Frederick McDowell wrote that Shaw had created \"a symbolic fable\" to expound his own \"deeply felt ideas\". The preface, in which Shaw appears to advocate the killing of useless individuals in a future society, has been considered to be distasteful by several commentators."
   plot: "East Asian princess Prola and a priest Pra, decide to join with two European couples in a sexually communal \"superfamily\" to create a utopian community on an uninhabited island that has just emerged from the sea in an obscure outpost of the British Empire. They produce two mixed-race children, Maya and Vashti, who are intended to blend the qualities of the East and the West. The children have ideal refined sensibilities, but lack common sense.\nIssie, a British clergyman, arrives on the island, dropped off by pirates. He is drawn into its idiosyncratic mores, eventually enthusiastically embracing the polygamous lifestyle by mating with Maya and Vashti and producing two children. This causes scandal in Britain, leading to a proposed invasion of the island to impose conventional morality. However, English politicians decide that the best course is for England to declare its own independence from the British Empire. At this point the Angel of the Lord appears, declares that the Last Judgement has come, and makes most of the characters disappear because they are useless. News arrives from Britain that large numbers of British politicians have also disappeared, along with most doctors.\nProla and Pra are left alone. Prola says they will begin anew to embrace the future and the force of life itself, since now the whole world is an \"unexpected isle\"."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

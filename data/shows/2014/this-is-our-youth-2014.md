@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330946"
 title: "This is Our Youth"
 slug: "this-is-our-youth-2014"
@@ -374,6 +374,10 @@ wikipedia:
   summary: "This Is Our Youth is a play by American dramatist and screenwriter Kenneth Lonergan. It premiered Off-Broadway in 1996 and since been produced all over the world, including the West End, Broadway, Sydney, and Toronto."
   plot: "The play takes place in Dennis Ziegler's family's apartment on the Upper West Side of Manhattan in March 1982.\nDennis's friend Warren Straub, a dejected 19-year-old, has just been kicked out of his house and stolen $15,000 from his abusive lingerie tycoon father.  Dennis, the more wily and domineering of the two, spends some of the money on cocaine, hoping to sell it to a friend for much more. Jessica Goldman, an \"anxiously insightful\" fashion student, arrives, and Warren hopes that he can use the money to entice her into bed.\nThe play explores timeless issues of adolescence and maturity, as well as the Reagan Era in which it is set: the characters feel adrift in 1980s-style materialism."
   awards_text: null
+synopsis:
+  text: "Set in New York in 1982, This Is Our Youth follows forty-eight hours in the lives of three very lost young souls: Warren, a dejected nineteen year old who has just stolen $15,000 from his abusive, tycoon father; Dennis, his charismatic drug-dealing friend who helps Warren put the stolen money to good use; and Jessica, the anxiously insightful young woman who Warren yearns for."
+  source: "playbill"
+  url: "https://playbill.com/production/this-is-our-youth-cort-theatre-vault-0000014059"
 awards:
   - id: "tony-2015-revival-play-02"
     award: "tony"
@@ -610,6 +614,7 @@ The play explores timeless issues of adolescence and maturity, as well as the Re
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [This Is Our Youth](https://en.wikipedia.org/wiki/This_Is_Our_Youth) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/this-is-our-youth-cort-theatre-vault-0000014059): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

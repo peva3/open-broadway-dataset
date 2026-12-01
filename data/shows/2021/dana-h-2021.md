@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-danah-2021-10-03"
 title: "Dana H."
 slug: "dana-h-2021"
@@ -262,6 +262,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Dana was a chaplain of a psych ward where she met a charismatic patient, an ex-convict searching for redemption. A harrowing true story, Dana was held captive with her life in this man’s hands — trapped in a series of Florida motels, disoriented and terrified — for five months. Told in Dana's own words and reconstructed for the stage by her son Lucas Hnath, this innovative work shatters the boundaries of the art form and our understanding of good and evil."
+  source: "playbill"
+  url: "https://playbill.com/production/dana-hlyceum-theatre-2021-2022"
 awards:
   - id: "tony-2022-best-performance-by-an-actress-in-a-leading-role-in-a-play-00"
     award: "tony"
@@ -363,7 +367,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -533,12 +536,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Dana was a chaplain of a psych ward where she met a charismatic patient, an ex-convict searching for redemption. A harrowing true story, Dana was held captive with her life in this man’s hands — trapped in a series of Florida motels, disoriented and terrified — for five months. Told in Dana's own words and reconstructed for the stage by her son Lucas Hnath, this innovative work shatters the boundaries of the art form and our understanding of good and evil.
+
+*Synopsis from [Playbill](https://playbill.com/production/dana-hlyceum-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -549,6 +553,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/dana-hlyceum-theatre-2021-2022): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

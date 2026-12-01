@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321590"
 title: "Song of the Grasshopper"
 slug: "song-of-the-grasshopper-1967"
@@ -165,6 +165,10 @@ wikipedia:
   summary: "Song of the Grasshopper is a 1967 comedy play written by Alfonso Paso. The New York production starred Alfred Drake as Aristobulo."
   plot: "The two-act play takes place at the house of Aristobulo \"Aris\" Rivas on the outskirts of Madrid.  Aris is separated from his wife and has a few children from assorted women, plus a pet crocodile in his bathroom. He has no money, and has invested his last few coins in a raffle ticket. Despite this all, he still believes it'll all work out."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

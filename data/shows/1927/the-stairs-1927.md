@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314712"
 title: "The Stairs"
 slug: "the-stairs-1927"
@@ -267,6 +267,10 @@ wikipedia:
   summary: "The Stairs are an English rock band, formed in Liverpool in 1990 by vocalist and bassist Edgar \"Summertyme\" Jones, guitarist Ged Lynn and drummer Paul Maguire.\nThe band released one album and a handful of singles, prior to Lynn's departure in 1993 and their eventual split the following year.\nThe Stairs reformed in 2015, playing a one-off gig at The Kazimier in Liverpool before announcing a 2016 UK tour and headline appearance at the Le Beat Bespoké festival in London."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

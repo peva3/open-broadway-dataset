@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11514"
 title: "Sexaholix"
 slug: "sexaholix-2001"
@@ -197,6 +197,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "John Leguizamo examines his love life and decision to start a family in this one-man evening of autobiographical comedy."
+  source: "playbill"
+  url: "https://playbill.com/production/sexaholix-royale-theatre-vault-0000010185"
 awards:
   - id: "playbill-11514-2002-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -224,7 +228,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -388,13 +391,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+John Leguizamo examines his love life and decision to start a family in this one-man evening of autobiographical comedy.
+
+*Synopsis from [Playbill](https://playbill.com/production/sexaholix-royale-theatre-vault-0000010185).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -403,5 +407,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/sexaholix-royale-theatre-vault-0000010185): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

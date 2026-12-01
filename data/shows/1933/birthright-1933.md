@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314598"
 title: "Birthright"
 slug: "birthright-1933"
@@ -265,6 +265,10 @@ wikipedia:
   summary: "Birthright is a  dramatic stage play written by American playwright Jonathan Spector. The play concerns a group of six friends who meet during their Birthright trip and how their lives and relationships change between three timeframes in 2006, 2016, and 2024."
   plot: "A group of six young Ashkenazi Jewish Americans meet during their Birthright trip in 2006. In the decades to come, the play observes how their relationships and lives change until they are nearing forty years old."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

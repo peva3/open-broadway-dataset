@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322728"
 title: "Skipper Next to God"
 slug: "skipper-next-to-god-1948"
@@ -318,6 +318,10 @@ wikipedia:
   summary: "Skipper Next to God is a 1940s play written by Dutch author Jan de Hartog. It is a melodrama with three acts, a single setting, and fifteen characters. The action of the play spans two months time during 1938. The story concerns the captain of a Dutch merchant ship who has taken on 146 Jewish refugee passengers from Hamburg, and struggles to find a port in the New World that will accept them.\nThe play was first performed for underground audiences during the German occupation of the Netherlands. Its first public and English-language performance was at Windsor, England during July 1945. It was revived in London by Anthony Hawtrey during November 1945, and had its Australian premiere in Melbourne during April 1947. \nCheryl Crawford then sponsored the play in Manhattan in early January 1948 as a non-commercial production for The Experimental Theatre. The play was staged by Lee Strasberg with the single setting by Boris Aronson. The star was John Garfield, who took on the role for the same pay as the other actors. Originally meant for a one-week engagement, Skipper Next to God proved so popular with audiences that it was extended three weeks then converted to a commercial Broadway …"
   plot: "This synopsis is compiled from contemporary newspaper and magazine reviews.\nAct I (Interior of Captain Kuiper's cabin, while docked in a South American port.) Captain Kuiper has taken aboard 146 Jewish emigrants at Hamburg on a merchant ship not designed for so many passengers. Their papers are in order, but the authorities in this South American port have sent a military police officer to prevent their disembarking. Richters is concerned for the health of passengers and crew in such crowded conditions. He is being aided by Willemse, who has been sent to the Young Nelly by Bruinsma. Chief Davelaar and Meyer argue with Captain Kuiper about continuing the voyage, and trying to find a safe port for the passengers. The Dutch Consul comes aboard to advise Kuiper on how the passengers might be smuggled ashore, which Kuiper rejects, as it will leave them exposed to arrest and immediate deportation. (Curtain)\nAct II (Same as Act I, but while laying offshore of Long Island, New York.) Kuiper has tried three times to enter US ports, but has been blocked by the US Navy and Coast Guard. A US Naval officer boards the Young Nelly to express admiration for Kuiper's cause, but advises him not to try grounding his ship on American soil. Kuiper appeals to his own government, but a Dutch Naval Officer quotes regulations that prohibit such help. A religious man, Kuiper next asks a minister from his own faith for advice. The clergyman matches Kuiper scriptural quote for quote in disclaiming church involvement in the refugee question. (Curtain)\nAct III (Same as Act II.) With his officers and crew overwhelmed and rebellious, and the passengers themselves despairing and ready to give up, Kuiper decides on a drastic course of action. An international yacht regatta is occurring in nearby waters. Kuiper will put all his crew and passengers into lifeboats and scuttle his family's ship, forcing the yachts to pick them up. As distressed mariners, they will then automatically be given free entry to the nearest port, succor denied them as refugees. (Curtain)"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

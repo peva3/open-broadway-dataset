@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11530"
 title: "Proof"
 slug: "proof-2000"
@@ -926,6 +926,10 @@ wikipedia:
   summary: "Proof is a play by the American playwright David Auburn. Proof was developed at George Street Playhouse in New Brunswick, New Jersey, during the 1999 Next Stage Series of new plays. The play premiered Off-Broadway in May 2000 and transferred to Broadway in October 2000. It won the 2001 Pulitzer Prize for Drama and the Tony Award for Best Play."
   plot: "The play focuses on Catherine, the daughter of Robert, a recently deceased mathematical genius in his fifties and professor at the University of Chicago, and her struggle with mathematical genius and mental illness. Catherine had cared for her father through a lengthy mental illness. Upon Robert's death, his ex-graduate student Hal discovers a paradigm-shifting proof about prime numbers in Robert's office. The title refers both to that proof and to the play's central question: Can Catherine prove the proof's authorship? Along with demonstrating the proof's authenticity, Catherine also finds herself in a relationship with Hal. Throughout, the play explores Catherine's fear of following in her father's footsteps, both mathematically and mentally and her desperate attempts to stay in control."
   awards_text: null
+synopsis:
+  text: "On the eve of her twenty-fifth birthday, Catherine, a troubled young woman, has spent years caring for her brilliant but unstable father, a famous mathematician. Now, following his death, she must deal with her own volatile emotions; the arrival of her estranged sister, Claire; and the attentions of Hal, a former student of her father’s who hopes to find valuable work in the 103 notebooks that her father left behind. Over the long weekend that follows, a burgeoning romance and the discovery of a mysterious notebook draw Catherine into the most difficult problem of all: How much of her father’s madness—or genius—will she inherit?"
+  source: "playbill"
+  url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
 awards:
   - id: "tony-2001-actress-play-00"
     award: "tony"
@@ -1092,7 +1096,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
-  - id: "playbill-11530-2001-outstanding-actress-in-a-play-00"
+  - id: "playbill-11530-2001-outstanding-actress-in-a-play-01"
     award: "Outstanding Actress in a Play"
     year: 2001
     category: "Outstanding Actress in a Play"
@@ -1421,6 +1425,7 @@ The play focuses on Catherine, the daughter of Robert, a recently deceased mathe
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Proof (play)](https://en.wikipedia.org/wiki/Proof_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

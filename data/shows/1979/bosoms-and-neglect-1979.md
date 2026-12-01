@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323399"
 title: "Bosoms and Neglect"
 slug: "bosoms-and-neglect-1979"
@@ -131,6 +131,10 @@ wikipedia:
   summary: "Bosoms and Neglect is a play by American playwright John Guare, first staged in 1979 at the Goodman Theatre in Chicago, Illinois."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323399-1979-outstanding-actress-in-a-play-00"
     award: "Outstanding Actress in a Play"

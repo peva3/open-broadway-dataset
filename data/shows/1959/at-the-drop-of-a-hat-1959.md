@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3313"
 title: "At the Drop of a Hat"
 slug: "at-the-drop-of-a-hat-1959"
@@ -159,6 +159,10 @@ wikipedia:
   summary: "At the Drop of a Hat is a musical revue by Flanders and Swann, described by them as \"an after-dinner farrago\". In the show, they both sang on a nearly bare stage, accompanied by Swann on the piano. The songs were linked by contemporary social commentary, mostly by Flanders. After a long London run the show played in the US, Switzerland, and on tour in Britain."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

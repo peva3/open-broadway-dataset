@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6226"
 title: "New Girl in Town"
 slug: "new-girl-in-town-1957"
@@ -589,6 +589,10 @@ wikipedia:
   summary: "New Girl in Town is a 1957 musical with a book by George Abbott and music and lyrics by Bob Merrill based on Eugene O'Neill's 1921 play Anna Christie, about a prostitute who tries to live down her past. New Girl, unlike O'Neill's play, focuses on the jealousy of the character Marthy and on love's ability to conquer all. The musical ends far more hopefully than the play."
   plot: "Anna, a former streetwalker recovering from tuberculosis, returns home to live with her aging father, ex-sailor Chris Christopherson, in turn-of-the-20th century New York City after plying her trade in St. Paul, Minnesota for 15 years. Unaware of her sordid past, and remembering Anna as an innocent young girl, Chris joyfully welcomes his daughter home (\"Anna Lilla\"). Anna initially is welcomed by Chris's friends and seems to be finding happiness. She becomes romantically involved with a sailor, Mat Burke, but hides the relationship from her father. Chris is furious when Marthy, his jealous common-law wife, drunkenly reveals the truth about Anna's past. Anna's sailor leaves on the next ship, and her hopes of leading a normal life seem dashed, but Anna picks up the pieces of her life, becoming a farmer in Staten Island. When Mat finally returns to port, Chris tries to keep the two lovers apart, but their reunification is inevitable – time heals all wounds, and the lovers kiss and make up."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1958-actress-musical-00"
     award: "tony"

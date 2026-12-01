@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324717"
 title: "Love Never Dies"
 slug: "love-never-dies-2012"
@@ -60,6 +60,10 @@ wikipedia:
   summary: "Love Never Dies is a musical with music by Andrew Lloyd Webber, lyrics by Glenn Slater, and a book by Lloyd Webber, Ben Elton, Frederick Forsyth, and Slater. It is a sequel to the long-running 1986 musical The Phantom of the Opera and was loosely adapted from Forsyth's 1999 novel The Phantom of Manhattan.\nThe plot is not based on the storyline in the original 1910 novel by Gaston Leroux. Lloyd Webber stated, \"I don't regard this as a sequel—it's a stand-alone piece.\" He later clarified, \"Clearly, it is a sequel, but I really do not believe that you have to have seen Phantom of the Opera to understand Love Never Dies.\" Glenn Slater subsequently explained that Lloyd Webber \"didn't view it as a sequel as much as 'a second story with these characters'\". The musical is set in 1907, which Lloyd Webber states is \"ten years roughly after the end of the original Phantom\", although the events of the original actually took place in 1881.\nIn the show, Christine Daaé is invited by Oscar Hammerstein I for her American debut, until an anonymous impresario under the pseudonym of Mr. Y contracts her to perform at Phantasma, a new attraction on Coney Island. With her husband Raoul and son Gustave …"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

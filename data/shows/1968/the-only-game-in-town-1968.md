@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321623"
 title: "The Only Game in Town"
 slug: "the-only-game-in-town-1968"
@@ -160,6 +160,10 @@ wikipedia:
   summary: "The Only Game in Town is a 1968 play written by Frank D. Gilroy. It originally opened on May 20, 1968, and closed on June 1, 1968. It was later adapted into the film of the same name in 1970, starring Elizabeth Taylor and Warren Beatty. The play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: "Fran, who lives just off the Las Vegas Strip, takes home Joe, who is a near compulsive gambler, and they decided to live together, no strings attached. He finds out that she is waiting for Thomas to return. Fran has a decision to make, does she stay and leave with Joe or leave with Thomas?"
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7123"
 title: "Shirley MacLaine on Broadway"
 slug: "shirley-maclaine-on-broadway-1984"
@@ -208,6 +208,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-7123-1984-outstanding-actress-in-a-musical-00"
     award: "Outstanding Actress in a Musical"

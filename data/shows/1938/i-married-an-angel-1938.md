@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5186"
 title: "I Married an Angel"
 slug: "i-married-an-angel-1938"
@@ -657,6 +657,10 @@ wikipedia:
   summary: "I Married an Angel is a 1938 musical comedy by Rodgers and Hart. It was adapted from a play by Hungarian playwright János Vaszary, entitled Angyalt Vettem Felesegul. The book was by Richard Rodgers and Lorenz Hart, with music by Rodgers and lyrics by Hart. The story concerns a wealthy banker who, disillusioned with women, decides that the only mate for him would be an angel. An angel soon arrives, and he marries her, but finds out that her perfection and guilelessness are inconvenient."
   plot: "A wealthy Budapest banker, Count Willie Palaffi, is love-weary. He ends his engagement to Anna Murphy, swearing that the only girl he could marry would be an angel. A real angel soon flies into his life, and he marries her. It turns out, however, that she is free of the human failings that permit people to tolerate each other. In particular, she is unable to fib. Her honesty alienates Willie's high society acquaintances and his biggest customer and causes a run on his bank. His sister, Countess Palaffi, saves the day by teaching the angel about the real world. She also bribes taxi drivers to make Willie's creditors late, so that he has time to save his bank. Willie and his now Earthier angel live happily ever after."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

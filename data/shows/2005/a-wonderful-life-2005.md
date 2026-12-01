@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-10446"
 title: "A Wonderful Life"
 slug: "a-wonderful-life-2005"
@@ -791,6 +791,10 @@ wikipedia:
   summary: "A Wonderful Life is a 1986 musical with a book and lyrics by Sheldon Harnick and music by Joe Raposo.\nBased on the 1946 Frank Capra film It's a Wonderful Life starring James Stewart, the story closely follows the original plot, set in 1945, telling the story of a suicidal man whose guardian angel reveals to him how different the world and everyone whose life he has touched would be if he'd never been born.  The film was based on the 1943 short booklet by Philip Van Doren Stern, The Greatest Gift."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

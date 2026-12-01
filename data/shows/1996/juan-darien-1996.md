@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5385"
 title: "Juan Darién"
 slug: "juan-darien-1996"
@@ -546,6 +546,10 @@ wikipedia:
   summary: "Juan Darién: A Carnival Mass is a musical with music and lyrics by Elliot Goldenthal and a book by Goldenthal and Julie Taymor. The musical premiered Off-Broadway in 1988 in the former St. Clement's Church. It was subsequently reworked and refined before playing on Broadway in 1996 at the Vivian Beaumont Theatre, directed by Taymor."
   plot: "The musical, based on a modern fable of the same name by Horacio Quiroga, is set in the jungle in South America, with a jaunty skeletal Death ever present. Its story concerns an orphaned jaguar cub who is miraculously transformed into a human child by the compassion of a woman who has lost her own baby; the boy must then confront the savagery of human civilization. The production employs masked actors and puppets, and the score includes elements of Latin American folk music and the Requiem Mass. The piece was revived and toured extensively."
   awards_text: null
+synopsis:
+  text: "This tale of a jaguar cub who transforms into a boy in the South American jungle is brought to theatrical life using puppetry, masks, and other innovations courtesy of director Julie Taymor and composer Elliot Goldenthal."
+  source: "playbill"
+  url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
 awards:
   - id: "tony-1997-director-musical-03"
     award: "tony"
@@ -727,7 +731,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
-  - id: "playbill-5385-1997-outstanding-revival-of-a-musical-00"
+  - id: "playbill-5385-1997-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 1997
     category: "Outstanding Revival of a Musical"
@@ -1025,6 +1029,7 @@ The musical, based on a modern fable of the same name by Horacio Quiroga, is set
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juan Darién: A Carnival Mass](https://en.wikipedia.org/wiki/Juan_Dari%C3%A9n%3A_A_Carnival_Mass) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

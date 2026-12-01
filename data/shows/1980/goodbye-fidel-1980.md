@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323618"
 title: "Goodbye Fidel"
 slug: "goodbye-fidel-1980"
@@ -403,6 +403,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-323618-1980-outstanding-featured-actress-in-a-play-00"
     award: "Outstanding Featured Actress in a Play"

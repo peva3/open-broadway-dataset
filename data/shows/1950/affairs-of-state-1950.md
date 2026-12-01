@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322780"
 title: "Affairs of State"
 slug: "affairs-of-state-1950"
@@ -155,6 +155,10 @@ wikipedia:
   summary: "Affairs of State is a 1950 Broadway comedy play written and directed by Louis Verneuil. It opened at the Royale Theatre, then moved to the Music Box Theatre and played for a total of 610 performances.\nIt was the first play Verneuil wrote in English.\nBy 1952 Angela Lansbury was performing the former-Broadway play after she joined the East Coast touring production. Repertoire performances included 1954 at the Grand Theatre, Wolverhampton UK."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

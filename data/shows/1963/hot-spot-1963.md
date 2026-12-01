@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5136"
 title: "Hot Spot"
 slug: "hot-spot-1963"
@@ -580,6 +580,10 @@ wikipedia:
   summary: "Hot Spot is a musical with the book by Jack Weinstock and Willie Gilbert, lyrics by Martin Charnin, and music by Mary Rodgers. The political satire had a brief run on Broadway in 1963 with uncredited contributions by Stephen Sondheim."
   plot: "Peace Corps volunteer, hygiene teacher \"Sally Hopwinder\", is stationed in a fictional nation, \"D'hum\" with decent living conditions. She concocts a plan to obtain U.S. aid for D'hum by convincing the Pentagon that Russia is about to invade it."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

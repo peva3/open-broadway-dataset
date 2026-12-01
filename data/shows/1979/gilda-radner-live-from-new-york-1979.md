@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2841"
 title: "Gilda Radner - Live From New York"
 slug: "gilda-radner-live-from-new-york-1979"
@@ -221,6 +221,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Gilda Radner headlines a musical revue showcasing many of her comic characters from Saturday Night Live, including Roseanne Roseannadanna, Baba Wawa, Lisa Loopner and others."
+  source: "playbill"
+  url: "https://playbill.com/production/gilda-radner-live-from-new-york-winter-garden-theatre-vault-0000011534"
 awards:
   - id: "playbill-2841-1980-outstanding-featured-actor-in-a-musical-00"
     award: "Outstanding Featured Actor in a Musical"
@@ -250,7 +254,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -413,14 +416,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Gilda Radner headlines a musical revue showcasing many of her comic characters from Saturday Night Live, including Roseanne Roseannadanna, Baba Wawa, Lisa Loopner and others.
+
+*Synopsis from [Playbill](https://playbill.com/production/gilda-radner-live-from-new-york-winter-garden-theatre-vault-0000011534).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -429,4 +433,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/gilda-radner-live-from-new-york-winter-garden-theatre-vault-0000011534): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

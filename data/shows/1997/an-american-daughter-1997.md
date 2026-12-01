@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311797"
 title: "An American Daughter"
 slug: "an-american-daughter-1997"
@@ -523,6 +523,10 @@ wikipedia:
   summary: "An American Daughter is a play written by Wendy Wasserstein. The play takes place in a living room in Georgetown, Washington, D.C."
   plot: "Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be headed for nomination as the U.S. Surgeon General until a background check reveals she once neglected to return a jury duty notice. Then, she makes a faux pas in comments about her homemaker mother that leaves her open to a media blitz and her certain nomination suddenly appears to be in doubt. She is supported by her best friend, Judith Kaufman, an \"African American Jewish feminist\" physician, who has her own set of troubles."
   awards_text: null
+synopsis:
+  text: "Set in Washington, D.C., An American Daughter focuses on Dr. Lyssa Dent Hughes, a health care expert and 40-something daughter of a long-time senator. When the President nominates Lyssa to a cabinet post, an indiscretion from her past is discovered. The media turns it into a scandal, which imperils her confirmation and divides her family and friends. Lyssa is forced to make a decision: continue to pursue the post and face an ugly Senate hearing; or decline the nomination, becoming a sacrificial lamb for the President."
+  source: "playbill"
+  url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
 awards:
   - id: "tony-1997-actress-featured-role-play-00"
     award: "tony"
@@ -831,6 +835,7 @@ Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be heade
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American Daughter](https://en.wikipedia.org/wiki/An_American_Daughter) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

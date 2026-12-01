@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324354"
 title: "The Front Page"
 slug: "the-front-page-1986"
@@ -433,6 +433,10 @@ wikipedia:
   summary: "The Front Page is a Broadway comedy about newspaper reporters on the police beat. Written by former Chicago reporters Ben Hecht and Charles MacArthur, it was first produced in 1928 and has been adapted for the cinema several times."
   plot: "The play's single set is the dingy press room of Chicago's Criminal Courts Building, overlooking the gallows behind the Cook County Jail. Reporters from most of the city's newspapers are passing the time with poker and pungent wisecracks about the news of the day. Soon they will witness the hanging of Earl Williams, a white man and supposed Communist revolutionary convicted of killing a black policeman. Hildy Johnson, cocky star reporter for the Examiner, is late. He appears only to say goodbye; he is quitting to get a respectable job and be married. Suddenly the reporters hear that Earl Williams has escaped from the jail. All but Hildy stampede out for more information. As Hildy tries to decide how to react, Williams comes in through the window. He tells Hildy he is no revolutionary, and that he shot the police officer by accident. The reporter realizes this bewildered, harmless little man was railroaded—just to help the crooked mayor and sheriff pick up enough black votes to win re-election. It is the story of a lifetime. Hildy helps Williams hide inside a roll-top desk. His daunting challenge now is to get Williams out of the building to a safe place for an interview before rival reporters or trigger-happy policemen discover him. Hildy has no choice but to ask for help from Walter Burns, managing editor of the Examiner—a devious tyrant who would do just about anything to keep Hildy with the newspaper."
   awards_text: null
+synopsis:
+  text: "A managing editor of a Chicago newspaper fights to keep his star reporter on the story of a condemned anarchist's jailbreak, when the reporter is ready to quit and get married."
+  source: "playbill"
+  url: "https://playbill.com/production/the-front-page-vivian-beaumont-theatre-vault-0000011256"
 awards:
   - id: "tony-1987-revival-01"
     award: "tony"
@@ -716,6 +720,7 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-front-page-vivian-beaumont-theatre-vault-0000011256): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

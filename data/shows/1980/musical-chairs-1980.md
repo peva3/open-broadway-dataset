@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2861"
 title: "Musical Chairs"
 slug: "musical-chairs-1980"
@@ -274,6 +274,10 @@ wikipedia:
   summary: "Musical chairs is a game of elimination involving players, chairs, and music. It is a staple of many parties worldwide."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

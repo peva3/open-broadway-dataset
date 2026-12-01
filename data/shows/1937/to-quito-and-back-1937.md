@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314053"
 title: "To Quito and Back"
 slug: "to-quito-and-back-1937"
@@ -398,6 +398,10 @@ wikipedia:
   summary: "To Quito and Back is a 1937 American play by Ben Hecht. It was neither a commercial nor a critical success. Mounted by the Theatre Guild, it premiered at the Colonial Theatre in Boston on September 20, 1937. It transferred to Broadway's Guild Theatre where it opened on October 6, 1937. The cast was led by Leslie Banks as Alexander Sterns, Francis Compton as Howard Evans, and Sylvia Sidney as Lola Hobbs."
   plot: "An American writer from New York finds himself in Ecuador in the company of a young woman, and unexpectedly befriended by Zamiano, the leader of the revolt."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

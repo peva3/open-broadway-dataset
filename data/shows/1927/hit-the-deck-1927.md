@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5110"
 title: "Hit the Deck"
 slug: "hit-the-deck-1927"
@@ -600,6 +600,10 @@ wikipedia:
   summary: "Hit the Deck is a musical with music by Vincent Youmans, lyrics by Clifford Grey and Leo Robin and book by Herbert Fields. It was based on the 1922 play Shore Leave by Hubert Osborne. The title refers to a nautical slang term that means to prepare for action (general) or to drop to a prone position on the ground (as a defensive response to hostile fire). The musical is set in China and Newport, Rhode Island, and on a ship traveling between the two locations.\nThe original production was staged at the Belasco Theatre on Broadway, opening on April 25, 1927, and running for 352 performances. Charles King played Bilge and Louise Groody played Loulou. The show's co-producers were Youmans and Lew Fields, and Lew Fields co-directed with Alexander Leftwich. The production ran for 352 performances.\nThe first London production opened at the Hippodrome on July 3, 1927 and ran for 277 performances. It starred Stanley Holloway. In The Manchester Guardian, Ivor Brown praised Holloway for a singing style \"which coaxes the ear rather than clubbing the head.\""
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

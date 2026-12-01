@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-330618"
 title: "Pippin"
 slug: "pippin-2013"
@@ -1481,6 +1481,10 @@ wikipedia:
   summary: "Pippin is a 1972 musical with music and lyrics by Stephen Schwartz and book by Roger O. Hirson. Bob Fosse, who directed the original Broadway production, also contributed to the libretto. The musical uses the premise of a mysterious performance troupe, led by the Leading Player, to tell the story of Pippin, a young prince on his search for meaning and significance.  The fourth wall is broken numerous times during most traditional productions.\nThe protagonist, Pippin, and his father, Charlemagne, are characters derived from two historical figures of the early Middle Ages, though the plot is fictional and presents no historical accuracy regarding either. Much of the plot is an allegory for the Vietnam War and the counterculture that defined American society at the time of the show's development. The show was partially financed by Motown Records. As of December 2025, the original run of Pippin is the 40th longest-running Broadway show.\nBen Vereen and Patina Miller won Tony Awards for their portrayals of the Leading Player in the original Broadway production and the 2013 revival, respectively, making them the first actors to win Tonys for Best Leading Actor and Best Leading Actress in …"
   plot: "A traveling performance troupe of Players led by a Leading Player invites the audience to witness their show, promising a spectacular experience (\"Magic to Do\"). They begin telling the story of Pippin (his actor is described as a new Player making his stage debut), the first son of Frankish King Charlemagne. After a brief overview of his life from birth to young adulthood, Pippin, a recent university graduate, sings of his search for his purpose in life (\"Corner of the Sky\"). Pippin returns home to his father's castle and estate, where Charlemagne and Pippin's reunion is constantly interrupted by nobles, soldiers, and courtiers vying for Charlemagne's attention (\"Welcome Home\"). Pippin also meets with his ambitious stepmother Fastrada, and her strong but dim-witted son Lewis. Charlemagne and Lewis are going to battle against the Visigoths soon, and Pippin begs his father to take him along as a soldier to prove himself. Charlemagne reluctantly agrees and explains the battle plan to his men (\"War is a Science\"), interrupted repeatedly by an over-enthusiastic Pippin.\nThe Players express the battle through song and dance, with the Leading Player and two lead dancers in the middle (performing Bob Fosse's famous \"Manson Trio\") and the actual violence in the background (\"Glory\"). Charlemagne declares victory and leads his army off to the next battle. A disillusioned Pippin has a cynical discussion with an enemy soldier's severed head, recognizing the futility of war. He flees to the countryside as the Leading Player sings of the pleasures of a free and easy life (\"Simple Joys\"), then meets with Berthe, his paternal grandmother, exiled by Fastrada. She tells Pippin to stop worrying about his future and enjoy the pleasures and comforts of the present (\"No Time at All\"). Pippin takes this advice to heart and searches for more lighthearted pastimes. He enjoys many sexual encounters but soon becomes overwhelmed by their meaninglessness and forces all the women away (\"With You\").\nThe Leading Player suggests to Pippin that fulfillment can be found in fighting against Charlemagne's tyrannical ways, and Pippin plots a revolution against his father. Fastrada learns of Pippin's plan and devises one of her own: if Pippin either successfully kills Charlemagne, or fails and is arrested for treason, Lewis will be next in line for the throne either way. She manipulates Charlemagne into going to his annual prayer early, and she tells Pippin that he will be at the chapel unarmed (\"Spread a Little Sunshine\"). At the royal chapel at Arles, Pippin confronts his father, who justifies his cruelty and tyranny as necessary to achieve peace and prosperity for the realm. He then resigns to his fate, and after Pippin assassinates him, the people rejoice and bow to their new king (\"Morning Glow\"). The Leading Player informs the audience that the actors will break for now, but assures them they will enjoy the finale.\n\nAs king, Pippin brings peace to the land by giving to the poor, eradicating taxes, ending the military, and peacefully settling foreign disputes. However, this soon falls apart, as Pippin is forced to go back on many of his promises, reverting to Charlemagne's ways. At Pippin's request, the Leading Player revives Charlemagne, who takes the throne back, and Pippin is left discouraged, as his life is still unfulfilled. The Leading Player counsels him to keep going down his life's path (\"On the Right Track\"), but after experimenting with art and religion, Pippin falls into monumental despair and collapses on the floor.\nWidowed farm-owner Catherine finds him on the street, and is genuinely attracted to him (\"And There He Was\"), to the Leading Player's concern. Introducing herself (\"Kind of Woman\"), she has Pippin help as a farmhand on her estate. Pippin thinks himself above such things (\"Extraordinary\"), but after comforting her son, Theo, on the sickness and eventual death of his pet duck (\"Prayer for a Duck\"), he falls in love with Catherine (\"Love …"
   awards_text: null
+synopsis:
+  text: "Heir to the Frankish throne, the young prince Pippin is in search of the secret to true happiness and fulfillment. He seeks it in the glories of the battlefield, the temptations of the flesh and the intrigues of political power (after disposing of his father, King Charlemagne the Great). In the end, though, Pippin finds that happiness lies not in extraordinary endeavors, but rather in the unextraordinary moments that happen every day."
+  source: "playbill"
+  url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
 awards:
   - id: "tony-2013-actress-musical-00"
     award: "tony"
@@ -1647,7 +1651,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-01"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1662,7 +1666,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-02"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1677,7 +1681,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-00"
+  - id: "playbill-330618-2013-outstanding-female-dancer-in-a-broadway-show-03"
     award: "Outstanding Female Dancer in a Broadway Show"
     year: 2013
     category: "Outstanding Female Dancer in a Broadway Show"
@@ -1827,7 +1831,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-lighting-design-00"
+  - id: "playbill-330618-2013-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2013
     category: "Outstanding Lighting Design"
@@ -1887,7 +1891,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
@@ -1902,7 +1906,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-330618-2013-outstanding-featured-actress-in-a-musical-02"
     award: "Outstanding Featured Actress in a Musical"
     year: 2013
     category: "Outstanding Featured Actress in a Musical"
@@ -1917,7 +1921,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-revival-of-a-musical-00"
+  - id: "playbill-330618-2013-outstanding-revival-of-a-musical-01"
     award: "Outstanding Revival of a Musical"
     year: 2013
     category: "Outstanding Revival of a Musical"
@@ -1932,7 +1936,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-director-of-a-musical-00"
+  - id: "playbill-330618-2013-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2013
     category: "Outstanding Director of a Musical"
@@ -1977,7 +1981,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/pippin-music-box-theatre-vault-0000013994"
-  - id: "playbill-330618-2013-outstanding-costume-design-00"
+  - id: "playbill-330618-2013-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2013
     category: "Outstanding Costume Design"
@@ -2398,6 +2402,7 @@ Widowed farm-owner Catherine finds him on the street, and is genuinely attracted
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pippin (musical)](https://en.wikipedia.org/wiki/Pippin_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/pippin-music-box-theatre-vault-0000013994): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

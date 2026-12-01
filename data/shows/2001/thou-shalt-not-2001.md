@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7525"
 title: "Thou Shalt Not"
 slug: "thou-shalt-not-2001"
@@ -762,6 +762,10 @@ wikipedia:
   summary: "Thou Shalt Not is a musical based on Émile Zola's 1867 novel Thérèse Raquin with music and lyrics by Harry Connick Jr. and an adapted book by David Thompson. The musical deals with the consequences involved in the breaking of several Commandments, in particular the sixth and seventh.  It ran on Broadway in 2001."
   plot: "The jazz pianist Laurent LeClaire returns to New Orleans from World War II and runs into his old friend Camille Raquin who is a frail man with an overprotective mother. Camille is married to his own cousin, Therese. Laurent falls in love with Therese, they become lovers, and conspire to kill her husband. Laurent murders Camille, who is pushed over the side of a rowboat. The news of his death sends Camille's mourning mother into a crippling stroke. After waiting a year, Laurent marries his friend's widow, but every time he tries to touch her, the ghost of Camille appears and drives them apart. In time, Therese is driven into madness and suicide, and Laurent kills himself."
   awards_text: null
+synopsis:
+  text: "Harry Connick, Jr.'s musical adaptation of the Emile Zola novel Therese Raquin transplants the tale of secret lovers Therese and Laurent, who conspire to murder her husband Camille, to 1940s New Orleans."
+  source: "playbill"
+  url: "https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549"
 awards:
   - id: "tony-2002-actor-featured-role-musical-04"
     award: "tony"
@@ -808,7 +812,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549"
-  - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2002
     category: "Outstanding Featured Actor in a Musical"
@@ -1141,6 +1145,7 @@ The jazz pianist Laurent LeClaire returns to New Orleans from World War II and r
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thou Shalt Not (musical)](https://en.wikipedia.org/wiki/Thou_Shalt_Not_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

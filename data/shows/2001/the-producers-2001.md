@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6779"
 title: "The Producers"
 slug: "the-producers-2001"
@@ -2833,6 +2833,10 @@ wikipedia:
   summary: "The Producers is a musical comedy with music and lyrics by Mel Brooks and a book by Brooks and Thomas Meehan. It is adapted from Brooks's 1967 film of the same name. The story concerns a theatrical producer and his mild-mannered accountant who scheme to get rich by fraudulently overselling interests in a Broadway musical designed to fail. Complications arise when the show is a surprise hit. The humor of The Producers draws on exaggerated accents, caricatures of Jews, gay people and Nazis, and many show business in-jokes.\nAfter 33 previews, the original Broadway production opened at the St. James Theatre on April 19, 2001, starring Nathan Lane and Matthew Broderick, and ran for 2,502 performances, winning a record-breaking 12 Tony Awards. It spawned a successful West End production running for just over two years, national tours in the US and UK, many productions worldwide and a 2005 film version."
   plot: "In New York in 1959, theatre producer Max Bialystock opens Funny Boy, a musical version of Hamlet. Reviews are overwhelmingly negative, and the show closes after one performance (\"Opening Night\"). Max, who was once called the King of Broadway, tells a crowd of down-and-outs of his past achievements and vows to return to form (\"King of Broadway\").\nThe next day, Leo Bloom, a mousy accountant, comes to Max's office to audit his books. When one of Max's elderly female \"investors\" arrives, Max tells Leo to wait in the bathroom until she leaves. She plays a sex game with Max, who persuades her to give him a check to be invested in his next play, to be called \"Cash\". Leo reveals his lifelong dream to be a Broadway producer. After recovering from a panic attack caused by Max touching his blue blanket, Leo tells Max that he has found an accounting error in his books: Max raised $100,000 for Funny Boy, but the play only cost $98,000. Max begs Leo to cook the books to hide the discrepancy; Leo reluctantly agrees. After some calculations, he realizes that, by bilking investors, a producer could profit more from a flop than from a hit. Inspired, Max proposes a scheme to find the worst play ever written, hire the worst director and actors in New York, raise $2 million of investment from elderly women, produce the work on Broadway, close it after one night, and escape to Rio de Janeiro with the money. However, Leo refuses to help Max with his scheme (\"We Can Do It\").\nLeo's antagonistic boss, Mr. Marks, reprimands him for arriving at work six minutes late and calls him a nobody. While he and his miserable co-workers toil over accounts, Leo daydreams of becoming a Broadway producer (\"I Wanna Be a Producer\"). He realizes that his job is terrible, quits, and returns to Max (\"We Can Do It\" (reprise)). The next day, they search for the most offensive play they can find and discover Springtime for Hitler: A Gay Romp with Adolf and Eva at Berchtesgaden, an admiring tribute to Adolf Hitler written by ex-Nazi soldier Franz Liebkind. They go to the playwright's home in Greenwich Village to get the rights to the play, where Franz is on the roof of his tenement with his pigeons reminiscing about life back in Germany (\"In Old Bavaria\"). The producers get him to sign their contract by joining him in singing Hitler's favorite tune (\"Der Guten Tag Hop Clop\") and reciting the Siegfried Oath, under penalty of death, promising never to dishonor Hitler's spirit or memory. In doing so, Franz gives Hitler's middle name as \"Elizabeth\", explaining that his ancestors include \"a long line of English queens\".\nAt the townhouse of the flamboyant transvestite and failing director Roger De Bris, Roger and his domestic partner Carmen Ghia initially decline the offer to direct because of the serious subject matter. After much persuading and invoking the possibility of a Tony Award, Roger relents and tells the producers that the second act must be rewritten so the Germans win World War II while also insisting that the play be more \"gay\" (\"Keep It Gay\"). Max and Leo return to the office to meet Ulla, a beautiful Swedish woman who wants to audition for their next play (\"When You've Got It, Flaunt It\"). The producers are impressed, mostly by her sex-appeal, and hire her as a clerical worker. Max leaves to raise $2 million to produce Springtime for Hitler by calling on elderly women from all over New York (\"Along Came Bialy\"), and succeeds at raising the money (\"Act I Finale\").\n\nLeo and Ulla are left alone in Max's office, which she has \"redecorated\", and they start to fall in love (\"That Face\"). Max walks in and sees the tempting form of Ulla's covered behind (\"That Face\" (reprise)).\nAt the auditions for the role of Hitler, Roger rejects one actor after another in summary fashion. Finally, a frustrated Franz performs his own jazzy rendition of \"Haben Sie Gehört Das Deutsche Band?\", at the end of which Max approves Franz's audition. Opening night arrives (\"Opening Night\" …"
   awards_text: "At the 2001 Tony Awards, The Producers won 12 out of its 15 nominations, breaking the record of 10 wins set by Hello, Dolly! in 1964. It was one of the few musicals to win in every category for which it was nominated, receiving two nominations for leading actor and three for featured actor. Its record for most nominations was tied in 2009 by Billy Elliot the Musical and broken in 2016 when Hamilton received 16 nominations, but its record number of wins still stands, as of 2026; Hamilton is second, with 11 wins."
+synopsis:
+  text: "Mel Brooks' adaptation of his 1968 film features fading producer Max Bialystock, who convinces accountant Leo Bloom to partner with him in producing Springtime for Hitler, a guaranteed flop, and then running off with the money they've raised."
+  source: "playbill"
+  url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
 awards:
   - id: "tony-2001-actor-musical-00"
     award: "tony"
@@ -3179,7 +3183,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 2001
     category: "Outstanding Actor in a Musical"
@@ -3329,7 +3333,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-choreography-00"
+  - id: "playbill-6779-2001-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 2001
     category: "Outstanding Choreography"
@@ -3344,7 +3348,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-new-broadway-musical-00"
+  - id: "playbill-6779-2001-outstanding-new-broadway-musical-01"
     award: "Outstanding New Broadway Musical"
     year: 2001
     category: "Outstanding New Broadway Musical"
@@ -3359,7 +3363,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-02"
     award: "Outstanding Actor in a Musical"
     year: 2001
     category: "Outstanding Actor in a Musical"
@@ -3374,7 +3378,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-03"
     award: "Outstanding Actor in a Musical"
     year: 2001
     category: "Outstanding Actor in a Musical"
@@ -3389,7 +3393,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-01"
     award: "Outstanding Featured Actress in a Musical"
     year: 2001
     category: "Outstanding Featured Actress in a Musical"
@@ -3404,7 +3408,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-01"
     award: "Outstanding Featured Actor in a Musical"
     year: 2001
     category: "Outstanding Featured Actor in a Musical"
@@ -3419,7 +3423,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-director-of-a-musical-00"
+  - id: "playbill-6779-2001-outstanding-director-of-a-musical-01"
     award: "Outstanding Director of a Musical"
     year: 2001
     category: "Outstanding Director of a Musical"
@@ -3434,7 +3438,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-lighting-design-00"
+  - id: "playbill-6779-2001-outstanding-lighting-design-01"
     award: "Outstanding Lighting Design"
     year: 2001
     category: "Outstanding Lighting Design"
@@ -3449,7 +3453,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
-  - id: "playbill-6779-2001-outstanding-costume-design-00"
+  - id: "playbill-6779-2001-outstanding-costume-design-01"
     award: "Outstanding Costume Design"
     year: 2001
     category: "Outstanding Costume Design"
@@ -3943,6 +3947,7 @@ At the auditions for the role of Hitler, Roger rejects one actor after another i
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Producers (musical)](https://en.wikipedia.org/wiki/The_Producers_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

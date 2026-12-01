@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311918"
 title: "A Texas Trilogy: Lu Ann Hampton Laverty Oberlander"
 slug: "a-texas-trilogy-lu-ann-hampton-laverty-oberlander-1976"
@@ -280,6 +280,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-311918-1977-outstanding-featured-actor-in-a-play-00"
     award: "Outstanding Featured Actor in a Play"

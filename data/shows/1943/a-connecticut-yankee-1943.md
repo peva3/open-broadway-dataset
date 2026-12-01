@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4104"
 title: "A Connecticut Yankee"
 slug: "a-connecticut-yankee-1943"
@@ -518,6 +518,10 @@ wikipedia:
   summary: "A Connecticut Yankee is a musical based on the 1889 novel A Connecticut Yankee in King Arthur's Court by American writer Mark Twain. Like most adaptations of the Twain novel, it focuses on the lighter aspects of the story. The music was written by Richard Rodgers, the lyrics by Lorenz Hart, and the book by Herbert Fields. It was produced by Lew Fields and Lyle D. Andrews. It enjoyed an original run on Broadway in 1927 of 421 performances and a number of revivals.\nThe 1931 film of the same name starring Will Rogers was not adapted from this musical, nor was the 1949 musical film A Connecticut Yankee in King Arthur's Court, which starred Bing Crosby. The Rodgers and Hart Connecticut Yankee, like many of the team's earlier musicals, has never been filmed for the big screen though a scene was staged for the 1948 biographical movie of the lives of Richard Rodgers and Lorenz Hart, Words and Music."
   plot: "In Connecticut in the 1920s, Martin is about to be married to Fay. When an old flame, Alice, visits him, Fay knocks him out with a champagne bottle in a jealous fit. As Martin dreams, he is seemingly in the court of King Arthur in 528 A.D. Dubbed \"Sir Boss\" by Arthur, Martin is directed to industrialize Camelot, which he does, including telephones and radios. He falls in love with \"Demoiselle Alisande\" (\"Alice\") but the king's evil sister, \"Morgan Le Fay\" (\"Fay\"), kidnaps her. As Martin rescues her, he wakes up and realizes that it was Alice that he loved all along."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

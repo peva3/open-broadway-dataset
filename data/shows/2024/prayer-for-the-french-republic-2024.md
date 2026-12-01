@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-prayerforthefrenchrepublic-2023-12-24"
 title: "Prayer for the French Republic"
 slug: "prayer-for-the-french-republic-2024"
@@ -332,6 +332,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "In 1944, a Jewish couple in Paris desperately awaits news of their missing family. More than 70 years later, the couple’s great-grandchildren find themselves facing the same question as their ancestors: “Are we safe?” Following five generations of a French Jewish family, Prayer For The French Republic is a sweeping look at history, home, and the effects of an ancient hatred."
+  source: "playbill"
+  url: "https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024"
 awards:
   - id: "tony-2024-best-play-04"
     award: "tony"
@@ -419,7 +423,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -609,13 +612,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+In 1944, a Jewish couple in Paris desperately awaits news of their missing family. More than 70 years later, the couple’s great-grandchildren find themselves facing the same question as their ancestors: “Are we safe?” Following five generations of a French Jewish family, Prayer For The French Republic is a sweeping look at history, home, and the effects of an ancient hatred.
+
+*Synopsis from [Playbill](https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -626,6 +630,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322630"
 title: "Junior Miss"
 slug: "junior-miss-1941"
@@ -292,6 +292,10 @@ wikipedia:
   summary: "Junior Miss is a collection of short stories by Sally Benson which first appeared in The New Yorker magazine. Between 1939 and the end of 1941, the prolific Benson published 99 stories in The New Yorker, some under her pseudonym of Esther Evarts. She had a bestseller when Random House published the Junior Miss collection on April 23, 1941.\nThe stories focus on a young teenager named Judy Graves. Her adventures were drawn from Benson's own adolescent experiences, as well as from Benson's observations of her teenaged daughter Barbara and Barbara's friends."
   plot: null
   awards_text: null
+synopsis:
+  text: "Also: 46th Street Theatre, Majestic Theatre"
+  source: "playbill"
+  url: "https://playbill.com/production/junior-miss-lyceum-theatre-vault-0000007208"
 awards: []
 source_material:
   work: null
@@ -306,7 +310,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -467,7 +470,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Also: 46th Street Theatre, Majestic Theatre
+
+*Synopsis from [Playbill](https://playbill.com/production/junior-miss-lyceum-theatre-vault-0000007208).*
 
 ## Data Gaps
 
@@ -475,7 +480,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -486,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Junior Miss](https://en.wikipedia.org/wiki/Junior_Miss) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/junior-miss-lyceum-theatre-vault-0000007208): production synopsis.

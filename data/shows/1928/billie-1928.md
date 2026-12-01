@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2092"
 title: "Billie"
 slug: "billie-1928"
@@ -311,6 +311,10 @@ wikipedia:
   summary: "Billie is a musical in two acts with music and lyrics by George M. Cohan. Cohan also wrote the book to the musical which he adapted from his earlier 1912 play Broadway Jones. It was the last musical comedy Cohan created.  The musical starred Polly Walker in the title role and Joseph Wagstaff as her character's love interest."
   plot: "Set in New York and in Connecticut in the late 1920s, the musical is about a New York City socialite, Jackson Jones, who has squandered his fortune through his lifestyle as a playboy. Hounded by creditors, he resolves to pay his debts by marrying a wealthy widow who he does not love. Jones's path is altered after the unexpected death of his uncle who leaves Jones a chewing gum factory in his will. The factory is located in a small town in Connecticut, and Jones initially intends to sell the factory to a syndicate to pay off his debts. He is persuaded not to sell, however, after meeting the factory's secretary, a young woman named Billie. Billie passionately argues for Jones to keep the factory as the syndicate intends to purchase it with the intent of shutting it down. The pair ends up falling in love and decide to get married and run the factory together as a couple."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

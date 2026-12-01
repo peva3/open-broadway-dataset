@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3161"
 title: "Ambassador"
 slug: "ambassador-1972"
@@ -617,6 +617,10 @@ wikipedia:
   summary: "Ambassador is a musical with a book by Don Ettlinger and Anna Marie Barlow, lyrics by Hal Hackady, and music by Don Gohman.  It is based on the 1903 Henry James novel The Ambassadors."
   plot: "Lewis Lambert Strether experiences a clash of cultures when he journeys to 1906 Paris to find his fiancée's wayward son and bring him back to America to take his rightful place as heir to the family fortune. The strait-laced Strether's mission falls by the wayside when he finds the openness of the European lifestyle far more attractive than his stifling existence and comes to the realization the only rescue the young man requires is from the values of his manipulative mother."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

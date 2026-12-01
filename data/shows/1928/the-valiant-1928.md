@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320388"
 title: "The Valiant"
 slug: "the-valiant-1928"
@@ -120,6 +120,10 @@ wikipedia:
   summary: "The Valiant is a one-act play from the 1920s by Holworthy Hall and Robert Middlemass.  It became a popular play for local theater groups, and is still performed today.\nThe play was copyrighted in 1920 and first appeared in McClure's magazine in 1921.  It first appeared on the stage about 1924, and first appeared on Broadway (for one night) in 1926.  Running with success in vaudeville (with Bert Lytell), it was made into a film of the same name in 1929 starring Paul Muni, and as The Man Who Wouldn't Talk in 1940.  The play became a favorite for amateur and local theater groups."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

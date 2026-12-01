@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3513"
 title: "Big Deal"
 slug: "big-deal-1986"
@@ -616,6 +616,10 @@ wikipedia:
   summary: "Big Deal is a musical with a book by Bob Fosse using songs from various composers such as Ray Henderson, Eubie Blake, and Jerome Kern. It was based on the 1958 film Big Deal on Madonna Street by Mario Monicelli. The musical received five Tony Award nominations, with Fosse winning for Choreography. The production was Fosse's final work, as he died the next year."
   plot: "In Chicago in the 1930s a group of small-time unemployed African-American men plan to rob a pawn shop. Their leader, Charlie, is a former boxer. But the hapless would-be thieves run into many obstacles along the way."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1986-actor-musical-02"
     award: "tony"
@@ -767,7 +771,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
-  - id: "playbill-3513-1986-outstanding-choreography-00"
+  - id: "playbill-3513-1986-outstanding-choreography-01"
     award: "Outstanding Choreography"
     year: 1986
     category: "Outstanding Choreography"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324003"
 title: "Conversations With My Father"
 slug: "conversations-with-my-father-1992"
@@ -662,6 +662,10 @@ wikipedia:
   summary: "Conversations with My Father is a play by Herb Gardner. The play, which ran on Broadway in 1992 to 1993, was a finalist for the 1992 Pulitzer Prize for Drama."
   plot: null
   awards_text: "Source: PlaybillVault\n\nTony Award for Best Actor in Play (Hirsch, winner)\nTony Award for Best Featured Actor in a Play (Shalhoub, nominee)\nTony Award for Best Direction of a Play (nominee)\n1992 Pulitzer Prize for Drama (nominee)"
+synopsis:
+  text: "Novelist Charlie remembers his relationship with his father, Eddie, a Jewish man who aggressively tried to assimilate into America as a bartender but remained haunted by his past."
+  source: "playbill"
+  url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
 awards:
   - id: "tony-1992-actor-play-00"
     award: "tony"
@@ -761,7 +765,6 @@ recordings: []
 flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -983,12 +986,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Novelist Charlie remembers his relationship with his father, Eddie, a Jewish man who aggressively tried to assimilate into America as a bartender but remained haunted by his past.
+
+*Synopsis from [Playbill](https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -996,6 +1000,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Conversations with My Father](https://en.wikipedia.org/wiki/Conversations_with_My_Father) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

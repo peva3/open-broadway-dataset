@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11509"
 title: "Butley"
 slug: "butley-1972"
@@ -240,6 +240,10 @@ wikipedia:
   summary: "Butley is a play by Simon Gray set in the office of an English lecturer at a university in London, England.  The title character, a  T. S. Eliot scholar, is an alcoholic who loses his wife and his close friend and colleague – and possibly male lover – on the same day. The action of the dark comedy takes place over several hours on the same day during which he bullies students, friends and colleagues while falling apart at the seams. The play won the 1971 Evening Standard Award for Best Play."
   plot: null
   awards_text: null
+synopsis:
+  text: "Butley, a university professor, shares his office and his flat with his former star pupil. He must face the ultimate breakdown of his marriage and his intense friendship with his roommate, all while entangled in petty university politics and student dissent."
+  source: "playbill"
+  url: "https://playbill.com/production/butley-morosco-theatre-vault-0000002398"
 awards:
   - id: "tony-1973-actor-play-00"
     award: "tony"
@@ -311,7 +315,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -489,13 +492,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Butley, a university professor, shares his office and his flat with his former star pupil. He must face the ultimate breakdown of his marriage and his intense friendship with his roommate, all while entangled in petty university politics and student dissent.
+
+*Synopsis from [Playbill](https://playbill.com/production/butley-morosco-theatre-vault-0000002398).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -505,5 +509,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Butley (play)](https://en.wikipedia.org/wiki/Butley_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/butley-morosco-theatre-vault-0000002398): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

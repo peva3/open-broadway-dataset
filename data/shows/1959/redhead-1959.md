@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-6852"
 title: "Redhead"
 slug: "redhead-1959"
@@ -634,6 +634,10 @@ wikipedia:
   summary: "Redhead is a musical with music composed by Albert Hague and lyrics by Dorothy Fields, who with her brother, Herbert, along with Sidney Sheldon and David Shaw wrote the book/libretto. Set in London in the 1880s, around the time of Jack the Ripper, the musical is a murder mystery in the setting of a wax museum."
   plot: "In Victorian London, the plain Essie Whimple works in the Simpson Sisters Wax Museum, run by her two aunts, Aunt Sarah and Aunt Maude. They show the murder of Ruth LaRue, an American chorus girl, at the museum. They are visited by the murdered women's co-workers and by Inspector White of Scotland Yard. Notable among them is Tom Baxter, a \"Strong Man.\" Essie, attracted to Tom, makes up a story about knowing who the killer is, and fakes an attempt on her life. She hides in Tom's show, and is turned into a \"Redhead.\""
   awards_text: "The original cast album also tied with that of Gypsy: A Musical Fable for Best Broadway Show Album at the Grammy Awards for 1959 releases."
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-musical-00"
     award: "tony"

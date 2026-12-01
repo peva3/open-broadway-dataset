@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322138"
 title: "The Women"
 slug: "the-women-1973"
@@ -457,6 +457,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-322138-1973-outstanding-ensemble-performance-00"
     award: "Outstanding Ensemble Performance"

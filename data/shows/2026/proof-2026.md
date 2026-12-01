@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-proof-2026-04-05"
 title: "Proof"
 slug: "proof-2026"
@@ -354,6 +354,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "On the eve of her twenty-fifth birthday, Catherine, a troubled young woman, has spent years caring for her brilliant but unstable father, a famous mathematician. Now, following his death, she must deal with her own volatile emotions; the arrival of her estranged sister, Claire; and the attentions of Hal, a former student of her father’s who hopes to find valuable work in the 103 notebooks that her father left behind. Over the long weekend that follows, a burgeoning romance and the discovery of a mysterious notebook draw Catherine into the most difficult problem of all: How much of her father’s madness—or genius—will she inherit?"
+  source: "playbill"
+  url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
 awards:
   - id: "playbill-pb-proof-2026-04-05-2026-outstanding-revival-of-a-play-00"
     award: "Outstanding Revival of a Play"
@@ -385,7 +389,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
-  - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-00"
+  - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2026
     category: "Distinguished Performance"
@@ -426,7 +430,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -612,13 +615,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On the eve of her twenty-fifth birthday, Catherine, a troubled young woman, has spent years caring for her brilliant but unstable father, a famous mathematician. Now, following his death, she must deal with her own volatile emotions; the arrival of her estranged sister, Claire; and the attentions of Hal, a former student of her father’s who hopes to find valuable work in the 103 notebooks that her father left behind. Over the long weekend that follows, a burgeoning romance and the discovery of a mysterious notebook draw Catherine into the most difficult problem of all: How much of her father’s madness—or genius—will she inherit?
+
+*Synopsis from [Playbill](https://playbill.com/production/proof-broadway-booth-theatre-2026).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -629,5 +633,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/proof-broadway-booth-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

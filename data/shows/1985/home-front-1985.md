@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323838"
 title: "Home Front"
 slug: "home-front-1985"
@@ -213,6 +213,10 @@ wikipedia:
   summary: "Home Front is a play by Warren Leight. It tells the story of an interracial couple, Annie and James, who meet while celebrating V-J Day, and was inspired by the famous photo of a kiss in Times Square. The story showcases the daily life of the couple in New York City and the deep South, where James is stationed awaiting his final release."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

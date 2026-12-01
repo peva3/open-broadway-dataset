@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-leftontenth-2024-09-29"
 title: "Left on Tenth"
 slug: "left-on-tenth-2024"
@@ -324,6 +324,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When she least expects it, Delia, beloved novelist and screenwriter of “You’ve Got Mail,” makes a surprising connection with a man from her past and falls into her own romantic comedy. What starts with an unlikely spark blossoms into a love story that seems to defy all odds in the face of life’s challenges. Left on Tenth celebrates the messy, beautiful true story of two people with the courage to open their hearts again."
+  source: "playbill"
+  url: "https://playbill.com/production/left-on-tenth-broadway-james-earl-jones-theatre-2024"
 awards: []
 source_material:
   work: null
@@ -336,7 +340,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -495,13 +498,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When she least expects it, Delia, beloved novelist and screenwriter of “You’ve Got Mail,” makes a surprising connection with a man from her past and falls into her own romantic comedy. What starts with an unlikely spark blossoms into a love story that seems to defy all odds in the face of life’s challenges. Left on Tenth celebrates the messy, beautiful true story of two people with the courage to open their hearts again.
+
+*Synopsis from [Playbill](https://playbill.com/production/left-on-tenth-broadway-james-earl-jones-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -513,4 +517,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/left-on-tenth-broadway-james-earl-jones-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

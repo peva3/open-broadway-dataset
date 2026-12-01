@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320622"
 title: "Johnny Belinda"
 slug: "johnny-belinda-1940"
@@ -252,6 +252,10 @@ wikipedia:
   summary: "Johnny Belinda is a 1940 play by Elmer Blaney Harris, dealing with the then shocking subjects of rape, murder, bastardy, abuse of a deaf-mute, bigotry and gossip in a small community. It ran for 321 performances on Broadway from September 18, 1940 to June 21, 1941, and has been repeatedly adapted for film, radio, television, and as a musical. The sets for the original production were designed by Frederick Fox."
   plot: "Set in Souris East, Prince Edward Island, and Charlottetown at the end of the 19th century, the isolated deaf-mute Belinda lives with her father and aunt in the remote farming and fishing community northwest of Nova Scotia.\nBelinda is universally referred to as 'the Dummy' until the newly arrived doctor sees her potential and begins teaching her sign language. As her personality emerges from the silence her appearance also changes. She is raped by a local lad and gives birth to a son she names Johnny Belinda. The community assumes the child is the doctor's and shuns him and her family in moral outrage.\nMatters come to a head when the biological father attempts to take his infant son from Belinda by force, and she kills him. At the ensuing trial all but the doctor are prepared to condemn Belinda for murder until the truth unexpectedly emerges: that she was acting in self-defense. She is set free with her baby and the doctor's good name is restored."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-318390"
 title: "The Living Corpse"
 slug: "the-living-corpse-1929"
@@ -395,6 +395,10 @@ wikipedia:
   summary: "The Living Corpse (Russian: Живой труп) is a Russian play by Leo Tolstoy. Although written around 1900, it was only published shortly after his death—Tolstoy had never considered the work finished. An immediate success, it is still performed. Arthur Hopkins produced its Broadway premiere in 1918 under the title Redemption, starring John Barrymore."
   plot: "The central character of the play, Fedor Protasov, is tormented by the belief that his wife Liza never chose between him and Viktor Karenin, a suitor for her hand. He wants to kill himself, but doesn't have the nerve. Running away from his life, he first falls in with gypsies, and into a sexual relationship with a gypsy singer, Masha. However, due to the disapproval of Masha's parents, he runs away from this life as well. Again he wants to kill himself, but lacks the nerve; again, his descent continues.\nMeanwhile, his wife, presuming him dead, has married the other man. When Protasov is discovered, she is charged with bigamy, accused of arranging her husband's disappearance. He shows up in court to testify that she had no way of knowing that he was alive; when the judge rules that his wife must either give up her new husband or be exiled to Siberia, Protasov shoots himself. Hysterically, his wife declares that it is Protasov whom she always loved."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

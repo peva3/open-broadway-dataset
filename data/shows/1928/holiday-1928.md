@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-316083"
 title: "Holiday"
 slug: "holiday-1928"
@@ -186,6 +186,10 @@ wikipedia:
   summary: "Holiday is a 1928 play by Philip Barry which was twice adapted to film. The original play opened in New York on November 26, 1928, at the Plymouth Theatre and closed in June 1929, after 229 performances. It was directed by Arthur Hopkins, set design by Robert Edmond Jones, and costume design by Margaret Pemberton."
   plot: "The story follows Johnny Case, a corporate lawyer on Wall Street. He has abundant financial prospects but little social background. Before the start of the play, Julia, the eldest daughter of the Seton family, has met Johnny at Lake Placid. During the ten-day trip, they have fallen in love and are to be married. But there is one person who does not want the marriage this quickly: Julia's father, Edward, who questions Johnny's life's goal \"to retire early and work late.\"\nAfter Johnny makes $25,000, he plans to go away and enjoy life while he is still physically capable. The stock market being what it is in 1928, stocks keep climbing and climbing. Johnny achieves his goal and announces his plans even as Julia's father is announcing the engagement. Julia is upset at his decision; she wants a proper house in town and a place in the country. Now the woman Johnny met and fell in love with at Lake Placid is gone; she is just as materialistic as her father."
   awards_text: "Holiday was included in Burns Mantle's The Best Plays of 1928–29."
+synopsis:
+  text: "An up-and-coming Wall Street lawyer from a working-class family aspires to quit his job and enjoy life once he’s made enough money to do so. The prospect doesn’t thrill his wealthy, well-born fiancée, but excites her more unconventional sister. Can his dreams survive his soon-to-be bride’s narrow view of affluence? Opposing societal hierarchies and differing views of success confront each other in this classic romantic comedy set in the 1920s, which became a beloved 1938 film starring Cary Grant and Katharine Hepburn, and which is still a timely commentary on how to pursue a life worth living."
+  source: "playbill"
+  url: "https://playbill.com/production/holiday-plymouth-theatre-vault-0000009689"
 awards: []
 source_material:
   work: null
@@ -354,3 +358,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/holiday-plymouth-theatre-vault-0000009689): production synopsis.

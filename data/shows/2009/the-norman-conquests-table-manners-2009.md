@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324627"
 title: "The Norman Conquests: Table Manners"
 slug: "the-norman-conquests-table-manners-2009"
@@ -326,6 +326,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

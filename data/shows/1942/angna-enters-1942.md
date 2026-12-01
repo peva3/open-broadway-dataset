@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313104"
 title: "Angna Enters"
 slug: "angna-enters-1942"
@@ -61,6 +61,10 @@ wikipedia:
   summary: "Anita \"Angna\" Enters (April 18, 1897 – February 25, 1989) was an American dancer, mime, painter, writer, novelist and playwright. She studied at the Art Students League of New York and was a 1934 Guggenheim fellow. She wrote a novel and three autobiographies as well as films Lost Angel (1943) and Tenth Avenue Angel (1948)."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

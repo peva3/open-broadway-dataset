@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-311781"
 title: "Anna Christie"
 slug: "anna-christie-1993"
@@ -281,6 +281,10 @@ wikipedia:
   summary: "Anna Christie is a play in four acts by Eugene O'Neill. It made its Broadway debut at the Vanderbilt Theatre on November 2, 1921. O'Neill received the 1922 Pulitzer Prize for Drama for this work. According to historian Paul Avrich, the character of Anna Christie was based on Christine Ell, an anarchist cook in Greenwich Village, who was the lover of Edward Mylius, a Belgian-born radical living in England who libeled the British king George V."
   plot: "Anna Christie is the story of a former prostitute who falls in love, but runs into difficulty in turning her life around."
   awards_text: null
+synopsis:
+  text: "A weary former prostitute seeks out her estranged sea captain father, hoping to find forgiveness from him, while hiding her past from a stoker she loves in Eugene O'Neill's Pulitzer Prize-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
 awards:
   - id: "tony-1993-actor-play-02"
     award: "tony"
@@ -402,7 +406,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
-  - id: "playbill-311781-1993-outstanding-revival-of-a-play-00"
+  - id: "playbill-311781-1993-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 1993
     category: "Outstanding Revival of a Play"
@@ -432,7 +436,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
-  - id: "playbill-311781-1993-theatre-world-award-00"
+  - id: "playbill-311781-1993-theatre-world-award-01"
     award: "Theatre World Award"
     year: 1993
     category: "Theatre World Award"
@@ -668,6 +672,7 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

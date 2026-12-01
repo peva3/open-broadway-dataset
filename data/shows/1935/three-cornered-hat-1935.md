@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-313071"
 title: "Three Cornered Hat"
 slug: "three-cornered-hat-1935"
@@ -94,6 +94,10 @@ wikipedia:
   summary: "Three-Cornered Hat may refer to:\n\nThe Three-Cornered Hat, a 1919 Spanish ballet\nThe Three-Cornered Hat (film), a 1935 Italian comedy film\nThe Three-Cornered Hat (novel), an 1874 novel by Pedro Antonio de Alarcón\nThe Three-Cornered Hat (album), an album by André Previn, performing the music of the ballet\nTricorne, a three-cornered hat popular during the 18th century"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

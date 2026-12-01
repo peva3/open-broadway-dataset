@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-8252"
 title: "Lock Up Your Daughters"
 slug: "lock-up-your-daughters-1960"
@@ -170,6 +170,10 @@ wikipedia:
   summary: "Lock Up Your Daughters may refer to:\n\nLock Up Your Daughters (musical), a musical based on an 18th-century comedy Rape Upon Rape\nLock Up Your Daughters (1959 film), a horror film\nLock Up Your Daughters (1969 film), a British historical comedy film\n\"Lock Up Your Daughters\" (song), a 1981 single from rock band Slade"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

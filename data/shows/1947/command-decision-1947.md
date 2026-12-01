@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322719"
 title: "Command Decision"
 slug: "command-decision-1947"
@@ -257,6 +257,10 @@ wikipedia:
   summary: "Command Decision was a 1947 play in three acts written by William Wister Haines, and formed the basis for his best-selling novel of the same name. Produced by Kermit Bloomgarden and directed by John O'Shaughnessy, it ran for 409 performances from October 1, 1947, to September 18, 1948, at the Fulton Theatre in New York City. Paul Kelly won the Tony Award for Best Actor in a Play that year, while James Whitmore received the Tony Award for Best Newcomer.\nHaines, a novelist, served during World War II as an intelligence officer on the staff of the U.S. Eighth Air Force in England between 1942 and 1945. From his experiences he wrote Command Decision as a stage play in 1945 but was unable to sell it. He followed suggestions that he first publish it in novel form and the book became both a best-seller and critical success. Dialogue describing the infighting to build strategic airpower over the two decades preceding U.S. participation in World War II, particularly spoken by General Kane, are thinly disguised versions of actual events and personages.\nThe play was adapted in 1948 as a film of the same name."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1948-actor-play-01"
     award: "tony"

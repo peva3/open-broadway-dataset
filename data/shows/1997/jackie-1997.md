@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-312379"
 title: "Jackie"
 slug: "jackie-1997"
@@ -501,6 +501,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Jackie: An American Life played at the Wilbur Theatre in Boston, Summer 1996, was produced by the Cambridge Theatre Company at the Hasty Pudding Theatre in Cambridge, Massachusetts in 1992 and was originally developed at the Academy Playhouse in Orleans, Massachusetts in 1991."
+  source: "playbill"
+  url: "https://playbill.com/production/jackie-belasco-theatre-vault-0000010765"
 awards:
   - id: "playbill-312379-1998-outstanding-new-broadway-play-00"
     award: "Outstanding New Broadway Play"
@@ -541,7 +545,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -759,12 +762,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Jackie: An American Life played at the Wilbur Theatre in Boston, Summer 1996, was produced by the Cambridge Theatre Company at the Hasty Pudding Theatre in Cambridge, Massachusetts in 1992 and was originally developed at the Academy Playhouse in Orleans, Massachusetts in 1991.
+
+*Synopsis from [Playbill](https://playbill.com/production/jackie-belasco-theatre-vault-0000010765).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -773,5 +777,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/jackie-belasco-theatre-vault-0000010765): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

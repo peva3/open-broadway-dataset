@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321054"
 title: "The Young and Fair"
 slug: "the-young-and-fair-1948"
@@ -241,6 +241,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "playbill-321054-1949-theatre-world-award-00"
     award: "Theatre World Award"

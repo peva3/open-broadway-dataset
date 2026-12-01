@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-322928"
 title: "Auntie Mame"
 slug: "auntie-mame-1956"
@@ -547,6 +547,10 @@ wikipedia:
   summary: "Auntie Mame is a comedic stage play written by American playwrights Jerome Lawrence and Robert E. Lee. The play was adapted from the novel of the same name first published in 1955 by Patrick Dennis. The play was a critical and commercial success,  and was nominated for five Tony Awards, running for 639 performances."
   plot: null
   awards_text: null
+synopsis:
+  text: "Roaring Twenties socialite Mame Dennis teaches her orphaned nephew the nature of free living and free thinking, attempting to keep him from the clutches of the uptight world of his late father's estate executor and, later, his fiancée, in Jerome Lawrence and Robert E. Lee's adaptation of the Patrick Dennis novel."
+  source: "playbill"
+  url: "https://playbill.com/production/auntie-mame-broadhurst-theatre-vault-0000002069"
 awards:
   - id: "tony-1957-actress-play-02"
     award: "tony"
@@ -646,7 +650,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -864,7 +867,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Roaring Twenties socialite Mame Dennis teaches her orphaned nephew the nature of free living and free thinking, attempting to keep him from the clutches of the uptight world of his late father's estate executor and, later, his fiancée, in Jerome Lawrence and Robert E. Lee's adaptation of the Patrick Dennis novel.
+
+*Synopsis from [Playbill](https://playbill.com/production/auntie-mame-broadhurst-theatre-vault-0000002069).*
 
 ## Data Gaps
 
@@ -872,7 +877,6 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -882,5 +886,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Auntie Mame (play)](https://en.wikipedia.org/wiki/Auntie_Mame_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/auntie-mame-broadhurst-theatre-vault-0000002069): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

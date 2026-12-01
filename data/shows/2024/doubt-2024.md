@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-doubt-2024-02-04"
 title: "Doubt"
 slug: "doubt-2024"
@@ -270,6 +270,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "Sister Aloysius, the prickly principal of a Catholic school in a working-class part of the Bronx, is feared by students and colleagues alike. But when she suspects nefarious relations between the charismatic priest Father Flynn and a student, she’s forced to wrestle with what’s fact, what’s fiction, and how much she’ll risk to expose the difference—all the while wrestling with her own bone-deep doubts."
+  source: "playbill"
+  url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
 awards:
   - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-00"
     award: "Outstanding Revival of a Play"
@@ -286,7 +290,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
-  - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-01"
     award: "Outstanding Revival of a Play"
     year: 2024
     category: "Outstanding Revival of a Play"
@@ -301,7 +305,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024"
-  - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-00"
+  - id: "playbill-pb-doubt-2024-02-04-2024-outstanding-revival-of-a-play-02"
     award: "Outstanding Revival of a Play"
     year: 2024
     category: "Outstanding Revival of a Play"
@@ -327,7 +331,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
@@ -499,13 +502,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Sister Aloysius, the prickly principal of a Catholic school in a working-class part of the Bronx, is feared by students and colleagues alike. But when she suspects nefarious relations between the charismatic priest Father Flynn and a student, she’s forced to wrestle with what’s fact, what’s fiction, and how much she’ll risk to expose the difference—all the while wrestling with her own bone-deep doubts.
+
+*Synopsis from [Playbill](https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
@@ -516,5 +520,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

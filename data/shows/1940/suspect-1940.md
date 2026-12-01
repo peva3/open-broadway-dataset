@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320604"
 title: "Suspect"
 slug: "suspect-1940"
@@ -149,6 +149,10 @@ wikipedia:
   summary: "Suspect is a 1937 mystery thriller play by the British authors Edward Percy and Reginald Denham, written under the pen name Rex Judd. It ran at the St Martin's Theatre in London's West End for 84 performances between 16 February and 1 May 1937. The West End cast included Peter Murray-Hill, Campbell Gullan, David Horne, Mary Morris, Jean Cadell and Doris Lytton. It is a murder mystery set at a country house in Cornwall. It first appeared on Broadway at the Playhouse Theatre in 1940.\nIt was adapted several times for television. In 1939 it was adapted by the BBC for a television film of the same title and featuring a number of the original cast. Further BBC television films followed in 1946 and 1958. In addition a 1952 episode of the American show Broadway Television Theatre was based on the play."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

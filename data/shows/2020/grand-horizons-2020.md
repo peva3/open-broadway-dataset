@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333249"
 title: "Grand Horizons"
 slug: "grand-horizons-2020"
@@ -280,6 +280,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It’s out with the old and in with the new (sort of). Over a quiet dinner for two, Bill and Nancy serenely decide to divorce after fifty years of marriage. While Nancy feels liberated and Bill seems unfazed, their adult sons Brian and Ben don’t exactly take it well. As the “kids” descend on the Grand Horizons senior living community to mediate, everything they thought they knew about their parents comes crashing down. Bess Wohl’s Tony-nominated comedy is a hilarious, heartbreaking commentary on marriage, family, and the wisdom that comes with age—or not. Bursting with all the joy and pathos of everyday life, Grand Horizons is theatre at its most enjoyable and familiar."
+  source: "playbill"
+  url: "https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020"
 awards:
   - id: "tony-2020-best-play-01"
     award: "tony"
@@ -365,7 +369,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -548,12 +551,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It’s out with the old and in with the new (sort of). Over a quiet dinner for two, Bill and Nancy serenely decide to divorce after fifty years of marriage. While Nancy feels liberated and Bill seems unfazed, their adult sons Brian and Ben don’t exactly take it well. As the “kids” descend on the Grand Horizons senior living community to mediate, everything they thought they knew about their parents comes crashing down. Bess Wohl’s Tony-nominated comedy is a hilarious, heartbreaking commentary on marriage, family, and the wisdom that comes with age—or not. Bursting with all the joy and pathos of everyday life, Grand Horizons is theatre at its most enjoyable and familiar.
+
+*Synopsis from [Playbill](https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -562,6 +566,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production page](https://playbill.com/production/grand-horizonshelen-hayes-theater-2019-2020): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

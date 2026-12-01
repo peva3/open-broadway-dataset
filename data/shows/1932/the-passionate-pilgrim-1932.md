@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-315120"
 title: "The Passionate Pilgrim"
 slug: "the-passionate-pilgrim-1932"
@@ -205,6 +205,10 @@ wikipedia:
   summary: "The Passionate Pilgrim (1598 or 1599) is an anthology of 21 poems collected and published by William Jaggard that were attributed to \"W. Shakespeare\" on the title page, only five of which are considered authentically Shakespearean. These are two sonnets, later to be published in the 1609 collection of Shakespeare's Sonnets, and three poems extracted from the play Love's Labour's Lost. Five were attributed to other poets during his lifetime, and two were published in other collections anonymously. While most critics disqualify the rest as not Shakespearean on stylistic grounds, stylometric analysis by Ward Elliott and Robert Valenza put two blocks of the poems (4, 6, 7 and 9, and 10, 12, 13 and 15) within Shakespeare's stylistic boundaries. Jaggard later published an augmented edition with poems he knew to be by Thomas Heywood."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

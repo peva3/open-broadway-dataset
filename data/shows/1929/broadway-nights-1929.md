@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-320097"
 title: "Broadway Nights"
 slug: "broadway-nights-1929"
@@ -802,6 +802,10 @@ wikipedia:
   summary: "Broadway Nights is a lost 1927 American silent romantic drama film directed by Joseph C. Boyle. It was the film debut of June Collyer, Barbara Stanwyck, Sylvia Sidney and Ann Sothern."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

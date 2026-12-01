@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331120"
 title: "Skylight"
 slug: "skylight-2015"
@@ -322,6 +322,10 @@ wikipedia:
   summary: "Skylight is a play by British dramatist David Hare. The play premiered in the West End at the Royal National Theatre in 1995, moving to the Wyndham's Theatre in 1996. After opening on Broadway in 1996, it played again in the West End in 1997 at the Vaudeville Theatre. It was revived at Wyndham's Theatre in the West End in 2014, and that production transferred to Broadway in 2015."
   plot: null
   awards_text: null
+synopsis:
+  text: "On a bitterly cold London evening, schoolteacher Kyra Hollis receives an unexpected visit from her former lover, Tom Sergeant, a successful and charismatic restaurateur whose wife has recently died. As the evening progresses, the two attempt to rekindle their once passionate relationship, only to find themselves locked in a dangerous battle of opposing ideologies and mutual desires."
+  source: "playbill"
+  url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
 awards:
   - id: "tony-2015-actor-play-04"
     award: "tony"
@@ -473,7 +477,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082"
-  - id: "playbill-331120-2015-distinguished-performance-00"
+  - id: "playbill-331120-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -510,7 +514,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -703,11 +706,12 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+On a bitterly cold London evening, schoolteacher Kyra Hollis receives an unexpected visit from her former lover, Tom Sergeant, a successful and charismatic restaurateur whose wife has recently died. As the evening progresses, the two attempt to rekindle their once passionate relationship, only to find themselves locked in a dangerous battle of opposing ideologies and mutual desires.
+
+*Synopsis from [Playbill](https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082).*
 
 ## Data Gaps
 
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -715,6 +719,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

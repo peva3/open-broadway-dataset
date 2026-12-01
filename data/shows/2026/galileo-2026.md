@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-galileo-2026-11-15"
 title: "Galileo"
 slug: "galileo-2026"
@@ -602,6 +602,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "When maverick scientist Galileo Galilei makes celestial observations that challenge humanity’s understanding of the universe, he’s summoned to Rome to defend his discoveries before the most powerful religious institution in the world, which is facing a rebellion of its own. Information is subject to change prior to opening night. SCHEDULE: December 1–6: Tuesday @8pm, Wednesday @2pm and 8pm, Thursday @8pm, Friday @8pm, Saturday @2pm and 8pm, Sunday OPENING"
+  source: "playbill"
+  url: "https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026"
 awards: []
 source_material:
   work: null
@@ -615,7 +619,6 @@ gaps:
   - "No closing date recorded."
   - "Preview start is known but the number of previews is not recorded."
   - "No performance count recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -833,14 +836,15 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+When maverick scientist Galileo Galilei makes celestial observations that challenge humanity’s understanding of the universe, he’s summoned to Rome to defend his discoveries before the most powerful religious institution in the world, which is facing a rebellion of its own. Information is subject to change prior to opening night. SCHEDULE: December 1–6: Tuesday @8pm, Wednesday @2pm and 8pm, Thursday @8pm, Friday @8pm, Saturday @2pm and 8pm, Sunday OPENING
+
+*Synopsis from [Playbill](https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026).*
 
 ## Data Gaps
 
 - No closing date recorded.
 - Preview start is known but the number of previews is not recorded.
 - No performance count recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -851,4 +855,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

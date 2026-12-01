@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-11442"
 title: "A Naked Girl on the Appian Way"
 slug: "a-naked-girl-on-the-appian-way-2005"
@@ -261,6 +261,10 @@ wikipedia:
   summary: "A Naked Girl on the Appian Way is a play by Richard Greenberg, initially produced by South Coast Repertory, Costa Mesa, California, in 2005."
   plot: "Cookbook author Bess Lapin and her husband Jeffrey live in the Hamptons with their 3 adopted children. Jeffrey, newly retired, is also writing a book about the connection between business and art. Two of the children return from a European trip and the family gathers for a reunion.  Neighbors Elaine and her mother-in-law Sadie crash the welcome-home party. The returned children announce that they are planning to get married."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

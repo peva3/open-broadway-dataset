@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7486"
 title: "Teddy & Alice"
 slug: "teddy-alice-1987"
@@ -609,6 +609,10 @@ wikipedia:
   summary: "Teddy & Alice is a musical with a book by Jerome Alden, lyrics by Hal Hackady, and music adapted from the work of John Philip Sousa, with some new songs by Richard Kapp.  In its very early stages, Alan Jay Lerner contributed material before he died.\nThe patriotic spectacle focuses on President Theodore Roosevelt's relationship with his feisty daughter during his reign in the White House. Stubbornly independent, Alice smokes, dresses provocatively, and speaks her mind about foreign policy issues in an era when modest young ladies are seen and not heard. Complications ensue when she begins a romantic relationship with considerably older Congressman Nicholas Longworth.\nHenry Cabot Lodge, Elihu Root, J. P. Morgan, Ida Tarbell, William Howard Taft, Samuel Gompers, and Franklin and Eleanor Roosevelt are among the historical figures who make an appearance."
   plot: null
   awards_text: null
+synopsis:
+  text: "President Theodore \"Teddy\" Roosevelt's relationship with his rebellious daughter, Alice, is examined in this musical, featuring the classic music of John Philip Sousa set to lyrics by Hal Hackady and a book by Jerome Alden."
+  source: "playbill"
+  url: "https://playbill.com/production/teddy-alice-minskoff-theatre-vault-0000002341"
 awards: []
 source_material:
   work: null
@@ -620,7 +624,6 @@ flags:
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -861,13 +864,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+President Theodore "Teddy" Roosevelt's relationship with his rebellious daughter, Alice, is examined in this musical, featuring the classic music of John Philip Sousa set to lyrics by Hal Hackady and a book by Jerome Alden.
+
+*Synopsis from [Playbill](https://playbill.com/production/teddy-alice-minskoff-theatre-vault-0000002341).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -878,3 +882,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Teddy & Alice](https://en.wikipedia.org/wiki/Teddy_%26_Alice) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/teddy-alice-minskoff-theatre-vault-0000002341): production synopsis.

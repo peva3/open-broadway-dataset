@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-314592"
 title: "Thunder on the Left"
 slug: "thunder-on-the-left-1933"
@@ -188,6 +188,10 @@ wikipedia:
   summary: "Thunder on the Left is a novel by Christopher Morley, originally published in 1925. In it, Morley looks at maturity, individual growth, and human nature. It was adapted as a play by Jean Ferguson Black in 1934.\nMovie rights in perpetuity were sold to Picture Entertainment International, Lee Caplin, for $52,000 in the 1990s."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

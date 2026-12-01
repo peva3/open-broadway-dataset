@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323953"
 title: "The Heidi Chronicles"
 slug: "the-heidi-chronicles-1989"
@@ -391,6 +391,10 @@ wikipedia:
   summary: "The Heidi Chronicles is a 1988 play by Wendy Wasserstein. The play won the 1989 Pulitzer Prize for Drama."
   plot: "The plot follows Heidi Holland from high school in the 1960s to her career as a successful art historian more than twenty years later.\nThe play's main themes deal with the changing role of women during this time period, describing both Heidi's ardent feminism during the 1970s and her eventual sense of betrayal during the 1980s.\nThough most of the characters are women, there are two important male characters; Peter Patrone, a gay pediatrician who is arguably Heidi's best friend, and Scoop Rosenbaum, a magazine editor who marries and has many affairs, and with whom Heidi has a tense friendship. Heidi meets Scoop at a Eugene McCarthy rally where he tries to woo her with knowledge and wit. She seems unenthused, but she realizes Scoop is a very intelligent, attractive man despite his egotistical ways. Although their romantic relationship is unsuccessful, the chemistry between Scoop and Heidi is undeniable, and they become lifelong friends.\nHeidi realizes that remaining unmarried does not mean she cannot be a mother, and she chooses to adopt a child on her own."
   awards_text: null
+synopsis:
+  text: "A feminist art historian and her friends, male and female, gay and straight, mature from the 1960s to the 1980s as they search for political, professional and personal fulfillment, in Wendy Wasserstein's Pulitzer Prize and Tony Award-winning play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
 awards:
   - id: "tony-1989-actress-play-01"
     award: "tony"
@@ -866,5 +870,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735): production synopsis.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

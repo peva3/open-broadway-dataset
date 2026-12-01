@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321970"
 title: "Angel Street"
 slug: "angel-street-1948"
@@ -144,6 +144,10 @@ wikipedia:
   summary: "Angel Street may refer to:\n\nAngel Street (play), the American title of Gas Light, a 1938 play by the British dramatist Patrick Hamilton\nAngel Street (album), an album by the American musician Tony Williams\nAngel Street (TV series), an American crime drama television series\nAngel Street, London"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

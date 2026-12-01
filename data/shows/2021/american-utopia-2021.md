@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-333560"
 title: "American Utopia"
 slug: "american-utopia-2021"
@@ -353,6 +353,10 @@ wikipedia:
   summary: "American Utopia is the eighth studio album by American rock musician David Byrne, released on March 9, 2018, through Todo Mundo and Nonesuch Records. Although the album is credited solely to David Byrne, longtime collaborator Brian Eno wrote 8 of the 10 songs, and played on four of them. This release is Byrne's first solo-credited studio album since 2004's Grown Backwards, and serves as a musical component of a larger multimedia project titled Reasons to Be Cheerful, which attempts to spread positivity. Byrne announced the album and released its lead single, \"Everybody's Coming to My House\", on January 8, 2018. A second single, \"This Is That\", was released on January 31."
   plot: null
   awards_text: null
+synopsis:
+  text: "The theatrical concert includes songs from David Byrne's American Utopia along with songs from Talking Heads and his solo career."
+  source: "playbill"
+  url: "https://playbill.com/production/david-byrnes-american-utopiast-james-theatre-2021-2022"
 awards:
   - id: "playbill-333560-2022-outstanding-production-of-a-musical-00"
     award: "Outstanding Production of a Musical"
@@ -379,7 +383,6 @@ flags:
 gaps:
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -559,13 +562,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+The theatrical concert includes songs from David Byrne's American Utopia along with songs from Talking Heads and his solo career.
+
+*Synopsis from [Playbill](https://playbill.com/production/david-byrnes-american-utopiast-james-theatre-2021-2022).*
 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -575,4 +579,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/david-byrnes-american-utopiast-james-theatre-2021-2022): production synopsis.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

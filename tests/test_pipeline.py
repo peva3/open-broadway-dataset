@@ -4,6 +4,7 @@ import pytest
 import yaml
 
 from broadway_charts.grosses import BoxOffice, Week
+from broadway_charts.playbill_synopsis import Synopsis
 from broadway_charts.obd import Credit, GuestAppearance, Person, Show, Theatre, display_name
 from broadway_charts.render import file_slug, render_show, slugify
 from broadway_charts.roles import department
@@ -26,6 +27,7 @@ SCHEMA_KEYS = {
     "people",
     "box_office",
     "wikipedia",
+    "synopsis",
     "awards",
     "source_material",
     "adaptations",
@@ -109,7 +111,7 @@ def test_display_name_prefers_source_capitalisation():
 def test_front_matter_always_has_the_full_schema():
     data = front_matter(render_show(make_show(), PEOPLE, THEATRES))
     assert set(data) == SCHEMA_KEYS
-    assert data["schema_version"] == 3
+    assert data["schema_version"] == 4
     assert data["id"] == "bway-1"
     assert data["dates"] == {
         "preview_start": None,
@@ -120,6 +122,7 @@ def test_front_matter_always_has_the_full_schema():
     assert data["people"]["cast"] == []
     assert data["box_office"]["weekly"] == []
     assert data["wikipedia"]["pageid"] is None
+    assert data["synopsis"] == {"text": None, "source": None, "url": None}
     assert data["awards"] == []
     assert data["source_material"] == {"work": None, "author": None}
     assert data["adaptations"] == []
@@ -313,3 +316,20 @@ def test_json_schema_matches_the_rendered_front_matter():
     )
     assert set(schema["properties"]) == SCHEMA_KEYS
     assert set(schema["required"]) == SCHEMA_KEYS
+
+
+def test_playbill_synopsis_fills_the_plot_when_wikipedia_has_none():
+    synopsis = Synopsis(
+        text="Two families argue about the future.",
+        source="playbill",
+        url="https://playbill.com/production/x",
+    )
+    text = render_show(make_show(), PEOPLE, THEATRES, synopsis=synopsis)
+    data = front_matter(text)
+
+    assert data["synopsis"]["text"] == "Two families argue about the future."
+    assert data["synopsis"]["url"] == "https://playbill.com/production/x"
+    assert "## Plot\n\nTwo families argue" in text
+    assert "*Synopsis from [Playbill]" in text
+    assert "No Wikipedia article matched, so no summary or plot is recorded." not in text
+    assert "- `playbill` — [Playbill production page](https://playbill.com/production/x)" in text

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323795"
 title: "\"MASTER HAROLD\"...and the boys"
 slug: "master-harold-and-the-boys-1982"
@@ -197,6 +197,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1982-actor-featured-role-play-00"
     award: "tony"
@@ -333,7 +337,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
-  - id: "playbill-323795-1982-outstanding-actor-in-a-play-00"
+  - id: "playbill-323795-1982-outstanding-actor-in-a-play-01"
     award: "Outstanding Actor in a Play"
     year: 1982
     category: "Outstanding Actor in a Play"

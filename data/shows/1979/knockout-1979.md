@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-323400"
 title: "Knockout"
 slug: "knockout-1979"
@@ -268,6 +268,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1979-scenic-designer-01"
     award: "tony"

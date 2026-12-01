@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-321340"
 title: "Comes a Day"
 slug: "comes-a-day-1958"
@@ -211,6 +211,10 @@ wikipedia:
   summary: "Comes a Day is a three-act play written by American playwright Speed Lamkin. The drama is based on Lamkin's short story of the same name, which won a 1950 O. Henry Award."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1959-actor-featured-role-play-05"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "pb-tammyfaye-2024-10-20"
 title: "Tammy Faye"
 slug: "tammy-faye-2024"
@@ -560,6 +560,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: "It's the 1970s, and for the very first time, satellites are bringing cable television into American homes. As families gather in their living rooms, young preacher Jim Bakker and his wife Tammy Faye hit the airwaves to build a nationwide congregation and put the fun back in faith. But while Tammy dazzles on screen, rivals plot behind the scenes, jealous of her popularity and threatened by her determination to lead with love."
+  source: "playbill"
+  url: "https://playbill.com/production/tammy-faye-broadway-palace-theatre-2024"
 awards: []
 source_material:
   work: null
@@ -571,7 +575,6 @@ flags:
   - "discovered-from-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -801,12 +804,13 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+It's the 1970s, and for the very first time, satellites are bringing cable television into American homes. As families gather in their living rooms, young preacher Jim Bakker and his wife Tammy Faye hit the airwaves to build a nationwide congregation and put the fun back in faith. But while Tammy dazzles on screen, rivals plot behind the scenes, jealous of her popularity and threatened by her determination to lead with love.
+
+*Synopsis from [Playbill](https://playbill.com/production/tammy-faye-broadway-palace-theatre-2024).*
 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -818,4 +822,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `playbill` — [Playbill production page](https://playbill.com/production/tammy-faye-broadway-palace-theatre-2024): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

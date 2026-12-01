@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-331038"
 title: "Constellations"
 slug: "constellations-2015"
@@ -304,6 +304,10 @@ wikipedia:
   summary: "Constellations is a two-hander play by the British playwright Nick Payne."
   plot: "The play follows Marianne, a physicist, and Roland, a beekeeper, through their romantic relationship. Marianne often waxes poetic about cosmology, quantum mechanics, string theory and the belief that there are multiple universes that pull people's lives in various directions. This is reflected in the play's structure as brief scenes are repeated, often with different outcomes.\nRoland and Marianne meet at a barbecue and become romantically involved. After they've moved in together, a confession of infidelity causes them to break up. After some time, they run in to each other at a ballroom dancing class, resume their relationship, and eventually marry. Marianne begins to forget words and has trouble typing. She is told by her doctor that she has a tumor in her frontal lobe and has less than a year to live. She eventually seeks assisted suicide abroad with Roland's support. The play ends with a flashback to the scene where Roland and Marianne rekindle their relationship in the dance class."
   awards_text: null
+synopsis:
+  text: "One relationship. Infinite possibilities. An explosive new play about the boundless potential of a first encounter, free will, and friendship."
+  source: "playbill"
+  url: "https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069"
 awards:
   - id: "tony-2015-actress-play-04"
     award: "tony"
@@ -350,7 +354,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069"
-  - id: "playbill-331038-2015-distinguished-performance-00"
+  - id: "playbill-331038-2015-distinguished-performance-01"
     award: "Distinguished Performance"
     year: 2015
     category: "Distinguished Performance"
@@ -602,6 +606,7 @@ Roland and Marianne meet at a barbecue and become romantically involved. After t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Constellations (play)](https://en.wikipedia.org/wiki/Constellations_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

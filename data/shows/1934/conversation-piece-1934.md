@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-2273"
 title: "Conversation Piece"
 slug: "conversation-piece-1934"
@@ -581,6 +581,10 @@ wikipedia:
   summary: "Conversation Piece, billed as \"A Romantic Comedy with Music\", is a musical written by Noël Coward. It premiered at His Majesty's Theatre, London, on 16 February 1934, and ran for 177 performances over five months. A Broadway production opened at the 44th Street Theatre later that year but ran for only 55 performances."
   plot: "The story is set in Regency Brighton in 1811. Paul, the Duc de Chaucigny-Varennes, an émigré from the terrors of the French Revolution, is passing off Melanie, a beautiful young girl, as his ward – the daughter of an executed friend, the Marquis de Tramont. In fact, Melanie is a dance hall singer. Paul's plan is to marry Melanie to a rich husband such as Edward, Marquis of Sheere, who seeks her hand. The rich Lady Julia Charteris, who is much taken with Paul, encourages Edward's marital plans and tries to woo Paul for herself. But Melanie has long loved Paul, and in a last gamble to turn him away from Lady Julia, she pretends to return to France. Her trick works: Paul realises the depth of his feelings for her and there is a romantic happy ending."
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

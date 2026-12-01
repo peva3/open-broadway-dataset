@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4892"
 title: "Grand Hotel"
 slug: "grand-hotel-1989"
@@ -983,6 +983,10 @@ wikipedia:
   summary: "Grand Hotel is a musical in two acts with a book by Luther Davis, music and lyrics by Robert Wright and George Forrest, and additional music and lyrics by Maury Yeston.\nThe musical is based on Vicki Baum's 1929 novel, its eponymous spin-off play Menschen im Hotel (People in a Hotel), and the subsequent 1932 MGM feature film. It focuses on events taking place over the course of a weekend in an elegant hotel in 1928 Berlin and the intersecting stories of the eccentric guests of the hotel, including a fading prima ballerina, a fatally ill Jewish bookkeeper who wants to spend his final days living in luxury, a young and handsome but destitute Baron, a cynical doctor, an honest businessman gone bad, and a typist dreaming of Hollywood success.\nThe show's 1989 Broadway production garnered 12 Tony Award nominations and won five, including best direction and choreography for Tommy Tune. Big-name cast replacements, including Cyd Charisse and Zina Bethune, helped the show become the first American musical since 1985's Big River to top 1,000 performances on Broadway."
   plot: "The roaring '20s are still in high gear, and Berlin is the center of high life. Guests come and go at the opulent Grand Hotel, as cynical Doctor Otternschlag, who still suffers from World War I wounds, injects his morphine. Assistant concierge Erik, busy at the front desk, waits to hear of his son's birth; his wife is having a difficult labor. Baron Felix Von Gaigern, young, good-looking, and destitute, uses his charisma to help him secure a room in the overbooked hotel while stiffing a tough gangster who pretends to be a chauffeur. Aging Russian prima ballerina Elizaveta Grushinskaya arrives with her entourage, who tries to persuade her that she still can and must dance. Her confidante and dresser, Raffaela, knows that they would have to come up with a lot of money if the dancer failed to show up for her contracted engagements. Raffaela has feelings for Elizaveta.\nJewish bookkeeper Otto Kringelein, who is fatally ill, wants to spend his life's savings to live his final days at the hotel in the lap of luxury. The Baron helps him secure a room. Meanwhile, Hermann Preysing, the general manager of a failing textile mill, hears that the merger with a Boston company has been called off, spelling financial ruin; he does not want to lie to his stockholders but gives in to the pressure. He plans to go to Boston to try to revive the merger and presses his temporary secretary, Flaemmchen, to accompany him and \"take care of him\". She dreams of Hollywood stardom and fears she might be pregnant, but flirts with the Baron. She also agrees to a dance, at the Baron's suggestion, with the surprised and delighted Otto. Elizaveta suffers through another unsuccessful dance performance and rushes back to the hotel. She bursts into her room to find the Baron as he is about to steal her diamond necklace to pay back the gangster, but he pretends to be her biggest fan. The two fall in love and spend the night together. He agrees to go with her to Vienna so she can fulfill her dancing engagements, and they plan to marry; they will meet at the train station.\nTwo African-American entertainers, the Jimmys, sing at the bar and dance with Flaemmchen. Erik tries to get out of work so that he can join his wife at the hospital, but the unpleasant hotel manager, Rohna, refuses to give him any time off. The Baron has persuaded Otto to invest in the stock market, and Otto has made a killing in the market overnight. But Otto is not feeling well, and the Baron helps him to his room, resisting the temptation to steal his wallet. Otto rewards the Baron with some cash. The gangster confronts the Baron and directs him to steal Preysing's wallet; he gives the Baron a gun. Preysing has cornered Flaemmchen in their adjoining rooms and pressures her for sex. The Baron, who was in Preysing's room trying to steal his wallet, hears Flaemmchen's cries next door and walks into her room to defend her while still holding Preysing's wallet. After a struggle, Preysing kills the Baron with the gangster's gun. Preysing is arrested. Raffaela struggles with how to tell Grushinskaya that her lover is dead and ultimately decides not to, leaving Grushinskaya ecstatic to see him at the train station when she leaves.\nOtto offers to take Flaemmchen to Paris; he has plenty of money now, so they can enjoy the good life for as long as he has left, and she realizes she is fond of him. Erik has a son and learns that his wife gave birth just fine. Doctor Otternschlag observes: \"Grand Hotel, Berlin. Always the same – people come, people go – One life ends while another begins – one heart breaks while another beats faster – one man goes to jail while another goes to Paris – always the same. ... I'll stay – one more day.\""
   awards_text: null
+synopsis:
+  text: "An aging ballerina, a baron who must steal jewels to make a living, a dying bookkeeper, and a typist with dreams of screen stardom are just a few of the guests who pass through the Grand Hotel in Berlin in the early 1930s, where life goes on even as many of the guests' lives change suddenly and permanently."
+  source: "playbill"
+  url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
 awards:
   - id: "tony-1990-actor-musical-01"
     award: "tony"
@@ -1404,7 +1408,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
-  - id: "playbill-4892-1990-outstanding-actor-in-a-musical-00"
+  - id: "playbill-4892-1990-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1990
     category: "Outstanding Actor in a Musical"
@@ -1825,6 +1829,7 @@ Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grand Hotel (musical)](https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

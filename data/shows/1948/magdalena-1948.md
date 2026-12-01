@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5806"
 title: "Magdalena"
 slug: "magdalena-1948"
@@ -684,6 +684,10 @@ wikipedia:
   summary: "Magdalena: a Musical Adventure is a folk operetta in two acts with music by Heitor Villa-Lobos, original book by Frederick Hazlitt Brennan and Homer Curran, and lyrics and musical adaptations by Robert Wright and George Forrest."
   plot: null
   awards_text: null
+synopsis:
+  text: "A bus driver falls for a spirited, wealthy woman in South America, in this operetta-styled musical."
+  source: "playbill"
+  url: "https://playbill.com/production/magdalena-ziegfeld-theatre-vault-0000011699"
 awards: []
 source_material:
   work: null
@@ -699,7 +703,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -912,7 +915,9 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+A bus driver falls for a spirited, wealthy woman in South America, in this operetta-styled musical.
+
+*Synopsis from [Playbill](https://playbill.com/production/magdalena-ziegfeld-theatre-vault-0000011699).*
 
 ## Data Gaps
 
@@ -921,7 +926,6 @@ No plot summary recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -932,3 +936,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Magdalena: a Musical Adventure](https://en.wikipedia.org/wiki/Magdalena%3A_a_Musical_Adventure) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/magdalena-ziegfeld-theatre-vault-0000011699): production synopsis.

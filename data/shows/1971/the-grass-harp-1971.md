@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-4900"
 title: "The Grass Harp"
 slug: "the-grass-harp-1971"
@@ -385,6 +385,10 @@ wikipedia:
   summary: "The Grass Harp is a one-act musical comedy based on the  novel by the same name by Truman Capote. It opened at the Martin Beck Theatre on November 2, 1971, and starred Barbara Cook, Carol Brice and Karen Morrow."
   plot: "The Grass Harp tells the story of eccentric Southern spinster Dollyheart Talbo, her companion Catherine, and her nephew Collin, who flee their home and the clutches of Dolly's demanding sister Verena and her opportunistic boyfriend; even deciding to leave the house and live in a tree. They do this to protect Dolly's secret recipe for an elixir from Verena's greedy plans. Verena, driven by ambition, wants to exploit the recipe for riches and marriage."
   awards_text: null
+synopsis:
+  text: "Eccentric Southerner Dolly Talbo, her maid Catherine and her nephew Collin guard Dolly's recipe for her secret elixir from her sister Verena and Verena's opportunistic boyfriend, even deciding to leave the house and live in a tree, in this musical adaptation of Truman Capote's novel and play."
+  source: "playbill"
+  url: "https://playbill.com/production/the-grass-harp-martin-beck-theatre-vault-0000008239"
 awards: []
 source_material:
   work: null
@@ -589,3 +593,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grass Harp (musical)](https://en.wikipedia.org/wiki/The_Grass_Harp_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/production/the-grass-harp-martin-beck-theatre-vault-0000008239): production synopsis.

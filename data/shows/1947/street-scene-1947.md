@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-7329"
 title: "Street Scene"
 slug: "street-scene-1947"
@@ -397,6 +397,10 @@ wikipedia:
   summary: "A street scene is a model for theatre proposed by Bertolt Brecht.\nStreet Scene may refer to:\n\nStreet Scene (play), 1929, by Elmer Rice\nStreet Scene (film), 1931, directed by King Vidor, based on Rice's play\nStreet Scene (opera), 1947, by Kurt Weill, based on Rice's play\nStreet Scene (San Diego music festival)\nStreet Scenes 1970, a documentary directed by Martin Scorsese\nStreet scenes (Ernst Kirchner artworks), artworks by Ernst Kirchner\nStreet photography"
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1947-costume-designer-00"
     award: "tony"

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-3578"
 title: "Bloomer Girl"
 slug: "bloomer-girl-1947"
@@ -403,6 +403,10 @@ wikipedia:
   summary: "Bloomer Girl is a 1944 Broadway musical with music by Harold Arlen, lyrics by E.Y. Harburg, and a book by Sig Herzig and Fred Saidy, based on an unpublished play by writer Daniel Lewis James and his wife Lilith. The plot concerns independent Evelina Applegate, a hoop skirt manufacturer's daughter who defies her father by rejecting hoopskirts and embracing comfortable bloomers advocated by her aunt \"Dolly\" Bloomer, who was inspired by the women's rights advocate Amelia Bloomer. The American Civil War is looming, and abolitionist Evelina refuses to marry suitor Jeff Calhoun until he frees his slave, Pompey.\nA television version of the musical was shown in 1956."
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards: []
 source_material:
   work: null

@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-324656"
 title: "Wishful Drinking"
 slug: "wishful-drinking-2009"
@@ -246,6 +246,10 @@ wikipedia:
   summary: "Wishful Drinking is an autobiographical humor book by American actress and author Carrie Fisher, published by Simon & Schuster in 2008. Fisher's book was based on her one-woman stage show, which she developed with writer/director Joshua Ravetch.\nThe show debuted at The Geffen Playhouse. Fisher performed with Ravetch co-creating and directing. It enjoyed a successful Broadway run and then toured in other cities. In 2010, HBO filmed a feature-length documentary of the stage play."
   plot: null
   awards_text: null
+synopsis:
+  text: "Carrie Fisher takes audiences on a rollercoaster ride through her life in Hollywood, two celebrity parents, her iconic role in Star Wars, a marriage to Paul Simon, addiction, recovery, and motherhood."
+  source: "playbill"
+  url: "https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915"
 awards:
   - id: "playbill-324656-2010-outstanding-solo-performance-00"
     award: "Outstanding Solo Performance"
@@ -262,7 +266,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915"
-  - id: "playbill-324656-2010-outstanding-solo-performance-00"
+  - id: "playbill-324656-2010-outstanding-solo-performance-01"
     award: "Outstanding Solo Performance"
     year: 2010
     category: "Outstanding Solo Performance"
@@ -287,7 +291,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -469,13 +472,14 @@ No cast recordings, film or television adaptations recorded yet.
 
 ## Plot
 
-No plot summary recorded.
+Carrie Fisher takes audiences on a rollercoaster ride through her life in Hollywood, two celebrity parents, her iconic role in Star Wars, a marriage to Paul Simon, addiction, recovery, and motherhood.
+
+*Synopsis from [Playbill](https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915).*
 
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -485,5 +489,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wishful Drinking](https://en.wikipedia.org/wiki/Wishful_Drinking) (CC BY-SA).
+- `playbill` — [Playbill production page](https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915): production synopsis.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

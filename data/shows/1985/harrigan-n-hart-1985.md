@@ -1,5 +1,5 @@
 ---
-schema_version: 3
+schema_version: 4
 id: "bway-5026"
 title: "Harrigan 'n Hart"
 slug: "harrigan-n-hart-1985"
@@ -487,6 +487,10 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
+synopsis:
+  text: null
+  source: null
+  url: null
 awards:
   - id: "tony-1985-book-musical-02"
     award: "tony"
@@ -518,7 +522,7 @@ awards:
     note: null
     source: "playbill"
     url: "https://playbill.com/production/harrigan-n-hart-longacre-theatre-vault-0000006877"
-  - id: "playbill-5026-1985-outstanding-actor-in-a-musical-00"
+  - id: "playbill-5026-1985-outstanding-actor-in-a-musical-01"
     award: "Outstanding Actor in a Musical"
     year: 1985
     category: "Outstanding Actor in a Musical"
