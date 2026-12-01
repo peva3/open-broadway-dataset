@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322832"
 title: "Dial 'M' for Murder"
 slug: "dial-m-for-murder-1952"
@@ -150,6 +150,7 @@ people:
       name: "Bruce Jewell"
       person_id: "13193"
       character: "Thompson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -264,6 +265,10 @@ No understudies, standbys or swings recorded.
 | Captain Lesgate | Francis Bethencourt | Replacement Performer |
 | Inspector Hubbard | J Pat O'Malley | Replacement Performer |
 | Thompson | Bruce Jewell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

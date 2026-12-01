@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323848"
 title: "The Real Thing"
 slug: "the-real-thing-1984"
@@ -330,6 +330,7 @@ people:
       name: "Campbell Scott"
       person_id: "14108"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -560,6 +561,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Debbie | Sarah Inglis | Replacement Performer |
 | Understudy | Campbell Scott | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

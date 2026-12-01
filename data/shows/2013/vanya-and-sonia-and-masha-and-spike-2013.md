@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330639"
 title: "Vanya and Sonia and Masha and Spike"
 slug: "vanya-and-sonia-and-masha-and-spike-2013"
@@ -351,6 +351,7 @@ people:
       name: "Keith Reddin"
       person_id: "63015"
       character: "Vanya"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -684,6 +685,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nina | Liesel Allen Yeager | Replacement Performer |
 | Spike | Walter Belenky | Replacement Performer |
 | Vanya | Keith Reddin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

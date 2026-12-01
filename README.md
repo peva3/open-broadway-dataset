@@ -33,9 +33,29 @@ production. `data/raw/` is fetched, checksum-pinned and never committed.
 Enrichment caches live in `data/cache/` and are also gitignored, so a rerun is
 cheap.
 
+## Web application
+
+The read API and frontend are a separate layer; Markdown remains the seed and
+export format.
+
+```bash
+# everything (PostgreSQL, API, web)
+docker compose up --build
+
+# or locally
+python3 -m pip install -e ".[web]"
+PYTHONPATH=src python3 -m broadway_charts.web.importer --database sqlite:///data/broadway.db
+PYTHONPATH=src uvicorn broadway_charts.web.app:create_app --factory --port 8000
+cd web && npm install && npm run dev
+```
+
+The API is at `http://localhost:8000` (OpenAPI at `/docs`); the app is at
+`http://localhost:3000`. Visual direction and page rules live in
+[`DESIGN.md`](DESIGN.md).
+
 ## What a data file contains
 
-YAML front matter (`schema_version: 2`) is the machine-readable contract. Every
+YAML front matter (`schema_version: 3`) is the machine-readable contract. Every
 field is present even when no source has supplied a value, so later passes can
 fill gaps without changing the schema:
 

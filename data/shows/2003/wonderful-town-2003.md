@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7920"
 title: "Wonderful Town"
 slug: "wonderful-town-2003"
@@ -873,6 +873,7 @@ people:
       name: "Melissa Swender"
       person_id: "pbp-melissaswender"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-09"
@@ -1449,6 +1450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Italian Waiter | Jordan Cable | Replacement Performer |
 | Swing | Lee A Wilkins | Replacement Performer |
 | Swing | Melissa Swender | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

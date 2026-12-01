@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311576"
 title: "The Tale Of The Allergist's Wife"
 slug: "the-tale-of-the-allergist-s-wife-2000"
@@ -298,6 +298,7 @@ people:
       name: "Charles Daniel Sandoval"
       person_id: "pbp-charlesdanielsandoval"
       character: "Mohammed; Mohammed"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-15"
@@ -968,6 +969,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Frieda [Alternate] | Rose Arrick | Replacement Performer |
 | Mohammed | Samir A. Younis | Replacement Performer |
 | Mohammed; Mohammed | Charles Daniel Sandoval | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

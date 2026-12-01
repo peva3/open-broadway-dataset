@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322732"
 title: "Mister Roberts"
 slug: "mister-roberts-1948"
@@ -380,6 +380,7 @@ people:
       name: "Eli Wallach"
       person_id: "29303"
       character: "Stefanowski"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -599,6 +600,10 @@ No understudies, standbys or swings recorded.
 | Shore Patrol Officer | Larry Blyden | Replacement Performer |
 | Shore Patrol Officer | Rufus Smith | Replacement Performer |
 | Stefanowski | Eli Wallach | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323263"
 title: "The Changing Room"
 slug: "the-changing-room-1973"
@@ -311,6 +311,7 @@ people:
       name: "Charles Siebert"
       person_id: "16978"
       character: "Walsh"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -498,6 +499,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Walsh | Charles Siebert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318430"
 title: "Los Angeles"
 slug: "los-angeles-1927"
@@ -161,6 +161,10 @@ people:
       role: "Staging"
       name: "Sam Forrest"
       person_id: "98082"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Forrest"
+      person_id: "98082"
   producers:
     - role: "producer"
       name: "George M Cohan"
@@ -171,6 +175,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -278,6 +283,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sam Forrest |
 | Staging | Sam Forrest |
 | director (staging) | Sam Forrest |
 

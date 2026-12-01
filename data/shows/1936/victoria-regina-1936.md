@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315992"
 title: "Victoria Regina"
 slug: "victoria-regina-1936"
@@ -568,6 +568,7 @@ people:
       name: "Eva Leonard Boyne"
       person_id: "32626"
       character: "Second Princess"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -736,6 +737,10 @@ No understudies, standbys or swings recorded.
 | Lady-in-Waiting | Beatrice Moreland | Replacement Performer |
 | Royal Footman | William Bishop | Replacement Performer |
 | Second Princess | Eva Leonard Boyne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

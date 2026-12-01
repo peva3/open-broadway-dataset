@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332202"
 title: "The Band's Visit"
 slug: "the-band-s-visit-2017"
@@ -596,6 +596,7 @@ people:
       name: "Zal Owen"
       person_id: "pbp-zalowen"
       character: "Standby"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-10-08"
@@ -1289,6 +1290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Standby | Joe Joseph | Replacement Performer |
 | Standby | Layan Elwazani | Replacement Performer |
 | Standby | Zal Owen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2626"
 title: "I Can Get It for You Wholesale"
 slug: "i-can-get-it-for-you-wholesale-1962"
@@ -451,6 +451,7 @@ people:
       name: "Jack Fletcher"
       person_id: "50243"
       character: "Sam"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -610,6 +611,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rosaline; Miss Marmelstein | Elly Stone | Replacement Performer |
 | Rosaline; Miss Marmelstein | Louise Lasser | Replacement Performer |
 | Sam | Jack Fletcher | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4368"
 title: "Eddie Fisher at the Winter Garden"
 slug: "eddie-fisher-at-the-winter-garden-1962"
@@ -185,6 +185,7 @@ people:
       person_id: "51529"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -289,6 +290,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

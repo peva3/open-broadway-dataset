@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320623"
 title: "The Time of Your Life"
 slug: "the-time-of-your-life-1940"
@@ -304,6 +304,7 @@ people:
       name: "Blackie Shackner"
       person_id: "pbp-blackieshackner"
       character: "Newsboy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -434,6 +435,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | A Cop; Sailor | Seymour Gross | Replacement Performer |
 | Newsboy | Blackie Shackner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

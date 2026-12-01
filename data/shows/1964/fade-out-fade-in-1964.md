@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2652"
 title: "Fade Out - Fade In"
 slug: "fade-out-fade-in-1964"
@@ -788,6 +788,7 @@ people:
       name: "Mitzi Welch"
       person_id: "81241"
       character: "Hope Springfield"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -995,6 +996,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hope Springfield | Mitzi Welch | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

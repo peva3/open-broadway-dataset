@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4594"
 title: "Follies"
 slug: "follies-2001"
@@ -906,6 +906,7 @@ people:
       name: "Kelli O'Hara"
       person_id: "63060"
       character: "Young Phyllis"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-03-11"
@@ -1253,6 +1254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Young Roscoe | Randy Slovacek | Replacement Performer |
 | Ensemble; Young Theodore | Noah Racey | Replacement Performer |
 | Young Phyllis | Kelli O'Hara | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

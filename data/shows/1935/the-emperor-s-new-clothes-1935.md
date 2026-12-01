@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315870"
 title: "The Emperor's New Clothes"
 slug: "the-emperor-s-new-clothes-1935"
@@ -75,6 +75,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -162,6 +163,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

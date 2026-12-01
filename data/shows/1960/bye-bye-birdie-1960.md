@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3759"
 title: "Bye Bye Birdie"
 slug: "bye-bye-birdie-1960"
@@ -867,6 +867,7 @@ people:
       name: "Jacqueline Mayro"
       person_id: "50974"
       character: "Ursula Merkle"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1210,6 +1211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Reporter; Shriner; Mayor | Bill Joyce | Replacement Performer |
 | Sad Girl | Kay Cole | Replacement Performer |
 | Ursula Merkle | Jacqueline Mayro | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

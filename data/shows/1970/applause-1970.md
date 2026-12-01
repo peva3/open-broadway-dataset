@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3248"
 title: "Applause"
 slug: "applause-1970"
@@ -783,6 +783,7 @@ people:
       name: "Peggy Hagan"
       person_id: "pbp-peggyhagan"
       character: "Singer; Karen Richards"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1140,6 +1141,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Peggy LeRoy | Replacement Performer |
 | Singer; Eve Harrington | Patti Davis Suarez | Replacement Performer |
 | Singer; Karen Richards | Peggy Hagan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

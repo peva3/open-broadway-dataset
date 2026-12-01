@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311696"
 title: "Private Lives"
 slug: "private-lives-2002"
@@ -230,6 +230,7 @@ people:
       name: "Mark Capri"
       person_id: "74598"
       character: "Elyot Chase"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-04-21"
@@ -517,6 +518,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Elyot Chase | Mark Capri | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

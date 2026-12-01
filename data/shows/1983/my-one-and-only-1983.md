@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6160"
 title: "My One and Only"
 slug: "my-one-and-only-1983"
@@ -679,6 +679,7 @@ people:
       name: "Patti D'Beck"
       person_id: "87343"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -989,6 +990,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Ciscoe Bruton II | Replacement Performer |
 | Swing | Eileen Casey | Replacement Performer |
 | Swing | Patti D'Beck | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5640"
 title: "Little Me"
 slug: "little-me-1962"
@@ -599,6 +599,7 @@ people:
       name: "Carolyn Kemp"
       person_id: "15027"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -911,6 +912,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ms. Kepplewhite | Barbara Beck | Replacement Performer |
 | Singer | Carolyn Kemp | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

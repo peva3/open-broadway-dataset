@@ -2,11 +2,12 @@
 
 Legend: ✅ Complete · 🔄 In Progress · ⬜ Not Started · ⛔ Blocked
 
-**Current focus:** Phase 7 (QA invariants) and Phase 8 (database + API), then the
-read-only show and person pages. The dataset is complete enough to build on:
-every known production has a record and identity fields are 95–99% populated.
-Remaining holes are archival content, which the Phase 10 edit workflow is
-designed to close over time.
+**Current focus:** M2 (person identity), with M3/M5/M6 continuing against the
+read API. The guest-appearance bucket is complete
+and M4 (frontend shell) passes its build gate. The dataset is complete enough to
+build on: every known production has a record and identity fields are 95–99%
+populated. Remaining holes are archival content, which the Phase 10 edit workflow
+is designed to close over time.
 
 ---
 
@@ -115,6 +116,30 @@ compiled dataset does not have.
 - [ ] Coverage report per field, per decade; publish it in the repo
 - [ ] Golden-file tests for the renderer
 
+## Web build milestones
+
+Executable slices of Phases 8–13. Each milestone ends with a gate that must pass
+before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ done.
+
+| Milestone | Phase | Deliverable | Gate |
+| --- | --- | --- | --- |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,603 people, 341,625 credits, 6,104 awards, 52,874 weeks, 223 venues | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M2 Entity resolution | 8 | ⬜ Canonical people with seed/`pbp-`/`pbd-`/`bww-` ids merged, aliases and redirects | Duplicate-person detector reports no known duplicates; merged ids resolve |
+| M3 Read API and search | 8 | 🔄 List/detail/search endpoints and embedded relations tested; FTS/trigram and generated client pending | Contract tests pass; pagination, filters and 404 behaviour covered |
+| M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |
+| M5 Show page | 9 | 🔄 Identity, credits, awards, stats and gaps render; charts and run timeline pending | Renders against the real API; keyboard and screen-reader smoke test |
+| M6 Person and venue pages | 9 | 🔄 Person career timeline landed; venue page and award markers pending | Every credit links to a rendered show; filters work |
+| M7 Charts and accessibility | 9 | visx/D3 chart primitives, data-table fallbacks, reduced motion | WCAG 2.2 AA checks and visual regression pass |
+| M8 Authentication and roles | 10 | GitHub OAuth, proposer/moderator roles, sessions | Proposer cannot approve; admin-only routes enforced |
+| M9 Proposals and diffs | 10 | Typed field/credit/award changes, mandatory explanation + source URL, diff preview | Invalid URL or missing explanation rejected; stale bases rejected |
+| M10 Moderation and revisions | 10 | Queue, approve/reject with note, transactional apply, revision history, audit log | Approval bumps revision once; rejection changes nothing |
+| M11 Editing security | 11 | Authorization, validation, XSS, concurrency, invariant and abuse tests | Full security suite passes; rollback verified |
+| M12 Deployment and backups | 12 | API/web images, Compose + Caddy, migrations, `pg_dump`, restore test, runbook | Restore reproduces counts and revisions |
+| M13 Homepage and discovery | 13 | Infographic homepage, global search, filters, decade/genre/venue views | Performance budget met; empty/loading/error states designed |
+
+**Current focus:** M2 entity resolution. M1 and M4 are done; M3, M5 and M6
+continue against the read API.
+
 ## Phase 8 — Database and read API ⬜
 
 Stack: PostgreSQL 16, FastAPI, SQLAlchemy 2 + Alembic, Pydantic v2. The
@@ -122,33 +147,33 @@ Markdown/YAML corpus remains the seed and published export; PostgreSQL becomes
 the canonical store once edits go live. Python keeps the API and ETL in the same
 language as the existing pipeline.
 
-- [ ] Add `docker-compose.dev.yml`: PostgreSQL, API, web, hot reload, named volumes
-- [ ] Schema: `productions`, `production_runs`, `venues`, `people`, `characters`, `credits`, `awards`, `award_productions`, `box_office_weeks`, `sources`, `flags`, `gaps`
+- [x] Add `compose.yaml`: PostgreSQL, API and web images with a shared network and named volume
+- [x] Schema: `productions`, `venues`, `people`, `credits`, `awards`, `award_productions`, `box_office_weeks`, `sources` (runs, characters, flags/gaps tables still pending)
 - [ ] Schema: `users`, `sessions`, `roles`, `change_proposals`, `proposal_changes`, `revisions`, `audit_log`
 - [ ] Keep flexible/rare fields as `JSONB`; keep every queryable relation typed
-- [ ] ETL: parse `data/shows/**/*.md` into the relational schema without losing provenance
-- [ ] ETL: load venues, box-office weeks, Tony records, Wikipedia metadata, source ids
+- [x] ETL: parse `data/shows/**/*.md` into the relational schema without losing provenance
+- [x] ETL: load venues, box-office weeks, Tony records, Wikipedia metadata, source ids
 - [ ] Canonical person entity resolution: merge seed `id`, `pbp-`, `pbd-`, `bww-` duplicates into one person + aliases + redirect ids
 - [ ] Canonical theatre and character entities with stable public ids
 - [ ] Public URL ids: `/show/{slug}-{year}`, `/person/{person-slug}`, `/venue/{slug}`
-- [ ] Read API: list/filter shows, show detail, person detail, venue detail, coverage stats
-- [ ] Read API: credits, awards, runs, weekly box office embedded in detail responses
+- [x] Read API: list/filter shows, show detail, person detail, venue detail, health counts
+- [x] Read API: credits, awards, weekly box office and sources embedded in detail responses
 - [ ] Search: PostgreSQL full-text (`tsvector`) + `pg_trgm` fuzzy title/person matching
 - [ ] Generate a typed TypeScript client from the OpenAPI schema
-- [ ] Contract tests: snapshot key API payloads; test 404s, pagination and filters
-- [ ] Rebuild/import job is idempotent and reports row counts vs. corpus counts
+- [x] Contract tests: show/people/venue/search payloads; 404s, pagination, filters and idempotent import
+- [x] Rebuild/import job is idempotent and reports row counts vs. corpus counts: second import returned 7,360 productions / 91,603 people / 341,625 credits / 6,104 awards / 52,874 weeks / 223 venues
 - [ ] JSON export of the canonical database for repo backup, static archive and offline rebuilds
 
-## Phase 9 — Read-only show and person pages ⬜
+## Phase 9 — Read-only show and person pages 🔄
 
-- [ ] `DESIGN.md`: colour tokens, type scale, spacing, chart palette, motion tokens
-- [ ] Next.js App Router + TypeScript shell, server components, ISR for show pages
-- [ ] Show page: identity header, status, run dates, venue, pre-Broadway engagements
+- [x] `DESIGN.md`: colour tokens, type scale, spacing, chart palette, motion tokens
+- [x] Next.js App Router + TypeScript shell, server components, ISR for show pages
+- [x] Show page: identity header, status, run dates, venue, pre-Broadway engagements
 - [ ] Show page: interactive run timeline (previews, opening, closing, pauses, transfers)
-- [ ] Show page: cast table with characters, replacements, understudies, creative, producers, crew, orchestra
+- [x] Show page: cast table with characters, replacements, understudies, creative, producers, crew, orchestra
 - [ ] Show page: award timeline with wins/nominations and recipient links
 - [ ] Show page: weekly box-office chart (gross, attendance, capacity) with honest coverage labels
-- [ ] Show page: plot, sources, data gaps, last-updated and revision link
+- [x] Show page: plot, sources, data gaps, last-updated and revision link (revision link arrives with Phase 10)
 - [ ] Person page: vertical career timeline (show → role → dates → award markers)
 - [ ] Person page: filter by cast / creative / crew / awards; link every credit back to its show
 - [ ] Venue page: production history and seat/capacity context
@@ -228,8 +253,9 @@ Only after the show/person pages and edit workflow are tested.
    as a fallback. Open: whether to publish the cache itself so rebuilds are
    offline, since Playbill pages are not checksum-pinned.
 3. **Off-Broadway:** separate corpus after Broadway, or interleaved from day one?
-4. **Guest appearances:** add a separate `guest_appearances` bucket for documented
-   one-night cameos and walk-ons, rather than treating them as cast?
+4. **Guest appearances:** resolved — documented cameos and credited walk-ons live
+   in `people.guest_appearances`, separate from principal cast. Undocumented
+   walk-ons are omitted. A standalone one-night programme is its own production.
 5. **Edit accounts:** GitHub OAuth only for v1, or public email registration with
    a moderation queue? The former is cheaper and less spam-prone.
 6. **Editable scope:** all show fields in v1, or start with credit/date corrections

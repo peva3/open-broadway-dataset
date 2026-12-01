@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323298"
 title: "Yentl"
 slug: "yentl-1975"
@@ -448,6 +448,7 @@ people:
       name: "Sonia Zomina"
       person_id: "pbp-soniazomina"
       character: "Zelda-Leah; Necheleh; Yachna"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -612,6 +613,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Necheleh; Rivka | Madeline Shaw | Replacement Performer |
 | Rivka | Elaine Grollman | Replacement Performer |
 | Zelda-Leah; Necheleh; Yachna | Sonia Zomina | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

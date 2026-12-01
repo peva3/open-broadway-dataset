@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329770"
 title: "The Pee-wee Herman Show"
 slug: "the-pee-wee-herman-show-2010"
@@ -440,6 +440,7 @@ people:
       name: "Lute Breuer"
       person_id: "pbp-lutebreuer"
       character: "Puppeteer; Puppeteer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-31"
@@ -608,6 +609,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Puppeteer; Puppeteer | Lute Breuer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

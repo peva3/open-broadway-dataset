@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322871"
 title: "The Azuma Kabuki Dancers and Musicians"
 slug: "the-azuma-kabuki-dancers-and-musicians-1954"
@@ -222,6 +222,7 @@ people:
       name: "Kikunojo Onoe"
       person_id: "63771"
       character: "Prince Genji; Principal Guest; Sanza Nagoya"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -329,6 +330,10 @@ No understudies, standbys or swings recorded.
 | Kabuki Dancer; Lady Attendant; O-Kuni's Disciple; Ugly Woman | Haruyo Azuma | Replacement Performer |
 | Kocho; O-Kuni's Disciple | Yukiko Azuma | Replacement Performer |
 | Prince Genji; Principal Guest; Sanza Nagoya | Kikunojo Onoe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

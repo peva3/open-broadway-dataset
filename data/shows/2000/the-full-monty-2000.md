@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4683"
 title: "The Full Monty"
 slug: "the-full-monty-2000"
@@ -670,6 +670,7 @@ people:
       name: "James Moye"
       person_id: "51948"
       character: "Teddy Slaughter; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-01"
@@ -1491,6 +1492,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Kate Baldwin | Replacement Performer |
 | Swing | Patti Mariano | Replacement Performer |
 | Teddy Slaughter; Swing | James Moye | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

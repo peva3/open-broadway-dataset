@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324386"
 title: "The Visit"
 slug: "the-visit-1992"
@@ -314,6 +314,7 @@ people:
       person_id: "62721"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-01-05"
@@ -509,6 +510,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

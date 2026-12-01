@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332028"
 title: "Carousel"
 slug: "carousel-2018"
@@ -907,6 +907,7 @@ people:
       name: "Matt Meigs"
       person_id: "76611"
       character: "Ensemble; Enoch Snow, Jr."
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-04"
@@ -1224,6 +1225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain; Ensemble | Sam Simahk | Replacement Performer |
 | Ensemble; Enoch Snow, Jr. | Cory Lingner | Replacement Performer |
 | Ensemble; Enoch Snow, Jr. | Matt Meigs | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

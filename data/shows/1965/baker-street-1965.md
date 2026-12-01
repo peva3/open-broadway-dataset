@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3359"
 title: "Baker Street"
 slug: "baker-street-1965"
@@ -656,6 +656,7 @@ people:
       name: "Joe Bennett"
       person_id: "56230"
       character: "Wiggins"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -899,6 +900,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Professor Moriarty | Peter Johl | Replacement Performer |
 | Tavern Singer | Lois Castle | Replacement Performer |
 | Wiggins | Joe Bennett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

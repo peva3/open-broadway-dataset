@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332659"
 title: "Bernhardt/Hamlet"
 slug: "bernhardt-hamlet-2018"
@@ -302,6 +302,7 @@ people:
       name: "Stephen Barker Turner"
       person_id: "pbp-stephenbarkerturner"
       character: "Constant Coquelin; Louis"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-09-02"
@@ -503,6 +504,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Constant Coquelin; Louis | Stephen Barker Turner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

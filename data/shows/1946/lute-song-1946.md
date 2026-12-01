@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5774"
 title: "Lute Song"
 slug: "lute-song-1946"
@@ -575,6 +575,7 @@ people:
       name: "Ronald Fletcher"
       person_id: "95754"
       character: "The Lion"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -735,6 +736,10 @@ No understudies, standbys or swings recorded.
 | First Clerk; Li-Wang | Charles Leavitt | Replacement Performer |
 | The Genie; The Imperial Chamberlain | George Cotton | Replacement Performer |
 | The Lion | Ronald Fletcher | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

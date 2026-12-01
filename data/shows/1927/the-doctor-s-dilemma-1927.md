@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317538"
 title: "The Doctor's Dilemma"
 slug: "the-doctor-s-dilemma-1927"
@@ -177,6 +177,7 @@ people:
       person_id: "8156"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -287,6 +288,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

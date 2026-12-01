@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-merrilywerollalong-2023-09-24"
 title: "Merrily We Roll Along"
 slug: "merrily-we-roll-along-2023"
@@ -635,6 +635,7 @@ people:
       name: "Ken Krugman"
       person_id: "63179"
       character: "Swing; Joe Josephson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-09-24"
@@ -1083,6 +1084,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | David Scott Purdy | Replacement Performer |
 | Swing | Gemma Baird | Replacement Performer |
 | Swing; Joe Josephson | Ken Krugman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

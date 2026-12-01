@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329990"
 title: "Venus in Fur"
 slug: "venus-in-fur-2012"
@@ -272,6 +272,7 @@ people:
       name: "Liv Rooth"
       person_id: "68116"
       character: "Vanda"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-12-11"
@@ -413,6 +414,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Vanda | Liv Rooth | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

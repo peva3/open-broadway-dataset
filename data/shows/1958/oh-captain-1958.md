@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6327"
 title: "Oh, Captain!"
 slug: "oh-captain-1958"
@@ -758,6 +758,7 @@ people:
       name: "David Collyer"
       person_id: "21630"
       character: "English Townsperson, Dockworker, Tourist, Parisian"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1047,6 +1048,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | English Townsperson, Dockworker, Tourist, Parisian | David Collyer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

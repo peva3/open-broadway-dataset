@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2254"
 title: "Hold Your Horses"
 slug: "hold-your-horses-1933"
@@ -801,6 +801,7 @@ people:
       name: "Maurine Holmes"
       person_id: "77265"
       character: "Lillian Russell"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -988,6 +989,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Dowager | Cecile Klancy | Replacement Performer |
 | Lillian Russell | Maurine Holmes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11428"
 title: "The History Boys"
 slug: "the-history-boys-2006"
@@ -432,6 +432,7 @@ people:
       name: "Alex Tonetta"
       person_id: "pbp-alextonetta"
       character: "Posner; Scripps; TV Director; Timms"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-16"
@@ -798,6 +799,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Lintott | Pippa Pearthree | Replacement Performer |
 | Other Boy; TV Director | Seth Sklar Heyn | Replacement Performer |
 | Posner; Scripps; TV Director; Timms | Alex Tonetta | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

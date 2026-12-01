@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-adollshouse-2023-02-19"
 title: "A Doll's House"
 slug: "a-doll-s-house-2023"
@@ -178,6 +178,7 @@ people:
       person_id: "105598"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-02-19"
@@ -455,6 +456,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

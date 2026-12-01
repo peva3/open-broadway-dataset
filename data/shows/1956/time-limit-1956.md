@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322921"
 title: "Time Limit!"
 slug: "time-limit-1956"
@@ -235,6 +235,7 @@ people:
       name: "Clark Winters"
       person_id: "pbp-clarkwinters"
       character: "Capt. Gus Jablonski"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -345,6 +346,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Capt. Gus Jablonski | Clark Winters | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

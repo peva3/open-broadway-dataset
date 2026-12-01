@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330720"
 title: "Forever Tango"
 slug: "forever-tango-2013"
@@ -396,6 +396,7 @@ people:
       person_id: "pbp-joseluismarina"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-07-14"
@@ -563,6 +564,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

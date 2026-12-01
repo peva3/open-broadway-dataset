@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331750"
 title: "Sunday in the Park with George"
 slug: "sunday-in-the-park-with-george-2017"
@@ -644,6 +644,7 @@ people:
       name: "Max Chernin"
       person_id: "77309"
       character: "Second Soldier"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-12"
@@ -839,6 +840,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Second Soldier | Max Chernin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

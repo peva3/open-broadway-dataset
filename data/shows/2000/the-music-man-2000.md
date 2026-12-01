@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6131"
 title: "The Music Man"
 slug: "the-music-man-2000"
@@ -931,6 +931,7 @@ people:
       name: "Cameron Adams"
       person_id: "14034"
       character: "Zaneeta Shinn"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-04-09"
@@ -1683,6 +1684,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Traveling Salesman | Tommar Wilson | Replacement Performer |
 | Traveling Salesman | Mark Moreau | Replacement Performer |
 | Zaneeta Shinn | Cameron Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

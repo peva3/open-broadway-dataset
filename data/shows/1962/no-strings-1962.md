@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6276"
 title: "No Strings"
 slug: "no-strings-1962"
@@ -544,6 +544,7 @@ people:
       name: "Gene GeBauer"
       person_id: "37947"
       character: "Marcello Agnolotti"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -828,6 +829,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancer | Michael Mauer | Replacement Performer |
 | Dancer | Ruth Anne King | Replacement Performer |
 | Marcello Agnolotti | Gene GeBauer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

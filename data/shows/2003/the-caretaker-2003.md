@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11486"
 title: "The Caretaker"
 slug: "the-caretaker-2003"
@@ -239,6 +239,7 @@ people:
       person_id: "66664"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-10-26"
@@ -411,6 +412,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

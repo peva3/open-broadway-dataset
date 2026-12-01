@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329662"
 title: "American Idiot"
 slug: "american-idiot-2010"
@@ -779,6 +779,7 @@ people:
       name: "Corbin Reid"
       person_id: "19722"
       character: "Swing; Whatsername"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-28"
@@ -1265,6 +1266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Johnny | Sean Michael Murray | Replacement Performer |
 | Swing; St. Jimmy | P. J. Griffith | Replacement Performer |
 | Swing; Whatsername | Corbin Reid | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

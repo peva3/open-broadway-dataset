@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5264"
 title: "It's a Bird...It's a Plane...It's Superman"
 slug: "it-s-a-bird-it-s-a-plane-it-s-superman-1966"
@@ -537,6 +537,7 @@ people:
       name: "Barbara Christopher"
       person_id: "8175"
       character: "Wanda, the Waitress"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -739,6 +740,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Superman and Clark Kent | Seth Riggs | Replacement Performer |
 | The Flying Lings | Roy Smith | Replacement Performer |
 | Wanda, the Waitress | Barbara Christopher | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

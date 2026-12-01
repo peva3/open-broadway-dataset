@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324311"
 title: "Candida"
 slug: "candida-1981"
@@ -205,6 +205,7 @@ people:
       name: "Ann Willis"
       person_id: "pbp-annwillis"
       character: "Miss Proserpine Garnett"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -314,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Miss Proserpine Garnett | Ann Willis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

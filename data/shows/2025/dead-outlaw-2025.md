@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-deadoutlaw-2025-04-13"
 title: "Dead Outlaw"
 slug: "dead-outlaw-2025"
@@ -378,6 +378,7 @@ people:
       person_id: "pbp-briankilleen"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-13"
@@ -646,6 +647,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

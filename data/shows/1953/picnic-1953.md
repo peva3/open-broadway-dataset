@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322844"
 title: "Picnic"
 slug: "picnic-1953"
@@ -191,6 +191,7 @@ people:
       name: "Betty Lou Holland"
       person_id: "10707"
       character: "Millie Owens"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -321,6 +322,10 @@ No understudies, standbys or swings recorded.
 | Irma Kronkite | Eleanor Phelps | Replacement Performer |
 | Madge Owens | Sandra Church | Replacement Performer |
 | Millie Owens | Betty Lou Holland | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

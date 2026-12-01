@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5187"
 title: "I Remember Mama"
 slug: "i-remember-mama-1979"
@@ -455,6 +455,7 @@ people:
       name: "Elissa Wolfe"
       person_id: "29460"
       character: "Johanne"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -596,6 +597,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aunt Jenny | Grace Keagy | Replacement Performer |
 | Ensemble | Bjarne Buchtrup | Replacement Performer |
 | Johanne | Elissa Wolfe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

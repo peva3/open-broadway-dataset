@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8194"
 title: "for colored girls who have considered suicide / when the rainbow is enuf"
 slug: "for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-1976"
@@ -290,6 +290,7 @@ people:
       name: "Leona Johnson"
       person_id: "66305"
       character: "Lady in Yellow; Lady in Green"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -436,6 +437,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lady in Orange | Sharita Hunt | Replacement Performer |
 | Lady in Red | Robbie McCauley | Replacement Performer |
 | Lady in Yellow; Lady in Green | Leona Johnson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

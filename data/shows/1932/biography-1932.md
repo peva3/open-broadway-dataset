@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315766"
 title: "Biography"
 slug: "biography-1932"
@@ -132,6 +132,7 @@ people:
       name: "Norman Stuart"
       person_id: "85501"
       character: "Warwick Wilson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -241,6 +242,10 @@ No understudies, standbys or swings recorded.
 | Richard Kurt | Shepperd Strudwick | Replacement Performer |
 | Slade Kinnicott | Gertrude Flynn | Replacement Performer |
 | Warwick Wilson | Norman Stuart | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

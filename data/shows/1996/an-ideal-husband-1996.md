@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311794"
 title: "An Ideal Husband"
 slug: "an-ideal-husband-1996"
@@ -333,6 +333,7 @@ people:
       name: "Holly Cate"
       person_id: "pbp-hollycate"
       character: "Miss Mabel Chiltern; Mrs. Marchmont"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-04-28"
@@ -709,6 +710,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | James; Mason; Vicomte de Nanjac | Rufus Collins | Replacement Performer |
 | Miss Mabel Chiltern; Mrs. Marchmont | Holly Cate | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

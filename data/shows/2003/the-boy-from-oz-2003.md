@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3670"
 title: "The Boy From Oz"
 slug: "the-boy-from-oz-2003"
@@ -859,6 +859,7 @@ people:
       name: "Michael Halling"
       person_id: "78745"
       character: "Peter Allen; Chris Bell; Greg Connell"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-09-21"
@@ -1360,6 +1361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Judy Garland | Victoria Lecta Cave | Replacement Performer |
 | Ensemble; Member of Trio | Trisha Rapier | Replacement Performer |
 | Peter Allen; Chris Bell; Greg Connell | Michael Halling | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

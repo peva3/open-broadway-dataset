@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5465"
 title: "Kiss Me, Kate"
 slug: "kiss-me-kate-1948"
@@ -679,6 +679,7 @@ people:
       name: "Joan Kibrig"
       person_id: "55946"
       character: "Singing Ensemble; Lois Lane / Bianca"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -936,6 +937,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singing Ensemble | June Reimer | Replacement Performer |
 | Singing Ensemble | Richard Wicks | Replacement Performer |
 | Singing Ensemble; Lois Lane / Bianca | Joan Kibrig | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

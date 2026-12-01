@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11481"
 title: "The Violet Hour"
 slug: "the-violet-hour-2003"
@@ -275,6 +275,7 @@ people:
       person_id: "51515"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-10-19"
@@ -431,6 +432,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330015"
 title: "Funny Girl"
 slug: "funny-girl-2012"
@@ -69,6 +69,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-27"
@@ -549,6 +550,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

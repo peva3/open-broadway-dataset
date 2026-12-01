@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5365"
 title: "Joseph and the Amazing Technicolor Dreamcoat"
 slug: "joseph-and-the-amazing-technicolor-dreamcoat-1993"
@@ -800,6 +800,7 @@ people:
       name: "Paul Harman"
       person_id: "87672"
       character: "Simeon"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-12-26"
@@ -1048,6 +1049,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Reuben's Wife | Jocelyn Vodovoz Cook | Replacement Performer |
 | Reuben; Pharaoh | Bryan Batt | Replacement Performer |
 | Simeon | Paul Harman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

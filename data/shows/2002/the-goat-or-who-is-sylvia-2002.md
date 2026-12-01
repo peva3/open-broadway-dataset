@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311842"
 title: "The Goat, or Who Is Sylvia?"
 slug: "the-goat-or-who-is-sylvia-2002"
@@ -275,6 +275,7 @@ people:
       name: "Seth Jones"
       person_id: "pbp-sethjones"
       character: "Martin; Ross"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-17"
@@ -601,6 +602,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Martin | Stephen Schnetzer | Replacement Performer |
 | Martin; Ross | Seth Jones | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

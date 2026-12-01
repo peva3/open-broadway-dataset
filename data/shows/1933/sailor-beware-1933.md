@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314108"
 title: "Sailor, Beware!"
 slug: "sailor-beware-1933"
@@ -228,6 +228,7 @@ people:
       name: "Effie Afton"
       person_id: "28672"
       character: "Ruby Keefer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -352,6 +353,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ruby Keefer | Effie Afton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

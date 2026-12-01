@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323308"
 title: "The Poison Tree"
 slug: "the-poison-tree-1976"
@@ -258,6 +258,7 @@ people:
       person_id: "38004"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -383,6 +384,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

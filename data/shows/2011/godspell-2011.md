@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329840"
 title: "Godspell"
 slug: "godspell-2011"
@@ -521,6 +521,7 @@ people:
       name: "Amina Robinson"
       person_id: "pbp-aminarobinson"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-16"
@@ -833,6 +834,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Understudy | Hannah Elless | Replacement Performer |
 | Understudy | Amina Robinson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

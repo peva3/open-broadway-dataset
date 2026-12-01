@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330208"
 title: "Shatner's World: We Just Live In It"
 slug: "shatner-s-world-we-just-live-in-it-2012"
@@ -105,6 +105,7 @@ people:
       person_id: "87714"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-02-19"
@@ -208,6 +209,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

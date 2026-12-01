@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311742"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-2009"
@@ -897,6 +897,7 @@ people:
       name: "Craig Waletzko"
       person_id: "20004"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-02-08"
@@ -1182,6 +1183,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble; Society Max | Barrett Martin | Replacement Performer |
 | Swing | Craig Waletzko | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

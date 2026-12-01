@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315979"
 title: "The American Way"
 slug: "the-american-way-1939"
@@ -2043,6 +2043,7 @@ people:
       name: "Lorna Lynn"
       person_id: "68692"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -2414,6 +2415,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Lorna Lynn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

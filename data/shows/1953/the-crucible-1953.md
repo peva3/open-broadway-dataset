@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322840"
 title: "The Crucible"
 slug: "the-crucible-1953"
@@ -322,6 +322,7 @@ people:
       name: "Harry Young"
       person_id: "44530"
       character: "Reverend Samuel Parris"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -500,6 +501,10 @@ No understudies, standbys or swings recorded.
 | Mercy Lewis | Madeleine Sherwood | Replacement Performer |
 | Rebecca Nurse | Nell Harrison | Replacement Performer |
 | Reverend Samuel Parris | Harry Young | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

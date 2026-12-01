@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316394"
 title: "Flowers of the Forest"
 slug: "flowers-of-the-forest-1935"
@@ -148,6 +148,7 @@ people:
       name: "Tyrone Power"
       person_id: "pbp-tyronepower"
       character: "Performer; Leonard Dobie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -258,6 +259,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer; Leonard Dobie | Tyrone Power | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323445"
 title: "Lady Windermere's Fan"
 slug: "lady-windermere-s-fan-1946"
@@ -281,6 +281,7 @@ people:
       name: "Pamela Wright"
       person_id: "86698"
       character: "Rosalie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Mr. Rufford | Richard Burns | Replacement Performer |
 | Rosalie | Pamela Wright | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

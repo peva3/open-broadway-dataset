@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332271"
 title: "Gettin' the Band Back Together"
 slug: "gettin-the-band-back-together-2018"
@@ -564,6 +564,7 @@ people:
       name: "Scott Richard Foster"
       person_id: "99043"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-07-22"
@@ -743,6 +744,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Scott Richard Foster | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

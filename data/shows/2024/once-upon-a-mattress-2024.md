@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-onceuponamattress-2024-08-04"
 title: "Once Upon a Mattress"
 slug: "once-upon-a-mattress-2024"
@@ -504,6 +504,7 @@ people:
       name: "Dana Winograd"
       person_id: "pbp-danawinograd"
       character: "The Royal Cellist"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-08-04"
@@ -733,6 +734,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Jester; Prince Dauntless; Sir Harry | Thom Christopher Warren | Replacement Performer |
 | The Royal Ballet | Tina Ou | Replacement Performer |
 | The Royal Cellist | Dana Winograd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

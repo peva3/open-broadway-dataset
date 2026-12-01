@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3785"
 title: "Call Me Madam"
 slug: "call-me-madam-1950"
@@ -870,6 +870,7 @@ people:
       name: "Robert Patterson"
       person_id: "94647"
       character: "Singer; Supreme Court Justice; The Secretary of State"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1122,6 +1123,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Joy Carroll | Replacement Performer |
 | Singer; Hugo Tantinnin; Sebastian Sebastian | Will Scholz | Replacement Performer |
 | Singer; Supreme Court Justice; The Secretary of State | Robert Patterson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

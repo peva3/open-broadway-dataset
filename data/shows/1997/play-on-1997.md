@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6684"
 title: "Play On!"
 slug: "play-on-1997"
@@ -570,6 +570,7 @@ people:
       name: "Darius Keith Williams"
       person_id: "21277"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-09"
@@ -803,6 +804,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Darius Keith Williams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

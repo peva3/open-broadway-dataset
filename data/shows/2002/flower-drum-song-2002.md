@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4577"
 title: "Flower Drum Song"
 slug: "flower-drum-song-2002"
@@ -718,6 +718,7 @@ people:
       name: "Hoon Lee"
       person_id: "47216"
       character: "Wang"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-09-29"
@@ -1031,6 +1032,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Bobby Pestka | Replacement Performer |
 | Swing | Sally Hong | Replacement Performer |
 | Wang | Hoon Lee | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5182"
 title: "I Love My Wife"
 slug: "i-love-my-wife-1977"
@@ -388,6 +388,7 @@ people:
       name: "Mary Gordon Murray"
       person_id: "75813"
       character: "Cleo; Monica"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -610,6 +611,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alvin; Wally | Walter Bobbie | Replacement Performer |
 | Cleo; Monica | Mary Gordon Murray | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

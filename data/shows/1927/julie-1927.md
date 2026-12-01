@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316533"
 title: "Julie"
 slug: "julie-1927"
@@ -91,6 +91,10 @@ people:
       role: "Staging"
       name: "Arthur Hurley"
       person_id: "7081"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hurley"
+      person_id: "7081"
   producers:
     - role: "producer"
       name: "Inc. Homeric Productions"
@@ -101,6 +105,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -197,6 +202,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,6 +214,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hurley |
 | Staging | Arthur Hurley |
 | director (staging) | Arthur Hurley |
 

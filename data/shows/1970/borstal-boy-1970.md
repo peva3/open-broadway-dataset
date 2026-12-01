@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323225"
 title: "Borstal Boy"
 slug: "borstal-boy-1970"
@@ -566,6 +566,7 @@ people:
       name: "George Connolly"
       person_id: "38537"
       character: "Young Behan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -783,6 +784,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Warder's Wife; Sheila | Roslyn Dickens | Replacement Performer |
 | Young Behan | Terry Lomax | Replacement Performer |
 | Young Behan | George Connolly | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

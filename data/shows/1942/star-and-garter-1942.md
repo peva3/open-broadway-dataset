@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2419"
 title: "Star and Garter"
 slug: "star-and-garter-1942"
@@ -772,6 +772,7 @@ people:
       name: "Anita Arden"
       person_id: "5078"
       character: "Show Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -969,6 +970,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Premier Dancer | Jerome Andrews | Replacement Performer |
 | Show Girl | Anita Arden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

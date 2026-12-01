@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3205"
 title: "Annie"
 slug: "annie-1977"
@@ -1015,6 +1015,7 @@ people:
       name: "Roy Meachum"
       person_id: "pbp-roymeachum"
       character: "Swing; F.D.R."
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1393,6 +1394,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Loren Kaufman | Replacement Performer |
 | Swing; Duffy; July; Kate; Pepper; Tessie | Stephanie Vine | Replacement Performer |
 | Swing; F.D.R. | Roy Meachum | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

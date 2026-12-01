@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331083"
 title: "An American in Paris"
 slug: "an-american-in-paris-2015"
@@ -978,6 +978,7 @@ people:
       name: "Mindy Wallace"
       person_id: "80232"
       character: "Swing; Returning Soldier's Wife"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -1762,6 +1763,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Lise's Ballet Partner; Returning Soldier | Bradley Schlagheck | Replacement Performer |
 | Swing; Olga | Tory Trowbridge | Replacement Performer |
 | Swing; Returning Soldier's Wife | Mindy Wallace | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

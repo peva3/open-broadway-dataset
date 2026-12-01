@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6485"
 title: "Pacific Overtures"
 slug: "pacific-overtures-2004"
@@ -631,6 +631,7 @@ people:
       name: "Orville Mendoza"
       person_id: "86184"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-11-14"
@@ -899,6 +900,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Swing | Michael J Bulatao | Replacement Performer |
 | Swing | Orville Mendoza | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

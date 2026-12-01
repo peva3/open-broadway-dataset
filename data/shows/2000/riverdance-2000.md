@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6896"
 title: "Riverdance"
 slug: "riverdance-2000"
@@ -1128,6 +1128,7 @@ people:
       name: "Martin Brennan"
       person_id: "75221"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-03-05"
@@ -1730,6 +1731,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Riverdance Tapper | Troy Blackwell-Cook | Replacement Performer |
 | Swing | Curt Olds | Replacement Performer |
 | Understudy | Martin Brennan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

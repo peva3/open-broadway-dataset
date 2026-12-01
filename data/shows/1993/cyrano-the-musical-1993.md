@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4159"
 title: "Cyrano - The Musical"
 slug: "cyrano-the-musical-1993"
@@ -623,6 +623,7 @@ people:
       name: "Jerry Mayer"
       person_id: "54985"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-10-24"
@@ -934,6 +935,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Captain De Castel Jaloux; Man | Tom Polum | Replacement Performer |
 | Performer | Jerry Mayer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

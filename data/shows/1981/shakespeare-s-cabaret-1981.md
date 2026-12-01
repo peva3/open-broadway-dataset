@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2880"
 title: "Shakespeare's Cabaret"
 slug: "shakespeare-s-cabaret-1981"
@@ -215,6 +215,7 @@ people:
       name: "Maureen McNamara"
       person_id: "77076"
       character: "Dee"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -333,6 +334,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dee | Maureen McNamara | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

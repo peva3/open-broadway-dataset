@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11385"
 title: "Gypsy"
 slug: "gypsy-2008"
@@ -1000,6 +1000,7 @@ people:
       name: "Matty Price"
       person_id: "76836"
       character: "Tulsa; Uncle Jocko"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-09"
@@ -1512,6 +1513,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Meg Guzulescu | Replacement Performer |
 | Tessie Tura | Jessica Rush | Replacement Performer |
 | Tulsa; Uncle Jocko | Matty Price | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

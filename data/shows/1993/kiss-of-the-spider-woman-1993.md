@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5475"
 title: "Kiss of the Spider Woman"
 slug: "kiss-of-the-spider-woman-1993"
@@ -788,6 +788,7 @@ people:
       name: "Robert Montano"
       person_id: "94561"
       character: "Window Dresser at Montoya's"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-04-25"
@@ -1639,6 +1640,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Mark Bove | Replacement Performer |
 | Tortured Prisoner | Raymond Rodriguez | Replacement Performer |
 | Window Dresser at Montoya's | Robert Montano | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thelostboys-2026-03-29"
 title: "The Lost Boys"
 slug: "the-lost-boys-2026"
@@ -659,6 +659,7 @@ people:
       name: "Mason Olshavsky"
       person_id: "pbp-masonolshavsky"
       character: "David"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
@@ -1141,6 +1142,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | David | Mason Olshavsky | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

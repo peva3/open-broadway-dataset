@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4892"
 title: "Grand Hotel"
 slug: "grand-hotel-1989"
@@ -895,6 +895,7 @@ people:
       name: "Meg Tolin"
       person_id: "77949"
       character: "Flaemmchen"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-19"
@@ -1312,6 +1313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Felix Von Gaigern | Walter Willison | Replacement Performer |
 | Flaemmchen | Meg Tolin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

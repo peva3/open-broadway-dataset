@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-spamalot-2023-11-05"
 title: "Spamalot"
 slug: "spamalot-2023"
@@ -848,6 +848,7 @@ people:
       name: "Jenny Hill"
       person_id: "54656"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-11-05"
@@ -1138,6 +1139,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Emily Hsu | Replacement Performer |
 | Understudy | Greg Reuter | Replacement Performer |
 | Understudy | Jenny Hill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

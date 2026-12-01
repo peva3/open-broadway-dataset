@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3376"
 title: "Barbara Cook: A Concert for the Theatre"
 slug: "barbara-cook-a-concert-for-the-theatre-1987"
@@ -124,6 +124,7 @@ people:
       person_id: "52546"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-04-05"
@@ -232,6 +233,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

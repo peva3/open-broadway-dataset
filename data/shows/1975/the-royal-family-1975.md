@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323564"
 title: "The Royal Family"
 slug: "the-royal-family-1975"
@@ -336,6 +336,7 @@ people:
       name: "Margot Stevenson"
       person_id: "72895"
       character: "Miss Peake; Della; Fanny Cavendish"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -508,6 +509,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Miss Peake; Della; Fanny Cavendish | Margot Stevenson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

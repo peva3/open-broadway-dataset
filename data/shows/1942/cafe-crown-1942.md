@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322634"
 title: "Cafe Crown"
 slug: "cafe-crown-1942"
@@ -262,6 +262,7 @@ people:
       name: "Zero Mostel"
       person_id: "112582"
       character: "Patron"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -388,6 +389,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Patron | Zero Mostel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5553"
 title: "Leave It to Me!"
 slug: "leave-it-to-me-1938"
@@ -830,6 +830,7 @@ people:
       name: "Paul Bartels"
       person_id: "87447"
       character: "Secretary to Mr. Goodhue"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1033,6 +1034,10 @@ No understudies, standbys or swings recorded.
 | One of Les Girls | Grace Gillen | Replacement Performer |
 | Secretary to Mr. Goodhue | Joel Friend | Replacement Performer |
 | Secretary to Mr. Goodhue | Paul Bartels | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

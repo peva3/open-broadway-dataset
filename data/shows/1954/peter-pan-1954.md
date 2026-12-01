@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6593"
 title: "Peter Pan"
 slug: "peter-pan-1954"
@@ -641,6 +641,7 @@ people:
       name: "Ann Connolly"
       person_id: "5223"
       character: "Wendy (Grown Up)"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -857,6 +858,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pirate | Lucky Kargo | Replacement Performer |
 | Tinkerbell | John Morris | Replacement Performer |
 | Wendy (Grown Up) | Ann Connolly | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

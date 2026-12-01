@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331744"
 title: "The Play That Goes Wrong"
 slug: "the-play-that-goes-wrong-2017"
@@ -382,6 +382,7 @@ people:
       name: "Preston Truman Boyd"
       person_id: "90393"
       character: "Robert; Dennis; Jonathan; Max; Trevor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-12"
@@ -1006,6 +1007,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jonathan; Robert; Trevor | Michael Thatcher | Replacement Performer |
 | Robert | Akron Watson | Replacement Performer |
 | Robert; Dennis; Jonathan; Max; Trevor | Preston Truman Boyd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

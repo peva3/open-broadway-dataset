@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11532"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1997"
@@ -342,6 +342,7 @@ people:
       name: "Sam Gold"
       person_id: "98086"
       character: "Peter Van Daan"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-23"
@@ -646,6 +647,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anne Frank | Erin Rakow | Replacement Performer |
 | Margot Frank; Miep Gies | Megan McGinnis | Replacement Performer |
 | Peter Van Daan | Sam Gold | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

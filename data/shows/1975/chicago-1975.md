@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3957"
 title: "Chicago"
 slug: "chicago-1975"
@@ -505,6 +505,7 @@ people:
       name: "Elaine Cancilla"
       person_id: "28854"
       character: "Velma Kelly"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -820,6 +821,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Mace Barrett | Replacement Performer |
 | Roxie Hart | Candace Tovar | Replacement Performer |
 | Velma Kelly | Elaine Cancilla | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

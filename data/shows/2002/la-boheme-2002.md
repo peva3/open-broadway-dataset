@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3623"
 title: "La Bohéme"
 slug: "la-boheme-2002"
@@ -1175,6 +1175,7 @@ people:
       name: "Roxann Parker"
       person_id: "pbp-roxannparker"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-12-01"
@@ -1632,6 +1633,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Jessie Hinkle | Replacement Performer |
 | Ensemble | Kamryn Loy | Replacement Performer |
 | Ensemble | Roxann Parker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

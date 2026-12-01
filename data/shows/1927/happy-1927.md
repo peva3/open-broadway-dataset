@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320054"
 title: "Happy"
 slug: "happy-1927"
@@ -366,6 +366,10 @@ people:
       role: "Staging"
       name: "Walter Brooks"
       person_id: "108954"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Brooks"
+      person_id: "108954"
     - department: "design"
       role: "costume designer"
       name: "Josette"
@@ -374,6 +378,10 @@ people:
       role: "Costume Design"
       name: "Josette"
       person_id: "81391"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mme. Josette"
+      person_id: "bww-mmejosette"
   producers:
     - role: "producer"
       name: "Murray Phillips"
@@ -384,6 +392,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -517,6 +526,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -530,6 +543,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Brooks |
 | Staging | Walter Brooks |
 | director (staging) | Walter Brooks |
 
@@ -538,6 +552,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Josette |
+| Costume Designer | Mme. Josette |
 | costume designer | Josette |
 
 ## Producing and Management

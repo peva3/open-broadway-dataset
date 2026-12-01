@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5154"
 title: "How to Succeed in Business Without Really Trying"
 slug: "how-to-succeed-in-business-without-really-trying-1995"
@@ -836,6 +836,7 @@ people:
       name: "Jennifer Prescott"
       person_id: "54585"
       character: "Swing; Rosemary Pilkington; Smitty"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-03-12"
@@ -1429,6 +1430,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Bert Bratt; J.B. Biggley; Twimble; Wally Womper | Jerold Goldstein | Replacement Performer |
 | Swing; Rosemary Pilkington; Smitty | Susann Fletcher | Replacement Performer |
 | Swing; Rosemary Pilkington; Smitty | Jennifer Prescott | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

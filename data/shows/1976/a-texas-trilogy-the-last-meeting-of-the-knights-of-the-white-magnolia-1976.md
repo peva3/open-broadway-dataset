@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311919"
 title: "A Texas Trilogy: The Last Meeting of the Knights of the White Magnolia"
 slug: "a-texas-trilogy-the-last-meeting-of-the-knights-of-the-white-magnolia-1976"
@@ -244,6 +244,7 @@ people:
       person_id: "101355"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -348,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

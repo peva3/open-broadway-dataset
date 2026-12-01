@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5292"
 title: "Jamaica"
 slug: "jamaica-1957"
@@ -697,6 +697,7 @@ people:
       name: "Alan Shayne"
       person_id: "1930"
       character: "The Governor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -998,6 +999,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Islander | Gloria Higdon | Replacement Performer |
 | Radio Announcer | Hugh Bryant | Replacement Performer |
 | The Governor | Alan Shayne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

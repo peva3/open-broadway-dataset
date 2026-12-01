@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-romeoandjuliet-2024-09-29"
 title: "Romeo and Juliet"
 slug: "romeo-and-juliet-2024"
@@ -323,6 +323,7 @@ people:
       name: "Daniel Bravo Hernández"
       person_id: "pbp-danielbravohernandez"
       character: "Gregory/Servingman"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-09-29"
@@ -535,6 +536,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gregory/Servingman | Daniel Bravo Hernández | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

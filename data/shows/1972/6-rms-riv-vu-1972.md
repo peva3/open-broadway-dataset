@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323255"
 title: "6 Rms Riv Vu"
 slug: "6-rms-riv-vu-1972"
@@ -196,6 +196,7 @@ people:
       name: "Alex Wipf"
       person_id: "2558"
       character: "The Expectant Father; Richard Miller"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -324,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Superintendant | Alan Coleridge | Replacement Performer |
 | The Expectant Father; Richard Miller | Alex Wipf | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

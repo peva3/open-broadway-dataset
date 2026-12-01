@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-shucked-2023-03-12"
 title: "Shucked"
 slug: "shucked-2023"
@@ -450,6 +450,7 @@ people:
       name: "Robin Masella"
       person_id: "95157"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-12"
@@ -929,6 +930,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Nyla Sostre | Replacement Performer |
 | Swing | Colin Cunliffe | Replacement Performer |
 | Swing | Robin Masella | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

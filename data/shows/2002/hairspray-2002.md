@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4978"
 title: "Hairspray"
 slug: "hairspray-2002"
@@ -1719,6 +1719,7 @@ people:
       name: "Shannon Durig"
       person_id: "pbp-shannondurig"
       character: "Tracy Turnblad"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-07-21"
@@ -3921,6 +3922,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tracy Turnblad | Katrina Rose Dideriksen | Replacement Performer |
 | Tracy Turnblad | Michelle Dowdy | Replacement Performer |
 | Tracy Turnblad | Shannon Durig | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

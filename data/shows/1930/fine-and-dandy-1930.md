@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4515"
 title: "Fine and Dandy"
 slug: "fine-and-dandy-1930"
@@ -1107,6 +1107,7 @@ people:
       name: "William Powers"
       person_id: "111332"
       character: "Insurance Agent"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1342,6 +1343,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Foreman | Eleanor Etheridge | Replacement Performer |
 | Insurance Agent | William Powers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

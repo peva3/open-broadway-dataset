@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331267"
 title: "Amazing Grace"
 slug: "amazing-grace-2015"
@@ -716,6 +716,7 @@ people:
       name: "Michael Brian Dunn"
       person_id: "78491"
       character: "Swing; Prince Frederick"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-06-28"
@@ -962,6 +963,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Billingsley; Briggs; Monsieur Clow; Mr. Einhorn; Mr. Quigley; Mr. Whitley; Prince Frederick | Bret Hanna-Shuford | Replacement Performer |
 | Swing; Prince Frederick | Michael Brian Dunn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

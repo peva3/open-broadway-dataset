@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323074"
 title: "Tchin-Tchin"
 slug: "tchin-tchin-1962"
@@ -190,6 +190,7 @@ people:
       name: "Robert Dressler"
       person_id: "pbp-robertdressler"
       character: "Person"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -358,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Person | Robert Dressler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

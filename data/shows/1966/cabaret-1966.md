@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3763"
 title: "Cabaret"
 slug: "cabaret-1966"
@@ -757,6 +757,7 @@ people:
       name: "Judy MacMurdo"
       person_id: "pbp-judymacmurdo"
       character: "Sally Bowles"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1111,6 +1112,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Master of Ceremonies | Robert Scherkenbach | Replacement Performer |
 | Sally Bowles | Anita Gillette | Replacement Performer |
 | Sally Bowles | Judy MacMurdo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

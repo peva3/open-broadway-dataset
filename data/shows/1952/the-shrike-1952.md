@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322818"
 title: "The Shrike"
 slug: "the-shrike-1952"
@@ -269,6 +269,7 @@ people:
       name: "Eugenia Rawls"
       person_id: "32484"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -427,6 +428,10 @@ No understudies, standbys or swings recorded.
 | Miss Hansen | Mary Fletcher | Replacement Performer |
 | Performer | Simon Oakland | Replacement Performer |
 | Performer | Eugenia Rawls | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

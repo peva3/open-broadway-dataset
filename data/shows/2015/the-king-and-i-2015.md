@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331004"
 title: "The King and I"
 slug: "the-king-and-i-2015"
@@ -1355,6 +1355,7 @@ people:
       name: "Christopher Vo"
       person_id: "18168"
       character: "Swing; Simon of Legree (\"The Small House of Uncle Thomas\" Ballet)"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -2087,6 +2088,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Phra Alack | Bobby Pestka | Replacement Performer |
 | Swing; Prince Chulalongkorn | Tony Marin | Replacement Performer |
 | Swing; Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Christopher Vo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

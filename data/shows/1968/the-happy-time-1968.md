@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5014"
 title: "The Happy Time"
 slug: "the-happy-time-1968"
@@ -627,6 +627,7 @@ people:
       name: "Jeffrey Hamilton"
       person_id: "54297"
       character: "Foufie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -944,6 +945,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Foufie | Jeffrey Hamilton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

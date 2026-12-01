@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323592"
 title: "Dracula"
 slug: "dracula-1977"
@@ -317,6 +317,7 @@ people:
       name: "Johanna Leister"
       person_id: "56695"
       character: "Lucy Seward; Miss Wells"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -520,6 +521,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Seward | Jack Betts | Replacement Performer |
 | Lucy Seward; Miss Wells | Betsy Beard | Replacement Performer |
 | Lucy Seward; Miss Wells | Johanna Leister | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

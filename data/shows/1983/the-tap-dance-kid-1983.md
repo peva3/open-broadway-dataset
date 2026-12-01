@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7480"
 title: "The Tap Dance Kid"
 slug: "the-tap-dance-kid-1983"
@@ -570,6 +570,7 @@ people:
       name: "Byron Easley"
       person_id: "13632"
       character: "Swing; Winslow"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -881,6 +882,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing; Winslow | Byron Easley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

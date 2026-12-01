@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3959"
 title: "Chicago"
 slug: "chicago-1996"
@@ -3160,6 +3160,7 @@ people:
       name: "Mamie Duncan Gibbs"
       person_id: "71826"
       character: "Velma Kelly"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-10-27"
@@ -11283,6 +11284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Jury; Sergeant Fogarty; "Me and My Baby" specialty; "Tap Dance" specialty; Aaron | Ryan Worsing | Replacement Performer |
 | Velma Kelly | Graciela Garcia | Replacement Performer |
 | Velma Kelly | Mamie Duncan Gibbs | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

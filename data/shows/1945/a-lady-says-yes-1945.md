@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5516"
 title: "A Lady Says Yes"
 slug: "a-lady-says-yes-1945"
@@ -385,6 +385,7 @@ people:
       name: "Jackson Jordan"
       person_id: "50852"
       character: "Second Nurse"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -514,6 +515,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Second Nurse | Jackson Jordan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

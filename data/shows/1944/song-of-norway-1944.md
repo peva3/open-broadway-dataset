@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7246"
 title: "Song of Norway"
 slug: "song-of-norway-1944"
@@ -921,6 +921,7 @@ people:
       name: "Jeanne Jones"
       person_id: "53987"
       character: "Waitress at Tito's"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1140,6 +1141,10 @@ No understudies, standbys or swings recorded.
 | Ensemble; Freddy; Tito | Richard Reed | Replacement Performer |
 | Waitress at Tito's | Gloria Stone | Replacement Performer |
 | Waitress at Tito's | Jeanne Jones | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

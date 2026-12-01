@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322955"
 title: "Two for the Seesaw"
 slug: "two-for-the-seesaw-1958"
@@ -146,6 +146,7 @@ people:
       name: "James Pritchett"
       person_id: "52037"
       character: "Jerry Ryan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -297,6 +298,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Gittel Mosca | Mary Tahmin | Replacement Performer |
 | Jerry Ryan | James Pritchett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5322"
 title: "Jesus Christ Superstar"
 slug: "jesus-christ-superstar-1971"
@@ -962,6 +962,7 @@ people:
       name: "William Parry"
       person_id: "111294"
       character: "Third Priest"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1265,6 +1266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Laura Michaels | Replacement Performer |
 | Swing | George Mansour | Replacement Performer |
 | Third Priest | William Parry | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

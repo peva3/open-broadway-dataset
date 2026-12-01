@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312270"
 title: "Twelfth Night"
 slug: "twelfth-night-1972"
@@ -323,6 +323,7 @@ people:
       name: "Charles Turner"
       person_id: "17067"
       character: "Valentine"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -450,6 +451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Priest | Stuart Pankin | Replacement Performer |
 | Valentine | Charles Turner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

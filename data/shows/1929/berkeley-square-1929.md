@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316483"
 title: "Berkeley Square"
 slug: "berkeley-square-1929"
@@ -180,6 +180,7 @@ people:
       name: "Edward Fielding"
       person_id: "27878"
       character: "The Ambassador"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -296,6 +297,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Marjorie Frant | Willa Grey | Replacement Performer |
 | The Ambassador | Edward Fielding | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

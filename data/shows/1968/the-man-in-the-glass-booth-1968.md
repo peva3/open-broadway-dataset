@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321628"
 title: "The Man in the Glass Booth"
 slug: "the-man-in-the-glass-booth-1968"
@@ -302,6 +302,7 @@ people:
       name: "Clinton Atkinson"
       person_id: "19153"
       character: "Judge"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -477,6 +478,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Durer; Guard | Robert Anthony | Replacement Performer |
 | Jack; Landau; Marowski; Sam | Walter Allen | Replacement Performer |
 | Judge | Clinton Atkinson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

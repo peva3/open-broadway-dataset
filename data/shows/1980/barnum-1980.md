@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3382"
 title: "Barnum"
 slug: "barnum-1980"
@@ -549,6 +549,7 @@ people:
       name: "Kelly Walters"
       person_id: "63112"
       character: "Ringmaster; Wilton"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -860,6 +861,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pre-Show Entertainer; Chester Lyman; James A. Bailey; Edgar Templeton | Dirk Lumbard | Replacement Performer |
 | Pre-Show Entertainer; Ensemble | Mary Testa | Replacement Performer |
 | Ringmaster; Wilton | Kelly Walters | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

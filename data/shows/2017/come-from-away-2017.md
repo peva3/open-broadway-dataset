@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331483"
 title: "Come From Away"
 slug: "come-from-away-2017"
@@ -675,6 +675,7 @@ people:
       name: "Jordan Barbour"
       person_id: "pbp-jordanbarbour"
       character: "Kevin T.; Bob; Kevin J.; Nick; Oz"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-19"
@@ -2000,6 +2001,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bob; Kevin J.; Kevin T.; Nick; Oz | Kevin S McAllister | Replacement Performer |
 | Claude; Bob; Nick; Oz | John Jellison | Replacement Performer |
 | Kevin T.; Bob; Kevin J.; Nick; Oz | Jordan Barbour | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

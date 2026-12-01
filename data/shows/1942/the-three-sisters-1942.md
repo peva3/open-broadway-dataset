@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323434"
 title: "The Three Sisters"
 slug: "the-three-sisters-1942"
@@ -220,6 +220,7 @@ people:
       name: "Peter Boyne"
       person_id: "89041"
       character: "An Orderly"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -329,6 +330,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | An Orderly | Peter Boyne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

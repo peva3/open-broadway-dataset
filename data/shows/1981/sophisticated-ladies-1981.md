@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7262"
 title: "Sophisticated Ladies"
 slug: "sophisticated-ladies-1981"
@@ -550,6 +550,7 @@ people:
       name: "Christina Saffran"
       person_id: "17876"
       character: "Sophisticated Lady; For Miss Drake"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -821,6 +822,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sophisticated Lady | D'arcy Phifer | Replacement Performer |
 | Sophisticated Lady | Leslie Dockery | Replacement Performer |
 | Sophisticated Lady; For Miss Drake | Christina Saffran | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

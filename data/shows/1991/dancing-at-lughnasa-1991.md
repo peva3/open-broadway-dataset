@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323995"
 title: "Dancing at Lughnasa"
 slug: "dancing-at-lughnasa-1991"
@@ -291,6 +291,7 @@ people:
       name: "Caryn West"
       person_id: "15226"
       character: "Maggie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-10-13"
@@ -808,6 +809,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Maggie | Caryn West | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

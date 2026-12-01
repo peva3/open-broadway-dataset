@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6019"
 title: "Milk and Honey"
 slug: "milk-and-honey-1961"
@@ -790,6 +790,7 @@ people:
       name: "Gerrianne Raphael"
       person_id: "40088"
       character: "Zipporah"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1064,6 +1065,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Wedding Couple (Bride) | Penny Ann Green | Replacement Performer |
 | Zipporah | Ceil Delli | Replacement Performer |
 | Zipporah | Gerrianne Raphael | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

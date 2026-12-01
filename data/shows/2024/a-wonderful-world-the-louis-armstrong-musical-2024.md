@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-awonderfulworldthelouisarmstrongmusical-2024-10-20"
 title: "A Wonderful World: The Louis Armstrong Musical"
 slug: "a-wonderful-world-the-louis-armstrong-musical-2024"
@@ -363,6 +363,7 @@ people:
       name: "Michael Notardonato"
       person_id: "pbp-michaelnotardonato"
       character: "Ensemble; Vacation Swing; Swing; Joe Glaser; Crooner and Others"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-10-20"
@@ -576,6 +577,10 @@ No cast credits recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble; Vacation Swing; Swing; Joe Glaser; Crooner and Others | Michael Notardonato | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

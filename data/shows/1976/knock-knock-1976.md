@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323312"
 title: "Knock Knock"
 slug: "knock-knock-1976"
@@ -202,6 +202,7 @@ people:
       name: "Lynn Redgrave"
       person_id: "70465"
       character: "Joan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -356,6 +357,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cohn | Charles Durning | Replacement Performer |
 | Gambler; Judge; Messenger; Wiseman | Leonard Frey | Replacement Performer |
 | Joan | Lynn Redgrave | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

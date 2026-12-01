@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321813"
 title: "Together on Broadway (Mary Martin & Ethel Merman)"
 slug: "together-on-broadway-mary-martin-ethel-merman-1977"
@@ -139,6 +139,7 @@ people:
       person_id: "74636"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -229,6 +230,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

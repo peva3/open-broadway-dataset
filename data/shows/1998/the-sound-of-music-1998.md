@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7269"
 title: "The Sound of Music"
 slug: "the-sound-of-music-1998"
@@ -825,6 +825,7 @@ people:
       name: "Rachel deBenedet"
       person_id: "90889"
       character: "Ensemble; Elsa Schraeder; Sister Margaretta"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-02-08"
@@ -1361,6 +1362,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Sylvia Rhyne | Replacement Performer |
 | Ensemble | Michelle Ríos | Replacement Performer |
 | Ensemble; Elsa Schraeder; Sister Margaretta | Rachel deBenedet | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

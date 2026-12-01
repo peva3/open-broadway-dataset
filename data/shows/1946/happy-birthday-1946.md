@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9170"
 title: "Happy Birthday"
 slug: "happy-birthday-1946"
@@ -288,6 +288,7 @@ people:
       name: "Myron Speth"
       person_id: "83165"
       character: "Manuel"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -447,6 +448,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Manuel | Myron Speth | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

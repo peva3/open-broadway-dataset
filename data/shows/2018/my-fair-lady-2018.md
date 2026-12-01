@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330669"
 title: "My Fair Lady"
 slug: "my-fair-lady-2018"
@@ -1002,6 +1002,7 @@ people:
       name: "Lauralyn Mcclelland"
       person_id: "65044"
       character: "Swing; Ms. Clara Eynsford-Hill; Eliza Doolittle; Flower Girl; Higgins' Maid; Hostess; Lady Boxington; Mrs. Eynsford-Hill; Queen of Transylvania"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-18"
@@ -1689,6 +1690,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Charles; Constable; Footman; Frank, The Bartender; Harry; Higgins' Butler; Hoxton Man; Jamie; Lord Boxington; Selsey Man; The "Loverly" Quartet | Brian Shepard | Replacement Performer |
 | Swing; Higgins' Maid; Lady Boxington; Flower Girl; Ms. Clara Eynsford-Hill; Queen of Transylvania | Sarah Quinn Taylor | Replacement Performer |
 | Swing; Ms. Clara Eynsford-Hill; Eliza Doolittle; Flower Girl; Higgins' Maid; Hostess; Lady Boxington; Mrs. Eynsford-Hill; Queen of Transylvania | Lauralyn Mcclelland | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

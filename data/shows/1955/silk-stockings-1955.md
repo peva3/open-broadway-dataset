@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7165"
 title: "Silk Stockings"
 slug: "silk-stockings-1955"
@@ -590,6 +590,7 @@ people:
       name: "Pat McBride"
       person_id: "86828"
       character: "Sonia"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -758,6 +759,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | President of Politburo | Norman Weise | Replacement Performer |
 | Saleslady; Ninotchka | Jan Sherwood | Replacement Performer |
 | Sonia | Pat McBride | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

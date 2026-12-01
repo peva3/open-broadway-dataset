@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3169"
 title: "The American Dance Machine"
 slug: "the-american-dance-machine-1978"
@@ -497,6 +497,7 @@ people:
       name: "Joseph Pugliese"
       person_id: "59930"
       character: "Soloist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -624,6 +625,10 @@ No understudies, standbys or swings recorded.
 | Soloist | Steven Gelfer | Replacement Performer |
 | Soloist | Joe Deer | Replacement Performer |
 | Soloist | Joseph Pugliese | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

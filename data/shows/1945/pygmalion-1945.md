@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323442"
 title: "Pygmalion"
 slug: "pygmalion-1945"
@@ -242,6 +242,7 @@ people:
       name: "Walter Kapp"
       person_id: "109145"
       character: "Sarcastic Bystander"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -361,6 +362,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Ralph Edington | Replacement Performer |
 | Ensemble | Freeman Nicholl | Replacement Performer |
 | Sarcastic Bystander | Walter Kapp | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329980"
 title: "A Streetcar Named Desire"
 slug: "a-streetcar-named-desire-2012"
@@ -400,6 +400,7 @@ people:
       name: "Teddy Cañez"
       person_id: "pbp-teddycanez"
       character: "Steve"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-08"
@@ -618,6 +619,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Steve | Teddy Cañez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

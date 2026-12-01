@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-sweeneytodd-2023-02-26"
 title: "Sweeney Todd"
 slug: "sweeney-todd-2023"
@@ -766,6 +766,7 @@ people:
       name: "Tug Watson"
       person_id: "pbp-tugwatson"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-02-26"
@@ -1349,6 +1350,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Passerby; Mrs. Lovett | Megan Ort | Replacement Performer |
 | Passerby; Swing | Joanna Carpenter | Replacement Performer |
 | Swing | Tug Watson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

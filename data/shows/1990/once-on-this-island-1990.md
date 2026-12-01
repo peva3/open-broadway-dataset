@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6398"
 title: "Once On This Island"
 slug: "once-on-this-island-1990"
@@ -329,6 +329,7 @@ people:
       name: "Harriett D Foy"
       person_id: "43612"
       character: "Mama Euralie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-10-07"
@@ -878,6 +879,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mama Euralie | Harriett D Foy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323175"
 title: "More Stately Mansions"
 slug: "more-stately-mansions-1967"
@@ -241,6 +241,7 @@ people:
       name: "John O'Leary"
       person_id: "58258"
       character: "Joel Harford"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -393,6 +394,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Jamie Cregan | Alfred Hinckley | Replacement Performer |
 | Joel Harford | John O'Leary | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

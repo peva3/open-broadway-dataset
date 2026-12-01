@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3516"
 title: "Big River"
 slug: "big-river-1985"
@@ -760,6 +760,7 @@ people:
       name: "Neal Jones"
       person_id: "84014"
       character: "Swing; Huckleberry Finn"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1689,6 +1690,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Ensemble; King; Preacher | Robert Sevra | Replacement Performer |
 | Swing; Huckleberry Finn | John Cameron Mitchell | Replacement Performer |
 | Swing; Huckleberry Finn | Neal Jones | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

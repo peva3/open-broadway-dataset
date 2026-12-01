@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322964"
 title: "A Touch of the Poet"
 slug: "a-touch-of-the-poet-1958"
@@ -187,6 +187,7 @@ people:
       name: "Nancy Malone"
       person_id: "83536"
       character: "Sara Melody"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -332,6 +333,10 @@ No understudies, standbys or swings recorded.
 | Mickey Maloy | Gerald S O'Loughlin | Replacement Performer |
 | Sara Melody | Cloris Leachman | Replacement Performer |
 | Sara Melody | Nancy Malone | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

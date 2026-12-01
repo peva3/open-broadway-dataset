@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331238"
 title: "Hamilton"
 slug: "hamilton-2015"
@@ -1713,6 +1713,7 @@ people:
       name: "Francesca Granell"
       person_id: "34907"
       character: "Universal Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-07-19"
@@ -4859,6 +4860,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Universal Swing | Amanda Braun | Replacement Performer |
 | Swing; Universal Swing; John Laurens; Philip Hamilton | Desmond Nunn | Replacement Performer |
 | Universal Swing | Francesca Granell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

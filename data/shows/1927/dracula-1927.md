@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316511"
 title: "Dracula"
 slug: "dracula-1927"
@@ -126,6 +126,7 @@ people:
       name: "James Jolley"
       person_id: "51718"
       character: "Butterworth"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -223,6 +224,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Butterworth | James Jolley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

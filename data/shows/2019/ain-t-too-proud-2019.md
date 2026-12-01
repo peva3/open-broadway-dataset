@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332192"
 title: "Ain't Too Proud"
 slug: "ain-t-too-proud-2019"
@@ -765,6 +765,7 @@ people:
       name: "J. Daughtry"
       person_id: "pbp-jdaughtry"
       character: "Swing; Melvin Franklin; Otis Williams"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1097,6 +1098,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Eddie Kendricks; Melvin Franklin | Aaron Nicholas Patterson | Replacement Performer |
 | Swing; Eddie Kendricks; Otis Williams; Paul Williams | Correy West | Replacement Performer |
 | Swing; Melvin Franklin; Otis Williams | J. Daughtry | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

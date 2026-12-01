@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4639"
 title: "Four Saints in Three Acts"
 slug: "four-saints-in-three-acts-1934"
@@ -442,6 +442,7 @@ people:
       name: "John Diggs"
       person_id: "57276"
       character: "St. Chavez"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -578,6 +579,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | St. Chavez | John Diggs | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

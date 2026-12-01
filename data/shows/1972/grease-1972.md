@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4901"
 title: "Grease"
 slug: "grease-1972"
@@ -730,6 +730,7 @@ people:
       name: "Stephen M. Groff"
       person_id: "pbp-stephenmgroff"
       character: "Vince Fontaine"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1035,6 +1036,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Vince Fontaine | Barry Vigon | Replacement Performer |
 | Vince Fontaine | Gardner Hayes | Replacement Performer |
 | Vince Fontaine | Stephen M. Groff | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

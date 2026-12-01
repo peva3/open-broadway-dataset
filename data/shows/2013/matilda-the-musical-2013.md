@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330273"
 title: "Matilda the Musical"
 slug: "matilda-the-musical-2013"
@@ -1264,6 +1264,7 @@ people:
       name: "Shane Davis"
       person_id: "pbp-shanedavis"
       character: "Tommy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -2678,6 +2679,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Acrobat; Miss Honey; Mrs. Phelps | Jennifer Bowles | Replacement Performer |
 | The Escape Artist; Miss Trunchbull; Mr. Wormwood | Michael Minarik | Replacement Performer |
 | Tommy | Shane Davis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6594"
 title: "Peter Pan"
 slug: "peter-pan-1979"
@@ -694,6 +694,7 @@ people:
       name: "Demetrius Pena"
       person_id: "pbp-demetriuspena"
       character: "Tootles"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -907,6 +908,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Jane; Wendy Darling | Janie Gleason | Replacement Performer |
 | Tiger Lily | Marybeth Kurdock | Replacement Performer |
 | Tootles | Demetrius Pena | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329958"
 title: "Gore Vidal's The Best Man"
 slug: "gore-vidal-s-the-best-man-2012"
@@ -538,6 +538,7 @@ people:
       name: "Fred Parker"
       person_id: "pbp-fredparker"
       character: "Mitch Graham; Frank Pearson; Hotel Staff; Mitch Graham"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -704,6 +705,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Don Blades; John Malcolm, The News Commentator | Curtis Billings | Replacement Performer |
 | Mitch Graham; Frank Pearson; Hotel Staff; Mitch Graham | Fred Parker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

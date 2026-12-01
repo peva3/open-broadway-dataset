@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5059"
 title: "Hellzapoppin"
 slug: "hellzapoppin-1938"
@@ -605,6 +605,7 @@ people:
       name: "William Chandler"
       person_id: "110380"
       character: "Third Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -794,6 +795,10 @@ No understudies, standbys or swings recorded.
 | Sit-Downer | Gene Meredith | Replacement Performer |
 | The Old Op'ry House Manager | Charles Withers | Replacement Performer |
 | Third Boy | William Chandler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

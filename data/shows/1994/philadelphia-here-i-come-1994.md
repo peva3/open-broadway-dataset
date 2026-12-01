@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324415"
 title: "Philadelphia, Here I Come!"
 slug: "philadelphia-here-i-come-1994"
@@ -290,6 +290,7 @@ people:
       person_id: "68648"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-08-21"
@@ -460,6 +461,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322963"
 title: "The Visit"
 slug: "the-visit-1958"
@@ -330,6 +330,7 @@ people:
       name: "Robert Donley"
       person_id: "93992"
       character: "Wechsler"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -524,6 +525,10 @@ No understudies, standbys or swings recorded.
 | Frau Schill | Frieda Altman | Replacement Performer |
 | Townsman | Michael Chase | Replacement Performer |
 | Wechsler | Robert Donley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

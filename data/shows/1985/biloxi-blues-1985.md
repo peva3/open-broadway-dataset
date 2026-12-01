@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323874"
 title: "Biloxi Blues"
 slug: "biloxi-blues-1985"
@@ -378,6 +378,7 @@ people:
       name: "Dan Butler"
       person_id: "20608"
       character: "Sgt. Merwin J. Toomey"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -842,6 +843,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Joseph Wykowski; Roy Selridge | Holt McCallany | Replacement Performer |
 | Joseph Wykowski; Roy Selridge | John Linton | Replacement Performer |
 | Sgt. Merwin J. Toomey | Dan Butler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

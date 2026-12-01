@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322920"
 title: "The Matchmaker"
 slug: "the-matchmaker-1955"
@@ -255,6 +255,7 @@ people:
       name: "Timothy Findley"
       person_id: "pbp-timothyfindley"
       character: "Rudolf"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -426,6 +427,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ermengarde | Mari Lynn | Replacement Performer |
 | Rudolf | Timothy Findley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3144"
 title: "Allegro"
 slug: "allegro-1947"
@@ -1036,6 +1036,7 @@ people:
       name: "Charlotte Howard"
       person_id: "17317"
       character: "Grandma Taylor; Marjorie Taylor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1261,6 +1262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dot | Davidia Stewart | Replacement Performer |
 | Grandma Taylor; Marjorie Taylor | Charlotte Howard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

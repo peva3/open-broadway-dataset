@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10006"
 title: "The Wedding Singer"
 slug: "the-wedding-singer-2006"
@@ -791,6 +791,7 @@ people:
       name: "Matthew Stocke"
       person_id: "76780"
       character: "Sammy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-02"
@@ -1228,6 +1229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Julia Sullivan | Tina Maddigan | Replacement Performer |
 | Julia Sullivan | Christina Sivrich | Replacement Performer |
 | Sammy | Matthew Stocke | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

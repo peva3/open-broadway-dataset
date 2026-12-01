@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330673"
 title: "Beautiful: The Carole King Musical"
 slug: "beautiful-the-carole-king-musical-2014"
@@ -899,6 +899,7 @@ people:
       name: "Rebecca E Covington"
       person_id: "91860"
       character: "Swing; Janelle Woods; Shirelle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-11-24"
@@ -2732,6 +2733,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Don Kirshner; Gerry Goffin | Matt Farcher | Replacement Performer |
 | Swing; Don Kirshner; Gerry Goffin; Barry Mann | Matt Faucher | Replacement Performer |
 | Swing; Janelle Woods; Shirelle | Rebecca E Covington | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

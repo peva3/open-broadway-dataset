@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11474"
 title: "Six Dance Lessons in Six Weeks"
 slug: "six-dance-lessons-in-six-weeks-2003"
@@ -213,6 +213,7 @@ people:
       person_id: "72140"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-10-12"
@@ -347,6 +348,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

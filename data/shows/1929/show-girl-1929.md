@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2154"
 title: "Show Girl"
 slug: "show-girl-1929"
@@ -804,6 +804,7 @@ people:
       name: "Dorothy Stone"
       person_id: "25420"
       character: "Dixie Dugan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1005,6 +1006,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dixie Dugan | Dorothy Stone | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

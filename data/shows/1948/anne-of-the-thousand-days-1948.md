@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311718"
 title: "Anne Of The Thousand Days"
 slug: "anne-of-the-thousand-days-1948"
@@ -357,6 +357,7 @@ people:
       name: "Walter Matthau"
       person_id: "109196"
       character: "Royal Servant; Servant"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -530,6 +531,10 @@ No understudies, standbys or swings recorded.
 | Prior Houghton | George Collier | Replacement Performer |
 | Royal Servant | Francis Bethencourt | Replacement Performer |
 | Royal Servant; Servant | Walter Matthau | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

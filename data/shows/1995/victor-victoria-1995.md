@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7721"
 title: "Victor/Victoria"
 slug: "victor-victoria-1995"
@@ -1010,6 +1010,7 @@ people:
       name: "Neal Benari"
       person_id: "84002"
       character: "Victor / Victoria Ensemble; King Marchan"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-10-08"
@@ -1693,6 +1694,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Victor / Victoria Ensemble | Troy Myers | Replacement Performer |
 | Victor / Victoria Ensemble | Julio Monge | Replacement Performer |
 | Victor / Victoria Ensemble; King Marchan | Neal Benari | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

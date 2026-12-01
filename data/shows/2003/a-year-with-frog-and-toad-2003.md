@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7942"
 title: "A Year with Frog and Toad"
 slug: "a-year-with-frog-and-toad-2003"
@@ -323,6 +323,7 @@ people:
       person_id: "pbp-danblock"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-04-06"
@@ -530,6 +531,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

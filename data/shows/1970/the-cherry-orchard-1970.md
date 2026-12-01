@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322113"
 title: "The Cherry Orchard"
 slug: "the-cherry-orchard-1970"
@@ -224,6 +224,7 @@ people:
       person_id: "pbp-johnpageblakemore"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -337,6 +338,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

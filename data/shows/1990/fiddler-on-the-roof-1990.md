@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4492"
 title: "Fiddler on the Roof"
 slug: "fiddler-on-the-roof-1990"
@@ -668,6 +668,7 @@ people:
       name: "Gary John La Rosa"
       person_id: "pbp-garyjohnlarosa"
       character: "Villager; Yussel; Mendel"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-11-04"
@@ -1034,6 +1035,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Constable | Jeffrey Wilkins | Replacement Performer |
 | Villager | Gerry Burkhardt | Replacement Performer |
 | Villager; Yussel; Mendel | Gary John La Rosa | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

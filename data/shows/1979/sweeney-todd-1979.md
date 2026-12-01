@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7400"
 title: "Sweeney Todd"
 slug: "sweeney-todd-1979"
@@ -647,6 +647,7 @@ people:
       name: "Marge Redmond"
       person_id: "72754"
       character: "Mrs. Lovett"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -949,6 +950,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Member of the Company; The Beadle | Michael Kalinyen | Replacement Performer |
 | Mrs. Lovett | Denise Lor | Replacement Performer |
 | Mrs. Lovett | Marge Redmond | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

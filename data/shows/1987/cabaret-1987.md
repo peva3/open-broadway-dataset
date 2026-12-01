@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3767"
 title: "Cabaret"
 slug: "cabaret-1987"
@@ -727,6 +727,7 @@ people:
       name: "Linda Goodrich"
       person_id: "pbp-lindagoodrich"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-10-11"
@@ -1123,6 +1124,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Kit Kat Girl | Jan Mussetter | Replacement Performer |
 | Fraulein Kost | Sharon Lawrence | Replacement Performer |
 | Swing | Linda Goodrich | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

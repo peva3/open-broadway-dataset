@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321162"
 title: "The Chase"
 slug: "the-chase-1952"
@@ -148,6 +148,7 @@ people:
       name: "Madeleine Sherwood"
       person_id: "71277"
       character: "Anna Reeves"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -249,6 +250,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anna Reeves | Madeleine Sherwood | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

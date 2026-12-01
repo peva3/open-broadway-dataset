@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323259"
 title: "The Sunshine Boys"
 slug: "the-sunshine-boys-1972"
@@ -256,6 +256,7 @@ people:
       name: "Arny Freeman"
       person_id: "6764"
       character: "Willie Clark"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -421,6 +422,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sketch Nurse | Sandra O'Neil | Replacement Performer |
 | Willie Clark | Jack Gilford | Replacement Performer |
 | Willie Clark | Arny Freeman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
 title: "Two Strangers (Carry a Cake Across New York)"
 slug: "two-strangers-carry-a-cake-across-new-york-2025"
@@ -291,6 +291,7 @@ people:
       name: "Jana Larell Glover"
       person_id: "pbp-janalarellglover"
       character: "Robin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-11-02"
@@ -787,6 +788,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dougal | Austin Colburn | Replacement Performer |
 | Robin | Jana Larell Glover | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

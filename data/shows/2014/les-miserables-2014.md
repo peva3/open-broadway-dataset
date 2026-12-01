@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330650"
 title: "Les Miserables"
 slug: "les-miserables-2014"
@@ -1298,6 +1298,7 @@ people:
       name: "Cathryn Basile"
       person_id: "15504"
       character: "Wigmaker; Cosette; Factory Girl; Éponine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-02"
@@ -2252,6 +2253,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Julie Benko | Replacement Performer |
 | Swing; Grantaire | Max Quinlan | Replacement Performer |
 | Wigmaker; Cosette; Factory Girl; Éponine | Cathryn Basile | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

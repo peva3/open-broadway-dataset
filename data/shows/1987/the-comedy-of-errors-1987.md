@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323892"
 title: "The Comedy of Errors"
 slug: "the-comedy-of-errors-1987"
@@ -397,6 +397,7 @@ people:
       name: "Avner Eisenberg"
       person_id: "7847"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-06-28"
@@ -534,6 +535,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Avner Eisenberg | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

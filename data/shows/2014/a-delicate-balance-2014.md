@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331008"
 title: "A Delicate Balance"
 slug: "a-delicate-balance-2014"
@@ -274,6 +274,7 @@ people:
       name: "Robert Emmet Lunney"
       person_id: "94057"
       character: "Tobias"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-10-26"
@@ -470,6 +471,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tobias | Robert Emmet Lunney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

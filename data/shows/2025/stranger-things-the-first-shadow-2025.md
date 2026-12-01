@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-strangerthingsthefirstshadow-2025-03-30"
 title: "Stranger Things: The First Shadow"
 slug: "stranger-things-the-first-shadow-2025"
@@ -852,6 +852,7 @@ people:
       name: "Justin Adams"
       person_id: "pbp-justinadams"
       character: "Principal Newby; Victor Creel; Chief Hopper/Captain Brenner"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-30"
@@ -1537,6 +1538,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Patty Newby | Zoe Sage | Replacement Performer |
 | Patty's Mom | Kala Ross | Replacement Performer |
 | Principal Newby; Victor Creel; Chief Hopper/Captain Brenner | Justin Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

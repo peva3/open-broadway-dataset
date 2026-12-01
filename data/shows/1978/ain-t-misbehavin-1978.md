@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3084"
 title: "Ain't Misbehavin'"
 slug: "ain-t-misbehavin-1978"
@@ -328,6 +328,7 @@ people:
       name: "Shezwae Powell"
       person_id: "99855"
       character: "Standby"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -533,6 +534,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Standby | Annie Joe Edwards | Replacement Performer |
 | Standby | Jozella Reed | Replacement Performer |
 | Standby | Shezwae Powell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

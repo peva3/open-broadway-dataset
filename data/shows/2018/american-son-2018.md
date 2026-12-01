@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332756"
 title: "American Son"
 slug: "american-son-2018"
@@ -294,6 +294,7 @@ people:
       name: "Luke Smith"
       person_id: "70172"
       character: "Officer Paul Larkin; Scott"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -476,6 +477,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Officer Paul Larkin; Scott | Luke Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

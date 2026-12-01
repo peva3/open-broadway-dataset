@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330657"
 title: "If/Then"
 slug: "if-then-2014"
@@ -602,6 +602,7 @@ people:
       name: "Megan Lewis"
       person_id: "77964"
       character: "Swing; Kate"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-09"
@@ -1050,6 +1051,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | An Architect and others; Swing; Stephen | Alex Michael Stoll | Replacement Performer |
 | Cathy and others; Anne | Deedee Magno Hall | Replacement Performer |
 | Swing; Kate | Megan Lewis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

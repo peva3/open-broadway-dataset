@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323458"
 title: "The Play's the Thing"
 slug: "the-play-s-the-thing-1948"
@@ -173,6 +173,7 @@ people:
       name: "Paul Bowers"
       person_id: "pbp-paulbowers"
       character: "Lackey"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -294,6 +295,10 @@ No understudies, standbys or swings recorded.
 | Albert Adam | Robert Clarke | Replacement Performer |
 | Johann Dwornitschek | Neil Fitzgerald | Replacement Performer |
 | Lackey | Paul Bowers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

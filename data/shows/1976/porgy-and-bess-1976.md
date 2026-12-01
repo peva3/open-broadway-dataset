@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6720"
 title: "Porgy and Bess"
 slug: "porgy-and-bess-1976"
@@ -749,6 +749,7 @@ people:
       name: "William Gammon"
       person_id: "110660"
       character: "Mr. Archdale"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1030,6 +1031,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maria | Barbara Ann Webb | Replacement Performer |
 | Maria | Queen Jahna | Replacement Performer |
 | Mr. Archdale | William Gammon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322570"
 title: "Tobacco Road"
 slug: "tobacco-road-1933"
@@ -187,6 +187,7 @@ people:
       name: "William Bishop"
       person_id: "110259"
       character: "Lov Bensey"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -303,6 +304,10 @@ No understudies, standbys or swings recorded.
 | Jeeter Lester | Will Geer | Replacement Performer |
 | Jeeter Lester | James Barton | Replacement Performer |
 | Lov Bensey | William Bishop | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

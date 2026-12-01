@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322864"
 title: "The Remarkable Mr. Pennypacker"
 slug: "the-remarkable-mr-pennypacker-1953"
@@ -245,6 +245,7 @@ people:
       name: "Jack Mullaney"
       person_id: "pbp-jackmullaney"
       character: "Wilbur Fifield"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -366,6 +367,10 @@ No understudies, standbys or swings recorded.
 | 2nd Pupil | Patricia Fay | Replacement Performer |
 | Elizabeth Pennypacker | Jada Rowland | Replacement Performer |
 | Wilbur Fifield | Jack Mullaney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

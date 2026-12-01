@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3255"
 title: "The Apple Tree"
 slug: "the-apple-tree-1966"
@@ -446,6 +446,7 @@ people:
       name: "Scott Pearson"
       person_id: "99037"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -690,6 +691,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ella and Passionella; Eve; Princess Barbára | Melissa Hart | Replacement Performer |
 | Ella and Passionella; Eve; Princess Barbára | Phyllis Newman | Replacement Performer |
 | Swing | Scott Pearson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

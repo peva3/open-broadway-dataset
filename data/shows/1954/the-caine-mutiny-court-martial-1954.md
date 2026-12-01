@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322866"
 title: "The Caine Mutiny Court-Martial"
 slug: "the-caine-mutiny-court-martial-1954"
@@ -225,6 +225,7 @@ people:
       name: "Scott Jordan"
       person_id: "pbp-scottjordan"
       character: "Member of the Court"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -348,6 +349,10 @@ No understudies, standbys or swings recorded.
 | Member of the Court | James E Mishler | Replacement Performer |
 | Member of the Court | John Dutra | Replacement Performer |
 | Member of the Court | Scott Jordan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324046"
 title: "Love! Valour! Compassion!"
 slug: "love-valour-compassion-1995"
@@ -261,6 +261,7 @@ people:
       name: "Alex Sanchez"
       person_id: "2543"
       character: "Bobby Brahms; Ramon Fornos"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-01-22"
@@ -626,6 +627,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arthur Pape; Buzz Hauser; Perry Sellars | Michael Mastro | Replacement Performer |
 | Bobby Brahms; Ramon Fornos | Alex Sanchez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5151"
 title: "How to Succeed in Business Without Really Trying"
 slug: "how-to-succeed-in-business-without-really-trying-1961"
@@ -725,6 +725,7 @@ people:
       name: "Jack Leigh"
       person_id: "50413"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1037,6 +1038,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer; Rosemary Pilkington | Anne Nathan | Replacement Performer |
 | Singer; Rosemary Pilkington | Nanette Workman | Replacement Performer |
 | Swing | Jack Leigh | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

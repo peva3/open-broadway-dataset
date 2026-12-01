@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330859"
 title: "The Elephant Man"
 slug: "the-elephant-man-2014"
@@ -437,6 +437,7 @@ people:
       name: "Amanda Lea Mason"
       person_id: "pbp-amandaleamason"
       character: "Duchess; Nurse 3; Nurse 4"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-09"
@@ -707,6 +708,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Countess; Pinhead | Emma Thorne | Replacement Performer |
 | Duchess; Nurse 3; Nurse 4 | Amanda Lea Mason | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

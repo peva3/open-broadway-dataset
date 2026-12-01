@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3878"
 title: "Carousel"
 slug: "carousel-1994"
@@ -1178,6 +1178,7 @@ people:
       name: "Anne Allgood"
       person_id: "5770"
       character: "Townsperson; Virginia Frazer; Mrs. Mullin; Nettie Fowler"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-02-20"
@@ -1701,6 +1702,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Gregg Engle | Replacement Performer |
 | Swing | Ilene Bergelson | Replacement Performer |
 | Townsperson; Virginia Frazer; Mrs. Mullin; Nettie Fowler | Anne Allgood | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

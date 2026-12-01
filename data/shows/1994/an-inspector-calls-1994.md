@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311787"
 title: "An Inspector Calls"
 slug: "an-inspector-calls-1994"
@@ -491,6 +491,7 @@ people:
       name: "Jeffrey Donovan"
       person_id: "pbp-jeffreydonovan"
       character: "Crowd"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-04-17"
@@ -990,6 +991,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Boy | Mark Elliot | Replacement Performer |
 | Crowd | Jeffrey Donovan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

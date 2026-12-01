@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4367"
 title: "Eddie Fisher and Buddy Hackett at the Palace"
 slug: "eddie-fisher-and-buddy-hackett-at-the-palace-1967"
@@ -75,6 +75,7 @@ people:
       person_id: "13469"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -164,6 +165,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

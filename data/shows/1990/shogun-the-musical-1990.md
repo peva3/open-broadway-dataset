@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7125"
 title: "Shogun: The Musical"
 slug: "shogun-the-musical-1990"
@@ -594,6 +594,7 @@ people:
       person_id: "83101"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-11-04"
@@ -834,6 +835,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

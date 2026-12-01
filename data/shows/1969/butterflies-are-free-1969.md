@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8456"
 title: "Butterflies Are Free"
 slug: "butterflies-are-free-1969"
@@ -277,6 +277,7 @@ people:
       name: "Patricia Wheel"
       person_id: "87124"
       character: "Mrs. Baker"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -447,6 +448,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jill Tanner | Kristina Callahan | Replacement Performer |
 | Mrs. Baker | Lynn Archer | Replacement Performer |
 | Mrs. Baker | Patricia Wheel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322953"
 title: "The Dark at the Top of the Stairs"
 slug: "the-dark-at-the-top-of-the-stairs-1957"
@@ -216,6 +216,7 @@ people:
       name: "Sandy Dennis"
       person_id: "98536"
       character: "Flirt Conroy; Reenie Flood"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -404,6 +405,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Flirt Conroy; Reenie Flood | Sandy Dennis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7305"
 title: "Starlight Express"
 slug: "starlight-express-1987"
@@ -895,6 +895,7 @@ people:
       name: "Jennifer Prescott"
       person_id: "54585"
       character: "Swing; Buffy; Dinah; Joule; Pearl; Volta; Wrench"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-03-01"
@@ -1691,6 +1692,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Ashley; Buffy; Dinah; Joule; Volta; Wrench | Dawn Marie Church | Replacement Performer |
 | Swing; Belle; Buffy; Joule; Pearl; Volta; Wrench | Janice Lorraine Holt | Replacement Performer |
 | Swing; Buffy; Dinah; Joule; Pearl; Volta; Wrench | Jennifer Prescott | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

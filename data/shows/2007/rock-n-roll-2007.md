@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11357"
 title: "Rock 'n' Roll"
 slug: "rock-n-roll-2007"
@@ -392,6 +392,7 @@ people:
       name: "Julie Jesneck"
       person_id: "pbp-juliejesneck"
       character: "Gillian/ Magda; Pupil"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-10-21"
@@ -679,6 +680,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gillian/ Magda; Pupil | Julie Jesneck | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5951"
 title: "Me and My Girl"
 slug: "me-and-my-girl-1986"
@@ -1010,6 +1010,7 @@ people:
       name: "Kimberly Kalember"
       person_id: "pbp-kimberlykalember"
       character: "Swing; Lady Brighton"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-08-03"
@@ -2332,6 +2333,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Gregory Garrison | Replacement Performer |
 | Swing | Michael Graham | Replacement Performer |
 | Swing; Lady Brighton | Kimberly Kalember | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

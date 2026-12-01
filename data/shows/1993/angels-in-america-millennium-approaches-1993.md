@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311782"
 title: "Angels in America: Millennium Approaches"
 slug: "angels-in-america-millennium-approaches-1993"
@@ -486,6 +486,7 @@ people:
       name: "Larry Pine"
       person_id: "64772"
       character: "Roy Cohn"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -750,6 +751,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Harper Pitt | Tracy Sallows | Replacement Performer |
 | Joe Pitt; Prior Walter | Daniel Zelman | Replacement Performer |
 | Roy Cohn | Larry Pine | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

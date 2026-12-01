@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4795"
 title: "The Girl in Pink Tights"
 slug: "the-girl-in-pink-tights-1954"
@@ -707,6 +707,7 @@ people:
       name: "Therese Mari"
       person_id: "104282"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -895,6 +896,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Hattie Hopkins | Peggy Kincard | Replacement Performer |
 | Singer | Therese Mari | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

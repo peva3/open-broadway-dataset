@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11353"
 title: "The Little Mermaid"
 slug: "the-little-mermaid-2008"
@@ -1073,6 +1073,7 @@ people:
       name: "J Austin Eyer"
       person_id: "49265"
       character: "Swing; Jetsam; Prince Eric"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-11-11"
@@ -1765,6 +1766,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Lyndy Franklin | Replacement Performer |
 | Swing; Ariel | Michelle Pruiett | Replacement Performer |
 | Swing; Jetsam; Prince Eric | J Austin Eyer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

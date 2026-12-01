@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321488"
 title: "Josephine Baker"
 slug: "josephine-baker-1964"
@@ -122,6 +122,7 @@ people:
       name: "Carmen DeLavallade"
       person_id: "14613"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -217,6 +218,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Carmen DeLavallade | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

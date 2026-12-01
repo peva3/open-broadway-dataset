@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7112"
 title: "Shenandoah"
 slug: "shenandoah-1975"
@@ -669,6 +669,7 @@ people:
       name: "Marshall Thomas"
       person_id: "75004"
       character: "Sergeant Johnson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -944,6 +945,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Robert | Mark Perman | Replacement Performer |
 | Robert | Steve Grober | Replacement Performer |
 | Sergeant Johnson | Marshall Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323557"
 title: "The Three Sisters"
 slug: "the-three-sisters-1975"
@@ -358,6 +358,7 @@ people:
       name: "Glynis Bell"
       person_id: "41177"
       character: "Anfisa"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -478,6 +479,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anfisa | Glynis Bell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332165"
 title: "To Kill A Mockingbird"
 slug: "to-kill-a-mockingbird-2018"
@@ -806,6 +806,7 @@ people:
       name: "Amelia McClain"
       person_id: "4268"
       character: "Mrs. Henry Dubose"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-11-04"
@@ -1550,6 +1551,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Mayella Ewell; Scout Finch | Scout Backus | Replacement Performer |
 | Ensemble; Tom Robinson | Yaegel T. Welch | Replacement Performer |
 | Mrs. Henry Dubose | Amelia McClain | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

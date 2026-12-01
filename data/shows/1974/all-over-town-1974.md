@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321783"
 title: "All Over Town"
 slug: "all-over-town-1974"
@@ -281,6 +281,7 @@ people:
       name: "Ron O'Neal"
       person_id: "95663"
       character: "Lewis"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Lionel Morris | Thomas Toner | Replacement Performer |
 | Dr. Lionel Morris | George S Irving | Replacement Performer |
 | Lewis | Ron O'Neal | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

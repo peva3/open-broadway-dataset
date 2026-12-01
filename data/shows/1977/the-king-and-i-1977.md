@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5435"
 title: "The King and I"
 slug: "the-king-and-i-1977"
@@ -874,6 +874,7 @@ people:
       name: "Jason Scott"
       person_id: "pbp-jasonscott"
       character: "Swing; Louis Leonowens"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1082,6 +1083,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Royal Dancer; Royal Wife; Tuptim | Freda Foh Shen | Replacement Performer |
 | Simon of Legree | Chandra Tanna | Replacement Performer |
 | Swing; Louis Leonowens | Jason Scott | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

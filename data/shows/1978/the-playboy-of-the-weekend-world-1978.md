@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312395"
 title: "The Playboy of the Weekend World"
 slug: "the-playboy-of-the-weekend-world-1978"
@@ -76,6 +76,7 @@ people:
       person_id: "21007"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -163,6 +164,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

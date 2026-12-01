@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322133"
 title: "Don Juan"
 slug: "don-juan-1972"
@@ -317,6 +317,7 @@ people:
       name: "Robert Ginty"
       person_id: "94154"
       character: "La Ramee; La Violette; Ragotin"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -445,6 +446,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | La Ramee; La Violette; Ragotin | Robert Ginty | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

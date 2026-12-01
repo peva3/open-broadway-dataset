@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5965"
 title: "Meet Me in St. Louis"
 slug: "meet-me-in-st-louis-1989"
@@ -901,6 +901,7 @@ people:
       name: "Pamela Winslow"
       person_id: "pbp-pamelawinslow"
       character: "Lucille Ballard"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-10-22"
@@ -1306,6 +1307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Warren Sheffield | Kevin Blair | Replacement Performer |
 | Lon Smith | Christopher Scott | Replacement Performer |
 | Lucille Ballard | Pamela Winslow | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

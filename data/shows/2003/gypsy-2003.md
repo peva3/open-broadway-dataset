@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4949"
 title: "Gypsy"
 slug: "gypsy-2003"
@@ -975,6 +975,7 @@ people:
       name: "Brooke Engen"
       person_id: "13068"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-04-06"
@@ -1521,6 +1522,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Newsboy | Andrew Capodieci | Replacement Performer |
 | George | Benjamin Brooks Cohen | Replacement Performer |
 | Swing | Brooke Engen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

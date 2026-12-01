@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10390"
 title: "Mary Poppins"
 slug: "mary-poppins-2006"
@@ -1807,6 +1807,7 @@ people:
       name: "Barrett Davis"
       person_id: "pbp-barrettdavis"
       character: "Valentine; Ensemble; Swing; Neleus; Robertson Ay; Valentine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-10-15"
@@ -3899,6 +3900,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Miss Lark; Mrs. Brill; Katie Nanna | Julie Barnes | Replacement Performer |
 | Swing; Neleus | James Tabeek | Replacement Performer |
 | Valentine; Ensemble; Swing; Neleus; Robertson Ay; Valentine | Barrett Davis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

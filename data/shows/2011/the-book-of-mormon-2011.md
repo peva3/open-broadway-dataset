@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329767"
 title: "The Book of Mormon"
 slug: "the-book-of-mormon-2011"
@@ -1657,6 +1657,7 @@ people:
       name: "Melanie Brezill"
       person_id: "pbp-melaniebrezill"
       character: "Swing; Nabulungi"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-02-27"
@@ -5856,6 +5857,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Nabulungi | Camille Eanga-Selenge | Replacement Performer |
 | Swing; Nabulungi | Keziah John-Paul | Replacement Performer |
 | Swing; Nabulungi | Melanie Brezill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

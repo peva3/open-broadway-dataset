@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332888"
 title: "Tina: The Tina Turner Musical"
 slug: "tina-the-tina-turner-musical-2019"
@@ -754,6 +754,7 @@ people:
       name: "Josiah Gaffney"
       person_id: "pbp-josiahgaffney"
       character: "Young Craig"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-10-13"
@@ -1434,6 +1435,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Craig | Eric Walker, Jr. | Replacement Performer |
 | Young Craig | Ethan Joseph | Replacement Performer |
 | Young Craig | Josiah Gaffney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

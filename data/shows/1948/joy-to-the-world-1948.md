@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322735"
 title: "Joy to the World"
 slug: "joy-to-the-world-1948"
@@ -278,6 +278,7 @@ people:
       name: "Ted Newton"
       person_id: "103257"
       character: "Steve Walton"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -394,6 +395,10 @@ No understudies, standbys or swings recorded.
 | Edith Wham | Lucille Patton | Replacement Performer |
 | Mr. Wilcox | Fred Ayers Cotton | Replacement Performer |
 | Steve Walton | Ted Newton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

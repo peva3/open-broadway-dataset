@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324326"
 title: "The Caine Mutiny Court-Martial"
 slug: "the-caine-mutiny-court-martial-1983"
@@ -337,6 +337,7 @@ people:
       name: "Scott Burkholder"
       person_id: "98942"
       character: "Signalman Third Class Junius Urban"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -484,6 +485,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lt. Stephen Maryk | Joe Namath | Replacement Performer |
 | Performer | D. B. Sweeney | Replacement Performer |
 | Signalman Third Class Junius Urban | Scott Burkholder | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

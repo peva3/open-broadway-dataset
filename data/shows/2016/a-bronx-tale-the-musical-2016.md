@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331547"
 title: "A Bronx Tale: The Musical"
 slug: "a-bronx-tale-the-musical-2016"
@@ -643,6 +643,7 @@ people:
       name: "Cary Tedder"
       person_id: "15211"
       character: "Young Lorenzo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-06"
@@ -1263,6 +1264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Tyrone | Jhardon DiShon Milton | Replacement Performer |
 | Swing; Tyrone | Alex Joseph Grayson | Replacement Performer |
 | Young Lorenzo | Cary Tedder | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

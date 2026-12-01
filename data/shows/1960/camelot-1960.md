@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3795"
 title: "Camelot"
 slug: "camelot-1960"
@@ -1155,6 +1155,7 @@ people:
       name: "Royston Thomas"
       person_id: "pbp-roystonthomas"
       character: "Tom of Warwick"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1491,6 +1492,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sir Sagramore | Peter Deign | Replacement Performer |
 | Tom of Warwick | Steve Curry | Replacement Performer |
 | Tom of Warwick | Royston Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

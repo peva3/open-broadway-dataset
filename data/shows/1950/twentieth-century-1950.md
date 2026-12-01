@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323468"
 title: "Twentieth Century"
 slug: "twentieth-century-1950"
@@ -319,6 +319,7 @@ people:
       name: "Ellsworth Wright"
       person_id: "30119"
       character: "Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -446,6 +447,10 @@ No understudies, standbys or swings recorded.
 | Pullman Conductor; Red Cap; Second Detective | Chase Soltez | Replacement Performer |
 | Red Cap; Second Detective | Leo Lucker | Replacement Performer |
 | Waiter | Ellsworth Wright | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

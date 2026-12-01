@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333237"
 title: "Harry Connick, Jr. - A Celebration of Cole Porter"
 slug: "harry-connick-jr-a-celebration-of-cole-porter-2019"
@@ -241,6 +241,7 @@ people:
       person_id: "pbp-louisedubin"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-12-08"
@@ -350,6 +351,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

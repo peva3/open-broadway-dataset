@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317998"
 title: "Damn the Tears"
 slug: "damn-the-tears-1927"
@@ -196,6 +196,10 @@ people:
       role: "Staging"
       name: "Sigourney Thayer"
       person_id: "100232"
+    - department: "direction"
+      role: "Director"
+      name: "Sigourney Thayer"
+      person_id: "100232"
   producers:
     - role: "producer"
       name: "Alexander McKaig"
@@ -206,6 +210,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -317,6 +322,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -325,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sigourney Thayer |
 | Staging | Sigourney Thayer |
 | director (staging) | Sigourney Thayer |
 

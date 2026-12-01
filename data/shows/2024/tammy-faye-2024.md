@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-tammyfaye-2024-10-20"
 title: "Tammy Faye"
 slug: "tammy-faye-2024"
@@ -497,6 +497,7 @@ people:
       person_id: "22663"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-10-20"
@@ -657,6 +658,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

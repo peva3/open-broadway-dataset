@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7884"
 title: "Wish You Were Here"
 slug: "wish-you-were-here-1952"
@@ -712,6 +712,7 @@ people:
       name: "Ruth Gilbert"
       person_id: "97169"
       character: "Wilma"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -937,6 +938,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Teddy Stern | Bernice Massi | Replacement Performer |
 | The New Girl | Inga Rode | Replacement Performer |
 | Wilma | Ruth Gilbert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

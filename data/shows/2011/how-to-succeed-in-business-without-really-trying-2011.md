@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329757"
 title: "How to Succeed in Business Without Really Trying"
 slug: "how-to-succeed-in-business-without-really-trying-2011"
@@ -898,6 +898,7 @@ people:
       name: "Karl Warden"
       person_id: "pbp-karlwarden"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-02-27"
@@ -1528,6 +1529,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | J Austin Eyer | Replacement Performer |
 | Swing | Lorin Latarro | Replacement Performer |
 | Swing | Karl Warden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

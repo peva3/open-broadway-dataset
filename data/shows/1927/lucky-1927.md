@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2061"
 title: "Lucky"
 slug: "lucky-1927"
@@ -816,6 +816,14 @@ people:
       role: "Choreographer"
       name: "Dave Bennett"
       person_id: "21388"
+    - department: "direction"
+      role: "Choreographer"
+      name: "David Bennett"
+      person_id: "21538"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
@@ -834,6 +842,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1029,6 +1038,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -1044,7 +1057,8 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Dave Bennett |
+| Choreographer | Dave Bennett, David Bennett |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer | David Bennett |
 | director (staging) | Hassard Short |

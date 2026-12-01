@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7663"
 title: "Two on the Aisle"
 slug: "two-on-the-aisle-1951"
@@ -947,6 +947,7 @@ people:
       name: "Frank Reynolds"
       person_id: "35893"
       character: "Trainer for Dalmations"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1176,6 +1177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Specialty Singer | Leila Martin | Replacement Performer |
 | The Man | John Allen | Replacement Performer |
 | Trainer for Dalmations | Frank Reynolds | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6062"
 title: "Molly"
 slug: "molly-1973"
@@ -456,6 +456,7 @@ people:
       name: "Toni Darnay"
       person_id: "105791"
       character: "Belle Seidenschneer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -590,6 +591,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Belle Seidenschneer | Toni Darnay | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

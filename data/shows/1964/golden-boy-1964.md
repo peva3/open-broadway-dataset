@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4842"
 title: "Golden Boy"
 slug: "golden-boy-1964"
@@ -555,6 +555,7 @@ people:
       name: "Stephen Taylor"
       person_id: "101413"
       character: "Terry"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -772,6 +773,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Barbara Charles | Replacement Performer |
 | Lopez | Buck Heller | Replacement Performer |
 | Terry | Stephen Taylor | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

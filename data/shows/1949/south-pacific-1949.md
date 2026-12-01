@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7271"
 title: "South Pacific"
 slug: "south-pacific-1949"
@@ -906,6 +906,7 @@ people:
       name: "Steve Holland"
       person_id: "pbp-steveholland"
       character: "Stewpot"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1293,6 +1294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Seaman Tom O'Brien | Peter Kelley | Replacement Performer |
 | Seaman Tom O'Brien | Peter Smith | Replacement Performer |
 | Stewpot | Steve Holland | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

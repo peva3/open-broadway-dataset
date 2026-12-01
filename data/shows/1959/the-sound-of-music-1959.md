@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7266"
 title: "The Sound of Music"
 slug: "the-sound-of-music-1959"
@@ -727,6 +727,7 @@ people:
       name: "Bernice Saunders"
       person_id: "9768"
       character: "Ursula"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1071,6 +1072,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sister Sophia | Shirley Mendonca | Replacement Performer |
 | The Mother Abbess | Lizabeth Pritchett | Replacement Performer |
 | Ursula | Bernice Saunders | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thekiterunner-2022-07-10"
 title: "The Kite Runner"
 slug: "the-kite-runner-2022"
@@ -384,6 +384,7 @@ people:
       name: "Mazin Akar"
       person_id: "pbp-mazinakar"
       character: "Pomegranate Seller/Andrews"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-07-10"
@@ -581,6 +582,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Pomegranate Seller/Andrews | Mazin Akar | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

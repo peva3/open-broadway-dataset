@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3991"
 title: "A Chorus Line"
 slug: "a-chorus-line-1975"
@@ -1488,6 +1488,7 @@ people:
       name: "Don Mirault"
       person_id: "pbp-donmirault"
       character: "Zach"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -3287,6 +3288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Zach | Kurt Johnson | Replacement Performer |
 | Zach | Scott Pearson | Replacement Performer |
 | Zach | Don Mirault | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

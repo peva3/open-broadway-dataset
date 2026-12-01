@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322787"
 title: "The Country Girl"
 slug: "the-country-girl-1950"
@@ -190,6 +190,7 @@ people:
       name: "Michael Howard"
       person_id: "78780"
       character: "Larry; Paul Unger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -343,6 +344,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Larry; Paul Unger | Michael Howard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333145"
 title: "Girl from the North Country"
 slug: "girl-from-the-north-country-2020"
@@ -606,6 +606,7 @@ people:
       name: "Housso Sémon"
       person_id: "pbp-houssosemon"
       character: "Swing; Marianne Laine; Mrs. Neilsen; Soloists"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-02-09"
@@ -886,6 +887,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Joe Scott; Soloists | Ben Toomer | Replacement Performer |
 | Swing; Marianne Laine; Mrs. Neilsen; Soloists | Anastasia Talley | Replacement Performer |
 | Swing; Marianne Laine; Mrs. Neilsen; Soloists | Housso Sémon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

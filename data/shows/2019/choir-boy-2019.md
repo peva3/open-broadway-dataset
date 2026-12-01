@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332550"
 title: "Choir Boy"
 slug: "choir-boy-2019"
@@ -305,6 +305,7 @@ people:
       name: "Ryan Jamaal Swain"
       person_id: "pbp-ryanjamaalswain"
       character: "Ensemble; Pharus Jonathan Young"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-12-16"
@@ -546,6 +547,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble; Pharus Jonathan Young | Ryan Jamaal Swain | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

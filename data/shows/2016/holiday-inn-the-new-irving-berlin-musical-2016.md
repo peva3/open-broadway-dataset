@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331407"
 title: "Holiday Inn: The New Irving Berlin Musical"
 slug: "holiday-inn-the-new-irving-berlin-musical-2016"
@@ -565,6 +565,7 @@ people:
       name: "Malik Akil"
       person_id: "71800"
       character: "KENO Quartet"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-09-04"
@@ -821,6 +822,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hollywood Director | Victor J. Wisehart | Replacement Performer |
 | KENO Quartet | Amanda Rose | Replacement Performer |
 | KENO Quartet | Malik Akil | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

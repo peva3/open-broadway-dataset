@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315206"
 title: "The Trial of Mary Dugan"
 slug: "the-trial-of-mary-dugan-1927"
@@ -252,6 +252,7 @@ people:
       name: "Joan Blondell"
       person_id: "55835"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -383,6 +384,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Joan Blondell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

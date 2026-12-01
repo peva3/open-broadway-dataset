@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4260"
 title: "Do I Hear a Waltz?"
 slug: "do-i-hear-a-waltz-1965"
@@ -534,6 +534,7 @@ people:
       name: "Frank Dyan"
       person_id: "pbp-frankdyan"
       character: "Singer; Vito"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -730,6 +731,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Man on bridge | Steve Jacobs | Replacement Performer |
 | Mr. McIlhenny | Harry Clark | Replacement Performer |
 | Singer; Vito | Frank Dyan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321601"
 title: "Pantagleize"
 slug: "pantagleize-1967"
@@ -281,6 +281,7 @@ people:
       name: "Michael Durrell"
       person_id: "78615"
       character: "Soldier, Waiter, Juryman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +398,10 @@ No understudies, standbys or swings recorded.
 | Soldier, Waiter, Juryman | Chet Leaming | Replacement Performer |
 | Soldier, Waiter, Juryman | Drew Snyder | Replacement Performer |
 | Soldier, Waiter, Juryman | Michael Durrell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

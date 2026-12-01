@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11342"
 title: "In the Heights"
 slug: "in-the-heights-2008"
@@ -1024,6 +1024,7 @@ people:
       name: "Courtney Reed"
       person_id: "19914"
       character: "Vanessa; Nina"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-02-17"
@@ -2180,6 +2181,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Sonny; Usnavi; Graffiti Pete | Seth Stewart | Replacement Performer |
 | Swing; Sonny; Usnavi; Grafitti Pete | Jon Rua | Replacement Performer |
 | Vanessa; Nina | Courtney Reed | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

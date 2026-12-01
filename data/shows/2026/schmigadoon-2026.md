@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-schmigadoon-2026-04-05"
 title: "Schmigadoon!"
 slug: "schmigadoon-2026"
@@ -561,6 +561,7 @@ people:
       name: "David Wright Jr."
       person_id: "pbp-davidwrightjr"
       character: "Swing; Danny Bailey"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-04-05"
@@ -1043,6 +1044,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Helen Pritt; Melissa Gimble; Mildred Layton | Kaitlyn Davidson | Replacement Performer |
 | Swing; Betsy | Jessica Mallare White | Replacement Performer |
 | Swing; Danny Bailey | David Wright Jr. | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

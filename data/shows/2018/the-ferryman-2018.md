@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332566"
 title: "The Ferryman"
 slug: "the-ferryman-2018"
@@ -755,6 +755,7 @@ people:
       name: "Glenn Speers"
       person_id: "41000"
       character: "Tom Kettle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -1265,6 +1266,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lawrence Malone | Griffin Osborne | Replacement Performer |
 | Quinn Carney | Graham Winton | Replacement Performer |
 | Tom Kettle | Glenn Speers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

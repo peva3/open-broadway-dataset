@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3014"
 title: "Minnelli on Minnelli"
 slug: "minnelli-on-minnelli-1999"
@@ -457,6 +457,7 @@ people:
       person_id: "31923"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-12-05"
@@ -576,6 +577,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

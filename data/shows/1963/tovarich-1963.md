@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2649"
 title: "Tovarich"
 slug: "tovarich-1963"
@@ -783,6 +783,7 @@ people:
       name: "Alfred Dennis"
       person_id: "pbp-alfreddennis"
       character: "Vassily"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1006,6 +1007,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Herb Mazzini | Replacement Performer |
 | Singer; Louise | Virginia Craig | Replacement Performer |
 | Vassily | Alfred Dennis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

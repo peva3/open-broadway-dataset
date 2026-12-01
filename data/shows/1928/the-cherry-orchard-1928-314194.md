@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314194"
 title: "The Cherry Orchard"
 slug: "the-cherry-orchard-1928"
@@ -195,6 +195,7 @@ people:
       name: "Robert H Gordon"
       person_id: "94187"
       character: "Stationmaster"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -308,6 +309,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Stationmaster | Robert H Gordon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

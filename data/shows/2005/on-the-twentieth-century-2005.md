@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9928"
 title: "On the Twentieth Century"
 slug: "on-the-twentieth-century-2005"
@@ -800,6 +800,7 @@ people:
       person_id: "93315"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -958,6 +959,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

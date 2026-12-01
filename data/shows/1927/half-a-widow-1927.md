@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320039"
 title: "Half a Widow"
 slug: "half-a-widow-1927"
@@ -652,6 +652,10 @@ people:
       role: "Choreographer"
       name: "Billy Pierce"
       person_id: "pbp-billypierce"
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Marston"
+      person_id: "65132"
     - department: "design"
       role: "costume designer"
       name: "Orrin Kelly"
@@ -668,6 +672,10 @@ people:
       role: "Costume Designer"
       name: "Orrin Kelly"
       person_id: "86170"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Orry Kelly"
+      person_id: "86174"
   producers:
     - role: "producer"
       name: "Wally Gluck"
@@ -678,6 +686,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -849,6 +858,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -864,7 +877,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Benny Rubin, Billy Pierce |
-| Director | Edwin T Emery, Lawrence Marston |
+| Director | Edwin T Emery, Laurence Marston, Lawrence Marston |
 | choreographer | Benny Rubin |
 | director | Lawrence Marston |
 
@@ -872,7 +885,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | Orrin Kelly |
+| Costume Designer | Orrin Kelly, Orry Kelly |
 | Scenic Designer | P Dodd Ackerman |
 | costume designer | Orrin Kelly |
 | scenic designer | P Dodd Ackerman |

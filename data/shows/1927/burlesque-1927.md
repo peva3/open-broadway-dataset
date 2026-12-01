@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315918"
 title: "Burlesque"
 slug: "burlesque-1927"
@@ -258,6 +258,7 @@ people:
       name: "Ted Clancy"
       person_id: "pbp-tedclancy"
       character: "A Waiter; Jack"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -383,6 +384,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Waiter; Jack | Ted Clancy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4725"
 title: "The Gay Life"
 slug: "the-gay-life-1961"
@@ -619,6 +619,7 @@ people:
       name: "Leslie Franzos"
       person_id: "66685"
       character: "Mimi"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -846,6 +847,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Liesl Brandel | June Card | Replacement Performer |
 | Magda | Nancy Radcliffe | Replacement Performer |
 | Mimi | Leslie Franzos | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

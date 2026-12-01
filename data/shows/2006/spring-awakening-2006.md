@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10980"
 title: "Spring Awakening"
 slug: "spring-awakening-2006"
@@ -802,6 +802,7 @@ people:
       name: "Emily Kinney"
       person_id: "pbp-emilykinney"
       character: "Wendla"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-11-19"
@@ -1701,6 +1702,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Adult Men | Glenn Fleshler | Replacement Performer |
 | The Adult Women | Kristine Nielsen | Replacement Performer |
 | Wendla | Emily Kinney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

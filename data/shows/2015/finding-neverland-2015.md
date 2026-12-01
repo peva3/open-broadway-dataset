@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331116"
 title: "Finding Neverland"
 slug: "finding-neverland-2015"
@@ -947,6 +947,7 @@ people:
       name: "Erica Mansfield"
       person_id: "31305"
       character: "Swing; Mary Barrie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-15"
@@ -1510,6 +1511,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Heather Parcells | Replacement Performer |
 | Swing | Nick McGough | Replacement Performer |
 | Swing; Mary Barrie | Erica Mansfield | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

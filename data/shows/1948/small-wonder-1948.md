@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2515"
 title: "Small Wonder"
 slug: "small-wonder-1948"
@@ -283,6 +283,7 @@ people:
       name: "Sue Benjamin"
       person_id: "pbp-suebenjamin"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -396,6 +397,10 @@ No understudies, standbys or swings recorded.
 | Performer | James Kirkwood | Replacement Performer |
 | Performer | Scott Nerrill | Replacement Performer |
 | Performer | Sue Benjamin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

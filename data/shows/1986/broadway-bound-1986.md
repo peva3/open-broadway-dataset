@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323917"
 title: "Broadway Bound"
 slug: "broadway-bound-1986"
@@ -298,6 +298,7 @@ people:
       name: "Jim Bracchitta"
       person_id: "55445"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-05-03"
@@ -776,6 +777,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Eugene | Kurt Deutsch | Replacement Performer |
 | Understudy | Jim Bracchitta | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5178"
 title: "I Do! I Do!"
 slug: "i-do-i-do-1966"
@@ -179,6 +179,7 @@ people:
       name: "Dran Seitz"
       person_id: "25807"
       character: "She (Agnes)"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -386,6 +387,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | He (Michael) | Stephen Douglass | Replacement Performer |
 | She (Agnes) | Dran Seitz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

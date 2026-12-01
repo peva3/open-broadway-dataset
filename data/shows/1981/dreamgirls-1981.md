@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4322"
 title: "Dreamgirls"
 slug: "dreamgirls-1981"
@@ -891,6 +891,7 @@ people:
       name: "Charles Bernard"
       person_id: "15973"
       character: "Swing; Tiny Joe Dixon"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1293,6 +1294,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Morgan; The M.C. | Milton Craig Nealy | Replacement Performer |
 | Mr. Morgan; The M.C.; Marty | Lee Summers | Replacement Performer |
 | Swing; Tiny Joe Dixon | Charles Bernard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

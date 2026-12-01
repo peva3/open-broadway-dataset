@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324666"
 title: "Time Stands Still"
 slug: "time-stands-still-2010"
@@ -312,6 +312,7 @@ people:
       name: "Heidi Armbruster"
       person_id: "44924"
       character: "Mandy Bloom; Sarah Goodwin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-01-10"
@@ -476,6 +477,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mandy Bloom; Sarah Goodwin | Heidi Armbruster | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

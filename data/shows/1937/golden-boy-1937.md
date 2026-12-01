@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315985"
 title: "Golden Boy"
 slug: "golden-boy-1937"
@@ -282,6 +282,7 @@ people:
       name: "Rollin Bauer"
       person_id: "95546"
       character: "Lewis"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -408,6 +409,10 @@ No understudies, standbys or swings recorded.
 | Drake | William Anderson | Replacement Performer |
 | Driscoll | Charles Crisp | Replacement Performer |
 | Lewis | Rollin Bauer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

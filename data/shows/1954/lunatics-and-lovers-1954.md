@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322889"
 title: "Lunatics and Lovers"
 slug: "lunatics-and-lovers-1954"
@@ -286,6 +286,7 @@ people:
       name: "James Little"
       person_id: "51819"
       character: "Policeman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bridesmaid; Desiree | Gladys Austen | Replacement Performer |
 | House Detective | Howard Caine | Replacement Performer |
 | Policeman | James Little | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

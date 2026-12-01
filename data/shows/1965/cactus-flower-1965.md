@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323146"
 title: "Cactus Flower"
 slug: "cactus-flower-1965"
@@ -353,6 +353,7 @@ people:
       name: "Betsy Durkin"
       person_id: "pbp-betsydurkin"
       character: "Toni"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -517,6 +518,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Stephanie | Joan Eastman | Replacement Performer |
 | Toni | Susan Tyrrell | Replacement Performer |
 | Toni | Betsy Durkin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

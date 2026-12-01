@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
 title: "A Beautiful Noise, The Neil Diamond Musical"
 slug: "a-beautiful-noise-the-neil-diamond-musical-2022"
@@ -517,6 +517,7 @@ people:
       name: "Travis Ward Osborne"
       person_id: "106110"
       character: "The Beautiful Noise; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-11-06"
@@ -1072,6 +1073,10 @@ No cast credits recorded.
 | The Beautiful Noise; Backup Singer; Jaye Posner; Marcia Murphey | Annie Wallace | Replacement Performer |
 | The Beautiful Noise; Bitter End Trio Singer; "Shilo" Soloist | Deandre Sevon | Replacement Performer |
 | The Beautiful Noise; Swing | Travis Ward Osborne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

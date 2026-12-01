@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-itsawonderfullifealiveradioplay-2026-11-08"
 title: "It's a Wonderful Life: A Live Radio Play"
 slug: "it-s-a-wonderful-life-a-live-radio-play-2026"
@@ -225,6 +225,7 @@ people:
       person_id: "pbp-denisejgrillo"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-08"
@@ -337,6 +338,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

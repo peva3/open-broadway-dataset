@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-redwood-2025-01-26"
 title: "Redwood"
 slug: "redwood-2025"
@@ -430,6 +430,7 @@ people:
       name: "John Hemphill"
       person_id: "57693"
       character: "Finn"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-01-26"
@@ -613,6 +614,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Finn | John Hemphill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329641"
 title: "Million Dollar Quartet"
 slug: "million-dollar-quartet-2010"
@@ -423,6 +423,7 @@ people:
       name: "James Moye"
       person_id: "51948"
       character: "Sam Phillips"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-14"
@@ -928,6 +929,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jerry Lee Lewis | Randy Redd | Replacement Performer |
 | Sam Phillips | Christopher Ryan Grant | Replacement Performer |
 | Sam Phillips | James Moye | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

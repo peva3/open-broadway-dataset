@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323945"
 title: "Lend Me a Tenor"
 slug: "lend-me-a-tenor-1989"
@@ -250,6 +250,7 @@ people:
       name: "Patrick Quinn"
       person_id: "87248"
       character: "Bellhop; Max; Tito Merelli"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-02-19"
@@ -782,6 +783,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bellhop; Max; Tito Merelli | Patrick Quinn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

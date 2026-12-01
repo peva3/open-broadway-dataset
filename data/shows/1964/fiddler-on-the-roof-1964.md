@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4488"
 title: "Fiddler on the Roof"
 slug: "fiddler-on-the-roof-1964"
@@ -1550,6 +1550,7 @@ people:
       name: "Roger Briant"
       person_id: "95358"
       character: "The Fiddler"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -2015,6 +2016,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Fiddler | Larry Ross | Replacement Performer |
 | The Fiddler | Pat Matera | Replacement Performer |
 | The Fiddler | Roger Briant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

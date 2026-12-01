@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331724"
 title: "Once On This Island"
 slug: "once-on-this-island-2017"
@@ -654,6 +654,7 @@ people:
       name: "Adam Hyndman"
       person_id: "pbp-adamhyndman"
       character: "Storyteller; “Beauxhommes” Narrator"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-11-12"
@@ -1229,6 +1230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Storyteller | Anthony Wayne | Replacement Performer |
 | Storyteller; Ti Moune | Courtnee Carter | Replacement Performer |
 | Storyteller; “Beauxhommes” Narrator | Adam Hyndman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

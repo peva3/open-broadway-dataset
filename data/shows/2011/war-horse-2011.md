@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329668"
 title: "War Horse"
 slug: "war-horse-2011"
@@ -1119,6 +1119,7 @@ people:
       name: "Sanjit De+Silva"
       person_id: "98583"
       character: "Soldat Klausen; Soldat Schnabel; Veterinary Officer Martin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-20"
@@ -1902,6 +1903,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Manfred; Oberst Strauss; Sergeant Thunder | Andy Murray | Replacement Performer |
 | Paulette; Rose Narracott; Song Man; Song Woman | Katrina Yaukey | Replacement Performer |
 | Soldat Klausen; Soldat Schnabel; Veterinary Officer Martin | Sanjit De+Silva | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

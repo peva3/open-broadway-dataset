@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320067"
 title: "Lovely Lady"
 slug: "lovely-lady-1927"
@@ -632,6 +632,10 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -657,6 +661,7 @@ people:
       person_id: "26829"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -823,6 +828,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -845,6 +854,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Ernest Schrapps |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |

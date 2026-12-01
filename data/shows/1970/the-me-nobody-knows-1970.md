@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5954"
 title: "The Me Nobody Knows"
 slug: "the-me-nobody-knows-1970"
@@ -315,6 +315,7 @@ people:
       name: "Gerry Kirby"
       person_id: "pbp-gerrykirby"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -531,6 +532,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Danny Beard | Replacement Performer |
 | Understudy | Marley Sims | Replacement Performer |
 | Understudy | Gerry Kirby | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

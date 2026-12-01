@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320758"
 title: "The Russian People"
 slug: "the-russian-people-1942"
@@ -316,6 +316,7 @@ people:
       name: "David Tuchinoff"
       person_id: "22361"
       character: "Russian Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -450,6 +451,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Russian Singer | David Tuchinoff | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

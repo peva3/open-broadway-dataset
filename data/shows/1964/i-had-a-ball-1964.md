@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5181"
 title: "I Had a Ball"
 slug: "i-had-a-ball-1964"
@@ -572,6 +572,7 @@ people:
       name: "Janet Moody Morris"
       person_id: "pbp-janetmoodymorris"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -748,6 +749,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Joe The Muzzler | Herbert Surface | Replacement Performer |
 | Ma Maloney | June Eve Story | Replacement Performer |
 | Singer | Janet Moody Morris | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

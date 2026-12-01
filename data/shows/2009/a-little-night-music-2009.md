@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324694"
 title: "A Little Night Music"
 slug: "a-little-night-music-2009"
@@ -624,6 +624,7 @@ people:
       name: "Matt Dengler"
       person_id: "76568"
       character: "Swing; Henrik Egerman"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-11-29"
@@ -1104,6 +1105,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Count Carl-Magnus Malcolm; Frid | Justin Patterson | Replacement Performer |
 | Swing; Desiree Armfeldt | Heather Ayers | Replacement Performer |
 | Swing; Henrik Egerman | Matt Dengler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

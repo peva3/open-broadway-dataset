@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4633"
 title: "42nd Street"
 slug: "42nd-street-2001"
@@ -1426,6 +1426,7 @@ people:
       name: "Darin Phelps"
       person_id: "21270"
       character: "Waiter; Andy Lee"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-04-08"
@@ -2808,6 +2809,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Billy Lawlor | Jeremy Benton | Replacement Performer |
 | Swing; Phyllis | Sara Brians | Replacement Performer |
 | Waiter; Andy Lee | Darin Phelps | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

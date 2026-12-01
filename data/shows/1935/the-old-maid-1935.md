@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315514"
 title: "The Old Maid"
 slug: "the-old-maid-1935"
@@ -232,6 +232,7 @@ people:
       name: "Yvonne Mann"
       person_id: "112425"
       character: "Young Tina"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -355,6 +356,10 @@ No understudies, standbys or swings recorded.
 | Tina | Marjorie Lord | Replacement Performer |
 | Tommy | Jackie Grimes | Replacement Performer |
 | Young Tina | Yvonne Mann | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

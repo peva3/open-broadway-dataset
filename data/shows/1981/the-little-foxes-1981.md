@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324308"
 title: "The Little Foxes"
 slug: "the-little-foxes-1981"
@@ -271,6 +271,7 @@ people:
       name: "Nicolas Coster"
       person_id: "84758"
       character: "Oscar Hubbard"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -465,6 +466,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Oscar Hubbard | Nicolas Coster | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

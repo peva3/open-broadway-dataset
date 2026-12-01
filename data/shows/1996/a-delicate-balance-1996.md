@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311793"
 title: "A Delicate Balance"
 slug: "a-delicate-balance-1996"
@@ -321,6 +321,7 @@ people:
       name: "Jane Cronin"
       person_id: "52525"
       character: "Claire; Edna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-31"
@@ -676,6 +677,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Claire; Edna | Jane Cronin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

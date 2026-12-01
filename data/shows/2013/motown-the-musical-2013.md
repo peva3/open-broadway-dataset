@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330400"
 title: "Motown the Musical"
 slug: "motown-the-musical-2013"
@@ -968,6 +968,7 @@ people:
       name: "Samuel Pickens"
       person_id: "pbp-samuelpickens"
       character: "Young Berry Gordy, Michael Jackson, Stevie Wonder"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-17"
@@ -1692,6 +1693,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Berry Gordy, Michael Jackson, Stevie Wonder | Nathaniel Cullors | Replacement Performer |
 | Young Berry Gordy, Michael Jackson, Stevie Wonder | Prince George Maynard | Replacement Performer |
 | Young Berry Gordy, Michael Jackson, Stevie Wonder | Samuel Pickens | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

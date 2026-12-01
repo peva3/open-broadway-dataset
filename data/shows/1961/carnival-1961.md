@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3860"
 title: "Carnival!"
 slug: "carnival-1961"
@@ -605,6 +605,7 @@ people:
       name: "Christine Bartel"
       person_id: "17892"
       character: "The Incomparable Rosalie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -877,6 +878,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Princess Olga | Adriane Rogers | Replacement Performer |
 | Strongman | Gene Bigelow | Replacement Performer |
 | The Incomparable Rosalie | Christine Bartel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

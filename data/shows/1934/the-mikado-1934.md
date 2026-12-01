@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2283"
 title: "The Mikado"
 slug: "the-mikado-1934"
@@ -425,6 +425,7 @@ people:
       name: "Frank Moulan"
       person_id: "35793"
       character: "Ko-Ko"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -575,6 +576,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ko-Ko | Frank Moulan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

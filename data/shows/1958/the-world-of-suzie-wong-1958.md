@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322966"
 title: "The World of Suzie Wong"
 slug: "the-world-of-suzie-wong-1958"
@@ -475,6 +475,7 @@ people:
       name: "Janice Meshkoff"
       person_id: "52994"
       character: "Tourist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -643,6 +644,10 @@ No understudies, standbys or swings recorded.
 | Lily | Miel Saan | Replacement Performer |
 | Sailor | William Garrett | Replacement Performer |
 | Tourist | Janice Meshkoff | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

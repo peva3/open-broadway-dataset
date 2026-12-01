@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322545"
 title: "Lady Do"
 slug: "lady-do-1927"
@@ -568,6 +568,10 @@ people:
       role: "Stage Director"
       name: "P A Leonard"
       person_id: "86441"
+    - department: "direction"
+      role: "Director"
+      name: "P A Leonard"
+      person_id: "86441"
     - department: "design"
       role: "costume designer"
       name: "Ellis Porter"
@@ -592,6 +596,14 @@ people:
       role: "Costume Design"
       name: "Ellis Porter"
       person_id: "30109"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karyl Norman"
+      person_id: "61961"
   producers:
     - role: "producer"
       name: "Frank L Teller"
@@ -602,6 +614,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -761,6 +774,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -777,6 +794,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Dance and Ensemble Staging | Busby Berkeley |
+| Director | P A Leonard |
 | Orchestra Director | Frank E Barry |
 | Production Revision and Staging | Edgar MacGregor |
 | Stage Director | P A Leonard |
@@ -787,7 +805,9 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ellis Porter, Karyl Norman |
+| Costume Designer | Karyl Norman |
 | Scenic Design | Gus Wimazal, Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | costume designer | Ellis Porter |
 | scenic designer | Gus Wimazal |
 

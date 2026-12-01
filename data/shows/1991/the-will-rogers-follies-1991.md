@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7871"
 title: "The Will Rogers Follies"
 slug: "the-will-rogers-follies-1991"
@@ -1179,6 +1179,7 @@ people:
       name: "Mary Lee DeWitt"
       person_id: "75984"
       character: "Ziegfeld's Favorite"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-04-07"
@@ -2199,6 +2200,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Will Rogers, Jr. | Buddy Smith | Replacement Performer |
 | Ziegfeld's Favorite | Leigh Zimmerman | Replacement Performer |
 | Ziegfeld's Favorite | Mary Lee DeWitt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

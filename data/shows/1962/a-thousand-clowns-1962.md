@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11518"
 title: "A Thousand Clowns"
 slug: "a-thousand-clowns-1962"
@@ -180,6 +180,7 @@ people:
       name: "Jared Hershkowitz"
       person_id: "pbp-jaredhershkowitz"
       character: "Nick Burns"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -336,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Albert Amundson | Thomas Carlin | Replacement Performer |
 | Murray Burns | Richard Mulligan | Replacement Performer |
 | Nick Burns | Jared Hershkowitz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

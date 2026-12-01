@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3409"
 title: "Beauty and the Beast"
 slug: "beauty-and-the-beast-1994"
@@ -2140,6 +2140,7 @@ people:
       name: "Gina Carlette"
       person_id: "pbp-ginacarlette"
       character: "Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-03-13"
@@ -6103,6 +6104,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Townsperson, Enchanted Object; Swing; Bookseller; Lumiere; Monsieur D'Arque | Raymond Sage | Replacement Performer |
 | Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf | Daria Lynn Scatton | Replacement Performer |
 | Townsperson, Enchanted Object; Swing; Enchantress; Silly Girl; Wolf | Gina Carlette | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

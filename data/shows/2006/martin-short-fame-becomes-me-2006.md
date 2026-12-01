@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11227"
 title: "Martin Short: Fame Becomes Me"
 slug: "martin-short-fame-becomes-me-2006"
@@ -452,6 +452,7 @@ people:
       person_id: "21456"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-07-30"
@@ -692,6 +693,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

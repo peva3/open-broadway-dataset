@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-deathofasalesman-2026-03-08"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-2026"
@@ -332,6 +332,7 @@ people:
       name: "Philip LeStrange"
       person_id: "89768"
       character: "Willy Loman"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-08"
@@ -702,6 +703,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charley; Uncle Ben | Edwin C Owens | Replacement Performer |
 | Jenny; Letta; The Woman | Kathryn Layng | Replacement Performer |
 | Willy Loman | Philip LeStrange | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

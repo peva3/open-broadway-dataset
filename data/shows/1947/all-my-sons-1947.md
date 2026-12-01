@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311717"
 title: "All My Sons"
 slug: "all-my-sons-1947"
@@ -178,6 +178,7 @@ people:
       name: "James Gregory"
       person_id: "51581"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -318,6 +319,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | James Gregory | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

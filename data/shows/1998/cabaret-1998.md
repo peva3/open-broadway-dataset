@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3768"
 title: "Cabaret"
 slug: "cabaret-1998"
@@ -1194,6 +1194,7 @@ people:
       name: "Katrina Yaukey"
       person_id: "62791"
       character: "Swing; Sally Bowles"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-02-15"
@@ -3087,6 +3088,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Fraulein Kost | Penny Ayn Maas | Replacement Performer |
 | Swing; Master of Ceremonies | Derek Isetti | Replacement Performer |
 | Swing; Sally Bowles | Katrina Yaukey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

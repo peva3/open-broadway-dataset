@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5568"
 title: "Let's Face It!"
 slug: "let-s-face-it-1941"
@@ -881,6 +881,7 @@ people:
       name: "June Melville"
       person_id: "pbp-junemelville"
       character: "Vocalist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1091,6 +1092,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Vocalist | Betty Gilpatrick | Replacement Performer |
 | Vocalist | May Muth | Replacement Performer |
 | Vocalist | June Melville | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

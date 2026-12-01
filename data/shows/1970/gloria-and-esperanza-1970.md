@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321662"
 title: "Gloria and Esperanza"
 slug: "gloria-and-esperanza-1970"
@@ -297,6 +297,7 @@ people:
       person_id: "pbp-glennielson"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -412,6 +413,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

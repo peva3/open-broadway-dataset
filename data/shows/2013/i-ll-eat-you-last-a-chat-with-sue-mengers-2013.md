@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330621"
 title: "I'll Eat You Last: A Chat With Sue Mengers"
 slug: "i-ll-eat-you-last-a-chat-with-sue-mengers-2013"
@@ -195,6 +195,7 @@ people:
       person_id: "94036"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-04-07"
@@ -347,6 +348,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

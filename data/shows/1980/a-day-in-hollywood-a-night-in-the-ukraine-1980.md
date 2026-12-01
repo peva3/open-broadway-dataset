@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4196"
 title: "A Day in Hollywood / A Night in the Ukraine"
 slug: "a-day-in-hollywood-a-night-in-the-ukraine-1980"
@@ -356,6 +356,7 @@ people:
       name: "Brad Morantz"
       person_id: "12578"
       character: "\"A Day in Hollywood\" Ensemble; Serge B. Samovar"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -616,6 +617,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | "A Day in Hollywood" Ensemble | Brooks Baldwin | Replacement Performer |
 | "A Day in Hollywood" Ensemble; Serge B. Samovar | Brad Morantz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

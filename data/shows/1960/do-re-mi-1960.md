@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4265"
 title: "Do Re Mi"
 slug: "do-re-mi-1960"
@@ -758,6 +758,7 @@ people:
       name: "Sandra Devlin"
       person_id: "98476"
       character: "Thelma Berman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1020,6 +1021,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Member of the Public | Roy Smith | Replacement Performer |
 | Member of the Public | Alan Kirk | Replacement Performer |
 | Thelma Berman | Sandra Devlin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

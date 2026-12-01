@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7427"
 title: "Sweet Charity"
 slug: "sweet-charity-1966"
@@ -603,6 +603,7 @@ people:
       name: "Michael Davis"
       person_id: "78590"
       character: "Man with Dog"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -911,6 +912,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Good Fairy; Receptionist; Woman with Hat | Alice Evans | Replacement Performer |
 | Helene | Charlene Ryan | Replacement Performer |
 | Man with Dog | Michael Davis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

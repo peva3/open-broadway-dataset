@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321483"
 title: "The Deputy"
 slug: "the-deputy-1964"
@@ -391,6 +391,7 @@ people:
       name: "Thomas Carlin"
       person_id: "104386"
       character: "S.S. Lt. Kurt Gerstein"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -566,6 +567,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Monk; Prisoner; Scribe; Vittorio | Richard Bengal | Replacement Performer |
 | Pope Pious XII | David Thomas | Replacement Performer |
 | S.S. Lt. Kurt Gerstein | Thomas Carlin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

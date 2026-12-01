@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11552"
 title: "Shrek the Musical"
 slug: "shrek-the-musical-2008"
@@ -762,6 +762,7 @@ people:
       name: "Rozi Baker"
       person_id: "pbp-rozibaker"
       character: "Young Fiona"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-11-09"
@@ -1339,6 +1340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Teen Fiona | Sarah Jane Everman | Replacement Performer |
 | Teen Fiona | Tessa Albertson | Replacement Performer |
 | Young Fiona | Rozi Baker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

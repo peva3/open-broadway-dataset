@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331568"
 title: "In Transit"
 slug: "in-transit-2016"
@@ -394,6 +394,7 @@ people:
       name: "Brad Standley"
       person_id: "pbp-bradstandley"
       character: "Nate; Steven; Trent"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-13"
@@ -633,6 +634,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ali; Kathy; Nina | Amy Justman | Replacement Performer |
 | Jane; Kathy | Chelsea Williams | Replacement Performer |
 | Nate; Steven; Trent | Brad Standley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

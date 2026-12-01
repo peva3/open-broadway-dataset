@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322590"
 title: "The Little Foxes"
 slug: "the-little-foxes-1939"
@@ -151,6 +151,7 @@ people:
       name: "Eugenia Rawls"
       person_id: "32484"
       character: "Alexandra Giddens"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -258,6 +259,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alexandra Giddens | Eugenia Rawls | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

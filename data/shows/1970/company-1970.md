@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4091"
 title: "Company"
 slug: "company-1970"
@@ -609,6 +609,7 @@ people:
       name: "John Cunningham"
       person_id: "57197"
       character: "Robert"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -995,6 +996,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Joanne | Sheila Smith | Replacement Performer |
 | Robert | John Cunningham | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

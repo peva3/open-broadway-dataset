@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5589"
 title: "The Light in the Piazza"
 slug: "the-light-in-the-piazza-2005"
@@ -576,6 +576,7 @@ people:
       name: "Adam Overett"
       person_id: "pbp-adamoverett"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-03-20"
@@ -1216,6 +1217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Swing | Peter Samuel | Replacement Performer |
 | Swing | Adam Overett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

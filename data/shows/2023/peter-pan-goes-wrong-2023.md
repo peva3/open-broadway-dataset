@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-peterpangoeswrong-2023-03-19"
 title: "Peter Pan Goes Wrong"
 slug: "peter-pan-goes-wrong-2023"
@@ -326,6 +326,7 @@ people:
       person_id: "pbp-monetthibou"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-19"
@@ -532,6 +533,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

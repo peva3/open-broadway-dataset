@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7026"
 title: "Saturday Night Fever"
 slug: "saturday-night-fever-1999"
@@ -1087,6 +1087,7 @@ people:
       name: "Rod Weber"
       person_id: "95273"
       character: "Vocals; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-10-03"
@@ -1614,6 +1615,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Wes Pope | Replacement Performer |
 | Swing; Connie; Doreen; Gina; Linda Manero; Patti | Regina Ahlgren | Replacement Performer |
 | Vocals; Swing | Rod Weber | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

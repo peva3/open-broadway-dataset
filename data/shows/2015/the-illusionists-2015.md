@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331404"
 title: "The Illusionists"
 slug: "the-illusionists-2015"
@@ -249,6 +249,7 @@ people:
       name: "Rob Coglitore"
       person_id: "pbp-robcoglitore"
       character: "Magician's Assistant"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -354,6 +355,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Magician's Assistant | Rob Coglitore | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

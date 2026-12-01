@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323508"
 title: "Hamlet"
 slug: "hamlet-1964"
@@ -457,6 +457,7 @@ people:
       name: "Alex Giannini"
       person_id: "2489"
       character: "Messenger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -637,6 +638,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Horatio | William Bogert | Replacement Performer |
 | Messenger | Alex Giannini | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

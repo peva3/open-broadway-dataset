@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323179"
 title: "The Prime of Miss Jean Brodie"
 slug: "the-prime-of-miss-jean-brodie-1968"
@@ -364,6 +364,7 @@ people:
       name: "Tudi Wiggins"
       person_id: "106299"
       character: "Jean Brodie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -515,6 +516,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Citizen, Girl Guide, Schoolgirl, etc.; Sandy | Jane Hallaren | Replacement Performer |
 | Gordon Lowther | Brooks Morton | Replacement Performer |
 | Jean Brodie | Tudi Wiggins | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

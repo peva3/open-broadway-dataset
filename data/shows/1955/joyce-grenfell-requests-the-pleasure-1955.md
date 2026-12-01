@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5378"
 title: "Joyce Grenfell Requests the Pleasure..."
 slug: "joyce-grenfell-requests-the-pleasure-1955"
@@ -147,6 +147,7 @@ people:
       person_id: "101271"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -238,6 +239,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

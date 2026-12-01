@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8005"
 title: "Zorba"
 slug: "zorba-1983"
@@ -565,6 +565,7 @@ people:
       name: "Cynthia Sophiea"
       person_id: "20235"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -732,6 +733,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nikos | Jeff McCarthy | Replacement Performer |
 | Swing | Steven Yuhasz | Replacement Performer |
 | Understudy | Cynthia Sophiea | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

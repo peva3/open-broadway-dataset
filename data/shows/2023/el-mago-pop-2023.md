@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-elmagopop-2023-08-20"
 title: "El Mago Pop"
 slug: "el-mago-pop-2023"
@@ -115,6 +115,7 @@ people:
       person_id: "pbp-carlosfernandez"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-08-20"
@@ -220,6 +221,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

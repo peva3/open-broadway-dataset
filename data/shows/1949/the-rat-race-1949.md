@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321087"
 title: "The Rat Race"
 slug: "the-rat-race-1949"
@@ -290,6 +290,7 @@ people:
       person_id: "21692"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

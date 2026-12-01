@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3219"
 title: "Annie Get Your Gun"
 slug: "annie-get-your-gun-1966"
@@ -802,6 +802,7 @@ people:
       name: "Ronn Carroll"
       person_id: "95839"
       character: "Charlie Davenport"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -998,6 +999,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Charlie Davenport | Ronn Carroll | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

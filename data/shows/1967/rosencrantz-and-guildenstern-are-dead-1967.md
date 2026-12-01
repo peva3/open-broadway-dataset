@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9317"
 title: "Rosencrantz and Guildenstern Are Dead"
 slug: "rosencrantz-and-guildenstern-are-dead-1967"
@@ -472,6 +472,7 @@ people:
       name: "Frank Georgianna"
       person_id: "pbp-frankgeorgianna"
       character: "The Poisoner (Tragedian)"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -745,6 +746,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rosencrantz | Roger Kemp | Replacement Performer |
 | The King (Tragedian, aka "The Player King") | Walter Beery | Replacement Performer |
 | The Poisoner (Tragedian) | Frank Georgianna | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

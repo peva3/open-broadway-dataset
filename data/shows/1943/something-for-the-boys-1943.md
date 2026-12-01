@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2433"
 title: "Something for the Boys"
 slug: "something-for-the-boys-1943"
@@ -786,6 +786,7 @@ people:
       name: "Tom Barrigan"
       person_id: "pbp-tombarrigan"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -984,6 +985,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Bob Roland | Replacement Performer |
 | Singer | Edward Cassell | Replacement Performer |
 | Singer | Tom Barrigan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

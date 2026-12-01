@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318423"
 title: "The Road to Rome"
 slug: "the-road-to-rome-1927"
@@ -275,6 +275,7 @@ people:
       name: "John E Sola"
       person_id: "57357"
       character: "Fifth Guard"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -399,6 +400,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Fifth Guard | John E Sola | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

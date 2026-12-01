@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318435"
 title: "It Is To Laugh"
 slug: "it-is-to-laugh-1927"
@@ -147,6 +147,10 @@ people:
       role: "Staging"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -157,6 +161,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -262,6 +267,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Lloyd |
 | Staging | Rollo Lloyd |
 | director (staging) | Rollo Lloyd |
 

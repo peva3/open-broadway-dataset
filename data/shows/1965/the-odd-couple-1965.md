@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11548"
 title: "The Odd Couple"
 slug: "the-odd-couple-1965"
@@ -232,6 +232,7 @@ people:
       name: "Alfred Sandor"
       person_id: "3050"
       character: "Oscar Madison"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -428,6 +429,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Oscar Madison | Alfred Sandor | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

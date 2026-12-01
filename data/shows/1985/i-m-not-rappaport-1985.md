@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11551"
 title: "I'm Not Rappaport"
 slug: "i-m-not-rappaport-1985"
@@ -314,6 +314,7 @@ people:
       name: "Kevin M. Moccia"
       person_id: "pbp-kevinmmoccia"
       character: "Gilley"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-11-24"
@@ -1055,6 +1056,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Danforth; The Cowboy | Tom Stechschulte | Replacement Performer |
 | Gilley | Kevin M. Moccia | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

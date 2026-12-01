@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11485"
 title: "Oldest Living Confederate Widow Tells All"
 slug: "oldest-living-confederate-widow-tells-all-2003"
@@ -196,6 +196,7 @@ people:
       person_id: "76652"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-02"
@@ -304,6 +305,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

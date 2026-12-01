@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323138"
 title: "The Impossible Years"
 slug: "the-impossible-years-1965"
@@ -366,6 +366,7 @@ people:
       name: "Charles Gray"
       person_id: "16370"
       character: "Richard Merrick"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -501,6 +502,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bartholomew Smuts | David Cumins | Replacement Performer |
 | Linda Kingsley | Gale Dixon | Replacement Performer |
 | Richard Merrick | Charles Gray | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

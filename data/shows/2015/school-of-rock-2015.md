@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331155"
 title: "School of Rock"
 slug: "school-of-rock-2015"
@@ -883,6 +883,7 @@ people:
       name: "Darrow Golub"
       person_id: "pbp-darrowgolub"
       character: "Zack"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-15"
@@ -1355,6 +1356,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tomika | Madalen Yarbrough Mills | Replacement Performer |
 | Tomika | Madison Elizabeth Lagares | Replacement Performer |
 | Zack | Darrow Golub | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

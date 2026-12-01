@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7788"
 title: "West Side Story"
 slug: "west-side-story-1960"
@@ -654,6 +654,7 @@ people:
       name: "Donald Corby"
       person_id: "24210"
       character: "Tony"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -824,6 +825,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maria | Jan Canada | Replacement Performer |
 | Pepe | Keith Stewart | Replacement Performer |
 | Tony | Donald Corby | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

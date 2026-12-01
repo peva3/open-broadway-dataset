@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323002"
 title: "Five Finger Exercise"
 slug: "five-finger-exercise-1959"
@@ -150,6 +150,7 @@ people:
       name: "Jared Allen"
       person_id: "pbp-jaredallen"
       character: "Walter Langer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -272,6 +273,10 @@ No understudies, standbys or swings recorded.
 | Pamela Harrington | Linda Libera | Replacement Performer |
 | Stanley Harrington | Guy Spaull | Replacement Performer |
 | Walter Langer | Jared Allen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

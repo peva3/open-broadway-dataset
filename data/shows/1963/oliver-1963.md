@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6364"
 title: "Oliver!"
 slug: "oliver-1963"
@@ -737,6 +737,7 @@ people:
       name: "Paul Kroll"
       person_id: "pbp-paulkroll"
       character: "Workhouse Boy / Fagin's Gang; The Artful Dodger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1098,6 +1099,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Workhouse Boy / Fagin's Gang; Oliver Twist | Blaise Morton | Replacement Performer |
 | Workhouse Boy / Fagin's Gang; The Artful Dodger | Malcolm Taylor | Replacement Performer |
 | Workhouse Boy / Fagin's Gang; The Artful Dodger | Paul Kroll | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329768"
 title: "The Scottsboro Boys"
 slug: "the-scottsboro-boys-2010"
@@ -631,6 +631,7 @@ people:
       name: "Robin S Walker"
       person_id: "95176"
       character: "The Lady"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-10"
@@ -992,6 +993,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Lady | Robin S Walker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

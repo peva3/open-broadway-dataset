@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317551"
 title: "Earth"
 slug: "earth-1927"
@@ -136,6 +136,10 @@ people:
       role: "director"
       name: "Russell Wright"
       person_id: "97013"
+    - department: "direction"
+      role: "Director"
+      name: "Hemsley Winfield"
+      person_id: "45871"
   producers:
     - role: "producer"
       name: "New Playwrights Theatre"
@@ -143,6 +147,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -247,6 +252,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hemsley Winfield |
 | director | Russell Wright |
 
 ## Design

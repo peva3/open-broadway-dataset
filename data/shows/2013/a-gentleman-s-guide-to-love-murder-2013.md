@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330765"
 title: "A Gentleman's Guide to Love & Murder"
 slug: "a-gentleman-s-guide-to-love-murder-2013"
@@ -291,6 +291,7 @@ people:
       person_id: "105607"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -543,6 +544,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

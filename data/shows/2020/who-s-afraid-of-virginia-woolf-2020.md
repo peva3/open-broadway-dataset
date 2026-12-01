@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333088"
 title: "Who's Afraid of Virginia Woolf?"
 slug: "who-s-afraid-of-virginia-woolf-2020"
@@ -194,6 +194,7 @@ people:
       person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-03-08"
@@ -303,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

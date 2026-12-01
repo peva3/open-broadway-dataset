@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7113"
 title: "Shenandoah"
 slug: "shenandoah-1989"
@@ -488,6 +488,7 @@ people:
       name: "Michael Maronna"
       person_id: "78940"
       character: "Robert"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-07-30"
@@ -662,6 +663,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Robert | Michael Maronna | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

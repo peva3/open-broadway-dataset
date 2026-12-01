@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6793"
 title: "Purlie"
 slug: "purlie-1970"
@@ -521,6 +521,7 @@ people:
       name: "Vera Moore"
       person_id: "106906"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -746,6 +747,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancer | Debbie Allen | Replacement Performer |
 | Purlie | Morgan Freeman | Replacement Performer |
 | Singer | Vera Moore | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3052"
 title: "The Act"
 slug: "the-act-1977"
@@ -296,6 +296,7 @@ people:
       name: "Mace Barrett"
       person_id: "71176"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -505,6 +506,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Mace Barrett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

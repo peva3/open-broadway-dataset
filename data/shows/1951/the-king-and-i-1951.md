@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5426"
 title: "The King and I"
 slug: "the-king-and-i-1951"
@@ -1205,6 +1205,7 @@ people:
       name: "Helena Schurgot"
       person_id: "45753"
       character: "Wife; Tuptim"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1555,6 +1556,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Wife | Marie Traficante | Replacement Performer |
 | Wife | Ruth Schoeni | Replacement Performer |
 | Wife; Tuptim | Helena Schurgot | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2951"
 title: "Mandy Patinkin in Concert: Dress Casual"
 slug: "mandy-patinkin-in-concert-dress-casual-1989"
@@ -73,6 +73,7 @@ people:
       person_id: "87607"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-07-30"
@@ -201,6 +202,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

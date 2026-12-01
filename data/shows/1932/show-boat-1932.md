@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7131"
 title: "Show Boat"
 slug: "show-boat-1932"
@@ -916,6 +916,7 @@ people:
       name: "Stella Bailey"
       person_id: "101034"
       character: "Sister"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1127,6 +1128,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Sister | Stella Bailey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

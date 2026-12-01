@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323526"
 title: "The School for Wives"
 slug: "the-school-for-wives-1971"
@@ -238,6 +238,7 @@ people:
       name: "Stephen Joyce"
       person_id: "101303"
       character: "Crysalde"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -398,6 +399,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Agnes; Georgette | April Shawhan | Replacement Performer |
 | Crysalde | Stephen D Newman | Replacement Performer |
 | Crysalde | Stephen Joyce | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

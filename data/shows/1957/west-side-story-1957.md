@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7785"
 title: "West Side Story"
 slug: "west-side-story-1957"
@@ -1011,6 +1011,7 @@ people:
       name: "Audrey Hayes"
       person_id: "7618"
       character: "Velma"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1371,6 +1372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tony | Al De Sio | Replacement Performer |
 | Toro | Kent Thomas | Replacement Performer |
 | Velma | Audrey Hayes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

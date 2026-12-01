@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6930"
 title: "The Rocky Horror Show"
 slug: "the-rocky-horror-show-2000"
@@ -616,6 +616,7 @@ people:
       name: "Denise Summerford"
       person_id: "22984"
       character: "Swing; Columbia; Janet Weiss"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-22"
@@ -1123,6 +1124,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Phantom; Riff Raff | Jason Wooten | Replacement Performer |
 | Phantom; Swing | Jim Osorno | Replacement Performer |
 | Swing; Columbia; Janet Weiss | Denise Summerford | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

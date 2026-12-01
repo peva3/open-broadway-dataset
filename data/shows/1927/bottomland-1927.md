@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320033"
 title: "Bottomland"
 slug: "bottomland-1927"
@@ -246,6 +246,10 @@ people:
       role: "Director"
       name: "Aaron Gates"
       person_id: "pbp-aarongates"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Williams"
+      person_id: "18665"
     - department: "design"
       role: "scenic designer"
       name: "Beaumont Studios"
@@ -264,6 +268,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -381,6 +386,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -391,7 +400,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Aaron Gates |
+| Director | Aaron Gates, Clarence Williams |
 | Staging | Clarence Williams |
 | director (staging) | Clarence Williams |
 

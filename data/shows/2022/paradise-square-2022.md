@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-paradisesquare-2022-03-20"
 title: "Paradise Square"
 slug: "paradise-square-2022"
@@ -802,6 +802,7 @@ people:
       name: "Kristen Beth Williams"
       person_id: "64129"
       character: "Uptown Women"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-20"
@@ -1182,6 +1183,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Jeremy Crittenden | Replacement Performer |
 | Swing | Yasmeen Sulieman | Replacement Performer |
 | Uptown Women | Kristen Beth Williams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

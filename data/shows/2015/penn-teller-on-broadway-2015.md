@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331253"
 title: "Penn & Teller on Broadway"
 slug: "penn-teller-on-broadway-2015"
@@ -153,6 +153,7 @@ people:
       person_id: "pbp-kathleenburtonboyette"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-07-12"
@@ -274,6 +275,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

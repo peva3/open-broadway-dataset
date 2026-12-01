@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324692"
 title: "In the Next Room (or the vibrator play)"
 slug: "in-the-next-room-or-the-vibrator-play-2009"
@@ -114,6 +114,7 @@ people:
       person_id: "96547"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-10-25"
@@ -316,6 +317,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

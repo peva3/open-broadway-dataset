@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331613"
 title: "Frankie Valli and the Four Seasons on Broadway"
 slug: "frankie-valli-and-the-four-seasons-on-broadway-2016"
@@ -100,6 +100,7 @@ people:
       person_id: "pbp-keithhubacher"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-10-23"
@@ -199,6 +200,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

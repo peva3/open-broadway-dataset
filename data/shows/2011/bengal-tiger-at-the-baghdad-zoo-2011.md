@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329878"
 title: "Bengal Tiger at the Baghdad Zoo"
 slug: "bengal-tiger-at-the-baghdad-zoo-2011"
@@ -321,6 +321,7 @@ people:
       person_id: "2514"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-13"
@@ -565,6 +566,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331296"
 title: "She Loves Me"
 slug: "she-loves-me-2016"
@@ -607,6 +607,7 @@ people:
       name: "Preston Truman Boyd"
       person_id: "90393"
       character: "Steven Kodaly"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-02-21"
@@ -974,6 +975,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Steven Kodaly | Preston Truman Boyd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

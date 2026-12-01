@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317016"
 title: "Jimmie's Women"
 slug: "jimmie-s-women-1927"
@@ -147,6 +147,10 @@ people:
       role: "Staging"
       name: "Myron C Fagan"
       person_id: "83154"
+    - department: "direction"
+      role: "Director"
+      name: "Myron C Fagan"
+      person_id: "83154"
   producers:
     - role: "producer"
       name: "Benjamin F Witbeck"
@@ -157,6 +161,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -261,6 +266,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -269,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Myron C Fagan |
 | Staging | Myron C Fagan |
 | director (staging) | Myron C Fagan |
 

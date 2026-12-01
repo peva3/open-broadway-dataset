@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3480"
 title: "The Best Little Whorehouse in Texas"
 slug: "the-best-little-whorehouse-in-texas-1978"
@@ -852,6 +852,7 @@ people:
       name: "Jan Merchant"
       person_id: "52413"
       character: "Townsperson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1160,6 +1161,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sheriff Ed Earl Dodd | Don Crabtree | Replacement Performer |
 | Swing; Dawn | Laura Ackermann | Replacement Performer |
 | Townsperson | Jan Merchant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

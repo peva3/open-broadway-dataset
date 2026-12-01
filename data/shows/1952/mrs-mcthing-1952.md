@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312487"
 title: "Mrs. McThing"
 slug: "mrs-mcthing-1952"
@@ -281,6 +281,7 @@ people:
       name: "Lee Bergere"
       person_id: "65564"
       character: "Nelson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -396,6 +397,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dirty Joe | Frank Corsaro | Replacement Performer |
 | Mimi | Jada Rowland | Replacement Performer |
 | Nelson | Lee Bergere | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

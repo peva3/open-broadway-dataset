@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323456"
 title: "Antony and Cleopatra"
 slug: "antony-and-cleopatra-1947"
@@ -378,6 +378,7 @@ people:
       name: "Eli Wallach"
       person_id: "29303"
       character: "Messenger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -534,6 +535,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Diomedes | Robert Carricart | Replacement Performer |
 | Messenger | Eli Wallach | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

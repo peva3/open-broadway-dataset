@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6502"
 title: "The Pajama Game"
 slug: "the-pajama-game-2006"
@@ -608,6 +608,7 @@ people:
       name: "Carolyn Ockert Haythe"
       person_id: "15052"
       character: "Virginia"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-01-22"
@@ -989,6 +990,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Virginia | Carolyn Ockert Haythe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

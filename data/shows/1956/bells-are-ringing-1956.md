@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3465"
 title: "Bells Are Ringing"
 slug: "bells-are-ringing-1956"
@@ -918,6 +918,7 @@ people:
       name: "Marc Leon"
       person_id: "72025"
       character: "Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1201,6 +1202,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer; Singer at Night Club; Blake Barton | Mark Tully | Replacement Performer |
 | Sue | Alice Pearce | Replacement Performer |
 | Waiter | Marc Leon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

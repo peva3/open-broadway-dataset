@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316100"
 title: "Kempy"
 slug: "kempy-1927"
@@ -98,6 +98,10 @@ people:
       role: "Staging"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Director"
+      name: "J C Nugent"
+      person_id: "49307"
   producers:
     - role: "producer"
       name: "Murray Phillips"
@@ -108,6 +112,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -205,6 +210,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,6 +222,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | J C Nugent |
 | Staging | J C Nugent |
 | director (staging) | J C Nugent |
 

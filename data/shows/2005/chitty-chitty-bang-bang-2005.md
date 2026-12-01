@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3980"
 title: "Chitty Chitty Bang Bang"
 slug: "chitty-chitty-bang-bang-2005"
@@ -1002,6 +1002,7 @@ people:
       name: "Timothy W Bish"
       person_id: "105109"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-03-27"
@@ -1471,6 +1472,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Inventor | Michael Mindlin | Replacement Performer |
 | Jeremy Potts | Antonio D'Amato | Replacement Performer |
 | Swing | Timothy W Bish | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

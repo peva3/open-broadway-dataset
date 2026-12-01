@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6884"
 title: "The Rink"
 slug: "the-rink-1984"
@@ -406,6 +406,7 @@ people:
       name: "Scott Ellis"
       person_id: "98960"
       character: "Mrs. Antonelli"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -610,6 +611,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Little Girl | Kimi Parks | Replacement Performer |
 | Little Girl | Barclay DeVeau | Replacement Performer |
 | Mrs. Antonelli | Scott Ellis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

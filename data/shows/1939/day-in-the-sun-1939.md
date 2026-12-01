@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316362"
 title: "Day in the Sun"
 slug: "day-in-the-sun-1939"
@@ -176,6 +176,7 @@ people:
       name: "Sorele Sayer"
       person_id: "100641"
       character: "Photographer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -282,6 +283,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Photographer | Sorele Sayer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

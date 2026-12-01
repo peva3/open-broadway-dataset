@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332114"
 title: "The Prom"
 slug: "the-prom-2018"
@@ -717,6 +717,7 @@ people:
       name: "Susie Carroll"
       person_id: "pbp-susiecarroll"
       character: "Swing; Kaylee; Shelby"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-28"
@@ -1188,6 +1189,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Olivia Keating; Swing; Angie; Motel Clerk; Olivia Keating; Second Reporter | Cara Cooper | Replacement Performer |
 | Ensemble; Swing; Kevin; Nick; Second Reporter | Nick Eibler | Replacement Performer |
 | Swing; Kaylee; Shelby | Susie Carroll | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

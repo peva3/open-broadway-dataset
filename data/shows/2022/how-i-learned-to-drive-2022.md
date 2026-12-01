@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-howilearnedtodrive-2022-04-03"
 title: "How I Learned to Drive"
 slug: "how-i-learned-to-drive-2022"
@@ -220,6 +220,7 @@ people:
       person_id: "pbp-katherinewallace"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-03"
@@ -419,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

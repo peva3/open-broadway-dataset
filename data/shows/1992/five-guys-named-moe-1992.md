@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4549"
 title: "Five Guys Named Moe"
 slug: "five-guys-named-moe-1992"
@@ -364,6 +364,7 @@ people:
       name: "Jeffrey Polk"
       person_id: "pbp-jeffreypolk"
       character: "Big Moe; Little Moe; No Moe"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-22"
@@ -700,6 +701,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Big Moe; Eat Moe; No Moe | David Andrew White | Replacement Performer |
 | Big Moe; Little Moe; No Moe | Jeffrey Polk | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322985"
 title: "Sweet Bird of Youth"
 slug: "sweet-bird-of-youth-1959"
@@ -328,6 +328,7 @@ people:
       name: "Patricia Sales"
       person_id: "pbp-patriciasales"
       character: "Violet"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -506,6 +507,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tom Junior | John Karlen | Replacement Performer |
 | Tom Junior | Robert Readick | Replacement Performer |
 | Violet | Patricia Sales | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

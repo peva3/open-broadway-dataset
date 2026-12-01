@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2039"
 title: "Bye, Bye, Bonnie"
 slug: "bye-bye-bonnie-1927"
@@ -401,6 +401,10 @@ people:
       role: "Orchestration"
       name: "Maurice DePackh"
       person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hilding Anderson"
+      person_id: "47050"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -443,6 +447,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -581,6 +586,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -588,6 +597,7 @@ No cast replacements recorded.
 | Lyricist | Neville Fleeson |
 | Musical Director | Milton Schwarzwald |
 | Orchestration | Hilding Anderson, Maurice DePackh |
+| Orchestrator | Hilding Anderson |
 | musical director | Milton Schwarzwald |
 | orchestrator | Maurice DePackh |
 

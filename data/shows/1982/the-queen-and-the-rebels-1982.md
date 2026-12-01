@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323786"
 title: "The Queen and the Rebels"
 slug: "the-queen-and-the-rebels-1982"
@@ -227,6 +227,7 @@ people:
       name: "Peter Yellen"
       person_id: "pbp-peteryellen"
       character: "The Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -332,6 +333,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Boy | Peter Yellen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

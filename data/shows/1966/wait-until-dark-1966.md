@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323150"
 title: "Wait Until Dark"
 slug: "wait-until-dark-1966"
@@ -230,6 +230,7 @@ people:
       name: "Claudette Nevins"
       person_id: "18820"
       character: "Susy Hendrix"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -360,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Mike Talman; Sam Hendrix | Michael Ebert | Replacement Performer |
 | Susy Hendrix | Claudette Nevins | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

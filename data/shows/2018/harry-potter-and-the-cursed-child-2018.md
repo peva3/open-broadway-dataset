@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331875"
 title: "Harry Potter and the Cursed Child"
 slug: "harry-potter-and-the-cursed-child-2018"
@@ -1560,6 +1560,7 @@ people:
       name: "Maya Jerome Thomas"
       person_id: "pbp-mayajeromethomas"
       character: "Ensemble; Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-25"
@@ -3846,6 +3847,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Zoë Feigelson | Replacement Performer |
 | Ensemble; Ensemble | Brittany Zeinstra | Replacement Performer |
 | Ensemble; Ensemble | Maya Jerome Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

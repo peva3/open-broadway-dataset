@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6396"
 title: "On Your Toes"
 slug: "on-your-toes-1983"
@@ -708,6 +708,7 @@ people:
       name: "Leonid Kozlov"
       person_id: "pbp-leonidkozlov"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -950,6 +951,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Marguerite Hickey | Replacement Performer |
 | Peggy Porterfield | Leslie Woodies | Replacement Performer |
 | Performer | Leonid Kozlov | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

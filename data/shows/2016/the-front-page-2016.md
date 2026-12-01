@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331522"
 title: "The Front Page"
 slug: "the-front-page-2016"
@@ -492,6 +492,7 @@ people:
       name: "Jason Hindelang"
       person_id: "53129"
       character: "Boy Scout; Sailor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-09-25"
@@ -752,6 +753,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Boy Scout; Sailor | Jason Hindelang | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

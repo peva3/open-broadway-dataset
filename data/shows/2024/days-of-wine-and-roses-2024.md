@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-daysofwineandroses-2024-01-07"
 title: "Days Of Wine And Roses"
 slug: "days-of-wine-and-roses-2024"
@@ -326,6 +326,7 @@ people:
       name: "David Manis"
       person_id: "22029"
       character: "Jim Hungerford and others"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-01-07"
@@ -545,6 +546,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Jim Hungerford and others | David Manis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

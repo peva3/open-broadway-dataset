@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3661"
 title: "The Boy Friend"
 slug: "the-boy-friend-1954"
@@ -503,6 +503,7 @@ people:
       name: "Helen Clayton"
       person_id: "45083"
       character: "Polly"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -654,6 +655,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lord Brockhurst | George Hall | Replacement Performer |
 | Pierre | Jimmy Alex | Replacement Performer |
 | Polly | Helen Clayton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

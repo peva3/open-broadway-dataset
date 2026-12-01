@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-beachesanewmusical-2026-03-29"
 title: "Beaches, A New Musical"
 slug: "beaches-a-new-musical-2026"
@@ -440,6 +440,7 @@ people:
       person_id: "pbp-lynettewardle"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
@@ -593,6 +594,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

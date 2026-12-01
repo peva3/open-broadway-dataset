@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-aintnomo-2022-11-13"
 title: "Ain't No Mo'"
 slug: "ain-t-no-mo-2022"
@@ -301,6 +301,7 @@ people:
       person_id: "pbp-raywetmore"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-11-13"
@@ -527,6 +528,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

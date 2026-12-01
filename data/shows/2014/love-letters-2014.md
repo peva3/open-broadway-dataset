@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331082"
 title: "Love Letters"
 slug: "love-letters-2014"
@@ -220,6 +220,7 @@ people:
       name: "Maureen Anderman"
       person_id: "77056"
       character: "Melissa Gardner"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-14"
@@ -393,6 +394,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Melissa Gardner | Maureen Anderman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

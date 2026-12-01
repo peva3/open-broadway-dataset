@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331546"
 title: "The Illusionists- Turn of the Century"
 slug: "the-illusionists-turn-of-the-century-2016"
@@ -236,6 +236,7 @@ people:
       person_id: "22418"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-27"
@@ -364,6 +365,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

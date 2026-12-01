@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3267"
 title: "Are You With It?"
 slug: "are-you-with-it-1945"
@@ -521,6 +521,7 @@ people:
       name: "Ray Arnett"
       person_id: "91465"
       character: "Ensemble; Strong Man"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -671,6 +672,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Ensemble; Snake Charmer's Daughter | Jeanne Coyne | Replacement Performer |
 | Ensemble; Strong Man | Ray Arnett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

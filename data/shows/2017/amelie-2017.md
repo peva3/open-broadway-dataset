@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331551"
 title: "Amelie"
 slug: "amelie-2017"
@@ -508,6 +508,7 @@ people:
       name: "Heath Calvert"
       person_id: "44839"
       character: "Good Looking Lug"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -629,6 +630,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Carousel Girl | Savvy Crawford | Replacement Performer |
 | Good Looking Lug | Heath Calvert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

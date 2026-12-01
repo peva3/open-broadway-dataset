@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317906"
 title: "Whistling in the Dark"
 slug: "whistling-in-the-dark-1932"
@@ -269,6 +269,7 @@ people:
       name: "William Melville"
       person_id: "111169"
       character: "Police Sergeant"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +398,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Cossack | Anthony Ross | Replacement Performer |
 | Police Sergeant | William Melville | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

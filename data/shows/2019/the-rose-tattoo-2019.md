@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333101"
 title: "The Rose Tattoo"
 slug: "the-rose-tattoo-2019"
@@ -399,6 +399,7 @@ people:
       name: "Katerina McCrimmon"
       person_id: "pbp-katerinamccrimmon"
       character: "Peppina"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-09-22"
@@ -621,6 +622,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Peppina | Katerina McCrimmon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330818"
 title: "Violet"
 slug: "violet-2014"
@@ -470,6 +470,7 @@ people:
       name: "Jennifer Blood"
       person_id: "54504"
       character: "Choir; Old Lady/Hotel Hooker; Violet"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-30"
@@ -759,6 +760,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Choir | Emily Brausa | Replacement Performer |
 | Choir | Sean Driscoll | Replacement Performer |
 | Choir; Old Lady/Hotel Hooker; Violet | Jennifer Blood | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332678"
 title: "Hadestown"
 slug: "hadestown-2019"
@@ -1192,6 +1192,7 @@ people:
       name: "Alex Lugo"
       person_id: "pbp-alexlugo"
       character: "Workers Chorus; Swing; Persephone; Eurydice; Fates"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-24"
@@ -3241,6 +3242,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Workers Chorus; Swing; Orpheus | Brandon Cameron | Replacement Performer |
 | Workers Chorus; Swing; Orpheus | Sayo Oni | Replacement Performer |
 | Workers Chorus; Swing; Persephone; Eurydice; Fates | Alex Lugo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

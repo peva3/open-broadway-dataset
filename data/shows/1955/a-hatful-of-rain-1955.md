@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322916"
 title: "A Hatful of Rain"
 slug: "a-hatful-of-rain-1955"
@@ -173,6 +173,7 @@ people:
       name: "Roxanne"
       person_id: "pbp-roxanne"
       character: "Putski"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -315,6 +316,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Chuck | Steve Gravers | Replacement Performer |
 | Putski | Roxanne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

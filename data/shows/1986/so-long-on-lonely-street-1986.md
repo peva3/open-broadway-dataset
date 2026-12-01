@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323872"
 title: "So Long on Lonely Street"
 slug: "so-long-on-lonely-street-1986"
@@ -156,6 +156,7 @@ people:
       person_id: "78752"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-03-30"
@@ -289,6 +290,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

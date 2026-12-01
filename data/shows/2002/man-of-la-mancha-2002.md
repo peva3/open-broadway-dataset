@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5864"
 title: "Man of La Mancha"
 slug: "man-of-la-mancha-2002"
@@ -706,6 +706,7 @@ people:
       name: "Julio Monge"
       person_id: "61321"
       character: "Tenorio"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-11-24"
@@ -1105,6 +1106,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Guard; Don Quixote (Cervantes); Duke/Dr. Carrasco; Governor/Innkeeper | Michael X Martin | Replacement Performer |
 | Swing | Kristine Bendul | Replacement Performer |
 | Tenorio | Julio Monge | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

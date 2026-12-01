@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-jeffrosstakeabananafortheride-2025-08-10"
 title: "Jeff Ross: Take a Banana For the Ride"
 slug: "jeff-ross-take-a-banana-for-the-ride-2025"
@@ -169,6 +169,7 @@ people:
       name: "Eddie Ewing"
       person_id: "pbp-eddieewing"
       character: "Understudy Performer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-08-10"
@@ -301,6 +302,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Understudy Performer | Eddie Ewing | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6600"
 title: "Peter Pan"
 slug: "peter-pan-1998"
@@ -788,6 +788,7 @@ people:
       name: "Harrison Chad"
       person_id: "43673"
       character: "Michael Darling"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-11-22"
@@ -980,6 +981,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Indian; Pirate | Steven Petrillo | Replacement Performer |
 | Jane; Tootles | Hally McGehean | Replacement Performer |
 | Michael Darling | Harrison Chad | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324084"
 title: "The Old Neighborhood"
 slug: "the-old-neighborhood-1997"
@@ -199,6 +199,7 @@ people:
       name: "Kelly Maurer"
       person_id: "pbp-kellymaurer"
       character: "Deeny; Jolly"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-16"
@@ -437,6 +438,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Deeny; Jolly | Kelly Maurer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

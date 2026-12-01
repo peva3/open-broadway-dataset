@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333347"
 title: "The Lehman Trilogy"
 slug: "the-lehman-trilogy-2020"
@@ -367,6 +367,7 @@ people:
       name: "Tony Carlin"
       person_id: "105855"
       character: "Janitor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-03-08"
@@ -562,6 +563,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alternate Pianist | Rebekah Bruce | Replacement Performer |
 | Emanuel Lehman | Tom Galantich | Replacement Performer |
 | Janitor | Tony Carlin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

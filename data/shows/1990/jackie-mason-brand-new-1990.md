@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2962"
 title: "Jackie Mason: Brand New"
 slug: "jackie-mason-brand-new-1990"
@@ -83,6 +83,7 @@ people:
       person_id: "24053"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-10-14"
@@ -361,6 +362,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

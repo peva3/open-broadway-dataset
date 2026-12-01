@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11402"
 title: "The Coast of Utopia: Part 1 - Voyage"
 slug: "the-coast-of-utopia-part-1-voyage-2006"
@@ -730,6 +730,7 @@ people:
       person_id: "pbp-peterjaysharp"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -877,6 +878,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

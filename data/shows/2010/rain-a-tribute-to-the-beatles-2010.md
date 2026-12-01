@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329804"
 title: "Rain: A Tribute to the Beatles"
 slug: "rain-a-tribute-to-the-beatles-2010"
@@ -324,6 +324,7 @@ people:
       person_id: "70235"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-24"
@@ -641,6 +642,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

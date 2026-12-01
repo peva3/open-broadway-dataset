@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323728"
 title: "To Grandmother's House We Go"
 slug: "to-grandmother-s-house-we-go-1981"
@@ -229,6 +229,7 @@ people:
       name: "Lise Hilboldt"
       person_id: "68074"
       character: "Twyla"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -366,6 +367,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Twyla | Lise Hilboldt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

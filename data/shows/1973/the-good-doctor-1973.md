@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321746"
 title: "The Good Doctor"
 slug: "the-good-doctor-1973"
@@ -152,6 +152,7 @@ people:
       name: "Kathryn Walker"
       person_id: "62694"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -315,6 +316,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Kathryn Walker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

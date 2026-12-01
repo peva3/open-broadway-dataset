@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311847"
 title: "Noises Off"
 slug: "noises-off-2001"
@@ -387,6 +387,7 @@ people:
       name: "Carson Elrod"
       person_id: "15185"
       character: "Tim Allgood"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-10-21"
@@ -773,6 +774,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Poppy Norton-Taylor | Virginia Louise Smith | Replacement Performer |
 | Poppy Norton-Taylor | Mandy Siegfried | Replacement Performer |
 | Tim Allgood | Carson Elrod | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

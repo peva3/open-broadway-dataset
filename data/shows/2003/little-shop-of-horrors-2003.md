@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5679"
 title: "Little Shop of Horrors"
 slug: "little-shop-of-horrors-2003"
@@ -688,6 +688,7 @@ people:
       name: "James Ludwig"
       person_id: "51827"
       character: "Orin; Seymour"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-08-31"
@@ -1099,6 +1100,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chiffon; Crystal; Ronnette | Dana Dawson | Replacement Performer |
 | Orin, Bernstein, Luce, Snip and Everyone Else; Seymour | Darren Ritchie | Replacement Performer |
 | Orin; Seymour | James Ludwig | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

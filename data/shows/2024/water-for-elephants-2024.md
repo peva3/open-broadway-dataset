@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-waterforelephants-2024-02-25"
 title: "Water For Elephants"
 slug: "water-for-elephants-2024"
@@ -714,6 +714,7 @@ people:
       name: "Meghane Poulet"
       person_id: "pbp-meghanepoulet"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-02-25"
@@ -1162,6 +1163,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kinker & Roust | Sereno Aguilar Izzo | Replacement Performer |
 | Marlena/June | Elena Ricardo | Replacement Performer |
 | Swing | Meghane Poulet | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

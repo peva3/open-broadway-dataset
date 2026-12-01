@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332880"
 title: "Mike Birbiglia's The New One"
 slug: "mike-birbiglia-s-the-new-one-2018"
@@ -150,6 +150,7 @@ people:
       person_id: "pbp-laurencavanaugh"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-28"
@@ -304,6 +305,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

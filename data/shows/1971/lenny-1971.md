@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323243"
 title: "Lenny"
 slug: "lenny-1971"
@@ -484,6 +484,7 @@ people:
       name: "Erica Yohn"
       person_id: "31315"
       character: "Lenny's Mother Sadie Kitchenberg alias Sally Marr"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -668,6 +669,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Sister Theophane; Southern Lady; Stripper | Penelope Milford | Replacement Performer |
 | Girl in Wheel Chair; Girl Without I.D. Card; Lucille; Matron; Mema; Mrs. Hart; R.C. Lady; Secretary; Singer; Southern Lady; Stripper | Paula Kauffman | Replacement Performer |
 | Lenny's Mother Sadie Kitchenberg alias Sally Marr | Erica Yohn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

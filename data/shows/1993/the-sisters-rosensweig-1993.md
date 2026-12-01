@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324027"
 title: "The Sisters Rosensweig"
 slug: "the-sisters-rosensweig-1993"
@@ -361,6 +361,7 @@ people:
       name: "Nile Lanning"
       person_id: "pbp-nilelanning"
       character: "Tess Goode"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-03-07"
@@ -922,6 +923,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tess Goode | Nile Lanning | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

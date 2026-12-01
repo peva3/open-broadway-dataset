@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323869"
 title: "The Flying Karamazov Brothers \"Juggling and Cheap Theatrics\""
 slug: "the-flying-karamazov-brothers-juggling-and-cheap-theatrics-1986"
@@ -132,6 +132,7 @@ people:
       person_id: "54180"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -224,6 +225,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

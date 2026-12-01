@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323349"
 title: "The Shadow Box"
 slug: "the-shadow-box-1977"
@@ -288,6 +288,7 @@ people:
       name: "Dai Stockton"
       person_id: "pbp-daistockton"
       character: "Steve"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -487,6 +488,10 @@ No understudies, standbys or swings recorded.
 | Maggie | Georgia Southcotte | Replacement Performer |
 | Mark | Victor Garber | Replacement Performer |
 | Steve | Dai Stockton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311716"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-1946"
@@ -560,6 +560,7 @@ people:
       name: "Anthony Jordan"
       person_id: "6192"
       character: "First Cadet; Le Vicomte de Valvert"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -745,6 +746,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Marion Hatfield | Replacement Performer |
 | Ensemble | Shannon Wells | Replacement Performer |
 | First Cadet; Le Vicomte de Valvert | Anthony Jordan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323460"
 title: "Private Lives"
 slug: "private-lives-1948"
@@ -105,6 +105,7 @@ people:
       name: "Eugenia Rawls"
       person_id: "32484"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -207,6 +208,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Eugenia Rawls | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

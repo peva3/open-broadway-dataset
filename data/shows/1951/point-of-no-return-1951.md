@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322815"
 title: "Point of No Return"
 slug: "point-of-no-return-1951"
@@ -279,6 +279,7 @@ people:
       name: "Davis Roberts"
       person_id: "22467"
       character: "Second Teller"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -422,6 +423,10 @@ No understudies, standbys or swings recorded.
 | First Teller | Gene O'Donnell | Replacement Performer |
 | John Gray | Paul Huber | Replacement Performer |
 | Second Teller | Davis Roberts | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

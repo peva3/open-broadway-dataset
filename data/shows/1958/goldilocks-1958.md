@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4853"
 title: "Goldilocks"
 slug: "goldilocks-1958"
@@ -567,6 +567,7 @@ people:
       name: "Joan Lindsay"
       person_id: "55956"
       character: "Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -801,6 +802,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Andy | Jonathan Anderson | Replacement Performer |
 | Clown | Delbert Anderson | Replacement Performer |
 | Dancer | Joan Lindsay | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

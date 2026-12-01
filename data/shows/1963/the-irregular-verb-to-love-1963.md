@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321457"
 title: "The Irregular Verb to Love"
 slug: "the-irregular-verb-to-love-1963"
@@ -141,6 +141,7 @@ people:
       name: "Claudette Colbert"
       person_id: "18818"
       character: "Hedda Rankin"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -237,6 +238,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hedda Rankin | Claudette Colbert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

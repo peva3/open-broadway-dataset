@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11387"
 title: "Cat on a Hot Tin Roof"
 slug: "cat-on-a-hot-tin-roof-2008"
@@ -348,6 +348,7 @@ people:
       name: "Alessandra Chisolm"
       person_id: "pbp-alessandrachisolm"
       character: "Dixie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-02-17"
@@ -560,6 +561,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Big Mama | Jane White | Replacement Performer |
 | Dixie | Alessandra Chisolm | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

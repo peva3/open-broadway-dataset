@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332129"
 title: "Head Over Heels"
 slug: "head-over-heels-2018"
@@ -624,6 +624,7 @@ people:
       name: "Tanner Ray Wilson"
       person_id: "103052"
       character: "The Lion"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-06-24"
@@ -902,6 +903,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Swing | Brandon Hudson | Replacement Performer |
 | The Lion | Tanner Ray Wilson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

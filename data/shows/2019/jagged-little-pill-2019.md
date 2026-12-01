@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333033"
 title: "Jagged Little Pill"
 slug: "jagged-little-pill-2019"
@@ -802,6 +802,7 @@ people:
       name: "Grace Slear"
       person_id: "pbp-graceslear"
       character: "Swing; Jo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-11-03"
@@ -1325,6 +1326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Phoenix; Chorus | Adi Roy | Replacement Performer |
 | Swing; Frankie Healy | DeAnne Stewart | Replacement Performer |
 | Swing; Jo | Grace Slear | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

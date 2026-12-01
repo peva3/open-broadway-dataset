@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6354"
 title: "Oklahoma!"
 slug: "oklahoma-1979"
@@ -726,6 +726,7 @@ people:
       name: "Catherine Campbell"
       person_id: "15331"
       character: "Laurey's Friend; Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -937,6 +938,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cord Elam | Robertson Carricart | Replacement Performer |
 | Dancing Ensemble; Dream Jud | Paul Cavin | Replacement Performer |
 | Laurey's Friend; Singing Ensemble | Catherine Campbell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

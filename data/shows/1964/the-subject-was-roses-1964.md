@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323109"
 title: "The Subject Was Roses"
 slug: "the-subject-was-roses-1964"
@@ -180,6 +180,7 @@ people:
       name: "Dustin Hoffman"
       person_id: "25953"
       character: "Timmy Cleary"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -366,6 +367,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Nettie Cleary | Marjorie Stapp | Replacement Performer |
 | Timmy Cleary | Dustin Hoffman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

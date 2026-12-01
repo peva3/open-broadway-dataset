@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6084"
 title: "The Most Happy Fella"
 slug: "the-most-happy-fella-1956"
@@ -773,6 +773,7 @@ people:
       name: "Richard Hermany"
       person_id: "92814"
       character: "Jake"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1062,6 +1063,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Clem | Lanier Davis | Replacement Performer |
 | Gussie | Billy Harris | Replacement Performer |
 | Jake | Richard Hermany | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

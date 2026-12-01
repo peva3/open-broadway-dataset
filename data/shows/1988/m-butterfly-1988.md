@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323943"
 title: "M. Butterfly"
 slug: "m-butterfly-1988"
@@ -420,6 +420,7 @@ people:
       name: "Francis Jue"
       person_id: "35027"
       character: "Song Liling"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-03-13"
@@ -1153,6 +1154,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Helga | Catherine Byers | Replacement Performer |
 | Helga | Anita Keal | Replacement Performer |
 | Song Liling | Francis Jue | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

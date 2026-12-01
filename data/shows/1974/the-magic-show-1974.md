@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5819"
 title: "The Magic Show"
 slug: "the-magic-show-1974"
@@ -503,6 +503,7 @@ people:
       name: "Richard Balestrino"
       person_id: "92490"
       character: "Mike; Steve"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -679,6 +680,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Manny | Timothy Wahrer | Replacement Performer |
 | Mike; Steve | T Michael Reed | Replacement Performer |
 | Mike; Steve | Richard Balestrino | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

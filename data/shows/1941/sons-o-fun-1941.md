@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322631"
 title: "Sons o' Fun"
 slug: "sons-o-fun-1941"
@@ -970,6 +970,7 @@ people:
       name: "Stella Clausen"
       person_id: "pbp-stellaclausen"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1186,6 +1187,10 @@ No understudies, standbys or swings recorded.
 | "Finale" Dancer | Carol Murphy | Replacement Performer |
 | "Finale" Dancer | Jack Whitney | Replacement Performer |
 | Ensemble | Stella Clausen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

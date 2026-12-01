@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322867"
 title: "The Immoralist"
 slug: "the-immoralist-1954"
@@ -162,6 +162,7 @@ people:
       name: "Phillip Pine"
       person_id: "89929"
       character: "Bachir"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -267,6 +268,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bachir | Phillip Pine | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

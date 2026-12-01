@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332342"
 title: "John Lithgow: Stories By Heart"
 slug: "john-lithgow-stories-by-heart-2018"
@@ -154,6 +154,7 @@ people:
       person_id: "22988"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-12-24"
@@ -297,6 +298,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

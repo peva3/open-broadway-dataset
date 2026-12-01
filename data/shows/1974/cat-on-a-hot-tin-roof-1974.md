@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323543"
 title: "Cat on a Hot Tin Roof"
 slug: "cat-on-a-hot-tin-roof-1974"
@@ -263,6 +263,7 @@ people:
       person_id: "94261"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -399,6 +400,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

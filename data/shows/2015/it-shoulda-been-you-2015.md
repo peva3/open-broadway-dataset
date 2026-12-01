@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330197"
 title: "It Shoulda Been You"
 slug: "it-shoulda-been-you-2015"
@@ -460,6 +460,7 @@ people:
       name: "Matthew Hydzik"
       person_id: "76711"
       character: "Standby"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-22"
@@ -687,6 +688,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Standby | Matthew Hydzik | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

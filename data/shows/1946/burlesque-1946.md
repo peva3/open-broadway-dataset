@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321944"
 title: "Burlesque"
 slug: "burlesque-1946"
@@ -279,6 +279,7 @@ people:
       name: "Cindy Adams"
       person_id: "pbp-cindyadams"
       character: "Mimi"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -406,6 +407,10 @@ No understudies, standbys or swings recorded.
 | Cuddles | Dagmar | Replacement Performer |
 | Gussie | Gail Garber | Replacement Performer |
 | Mimi | Cindy Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

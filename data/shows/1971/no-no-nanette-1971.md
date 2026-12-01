@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6282"
 title: "No, No, Nanette"
 slug: "no-no-nanette-1971"
@@ -623,6 +623,7 @@ people:
       name: "Penny Singleton"
       person_id: "pbp-pennysingleton"
       character: "Sue Smith"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -883,6 +884,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pauline | Martha Raye | Replacement Performer |
 | Sue Smith | Joy Hodges | Replacement Performer |
 | Sue Smith | Penny Singleton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

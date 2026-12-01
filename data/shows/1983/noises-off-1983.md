@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323846"
 title: "Noises Off"
 slug: "noises-off-1983"
@@ -284,6 +284,7 @@ people:
       name: "Randle Mell"
       person_id: "91318"
       character: "Tim Allgood"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -468,6 +469,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Frederick Fellowes; Lloyd Dallas | Rex Robbins | Replacement Performer |
 | Selsdon Mowbray | George Hall | Replacement Performer |
 | Tim Allgood | Randle Mell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

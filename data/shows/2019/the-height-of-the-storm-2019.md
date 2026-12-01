@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332999"
 title: "The Height of the Storm"
 slug: "the-height-of-the-storm-2019"
@@ -271,6 +271,7 @@ people:
       person_id: "pbp-jeremekylelewis"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-09-15"
@@ -436,6 +437,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

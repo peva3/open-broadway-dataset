@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320990"
 title: "The Whole World Over"
 slug: "the-whole-world-over-1947"
@@ -141,6 +141,7 @@ people:
       name: "Herbert Berghof"
       person_id: "46528"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -241,6 +242,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Herbert Berghof | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

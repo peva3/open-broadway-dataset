@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333346"
 title: "Company"
 slug: "company-2021"
@@ -630,6 +630,7 @@ people:
       name: "Jeff Kready"
       person_id: "54191"
       character: "New Yorkers; Peter; Theo; Harry; David; Andy; Jamie; Paul"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-11-21"
@@ -1086,6 +1087,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | New Yorker; Andy; Jamie; PJ; Paul; Theo | John Arthur Greene | Replacement Performer |
 | New Yorker; David; Paul; Theo | Stanley Bahorek | Replacement Performer |
 | New Yorkers; Peter; Theo; Harry; David; Andy; Jamie; Paul | Jeff Kready | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

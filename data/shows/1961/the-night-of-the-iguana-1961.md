@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321413"
 title: "The Night of the Iguana"
 slug: "the-night-of-the-iguana-1961"
@@ -240,6 +240,7 @@ people:
       name: "Jon Cypher"
       person_id: "59020"
       character: "The Reverend T. Lawrence Shannon"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ No understudies, standbys or swings recorded.
 | Herr Fahrenkopf | Peter Von Zerneck | Replacement Performer |
 | Maxine Faulk | Madeleine Sherwood | Replacement Performer |
 | The Reverend T. Lawrence Shannon | Jon Cypher | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

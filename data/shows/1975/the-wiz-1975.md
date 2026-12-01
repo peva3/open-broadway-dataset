@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7892"
 title: "The Wiz"
 slug: "the-wiz-1975"
@@ -846,6 +846,7 @@ people:
       name: "Rodney Green"
       person_id: "95309"
       character: "Yellow Brick Road"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1174,6 +1175,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Toto | Westy | Replacement Performer |
 | Yellow Brick Road | Chuck Thorpe | Replacement Performer |
 | Yellow Brick Road | Rodney Green | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

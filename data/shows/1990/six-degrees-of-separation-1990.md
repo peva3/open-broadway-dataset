@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311564"
 title: "Six Degrees Of Separation"
 slug: "six-degrees-of-separation-1990"
@@ -484,6 +484,7 @@ people:
       name: "David Burke"
       person_id: "21573"
       character: "Rick; Trent"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-11-04"
@@ -994,6 +995,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kitty | Holly Barron | Replacement Performer |
 | Paul | Gregory Simmons | Replacement Performer |
 | Rick; Trent | David Burke | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

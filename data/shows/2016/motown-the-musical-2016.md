@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331416"
 title: "Motown the Musical"
 slug: "motown-the-musical-2016"
@@ -538,6 +538,7 @@ people:
       name: "Darius Crenshaw"
       person_id: "21276"
       character: "Swing; Marvin Gaye"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-07-17"
@@ -686,6 +687,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing; Marvin Gaye | Darius Crenshaw | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331297"
 title: "Spring Awakening"
 slug: "spring-awakening-2015"
@@ -575,6 +575,7 @@ people:
       name: "Ren"
       person_id: "92115"
       character: "Otto"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-09-13"
@@ -864,6 +865,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Otto | Ren | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

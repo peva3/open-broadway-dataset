@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323649"
 title: "Fifth of July"
 slug: "fifth-of-july-1980"
@@ -287,6 +287,7 @@ people:
       name: "Ben Siegler"
       person_id: "pbp-bensiegler"
       character: "Weston Hurley"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -488,6 +489,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sally Friedman | Edith Larkin | Replacement Performer |
 | Sally Friedman | Ruby Holbrook | Replacement Performer |
 | Weston Hurley | Ben Siegler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

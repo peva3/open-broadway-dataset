@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311554"
 title: "The Ritz"
 slug: "the-ritz-1975"
@@ -280,6 +280,7 @@ people:
       name: "June Gable"
       person_id: "61425"
       character: "Googie Gomez"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -421,6 +422,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gaetano Proclo | Stubby Kaye | Replacement Performer |
 | Gaetano Proclo | George Dzundza | Replacement Performer |
 | Googie Gomez | June Gable | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

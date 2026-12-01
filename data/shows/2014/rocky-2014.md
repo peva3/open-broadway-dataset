@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6929"
 title: "Rocky"
 slug: "rocky-2014"
@@ -842,6 +842,7 @@ people:
       name: "James Brown III"
       person_id: "51260"
       character: "Apollo Creed"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-02-16"
@@ -1197,6 +1198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Apollo Creed | James Brown III | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

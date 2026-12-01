@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322957"
 title: "Sunrise at Campobello"
 slug: "sunrise-at-campobello-1958"
@@ -416,6 +416,7 @@ people:
       name: "Win Forman"
       person_id: "111915"
       character: "Stretcher Bearer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -656,6 +657,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Miss Marguerite (Missy) LeHand; Eleanor Roosevelt | Michaele Myers | Replacement Performer |
 | Mrs. Sara Delano Roosevelt | Ann Shoemaker | Replacement Performer |
 | Stretcher Bearer | Win Forman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

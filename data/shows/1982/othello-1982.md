@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324314"
 title: "Othello"
 slug: "othello-1982"
@@ -373,6 +373,7 @@ people:
       name: "Stephen Markle"
       person_id: "101338"
       character: "Roderigo"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -537,6 +538,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cypriot; Servant to Brabantio; Bianca | Jana Schneider | Replacement Performer |
 | Gentleman of Cyprus; Officer; Senator; Servant to Brabantio; Duke of Venice | Edwin J McDonough | Replacement Performer |
 | Roderigo | Stephen Markle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

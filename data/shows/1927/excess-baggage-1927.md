@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322550"
 title: "Excess Baggage"
 slug: "excess-baggage-1927"
@@ -256,6 +256,10 @@ people:
       role: "Technical Director"
       name: "Edward Clarke Lilley"
       person_id: "27770"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John Boyle"
+      person_id: "56947"
     - department: "design"
       role: "costume designer"
       name: "Maison Simone"
@@ -280,6 +284,14 @@ people:
       role: "Costume Design"
       name: "Maison Simone"
       person_id: "71716"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jenkins"
+      person_id: "82315"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -290,6 +302,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +418,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -418,6 +435,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Boyle |
 | Director | Melville Burke |
 | Musical Staging | John Boyle |
 | Technical Director | Edward Clarke Lilley |
@@ -430,6 +448,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jenkins, Mahieu, Maison Simone |
+| Costume Designer | Jenkins, Mahieu |
 | Scenic Design | P Dodd Ackerman |
 | costume designer | Maison Simone |
 | scenic designer | P Dodd Ackerman |

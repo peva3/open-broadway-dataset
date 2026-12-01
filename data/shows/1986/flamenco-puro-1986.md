@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2917"
 title: "Flamenco Puro"
 slug: "flamenco-puro-1986"
@@ -288,6 +288,7 @@ people:
       person_id: "pbp-josemiguelcarmonanino"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -401,6 +402,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

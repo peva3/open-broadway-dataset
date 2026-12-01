@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7386"
 title: "Sunset Boulevard"
 slug: "sunset-boulevard-1994"
@@ -994,6 +994,7 @@ people:
       name: "John Hoshko"
       person_id: "57751"
       character: "Young Writer; Swing; 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-11-06"
@@ -1975,6 +1976,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Myron | Dale Hensley | Replacement Performer |
 | Norma Desmond | Alicia Irving | Replacement Performer |
 | Young Writer; Swing; 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer | John Hoshko | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

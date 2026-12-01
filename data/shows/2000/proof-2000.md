@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11530"
 title: "Proof"
 slug: "proof-2000"
@@ -318,6 +318,7 @@ people:
       name: "Baylen Thomas"
       person_id: "8704"
       character: "Hal"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-15"
@@ -1112,6 +1113,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hal | Stephen Kunken | Replacement Performer |
 | Hal | Brian Hutchison | Replacement Performer |
 | Hal | Baylen Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

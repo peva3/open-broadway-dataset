@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311582"
 title: "Crimes of the Heart"
 slug: "crimes-of-the-heart-1981"
@@ -256,6 +256,7 @@ people:
       name: "Tom Stechschulte"
       person_id: "105624"
       character: "Doc Porter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -432,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Barnette Lloyd; Doc Porter | Richard Cottrell | Replacement Performer |
 | Doc Porter | Tom Stechschulte | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

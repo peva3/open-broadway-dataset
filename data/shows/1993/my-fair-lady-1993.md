@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6145"
 title: "My Fair Lady"
 slug: "my-fair-lady-1993"
@@ -634,6 +634,7 @@ people:
       name: "Leslie Bell"
       person_id: "66655"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-11-28"
@@ -914,6 +915,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alfred P. Doolittle | Peter Schmitz | Replacement Performer |
 | Swing | Leslie Bell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

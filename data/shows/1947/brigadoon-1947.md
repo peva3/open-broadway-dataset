@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3687"
 title: "Brigadoon"
 slug: "brigadoon-1947"
@@ -654,6 +654,7 @@ people:
       name: "Hayes Gordon"
       person_id: "90507"
       character: "Sandy Dean"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -842,6 +843,10 @@ No understudies, standbys or swings recorded.
 | Angus McGuffie | Jules Racine | Replacement Performer |
 | Fiona MacLaren | Priscilla Gillette | Replacement Performer |
 | Sandy Dean | Hayes Gordon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

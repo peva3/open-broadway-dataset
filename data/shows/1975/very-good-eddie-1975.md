@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7716"
 title: "Very Good Eddie"
 slug: "very-good-eddie-1975"
@@ -359,6 +359,7 @@ people:
       name: "Jo Ann Cifala"
       person_id: "55794"
       character: "Miss Lily Pond"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -534,6 +535,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Miss Lily Pond | Jo Ann Cifala | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

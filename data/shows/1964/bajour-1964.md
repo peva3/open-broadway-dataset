@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3358"
 title: "Bajour"
 slug: "bajour-1964"
@@ -621,6 +621,7 @@ people:
       name: "Pierre Epstein"
       person_id: "90168"
       character: "The King of Newark"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -818,6 +819,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancer | Anna Marie Moylan | Replacement Performer |
 | Emily Kirsten | Virginia Martin | Replacement Performer |
 | The King of Newark | Pierre Epstein | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

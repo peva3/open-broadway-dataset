@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5455"
 title: "Kismet"
 slug: "kismet-1953"
@@ -977,6 +977,7 @@ people:
       name: "Mario Lamm"
       person_id: "73925"
       character: "Wazir's Guard"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1264,6 +1265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Wazir of Police | Earle MacVeigh | Replacement Performer |
 | Third Beggar | Ronnie Field | Replacement Performer |
 | Wazir's Guard | Mario Lamm | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

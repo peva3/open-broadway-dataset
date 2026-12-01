@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4173"
 title: "Dancin'"
 slug: "dancin-1978"
@@ -562,6 +562,7 @@ people:
       name: "Chet Walker"
       person_id: "17577"
       character: "Performer; Dance Alternate"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -831,6 +832,10 @@ No understudies, standbys or swings recorded.
 | Performer | Cliff de Raita | Replacement Performer |
 | Performer | Gail Mae Ferguson | Replacement Performer |
 | Performer; Dance Alternate | Chet Walker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5857"
 title: "Man of La Mancha"
 slug: "man-of-la-mancha-1965"
@@ -920,6 +920,7 @@ people:
       name: "Ralph Farnworth"
       person_id: "91056"
       character: "The Padre"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1248,6 +1249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Innkeeper | Paul Michael | Replacement Performer |
 | The Innkeeper | Shev Rodgers | Replacement Performer |
 | The Padre | Ralph Farnworth | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

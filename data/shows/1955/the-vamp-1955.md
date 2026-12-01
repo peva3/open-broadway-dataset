@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7700"
 title: "The Vamp"
 slug: "the-vamp-1955"
@@ -595,6 +595,7 @@ people:
       name: "Danny Scholl"
       person_id: "21203"
       character: "Dick Hicks"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -809,6 +810,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dick Hicks | Danny Scholl | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

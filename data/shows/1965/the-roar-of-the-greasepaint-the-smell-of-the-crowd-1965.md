@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6899"
 title: "The Roar of the Greasepaint - The Smell of the Crowd"
 slug: "the-roar-of-the-greasepaint-the-smell-of-the-crowd-1965"
@@ -351,6 +351,7 @@ people:
       name: "Shelley Payton"
       person_id: "pbp-shelleypayton"
       character: "Urchin"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -573,6 +574,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | The Girl | Lori Browne | Replacement Performer |
 | Urchin | Shelley Payton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

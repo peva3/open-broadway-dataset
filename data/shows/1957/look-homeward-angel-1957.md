@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322952"
 title: "Look Homeward Angel"
 slug: "look-homeward-angel-1957"
@@ -372,6 +372,7 @@ people:
       name: "Donald Hylan"
       person_id: "24278"
       character: "Will Pentland"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -623,6 +624,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Snowden | Anne Shropshire | Replacement Performer |
 | Tarkinton; Will Pentland | Eugene R Wood | Replacement Performer |
 | Will Pentland | Donald Hylan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

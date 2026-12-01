@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323452"
 title: "A Young Man's Fancy"
 slug: "a-young-man-s-fancy-1947"
@@ -198,6 +198,7 @@ people:
       name: "Donald Hastings"
       person_id: "24266"
       character: "Grilly"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -304,6 +305,10 @@ No understudies, standbys or swings recorded.
 | Boy Camper | Ronnie Smith | Replacement Performer |
 | Dorothy Bennett | Anne Britten | Replacement Performer |
 | Grilly | Donald Hastings | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

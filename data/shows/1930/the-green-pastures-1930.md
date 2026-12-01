@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2173"
 title: "The Green Pastures"
 slug: "the-green-pastures-1930"
@@ -851,6 +851,7 @@ people:
       name: "Colington Hayes"
       person_id: "19343"
       character: "Master of Ceremonies"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1051,6 +1052,10 @@ No understudies, standbys or swings recorded.
 | Gabriel | Sam Davis | Replacement Performer |
 | King's Favorite | Mabel Ridley | Replacement Performer |
 | Master of Ceremonies | Colington Hayes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

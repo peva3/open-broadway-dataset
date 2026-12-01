@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311732"
 title: "Peter Pan"
 slug: "peter-pan-1999"
@@ -491,6 +491,7 @@ people:
       name: "Hally McGehean"
       person_id: "42998"
       character: "Jane; Tootles"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-04-11"
@@ -766,6 +767,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Indian; Pirate | Christopher F Davis | Replacement Performer |
 | Indian; Pirate | Jeffrey J. Bateman | Replacement Performer |
 | Jane; Tootles | Hally McGehean | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

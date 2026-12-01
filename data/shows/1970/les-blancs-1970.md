@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321677"
 title: "Les Blancs"
 slug: "les-blancs-1970"
@@ -307,6 +307,7 @@ people:
       name: "Joan Derby"
       person_id: "55883"
       character: "Woman Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -467,6 +468,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Second African | William Ware | Replacement Performer |
 | Witch Doctor | Charles Moore | Replacement Performer |
 | Woman Dancer | Joan Derby | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

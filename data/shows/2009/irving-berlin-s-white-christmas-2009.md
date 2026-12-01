@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324690"
 title: "Irving Berlin's White Christmas"
 slug: "irving-berlin-s-white-christmas-2009"
@@ -596,6 +596,7 @@ people:
       name: "Stefanie Morse"
       person_id: "pbp-stefaniemorse"
       character: "Ensemble; Quintet Member; Tessie; Betty Haynes"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-11-15"
@@ -799,6 +800,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble; Quintet Member; Tessie; Betty Haynes | Stefanie Morse | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

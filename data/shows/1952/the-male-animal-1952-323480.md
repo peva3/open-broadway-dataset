@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323480"
 title: "The Male Animal"
 slug: "the-male-animal-1952"
@@ -228,6 +228,7 @@ people:
       name: "Regina Wallace"
       person_id: "92012"
       character: "Myrtle Keller"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -345,6 +346,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | "Nutsy" Miller | Gene Blakely | Replacement Performer |
 | Mrs. Blanche Damon | Dorothy Blackburn | Replacement Performer |
 | Myrtle Keller | Regina Wallace | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

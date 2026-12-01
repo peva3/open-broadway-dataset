@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312459"
 title: "Lightnin'"
 slug: "lightnin-1938"
@@ -270,6 +270,7 @@ people:
       name: "Malcolm Laing"
       person_id: "71770"
       character: "Rodney Harper"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -395,6 +396,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Liveryman | Myron Hirsch | Replacement Performer |
 | Rodney Harper | Malcolm Laing | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

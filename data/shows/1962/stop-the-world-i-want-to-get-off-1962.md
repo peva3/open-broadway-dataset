@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7319"
 title: "Stop the World - I Want to Get Off"
 slug: "stop-the-world-i-want-to-get-off-1962"
@@ -324,6 +324,7 @@ people:
       name: "Joseph Lamberta"
       person_id: "pbp-josephlamberta"
       character: "Member of the Chorus; Member of the Chorus"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -525,6 +526,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Member of the Chorus | Alice Borden | Replacement Performer |
 | Member of the Chorus | Carol Guilford | Replacement Performer |
 | Member of the Chorus; Member of the Chorus | Joseph Lamberta | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

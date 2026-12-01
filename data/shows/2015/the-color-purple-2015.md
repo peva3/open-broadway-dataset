@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331203"
 title: "The Color Purple"
 slug: "the-color-purple-2015"
@@ -564,6 +564,7 @@ people:
       name: "Angela Birchett"
       person_id: "pbp-angelabirchett"
       character: "Swing; Church Ladies"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-15"
@@ -1076,6 +1077,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pa; Mister | Kevin Mambo | Replacement Performer |
 | Swing; Adam; Bobby; Buster; Grady; Guard | J. Daughtry | Replacement Performer |
 | Swing; Church Ladies | Angela Birchett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

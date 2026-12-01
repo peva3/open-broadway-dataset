@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320474"
 title: "Music Hath Charms"
 slug: "music-hath-charms-1934"
@@ -624,6 +624,7 @@ people:
       name: "William Kent"
       person_id: "110986"
       character: "Senator Bellanqua"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -798,6 +799,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Senator Bellanqua | William Kent | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

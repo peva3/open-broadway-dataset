@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7216"
 title: "Smokey Joe's Cafe"
 slug: "smokey-joe-s-cafe-1995"
@@ -577,6 +577,7 @@ people:
       name: "Peggy Taphorn"
       person_id: "pbp-peggytaphorn"
       character: "Standby"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-02-12"
@@ -2106,6 +2107,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Standby | David Bedella | Replacement Performer |
 | Standby | Natasha Rennalls | Replacement Performer |
 | Standby | Peggy Taphorn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

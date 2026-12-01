@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323282"
 title: "Equus"
 slug: "equus-1974"
@@ -534,6 +534,7 @@ people:
       name: "Janet Sarno"
       person_id: "52940"
       character: "Nurse; Dora Strang; Hesther Saloman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -778,6 +779,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nurse | Catherine Byers | Replacement Performer |
 | Nurse | Dale Hodges | Replacement Performer |
 | Nurse; Dora Strang; Hesther Saloman | Janet Sarno | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

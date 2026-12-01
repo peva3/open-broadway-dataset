@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-camelot-2023-03-12"
 title: "Camelot"
 slug: "camelot-2023"
@@ -624,6 +624,7 @@ people:
       name: "Frank Viveros"
       person_id: "pbp-frankviveros"
       character: "Sir Castor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-12"
@@ -853,6 +854,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sir Castor | Nkrumah Gatling | Replacement Performer |
 | Sir Castor | Christian Mark Gibbs | Replacement Performer |
 | Sir Castor | Frank Viveros | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

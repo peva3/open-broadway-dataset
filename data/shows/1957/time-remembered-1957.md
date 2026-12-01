@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322949"
 title: "Time Remembered"
 slug: "time-remembered-1957"
@@ -296,6 +296,7 @@ people:
       name: "Stanley Grover"
       person_id: "100885"
       character: "The Taxi Driver"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -533,6 +534,10 @@ No understudies, standbys or swings recorded.
 | Ferdinand | Reuben Singer | Replacement Performer |
 | The Duchess of Pont-Au-Bronc | Cavada Humphrey | Replacement Performer |
 | The Taxi Driver | Stanley Grover | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

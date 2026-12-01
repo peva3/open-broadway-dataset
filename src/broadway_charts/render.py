@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from datetime import date
 
 from .grosses import BoxOffice
-from .obd import Person, Show, Theatre
+from .obd import GuestAppearance, Person, Show, Theatre
 from .roles import DEPARTMENTS, department
 from .tony import Award
 from .wikipedia import WikiMatch
@@ -102,6 +102,7 @@ def render_show(
     lines.extend(_cast_table(cast, people))
     lines.extend(_understudy_table(understudies, people))
     lines.extend(_replacement_table(replacements, people))
+    lines.extend(_guest_table(show.guests, people))
     for key in _DEPARTMENT_ORDER:
         lines.extend(_credit_table(key, other.get(key, []), people))
     lines.extend(_box_office_section(box_office))
@@ -191,7 +192,7 @@ def _front_matter(
     awards: list[Award],
 ) -> list[str]:
     data = {
-        "schema_version": 2,
+        "schema_version": 3,
         "id": _public_id(show.id),
         "title": show.title,
         "slug": file_slug(show),
@@ -265,6 +266,19 @@ def _front_matter(
                     "character": character,
                 }
                 for character, person_id, role in sorted(replacements)
+            ],
+            "guest_appearances": [
+                {
+                    "name": _name(people, guest.person_id) if guest.person_id else guest.name,
+                    "person_id": guest.person_id,
+                    "role": guest.role,
+                    "character": guest.character,
+                    "start": _iso(guest.start),
+                    "end": _iso(guest.end),
+                    "note": guest.note,
+                    "source": guest.source,
+                }
+                for guest in show.guests
             ],
         },
         "box_office": _box_office(box_office),
@@ -521,6 +535,34 @@ def _understudy_table(
     for character, person_id, role in sorted(understudies):
         lines.append(
             f"| {_cell(character)} | {_cell(_name(people, person_id))} | {_cell(role)} |"
+        )
+    lines.append("")
+    return lines
+
+
+def _guest_table(guests: tuple[GuestAppearance, ...], people: dict[str, Person]) -> list[str]:
+    lines = ["## Guest Appearances", ""]
+    if not guests:
+        lines.extend(["No guest appearances recorded.", ""])
+        return lines
+    lines.extend(
+        [
+            "Documented limited appearances only. Guests are not part of the principal "
+            "company and do not count toward the cast coverage of this production.",
+            "",
+            "| Date | Role | Performer | Character | Note | Source |",
+            "| --- | --- | --- | --- | --- | --- |",
+        ]
+    )
+    for guest in guests:
+        when = _iso(guest.start) or "unknown"
+        if guest.end and guest.end != guest.start:
+            when = f"{when} to {_iso(guest.end)}"
+        name = _name(people, guest.person_id) if guest.person_id else guest.name
+        source = f"[source]({guest.source})" if guest.source else ""
+        lines.append(
+            f"| {_cell(when)} | {_cell(guest.role)} | {_cell(name)} | "
+            f"{_cell(guest.character or '')} | {_cell(guest.note or '')} | {_cell(source)} |"
         )
     lines.append("")
     return lines

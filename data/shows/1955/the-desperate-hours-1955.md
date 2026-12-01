@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322897"
 title: "The Desperate Hours"
 slug: "the-desperate-hours-1955"
@@ -215,6 +215,7 @@ people:
       name: "Gene Blakely"
       person_id: "37902"
       character: "Harry Carson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -375,6 +376,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Harry Carson | Gene Blakely | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

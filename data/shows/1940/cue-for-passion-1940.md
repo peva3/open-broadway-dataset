@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320642"
 title: "Cue for Passion"
 slug: "cue-for-passion-1940"
@@ -298,6 +298,7 @@ people:
       name: "Scott Moore"
       person_id: "99028"
       character: "Detective"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -421,6 +422,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Detective | Scott Moore | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

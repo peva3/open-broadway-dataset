@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2985"
 title: "Jackie Mason: Politically Incorrect"
 slug: "jackie-mason-politically-incorrect-1994"
@@ -73,6 +73,7 @@ people:
       person_id: "24053"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-03-27"
@@ -456,6 +457,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

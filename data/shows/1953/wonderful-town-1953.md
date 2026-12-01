@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7910"
 title: "Wonderful Town"
 slug: "wonderful-town-1953"
@@ -711,6 +711,7 @@ people:
       name: "Patricia Wilkes"
       person_id: "87129"
       character: "Ruth Sherwood"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -989,6 +990,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Helen | Barbara Heath | Replacement Performer |
 | Hermit | Joe Layton | Replacement Performer |
 | Ruth Sherwood | Patricia Wilkes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

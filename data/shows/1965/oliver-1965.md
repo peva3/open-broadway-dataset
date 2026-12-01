@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6365"
 title: "Oliver!"
 slug: "oliver-1965"
@@ -578,6 +578,7 @@ people:
       name: "Eric White"
       person_id: "31286"
       character: "Workhouse Boy / Fagin's Gang"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -744,6 +745,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Workhouse Boy / Fagin's Gang | Eric White | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

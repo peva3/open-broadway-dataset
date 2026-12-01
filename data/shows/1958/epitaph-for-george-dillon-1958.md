@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321337"
 title: "Epitaph for George Dillon"
 slug: "epitaph-for-george-dillon-1958"
@@ -255,6 +255,7 @@ people:
       name: "William H Bassett"
       person_id: "110723"
       character: "Mr. Webb"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -374,6 +375,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Barney Evans; Percy Elliot | William Swetland | Replacement Performer |
 | Josie Elliot; Norah Elliot | Virginia Robinson | Replacement Performer |
 | Mr. Webb | William H Bassett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

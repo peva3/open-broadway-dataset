@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322946"
 title: "Compulsion"
 slug: "compulsion-1957"
@@ -495,6 +495,7 @@ people:
       name: "Elizabeth Hubbard"
       person_id: "29614"
       character: "Sandra Mannheimer; Third Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -668,6 +669,10 @@ No understudies, standbys or swings recorded.
 | Jonathan Wilk | Frank Conroy | Replacement Performer |
 | Ruth Goldenberg | Suzanne Pleshette | Replacement Performer |
 | Sandra Mannheimer; Third Girl | Elizabeth Hubbard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

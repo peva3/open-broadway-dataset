@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323551"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1975"
@@ -300,6 +300,7 @@ people:
       name: "Helen Harrelson"
       person_id: "45260"
       character: "Linda"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -438,6 +439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Linda | Helen Harrelson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

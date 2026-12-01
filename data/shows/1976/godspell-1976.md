@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4833"
 title: "Godspell"
 slug: "godspell-1976"
@@ -304,6 +304,7 @@ people:
       name: "Sonia Manzano"
       person_id: "pbp-soniamanzano"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -440,6 +441,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Jeremy Sage | Replacement Performer |
 | Performer | John-Ann Washington | Replacement Performer |
 | Performer | Sonia Manzano | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

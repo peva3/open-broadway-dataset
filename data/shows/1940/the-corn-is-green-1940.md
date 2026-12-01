@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322611"
 title: "The Corn Is Green"
 slug: "the-corn-is-green-1940"
@@ -335,6 +335,7 @@ people:
       name: "Lewis L Russell"
       person_id: "67036"
       character: "The Squire"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -468,6 +469,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Josephine Capel | Replacement Performer |
 | Ensemble | Julia Carlson | Replacement Performer |
 | The Squire | Lewis L Russell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

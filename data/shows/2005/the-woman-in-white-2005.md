@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7904"
 title: "The Woman in White"
 slug: "the-woman-in-white-2005"
@@ -705,6 +705,7 @@ people:
       name: "Jennifer Hope Wills"
       person_id: "pbp-jenniferhopewills"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-10-30"
@@ -951,6 +952,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Jennifer Hope Wills | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

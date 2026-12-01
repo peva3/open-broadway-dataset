@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-newyorknewyork-2023-03-26"
 title: "New York, New York"
 slug: "new-york-new-york-2023"
@@ -724,6 +724,7 @@ people:
       person_id: "30672"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-26"
@@ -1089,6 +1090,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

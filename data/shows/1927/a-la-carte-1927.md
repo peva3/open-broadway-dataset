@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3033"
 title: "A la Carte"
 slug: "a-la-carte-1927"
@@ -464,6 +464,10 @@ people:
       role: "lyricist"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Grant"
+      person_id: "16369"
     - department: "direction"
       role: "director (staging)"
       name: "George Kelly"
@@ -478,6 +482,10 @@ people:
       person_id: "104115"
     - department: "direction"
       role: "Staging"
+      name: "George Kelly"
+      person_id: "38959"
+    - department: "direction"
+      role: "Sketch Staging"
       name: "George Kelly"
       person_id: "38959"
     - department: "design"
@@ -498,6 +506,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -645,10 +654,15 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Orchestrator | Charles Grant |
 | composer/lyricist | Paul Lanin |
 | composer/lyricist (additional) | Joseph Bayer |
 | conductor | Milton Schwarzwald |
@@ -660,6 +674,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Sketch Staging | George Kelly |
 | Staging | George Kelly |
 | ballet staging | Theodore Bekefi |
 | dance/ensemble staging | Sam Rose |

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3729"
 title: "Bubbling Brown Sugar"
 slug: "bubbling-brown-sugar-1976"
@@ -582,6 +582,7 @@ people:
       name: "David Bryant"
       person_id: "pbp-davidbryant"
       character: "John Sage; Rusty"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -781,6 +782,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dance Alternate | Leona Johnson | Replacement Performer |
 | Dance Alternate | Martial Roumain | Replacement Performer |
 | John Sage; Rusty | David Bryant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

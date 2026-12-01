@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331414"
 title: "Bandstand"
 slug: "bandstand-2017"
@@ -719,6 +719,7 @@ people:
       name: "Ryan VanDenBoom"
       person_id: "97568"
       character: "Serviceman 1"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-04-02"
@@ -1030,6 +1031,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble; Jo | Carleigh Bettiol | Replacement Performer |
 | Serviceman 1 | Ryan VanDenBoom | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323425"
 title: "Outward Bound"
 slug: "outward-bound-1938"
@@ -152,6 +152,7 @@ people:
       name: "Harold Vermilyea"
       person_id: "43458"
       character: "Scrubby"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -261,6 +262,10 @@ No understudies, standbys or swings recorded.
 | Henry | John Cromwell | Replacement Performer |
 | Rev. William Duke | Kent Smith | Replacement Performer |
 | Scrubby | Harold Vermilyea | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

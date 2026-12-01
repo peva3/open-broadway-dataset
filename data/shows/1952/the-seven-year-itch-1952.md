@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321174"
 title: "The Seven Year Itch"
 slug: "the-seven-year-itch-1952"
@@ -197,6 +197,7 @@ people:
       name: "Paulette Girard"
       person_id: "88204"
       character: "Marie What-Ever-Her-Name-Was"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -328,6 +329,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Dr. Brubaker | Joseph Leon | Replacement Performer |
 | Marie What-Ever-Her-Name-Was | Paulette Girard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

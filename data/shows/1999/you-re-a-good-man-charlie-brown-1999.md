@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7962"
 title: "You're a Good Man, Charlie Brown"
 slug: "you-re-a-good-man-charlie-brown-1999"
@@ -337,6 +337,7 @@ people:
       person_id: "55387"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-01-24"
@@ -609,6 +610,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
 title: "for colored girls who have considered suicide/when the rainbow is enuf"
 slug: "for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-2022"
@@ -342,6 +342,7 @@ people:
       name: "McKenzie Frye"
       person_id: "pbp-mckenziefrye"
       character: "Lady in Yellow"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-03"
@@ -603,6 +604,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lady in Blue | Kala Ross | Replacement Performer |
 | Lady in Brown | Alexis Sims | Replacement Performer |
 | Lady in Yellow | McKenzie Frye | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

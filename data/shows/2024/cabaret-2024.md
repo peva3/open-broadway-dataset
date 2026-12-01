@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-cabaret-2024-04-07"
 title: "Cabaret"
 slug: "cabaret-2024"
@@ -988,6 +988,7 @@ people:
       name: "Katrina Yaukey"
       person_id: "62791"
       character: "Swing; Sally Bowles"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-04-07"
@@ -1711,6 +1712,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Fraulein Kost | Penny Ayn Maas | Replacement Performer |
 | Swing; Master of Ceremonies | Derek Isetti | Replacement Performer |
 | Swing; Sally Bowles | Katrina Yaukey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

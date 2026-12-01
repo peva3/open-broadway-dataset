@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3826"
 title: "Candide"
 slug: "candide-1974"
@@ -501,6 +501,7 @@ people:
       name: "Holly Shunaman"
       person_id: "pbp-hollyshunaman"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -771,6 +772,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Pangloss; Governor; Host; Sage; Voltaire | Charles Kimbrough | Replacement Performer |
 | Houri; Penitente; Whore | Lisa Wilkinson | Replacement Performer |
 | Swing | Holly Shunaman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323519"
 title: "The Front Page"
 slug: "the-front-page-1969"
@@ -548,6 +548,7 @@ people:
       name: "Bruce Blaine"
       person_id: "13128"
       character: "Sheriff Hartman; The Mayor; Woodenshoes Eichorn"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -708,6 +709,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | McCue; Schwartz | Robert Riesel | Replacement Performer |
 | Mollie Malloy; Mrs. Grant | Dody Goodman | Replacement Performer |
 | Sheriff Hartman; The Mayor; Woodenshoes Eichorn | Bruce Blaine | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

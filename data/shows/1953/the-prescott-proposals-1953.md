@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322861"
 title: "The Prescott Proposals"
 slug: "the-prescott-proposals-1953"
@@ -259,6 +259,7 @@ people:
       name: "John Leslie"
       person_id: "57978"
       character: "British Aide"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -373,6 +374,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | British Aide | John Leslie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

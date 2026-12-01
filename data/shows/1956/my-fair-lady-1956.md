@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6138"
 title: "My Fair Lady"
 slug: "my-fair-lady-1956"
@@ -1216,6 +1216,7 @@ people:
       name: "Ray Hyson"
       person_id: "91544"
       character: "Singing Ensemble; Third Cockney"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1699,6 +1700,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singing Ensemble | Regina Burger | Replacement Performer |
 | Singing Ensemble; Mrs. Hopkins | Helen Ahola | Replacement Performer |
 | Singing Ensemble; Third Cockney | Ray Hyson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

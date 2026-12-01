@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2454"
 title: "Seven Lively Arts"
 slug: "seven-lively-arts-1944"
@@ -915,6 +915,7 @@ people:
       name: "Charles Franklin Beck"
       person_id: "pbp-charlesfranklinbeck"
       character: "Page Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1129,6 +1130,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Page Boy | Donald Rose | Replacement Performer |
 | Page Boy | Jimmy Dutton | Replacement Performer |
 | Page Boy | Charles Franklin Beck | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2382"
 title: "Yokel Boy"
 slug: "yokel-boy-1939"
@@ -630,6 +630,7 @@ people:
       name: "Jessie Fullam"
       person_id: "pbp-jessiefullam"
       character: "Yokel Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -805,6 +806,10 @@ No understudies, standbys or swings recorded.
 | Yokel Girl | Peggy Conrad | Replacement Performer |
 | Yokel Girl | Bubbles Gordon | Replacement Performer |
 | Yokel Girl | Jessie Fullam | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

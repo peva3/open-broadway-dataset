@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3793"
 title: "Call Me Mister"
 slug: "call-me-mister-1946"
@@ -827,6 +827,7 @@ people:
       name: "Diane Marshe"
       person_id: "pbp-dianemarshe"
       character: "Canteen Girl; Underwear Model"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1028,6 +1029,10 @@ No understudies, standbys or swings recorded.
 | Applicant; Ex-G.I.; Sailor; Sales Clerk; The Boy's Mate | James Young | Replacement Performer |
 | Applicant; Sales Clerk; The Girl's Co-Worker; The Mother | Jessie Armor | Replacement Performer |
 | Canteen Girl; Underwear Model | Diane Marshe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

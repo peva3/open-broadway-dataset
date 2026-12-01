@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-astrangeloop-2022-04-17"
 title: "A Strange Loop"
 slug: "a-strange-loop-2022"
@@ -385,6 +385,7 @@ people:
       name: "Zachary A. Myers"
       person_id: "pbp-zacharyamyers"
       character: "Thought 1; Thought 2"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-17"
@@ -852,6 +853,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Thought 1; Thought 2 | Zachary A. Myers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3725"
 title: "Brooklyn"
 slug: "brooklyn-2004"
@@ -484,6 +484,7 @@ people:
       name: "Lee Morgan"
       person_id: "65683"
       character: "Taylor Collins"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-09-26"
@@ -804,6 +805,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Faith; Paradice | Romelda T. Benjamin | Replacement Performer |
 | Swing; Taylor Collins | Scott Foster | Replacement Performer |
 | Taylor Collins | Lee Morgan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

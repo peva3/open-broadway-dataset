@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323230"
 title: "Conduct Unbecoming"
 slug: "conduct-unbecoming-1970"
@@ -356,6 +356,7 @@ people:
       name: "Carl Jessop"
       person_id: "14309"
       character: "Waiter; Lt. Frank Hart"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -508,6 +509,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lal | Jean Hogan | Replacement Performer |
 | Lt. Richard Fothergill | Robert Murch | Replacement Performer |
 | Waiter; Lt. Frank Hart | Carl Jessop | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

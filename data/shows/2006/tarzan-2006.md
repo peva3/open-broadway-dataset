@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9948"
 title: "Tarzan"
 slug: "tarzan-2006"
@@ -901,6 +901,7 @@ people:
       name: "Kara Madrid"
       person_id: "61743"
       character: "Waterfall Ribbon Dancer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-03-26"
@@ -1437,6 +1438,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Michael James Scott | Replacement Performer |
 | Swing | Allison Thomas Lee | Replacement Performer |
 | Waterfall Ribbon Dancer | Kara Madrid | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322148"
 title: "Next Time I'll Sing to You"
 slug: "next-time-i-ll-sing-to-you-1974"
@@ -109,6 +109,7 @@ people:
       person_id: "89005"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -201,6 +202,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

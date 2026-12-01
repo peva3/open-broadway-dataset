@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320906"
 title: "The Wind Is Ninety"
 slug: "the-wind-is-ninety-1945"
@@ -207,6 +207,7 @@ people:
       name: "Bob Stevenson"
       person_id: "12159"
       character: "Soldier"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -315,6 +316,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Jimmy | Victor Vraz | Replacement Performer |
 | Soldier | Bob Stevenson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

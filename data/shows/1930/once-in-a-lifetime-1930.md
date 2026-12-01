@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315539"
 title: "Once in a Lifetime"
 slug: "once-in-a-lifetime-1930"
@@ -378,6 +378,7 @@ people:
       name: "Warner Bliss"
       person_id: "pbp-warnerbliss"
       character: "Miss Leigh's Chauffer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -520,6 +521,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | First Cameraman | Irving Morrow | Replacement Performer |
 | Miss Leigh's Chauffer | Warner Bliss | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

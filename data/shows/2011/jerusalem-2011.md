@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329902"
 title: "Jerusalem"
 slug: "jerusalem-2011"
@@ -419,6 +419,7 @@ people:
       name: "Michael Milligan"
       person_id: "78989"
       character: "Danny Whitworth; Frank Whitworth; Mr. Parsons"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-03"
@@ -743,6 +744,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Danny Whitworth; Frank Whitworth; Mr. Parsons | Michael Milligan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

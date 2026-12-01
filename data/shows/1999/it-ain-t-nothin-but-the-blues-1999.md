@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5258"
 title: "It Ain't Nothin' But the Blues"
 slug: "it-ain-t-nothin-but-the-blues-1999"
@@ -318,6 +318,7 @@ people:
       name: "Sean McCourt"
       person_id: "99152"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-04-25"
@@ -678,6 +679,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Ken Page | Replacement Performer |
 | Performer | Scott Wakefield | Replacement Performer |
 | Performer | Sean McCourt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

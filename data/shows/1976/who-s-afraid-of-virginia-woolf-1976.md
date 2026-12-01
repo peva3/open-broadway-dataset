@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323569"
 title: "Who's Afraid of Virginia Woolf?"
 slug: "who-s-afraid-of-virginia-woolf-1976"
@@ -173,6 +173,7 @@ people:
       person_id: "109591"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -311,6 +312,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

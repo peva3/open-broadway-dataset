@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322870"
 title: "Ondine"
 slug: "ondine-1954"
@@ -290,6 +290,7 @@ people:
       name: "Faith Burwell"
       person_id: "pbp-faithburwell"
       character: "Violante"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -479,6 +480,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Violante | Faith Burwell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

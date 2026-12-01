@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5574"
 title: "Li'l Abner"
 slug: "li-l-abner-1956"
@@ -763,6 +763,7 @@ people:
       name: "Jack Prince"
       person_id: "50573"
       character: "Marryin' Sam"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1003,6 +1004,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancer; Singer | Jack Leigh | Replacement Performer |
 | Ensemble | Carol Stevens | Replacement Performer |
 | Marryin' Sam | Jack Prince | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6010"
 title: "Michael Feinstein in Concert: Piano and Voice"
 slug: "michael-feinstein-in-concert-piano-and-voice-1990"
@@ -119,6 +119,7 @@ people:
       person_id: "13255"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-10-07"
@@ -227,6 +228,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

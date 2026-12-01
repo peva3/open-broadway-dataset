@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2560"
 title: "By the Beautiful Sea"
 slug: "by-the-beautiful-sea-1954"
@@ -661,6 +661,7 @@ people:
       name: "Frederic Downs"
       person_id: "36796"
       character: "The Barker; Carl Gibson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -840,6 +841,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singing Ensemble | Roberta Lee | Replacement Performer |
 | Singing Ensemble | Bernice Massi | Replacement Performer |
 | The Barker; Carl Gibson | Frederic Downs | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

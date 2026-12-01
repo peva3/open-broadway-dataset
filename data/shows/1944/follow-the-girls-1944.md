@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4604"
 title: "Follow the Girls"
 slug: "follow-the-girls-1944"
@@ -1074,6 +1074,7 @@ people:
       name: "William Rains"
       person_id: "pbp-williamrains"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1322,6 +1323,10 @@ No understudies, standbys or swings recorded.
 | Singer | Arthur Ulisse | Replacement Performer |
 | Singer | Jeffrey Clay | Replacement Performer |
 | Singer | William Rains | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

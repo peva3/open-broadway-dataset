@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314146"
 title: "The Barretts of Wimpole Street"
 slug: "the-barretts-of-wimpole-street-1931"
@@ -230,6 +230,7 @@ people:
       person_id: "37080"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -347,6 +348,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

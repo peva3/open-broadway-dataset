@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332978"
 title: "Oklahoma!"
 slug: "oklahoma-2019"
@@ -509,6 +509,7 @@ people:
       name: "Luke Marinkovich"
       person_id: "70169"
       character: "Ali Hakim; Jud Fry; Mike; Will Parker"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-24"
@@ -860,6 +861,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ado Annie; Gertie Cummings | Trista Dollison | Replacement Performer |
 | Ali Hakim; Jud Fry; Mike; Will Parker | Luke Marinkovich | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

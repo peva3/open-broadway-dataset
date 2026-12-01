@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321190"
 title: "A Pin to See the Peepshow"
 slug: "a-pin-to-see-the-peepshow-1953"
@@ -267,6 +267,7 @@ people:
       person_id: "65918"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -381,6 +382,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

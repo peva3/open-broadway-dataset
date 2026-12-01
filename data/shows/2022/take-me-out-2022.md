@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333123"
 title: "Take Me Out"
 slug: "take-me-out-2022"
@@ -312,6 +312,7 @@ people:
       name: "James Joseph O'Neil"
       person_id: "51722"
       character: "Mason Marzac; Skipper; William R. Danziger"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-13"
@@ -639,6 +640,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kippy Sunderstrom; Toddy Koovitz; Shane Mungitt | Daniel Fredrick | Replacement Performer |
 | Martinez; Rodriguez; Jason Chenier | Jose Espinosa | Replacement Performer |
 | Mason Marzac; Skipper; William R. Danziger | James Joseph O'Neil | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7184"
 title: "Singin' in the Rain"
 slug: "singin-in-the-rain-1985"
@@ -654,6 +654,7 @@ people:
       name: "Christina Saffran"
       person_id: "17876"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1101,6 +1102,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Nancy Hess | Replacement Performer |
 | Ensemble | Michael Graham | Replacement Performer |
 | Swing | Christina Saffran | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

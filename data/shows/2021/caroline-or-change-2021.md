@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333314"
 title: "Caroline, or Change"
 slug: "caroline-or-change-2021"
@@ -568,6 +568,7 @@ people:
       person_id: "pbp-adamwiggins"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-10-10"
@@ -821,6 +822,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

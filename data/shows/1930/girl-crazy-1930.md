@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4781"
 title: "Girl Crazy"
 slug: "girl-crazy-1930"
@@ -627,6 +627,7 @@ people:
       name: "Carleton Macy"
       person_id: "14458"
       character: "The Foursome"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -800,6 +801,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Foursome | Carleton Macy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

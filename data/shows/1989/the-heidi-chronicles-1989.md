@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323953"
 title: "The Heidi Chronicles"
 slug: "the-heidi-chronicles-1989"
@@ -368,6 +368,7 @@ people:
       name: "Brooke Adams"
       person_id: "13064"
       character: "Heidi Holland"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -587,6 +588,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly | Theresa McElwee | Replacement Performer |
 | Heidi Holland | Brooke Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

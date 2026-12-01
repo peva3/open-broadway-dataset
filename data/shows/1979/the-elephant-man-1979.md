@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323669"
 title: "The Elephant Man"
 slug: "the-elephant-man-1979"
@@ -455,6 +455,7 @@ people:
       name: "Judith Barcroft"
       person_id: "60669"
       character: "Mrs. Kendal"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -704,6 +705,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | John Merrick; London Policeman; Lord John; Pinhead Manager; Will | Munson Hicks | Replacement Performer |
 | Mrs. Kendal | Concetta Tomei | Replacement Performer |
 | Mrs. Kendal | Judith Barcroft | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

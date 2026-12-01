@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5363"
 title: "Joseph and the Amazing Technicolor Dreamcoat"
 slug: "joseph-and-the-amazing-technicolor-dreamcoat-1982"
@@ -596,6 +596,7 @@ people:
       name: "Michael Howell Deane"
       person_id: "pbp-michaelhowelldeane"
       character: "Swing; Jacob"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -859,6 +860,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Stephen Bourneuf | Replacement Performer |
 | Swing | Terri Homberg | Replacement Performer |
 | Swing; Jacob | Michael Howell Deane | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

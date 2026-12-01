@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331006"
 title: "The River"
 slug: "the-river-2014"
@@ -200,6 +200,7 @@ people:
       name: "Amanda Leigh Cobb"
       person_id: "4187"
       character: "The Woman"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-02"
@@ -371,6 +372,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Woman | Amanda Leigh Cobb | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

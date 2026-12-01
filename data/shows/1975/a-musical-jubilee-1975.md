@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2795"
 title: "A Musical Jubilee"
 slug: "a-musical-jubilee-1975"
@@ -494,6 +494,7 @@ people:
       name: "Tom Offt"
       person_id: "pbp-tomofft"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -629,6 +630,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Courtney Pledger | Replacement Performer |
 | Swing | Sharon Talbot | Replacement Performer |
 | Swing | Tom Offt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

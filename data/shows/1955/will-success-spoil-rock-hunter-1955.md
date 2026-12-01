@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322911"
 title: "Will Success Spoil Rock Hunter"
 slug: "will-success-spoil-rock-hunter-1955"
@@ -208,6 +208,7 @@ people:
       name: "Harold Gary"
       person_id: "43284"
       character: "Harry Kaye"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -321,6 +322,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Harry Kaye | Harold Gary | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

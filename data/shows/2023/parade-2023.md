@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-parade-2023-02-26"
 title: "Parade"
 slug: "parade-2023"
@@ -674,6 +674,7 @@ people:
       name: "Ross Lekites"
       person_id: "96402"
       character: "Swing; Luther Rosser/Mr. Peavy; Det. Starnes; Tom Watson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-02-26"
@@ -1021,6 +1022,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Officer Ivey; Mr. Turner | Harry Bouvy | Replacement Performer |
 | Swing; Luther Rosser/Mr. Peavy; Det. Starnes; Tom Watson | Ross Lekites | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

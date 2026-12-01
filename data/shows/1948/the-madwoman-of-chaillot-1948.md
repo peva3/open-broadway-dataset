@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322752"
 title: "The Madwoman of Chaillot"
 slug: "the-madwoman-of-chaillot-1948"
@@ -396,6 +396,7 @@ people:
       name: "Archie Smith"
       person_id: "6486"
       character: "The Deaf Mute"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -553,6 +554,10 @@ No understudies, standbys or swings recorded.
 | One of the Press Agents | Ralph Roberts | Replacement Performer |
 | One of the Press Agents; The Sewer-Man | Jacques Aubuchon | Replacement Performer |
 | The Deaf Mute | Archie Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

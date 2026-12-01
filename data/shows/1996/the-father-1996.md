@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324434"
 title: "The Father"
 slug: "the-father-1996"
@@ -252,6 +252,7 @@ people:
       name: "Jonathan Bray"
       person_id: "59101"
       character: "Doctor Ã–stermark; Nöjd; The Doctor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-12-17"
@@ -408,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Doctor Ã–stermark; Nöjd; The Doctor | Jonathan Bray | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

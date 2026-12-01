@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314047"
 title: "Abe Lincoln in Illinois"
 slug: "abe-lincoln-in-illinois-1938"
@@ -564,6 +564,7 @@ people:
       name: "Anne Stevenson"
       person_id: "5921"
       character: "The Lincolns' Maid"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -741,6 +742,10 @@ No understudies, standbys or swings recorded.
 | Sturveson | James Moore | Replacement Performer |
 | The Edwards' Maid | Augusta Dabney | Replacement Performer |
 | The Lincolns' Maid | Anne Stevenson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

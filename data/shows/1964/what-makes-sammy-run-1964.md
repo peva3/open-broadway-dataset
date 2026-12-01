@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7800"
 title: "What Makes Sammy Run?"
 slug: "what-makes-sammy-run-1964"
@@ -604,6 +604,7 @@ people:
       name: "Barbara Andrews"
       person_id: "8111"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -804,6 +805,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singing Ensemble | Kenny Adams | Replacement Performer |
 | Swing | Grant Lashley | Replacement Performer |
 | Swing | Barbara Andrews | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

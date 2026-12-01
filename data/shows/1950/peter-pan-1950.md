@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2537"
 title: "Peter Pan"
 slug: "peter-pan-1950"
@@ -503,6 +503,7 @@ people:
       name: "Alan Lumpkin"
       person_id: "pbp-alanlumpkin"
       character: "Noodles"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -657,6 +658,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | John Napoleon Darling | David Frank | Replacement Performer |
 | John Napoleon Darling | Barry Truex | Replacement Performer |
 | Noodles | Alan Lumpkin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

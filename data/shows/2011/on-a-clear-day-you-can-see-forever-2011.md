@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329808"
 title: "On A Clear Day You Can See Forever"
 slug: "on-a-clear-day-you-can-see-forever-2011"
@@ -655,6 +655,7 @@ people:
       person_id: "4419"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-11-13"
@@ -869,6 +870,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

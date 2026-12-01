@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322755"
 title: "Death of a Salesman"
 slug: "death-of-a-salesman-1949"
@@ -263,6 +263,7 @@ people:
       name: "Ann Driscoll"
       person_id: "5250"
       character: "Letta"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -475,6 +476,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Letta | Ann Driscoll | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

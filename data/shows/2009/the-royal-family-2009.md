@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324658"
 title: "The Royal Family"
 slug: "the-royal-family-2009"
@@ -425,6 +425,7 @@ people:
       name: "Joel Rooks"
       person_id: "56607"
       character: "Chauffeur; Jo; Oscar Wolfe"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-09-20"
@@ -689,6 +690,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Chauffeur; Jo; Oscar Wolfe | Joel Rooks | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

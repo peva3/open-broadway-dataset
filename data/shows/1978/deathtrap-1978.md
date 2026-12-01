@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323777"
 title: "Deathtrap"
 slug: "deathtrap-1978"
@@ -251,6 +251,7 @@ people:
       name: "Donald Barton"
       person_id: "24173"
       character: "Sidney Bruhl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -430,6 +431,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Clifford Anderson | Michael McBride | Replacement Performer |
 | Helga ten Dorp; Myra Bruhl | Patricia Guinan | Replacement Performer |
 | Sidney Bruhl | Donald Barton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

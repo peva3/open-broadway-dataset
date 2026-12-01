@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6412"
 title: "110 in the Shade"
 slug: "110-in-the-shade-1963"
@@ -566,6 +566,7 @@ people:
       name: "Dori Davis"
       person_id: "24593"
       character: "Hannah"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -782,6 +783,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hannah | Dori Davis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

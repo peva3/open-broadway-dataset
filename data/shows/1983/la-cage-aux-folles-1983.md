@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3777"
 title: "La Cage aux Folles"
 slug: "la-cage-aux-folles-1983"
@@ -729,6 +729,7 @@ people:
       name: "David Klatt"
       person_id: "pbp-davidklatt"
       character: "Swing; Etienne; M. Renaud; Pepe; Phaedra"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1685,6 +1686,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Keith Allen | Replacement Performer |
 | Swing | Spence Ford | Replacement Performer |
 | Swing; Etienne; M. Renaud; Pepe; Phaedra | David Klatt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

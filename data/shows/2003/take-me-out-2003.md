@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11503"
 title: "Take Me Out"
 slug: "take-me-out-2003"
@@ -370,6 +370,7 @@ people:
       name: "Anthony Joseph De Santis"
       person_id: "pbp-anthonyjosephdesantis"
       character: "Toddy Koovitz"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-02-09"
@@ -798,6 +799,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rodriguez/Policeman | Maximillian Alejandro | Replacement Performer |
 | Skipper/William R. Danziger | Don Sparks | Replacement Performer |
 | Toddy Koovitz | Anthony Joseph De Santis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

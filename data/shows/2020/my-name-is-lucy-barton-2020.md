@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333087"
 title: "My Name is Lucy Barton"
 slug: "my-name-is-lucy-barton-2020"
@@ -172,6 +172,7 @@ people:
       person_id: "pbp-kellylevy"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2020-01-05"
@@ -322,6 +323,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

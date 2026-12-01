@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322929"
 title: "Long Day's Journey Into Night"
 slug: "long-day-s-journey-into-night-1956"
@@ -186,6 +186,7 @@ people:
       name: "Lon Clark"
       person_id: "68461"
       character: "James Tyrone, Jr."
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -404,6 +405,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Edmund Tyrone | Richard Rust | Replacement Performer |
 | James Tyrone, Jr. | Lon Clark | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

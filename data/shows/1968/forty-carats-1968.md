@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323199"
 title: "Forty Carats"
 slug: "forty-carats-1968"
@@ -345,6 +345,7 @@ people:
       name: "Iva Withers"
       person_id: "49087"
       character: "Mrs. Margolin"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -492,6 +493,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maud Hayes | Eleanor Phelps | Replacement Performer |
 | Maud Hayes; Mrs. Adams; Mrs. Margolin | Violet Dunn | Replacement Performer |
 | Mrs. Margolin | Iva Withers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

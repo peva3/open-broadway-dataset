@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6973"
 title: "The Rothschilds"
 slug: "the-rothschilds-1970"
@@ -750,6 +750,7 @@ people:
       name: "Jason Howard"
       person_id: "53133"
       character: "Young Nathan Rothschild"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1096,6 +1097,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Jacob Rothschild | Howard Honig | Replacement Performer |
 | Young Jacob Rothschild | Paris Themmen | Replacement Performer |
 | Young Nathan Rothschild | Jason Howard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

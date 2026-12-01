@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4896"
 title: "The Grand Tour"
 slug: "the-grand-tour-1979"
@@ -540,6 +540,7 @@ people:
       name: "Roger Bigelow"
       person_id: "95354"
       character: "Swing Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -734,6 +735,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Mme. Bouffier | Lynne Charney | Replacement Performer |
 | Swing Dancer | Roger Bigelow | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331139"
 title: "Wolf Hall: Parts 1 & 2"
 slug: "wolf-hall-parts-1-2-2015"
@@ -603,6 +603,7 @@ people:
       person_id: "94036"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-22"
@@ -828,6 +829,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

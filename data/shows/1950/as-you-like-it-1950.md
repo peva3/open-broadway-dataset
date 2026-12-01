@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323465"
 title: "As You Like It"
 slug: "as-you-like-it-1950"
@@ -346,6 +346,7 @@ people:
       name: "Keith Palmer"
       person_id: "63008"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -470,6 +471,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Adam | Charles Hart | Replacement Performer |
 | Ensemble | Keith Palmer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

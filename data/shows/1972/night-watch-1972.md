@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321705"
 title: "Night Watch"
 slug: "night-watch-1972"
@@ -194,6 +194,7 @@ people:
       name: "Edward Winter"
       person_id: "28393"
       character: "John Wheeler"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -296,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | John Wheeler | Edward Winter | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

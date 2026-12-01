@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10521"
 title: "South Pacific"
 slug: "south-pacific-2008"
@@ -1267,6 +1267,7 @@ people:
       name: "Julie Foldesi"
       person_id: "61171"
       character: "Swing; Yeomen Herbert Quale; Ensign Dinah Murphy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-02"
@@ -2138,6 +2139,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Ensign Dinah Murphy | Jacqueline Bayne | Replacement Performer |
 | Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | Greg Roderick | Replacement Performer |
 | Swing; Yeomen Herbert Quale; Ensign Dinah Murphy | Julie Foldesi | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

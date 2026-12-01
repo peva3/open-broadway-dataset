@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2968"
 title: "Catskills on Broadway"
 slug: "catskills-on-broadway-1991"
@@ -174,6 +174,7 @@ people:
       name: "Julie Budd"
       person_id: "pbp-juliebudd"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-11-24"
@@ -559,6 +560,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Standby | Lenny Rush | Replacement Performer |
 | Understudy | Julie Budd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

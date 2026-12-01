@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320024"
 title: "Cherry Blossoms"
 slug: "cherry-blossoms-1927"
@@ -672,6 +672,10 @@ people:
       role: "Choreographer"
       name: "Ralph Reader"
       person_id: "91157"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -701,6 +705,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -876,6 +881,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -890,6 +899,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Michio Ito, Ralph Reader |
+| Director | Lew Morton |
 | Staging | Lew Morton |
 | choreographer | Ralph Reader |
 | director (staging) | Lew Morton |

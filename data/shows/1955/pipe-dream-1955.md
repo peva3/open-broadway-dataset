@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6650"
 title: "Pipe Dream"
 slug: "pipe-dream-1955"
@@ -485,6 +485,7 @@ people:
       name: "Patricia Wilson"
       person_id: "87130"
       character: "Suzy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -808,6 +809,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Red; Ray Busch | Donald Blackey | Replacement Performer |
 | Sonny Boy | Kazimir Kokic | Replacement Performer |
 | Suzy | Patricia Wilson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

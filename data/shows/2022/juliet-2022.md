@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-juliet-2022-10-30"
 title: "& Juliet"
 slug: "juliet-2022"
@@ -974,6 +974,7 @@ people:
       name: "Romy Vuksan"
       person_id: "pbp-romyvuksan"
       character: "Viola; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-30"
@@ -2370,6 +2371,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Titania; Swing | Ava Noble | Replacement Performer |
 | Tooley; Swing | Kenneth Onesimus Goubran | Replacement Performer |
 | Viola; Swing | Romy Vuksan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330871"
 title: "The Cripple of Inishmaan"
 slug: "the-cripple-of-inishmaan-2014"
@@ -296,6 +296,7 @@ people:
       name: "Stephen Rowe"
       person_id: "101391"
       character: "Doctor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-04-13"
@@ -577,6 +578,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Doctor | Stephen Rowe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

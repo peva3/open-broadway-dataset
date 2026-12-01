@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323190"
 title: "The Great White Hope"
 slug: "the-great-white-hope-1968"
@@ -1073,6 +1073,7 @@ people:
       name: "Edd K Gasper"
       person_id: "26676"
       character: "Trainer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1361,6 +1362,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Deputy; Detective; Fight Fan; Roller; Cap'n Dan | Ned Beatty | Replacement Performer |
 | Drummer; Jack's Friend; Mourner; Rudy's Teammate; Young Negro | Nathan George | Replacement Performer |
 | Trainer | Edd K Gasper | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

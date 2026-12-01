@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6516"
 title: "Panama Hattie"
 slug: "panama-hattie-1940"
@@ -607,6 +607,7 @@ people:
       name: "Lucita"
       person_id: "pbp-lucita"
       character: "Mrs. Gonzales"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -777,6 +778,10 @@ No understudies, standbys or swings recorded.
 | Mike | Charles King | Replacement Performer |
 | Mildred Hunter | Lynne Carter | Replacement Performer |
 | Mrs. Gonzales | Lucita | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

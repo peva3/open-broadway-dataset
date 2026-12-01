@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330869"
 title: "On The Town"
 slug: "on-the-town-2014"
@@ -974,6 +974,7 @@ people:
       name: "Kevin Worley"
       person_id: "63730"
       character: "Swing; Chip; Figment; Judge Pitkin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-21"
@@ -1475,6 +1476,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lucy Schmeeler | Holly Ann Butler | Replacement Performer |
 | Swing | David Alvarez | Replacement Performer |
 | Swing; Chip; Figment; Judge Pitkin | Kevin Worley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

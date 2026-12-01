@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323766"
 title: "Come Back to the 5 & Dime Jimmy Dean, Jimmy Dean"
 slug: "come-back-to-the-5-dime-jimmy-dean-jimmy-dean-1982"
@@ -232,6 +232,7 @@ people:
       person_id: "56967"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -335,6 +336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

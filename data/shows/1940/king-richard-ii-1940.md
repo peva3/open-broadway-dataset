@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323427"
 title: "King Richard II"
 slug: "king-richard-ii-1940"
@@ -370,6 +370,7 @@ people:
       name: "Izetta Jewel"
       person_id: "49204"
       character: "Lady attending on the Queen"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -497,6 +498,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lady attending on the Queen | Izetta Jewel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

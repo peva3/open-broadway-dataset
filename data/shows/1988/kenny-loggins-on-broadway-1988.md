@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322226"
 title: "Kenny Loggins on Broadway"
 slug: "kenny-loggins-on-broadway-1988"
@@ -96,6 +96,7 @@ people:
       person_id: "72051"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -185,6 +186,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

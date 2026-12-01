@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6624"
 title: "The Phantom of the Opera"
 slug: "the-phantom-of-the-opera-1988"
@@ -3182,6 +3182,7 @@ people:
       name: "Satomi Hofmann"
       person_id: "98859"
       character: "Wardrobe Mistress; Confidante; Spanish Lady (\"Don Juan Triumphant\"); Page; Carlotta Guidicelli; Madame Giry"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-01-10"
@@ -12667,6 +12668,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Phantom of the Opera | Tim Martin Gleason | Replacement Performer |
 | Wardrobe Mistress/Confidante ("Il Muto"); Carlotta Guidicelli | Michele McConnell | Replacement Performer |
 | Wardrobe Mistress; Confidante; Spanish Lady ("Don Juan Triumphant"); Page; Carlotta Guidicelli; Madame Giry | Satomi Hofmann | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

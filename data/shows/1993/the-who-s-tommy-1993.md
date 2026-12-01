@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7588"
 title: "The Who's Tommy"
 slug: "the-who-s-tommy-1993"
@@ -1008,6 +1008,7 @@ people:
       name: "Peter Ermides"
       person_id: "pbp-peterermides"
       character: "Swing; Cousin Kevin; Tommy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-04-04"
@@ -1944,6 +1945,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Captain Walker | Steve Dahlem | Replacement Performer |
 | Swing; Cousin Kevin | Troy Myers | Replacement Performer |
 | Swing; Cousin Kevin; Tommy | Peter Ermides | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

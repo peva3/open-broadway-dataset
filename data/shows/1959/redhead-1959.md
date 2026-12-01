@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6852"
 title: "Redhead"
 slug: "redhead-1959"
@@ -611,6 +611,7 @@ people:
       name: "Michael McAloney"
       person_id: "78951"
       character: "Sir Charles Willingham"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -905,6 +906,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Pat McEnnis | Replacement Performer |
 | Singer; The Tenor | David Williams | Replacement Performer |
 | Sir Charles Willingham | Michael McAloney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

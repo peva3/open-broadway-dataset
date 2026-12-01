@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329661"
 title: "Come Fly Away"
 slug: "come-fly-away-2010"
@@ -715,6 +715,7 @@ people:
       name: "Mark Myars"
       person_id: "74743"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-07"
@@ -1025,6 +1026,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Mark Myars | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

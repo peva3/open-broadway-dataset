@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318438"
 title: "Celebrity"
 slug: "celebrity-1927"
@@ -140,6 +140,10 @@ people:
       role: "Staging"
       name: "Edward Goodman"
       person_id: "27920"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Goodman"
+      person_id: "27920"
   producers:
     - role: "producer"
       name: "Paul Streger"
@@ -153,6 +157,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -257,6 +262,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Goodman |
 | Staging | Edward Goodman |
 | director (staging) | Edward Goodman |
 

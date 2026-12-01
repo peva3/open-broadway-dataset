@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8300"
 title: "Oh! Calcutta!"
 slug: "oh-calcutta-1969"
@@ -379,6 +379,7 @@ people:
       name: "Ellie Smith"
       person_id: "30041"
       character: "All Women"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -513,6 +514,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | All Men | Ray Edelstein | Replacement Performer |
 | All Women | Ellie Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

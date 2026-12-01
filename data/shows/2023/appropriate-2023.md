@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-appropriate-2023-12-03"
 title: "Appropriate"
 slug: "appropriate-2023"
@@ -344,6 +344,7 @@ people:
       name: "Tina Benko"
       person_id: "105120"
       character: "Toni; Rachael; Toni"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-12-03"
@@ -712,6 +713,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bo | Alex Mickiewicz | Replacement Performer |
 | Rachael; Rachael; Toni | Diane Davis | Replacement Performer |
 | Toni; Rachael; Toni | Tina Benko | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

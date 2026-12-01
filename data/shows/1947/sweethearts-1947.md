@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7444"
 title: "Sweethearts"
 slug: "sweethearts-1947"
@@ -687,6 +687,7 @@ people:
       name: "Wilbur Nelson"
       person_id: "pbp-wilburnelson"
       character: "Singing Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -865,6 +866,10 @@ No understudies, standbys or swings recorded.
 | Hans | Ken Arnold | Replacement Performer |
 | Singing Boy | Arnold Knippenburg | Replacement Performer |
 | Singing Boy | Wilbur Nelson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

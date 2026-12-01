@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4491"
 title: "Fiddler on the Roof"
 slug: "fiddler-on-the-roof-1981"
@@ -710,6 +710,7 @@ people:
       name: "Lawrence Leritz"
       person_id: "65339"
       character: "Ensemble; Yussel; Motel"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -899,6 +900,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble; Fyedka | Steven Minning | Replacement Performer |
 | Ensemble; Yussel; Motel | Lawrence Leritz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

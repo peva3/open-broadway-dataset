@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10474"
 title: "Billy Elliot"
 slug: "billy-elliot-2008"
@@ -1323,6 +1323,7 @@ people:
       name: "Jacob Clemente"
       person_id: "pbp-jacobclemente"
       character: "Tall Boy/Posh Boy; Tall Boy/Posh Boy; Michael"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1785,6 +1786,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tall Boy/Posh Boy; Michael | Ben Cook | Replacement Performer |
 | Tall Boy/Posh Boy; Michael | Kylend Hetherington | Replacement Performer |
 | Tall Boy/Posh Boy; Tall Boy/Posh Boy; Michael | Jacob Clemente | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5227"
 title: "Into the Woods"
 slug: "into-the-woods-2002"
@@ -747,6 +747,7 @@ people:
       name: "Danielle Huben"
       person_id: "pbp-daniellehuben"
       character: "Rapunzel"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-04-14"
@@ -1234,6 +1235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cinderella's Stepmother; Grandmother; Jack's Mother | Joy Franz | Replacement Performer |
 | Cinderella; Florinda; Little Red Riding Hood; Lucinda; Rapunzel | Alison Walla | Replacement Performer |
 | Rapunzel | Danielle Huben | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

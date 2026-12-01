@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332229"
 title: "The Boys in the Band"
 slug: "the-boys-in-the-band-2018"
@@ -209,6 +209,7 @@ people:
       name: "David Turner"
       person_id: "22366"
       character: "Emory; Harold; Michael"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-05-06"
@@ -425,6 +426,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Emory; Harold; Michael | David Turner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

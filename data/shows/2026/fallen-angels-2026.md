@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-fallenangels-2026-03-29"
 title: "Fallen Angels"
 slug: "fallen-angels-2026"
@@ -208,6 +208,7 @@ people:
       person_id: "pbp-dorajanetrenbeath"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
@@ -438,6 +439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

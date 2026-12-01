@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322758"
 title: "Detective Story"
 slug: "detective-story-1949"
@@ -342,6 +342,7 @@ people:
       name: "Lydia Clarke"
       person_id: "pbp-lydiaclarke"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -478,6 +479,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Performer | Lydia Clarke | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331410"
 title: "Disaster!"
 slug: "disaster-2016"
@@ -469,6 +469,7 @@ people:
       name: "Manoel Felciano"
       person_id: "71887"
       character: "Workman #2; Taxi Driver; Wealthy Man; Tony"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-02-14"
@@ -684,6 +685,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Wealthy Woman | Olivia Phillip | Replacement Performer |
 | Workman #1; Chef | Travis Kent | Replacement Performer |
 | Workman #2; Taxi Driver; Wealthy Man; Tony | Manoel Felciano | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315989"
 title: "King Richard II"
 slug: "king-richard-ii-1937"
@@ -446,6 +446,7 @@ people:
       name: "Vernon Crane"
       person_id: "106995"
       character: "Servant to Exton"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -589,6 +590,10 @@ No understudies, standbys or swings recorded.
 | Keeper of the Prison | Wesley Addy | Replacement Performer |
 | Lady Attending on the Queen | Jessie Dimond | Replacement Performer |
 | Servant to Exton | Vernon Crane | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

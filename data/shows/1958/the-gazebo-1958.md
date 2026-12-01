@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322976"
 title: "The Gazebo"
 slug: "the-gazebo-1958"
@@ -240,6 +240,7 @@ people:
       name: "Kim McArdle"
       person_id: "pbp-kimmcardle"
       character: "Nell Nash"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -358,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jenkins | Joseph Leon | Replacement Performer |
 | Mathilda | Lulu Bates | Replacement Performer |
 | Nell Nash | Kim McArdle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

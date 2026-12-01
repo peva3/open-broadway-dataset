@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2768"
 title: "Seesaw"
 slug: "seesaw-1973"
@@ -681,6 +681,7 @@ people:
       name: "David Craig Moskin"
       person_id: "21642"
       character: "Julio Gonzales"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -961,6 +962,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jerry Ryan | John Gavin | Replacement Performer |
 | Jerry Ryan | John V. Lindsay | Replacement Performer |
 | Julio Gonzales | David Craig Moskin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

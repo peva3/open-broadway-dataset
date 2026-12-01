@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2729"
 title: "Canterbury Tales"
 slug: "canterbury-tales-1969"
@@ -657,6 +657,7 @@ people:
       name: "Mary Jo Catlett"
       person_id: "75922"
       character: "Wife of Bath"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -890,6 +891,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Duenna; Miller's Wife; Nun | Eleanor Bergquist | Replacement Performer |
 | Knight | Leon Shaw | Replacement Performer |
 | Wife of Bath | Mary Jo Catlett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

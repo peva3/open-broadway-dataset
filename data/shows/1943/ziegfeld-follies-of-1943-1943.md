@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7997"
 title: "Ziegfeld Follies of 1943"
 slug: "ziegfeld-follies-of-1943-1943"
@@ -1191,6 +1191,7 @@ people:
       name: "Irene Christie"
       person_id: "pbp-irenechristie"
       character: "Ziegfeld Follies Show Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1443,6 +1444,10 @@ No understudies, standbys or swings recorded.
 | Ziegfeld Follies Show Girl | Mary Alice Bingham | Replacement Performer |
 | Ziegfeld Follies Show Girl | Norma Amigo | Replacement Performer |
 | Ziegfeld Follies Show Girl | Irene Christie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

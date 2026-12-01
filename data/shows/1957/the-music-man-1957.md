@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6128"
 title: "The Music Man"
 slug: "the-music-man-1957"
@@ -817,6 +817,7 @@ people:
       name: "Joan Bowman"
       person_id: "55839"
       character: "Zaneeta Shinn; Zaneeta Shinn"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1172,6 +1173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Winthrop Paroo | Paul O'Keefe | Replacement Performer |
 | Zaneeta Shinn | Lynda Lynch | Replacement Performer |
 | Zaneeta Shinn; Zaneeta Shinn | Joan Bowman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

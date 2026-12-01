@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330110"
 title: "Jesus Christ Superstar"
 slug: "jesus-christ-superstar-2012"
@@ -673,6 +673,7 @@ people:
       name: "Leo Ash Evens"
       person_id: "66032"
       character: "Phillip/Soldier with Bullwhip"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-03-04"
@@ -936,6 +937,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Phillip/Soldier with Bullwhip | Leo Ash Evens | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

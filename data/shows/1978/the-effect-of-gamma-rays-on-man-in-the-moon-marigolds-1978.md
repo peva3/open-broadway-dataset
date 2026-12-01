@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323368"
 title: "The Effect of Gamma Rays on Man-in-the-Moon Marigolds"
 slug: "the-effect-of-gamma-rays-on-man-in-the-moon-marigolds-1978"
@@ -152,6 +152,7 @@ people:
       person_id: "83035"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -253,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

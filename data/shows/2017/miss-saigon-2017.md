@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331633"
 title: "Miss Saigon"
 slug: "miss-saigon-2017"
@@ -946,6 +946,7 @@ people:
       name: "Marcus Choi"
       person_id: "72220"
       character: "Vietnamese Army Soldier; The Engineer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-05"
@@ -1405,6 +1406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tam | Elie Rapada | Replacement Performer |
 | Thuy | Paul HeeSang Miller | Replacement Performer |
 | Vietnamese Army Soldier; The Engineer | Marcus Choi | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

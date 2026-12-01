@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2387"
 title: "Banjo Eyes"
 slug: "banjo-eyes-1941"
@@ -688,6 +688,7 @@ people:
       name: "Harry Boersma"
       person_id: "pbp-harryboersma"
       character: "Quartet Member"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -864,6 +865,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Quartet Member | Harry Boersma | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

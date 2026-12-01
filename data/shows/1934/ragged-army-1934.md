@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317905"
 title: "Ragged Army"
 slug: "ragged-army-1934"
@@ -201,6 +201,7 @@ people:
       name: "Philip Van Zant"
       person_id: "89868"
       character: "Malachi Tripp"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -311,6 +312,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Malachi Tripp | Philip Van Zant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

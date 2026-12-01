@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331376"
 title: "Waitress"
 slug: "waitress-2016"
@@ -985,6 +985,7 @@ people:
       name: "Geoffrey Kidwell"
       person_id: "pbp-geoffreykidwell"
       character: "Swing; Ogie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-27"
@@ -2330,6 +2331,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Dawn; Jenna | Emily Koch | Replacement Performer |
 | Swing; Dr. Pomatter; Earl; Ogie | Brandon Kalm | Replacement Performer |
 | Swing; Ogie | Geoffrey Kidwell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7373"
 title: "Sunday in the Park with George"
 slug: "sunday-in-the-park-with-george-1984"
@@ -675,6 +675,7 @@ people:
       name: "Joanna Glushak"
       person_id: "56083"
       character: "Waitress"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1085,6 +1086,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer; George, an artist (Act I); George, an artist (Act II); Lee Randolph; Mr. | David Bryant | Replacement Performer |
 | Waitress | Sue Anne Gershenson | Replacement Performer |
 | Waitress | Joanna Glushak | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

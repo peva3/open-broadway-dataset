@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3304"
 title: "Aspects of Love"
 slug: "aspects-of-love-1990"
@@ -699,6 +699,7 @@ people:
       name: "R F Daley"
       person_id: "90656"
       character: "Marcel Richard"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-03-25"
@@ -1196,6 +1197,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Marcel Richard | R F Daley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

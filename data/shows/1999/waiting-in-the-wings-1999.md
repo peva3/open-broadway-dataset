@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311865"
 title: "Waiting in the Wings"
 slug: "waiting-in-the-wings-1999"
@@ -352,6 +352,7 @@ people:
       name: "Patricia O’Connell"
       person_id: "87078"
       character: "Bonita Belgrave; Cora Clarke; May Davenport"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-12-05"
@@ -631,6 +632,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bonita Belgrave; Cora Clarke; May Davenport | Patricia O’Connell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

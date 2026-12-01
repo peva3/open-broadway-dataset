@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324622"
 title: "Spider-Man Turn Off the Dark"
 slug: "spider-man-turn-off-the-dark-2011"
@@ -1542,6 +1542,7 @@ people:
       name: "Emmanuel Brown"
       person_id: "30931"
       character: "Trainer; Ensemble; Kraven the Hunter; Meeks; Electro; Kraven the Hunter; Kong; Meeks"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-17"
@@ -2539,6 +2540,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Trainer | Dollar Tan | Replacement Performer |
 | Trainer | Kevin Aubin | Replacement Performer |
 | Trainer; Ensemble; Kraven the Hunter; Meeks; Electro; Kraven the Hunter; Kong; Meeks | Emmanuel Brown | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

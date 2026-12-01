@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322764"
 title: "That Lady"
 slug: "that-lady-1949"
@@ -197,6 +197,7 @@ people:
       name: "Richard Sterling"
       person_id: "93168"
       character: "A Doctor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -304,6 +305,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Doctor | Richard Sterling | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

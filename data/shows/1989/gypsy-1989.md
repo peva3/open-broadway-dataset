@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4946"
 title: "Gypsy"
 slug: "gypsy-1989"
@@ -814,6 +814,7 @@ people:
       name: "Craig Waletzko"
       person_id: "20004"
       character: "Tulsa"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-10-29"
@@ -1451,6 +1452,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Laurie Crochet | Replacement Performer |
 | Swing | George Smyros | Replacement Performer |
 | Tulsa | Craig Waletzko | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

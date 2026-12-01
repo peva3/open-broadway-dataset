@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329764"
 title: "The Importance of Being Earnest"
 slug: "the-importance-of-being-earnest-2011"
@@ -391,6 +391,7 @@ people:
       name: "Jeff Hayenga"
       person_id: "54182"
       character: "Lane; Merriman; Rev. Canon Chasuble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-12-19"
@@ -701,6 +702,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Algernon Moncrieff; John Worthing; Servant | Richard Gallagher | Replacement Performer |
 | Lane; Merriman; Rev. Canon Chasuble | Jeff Hayenga | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

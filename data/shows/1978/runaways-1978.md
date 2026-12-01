@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2835"
 title: "Runaways"
 slug: "runaways-1978"
@@ -470,6 +470,7 @@ people:
       name: "Timothy Britten Parker"
       person_id: "105037"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -685,6 +686,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Chorus | Kenya Brome | Replacement Performer |
 | Understudy | Timothy Britten Parker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

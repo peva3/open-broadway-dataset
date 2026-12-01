@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3090"
 title: "Ain't Supposed to Die a Natural Death"
 slug: "ain-t-supposed-to-die-a-natural-death-1971"
@@ -257,6 +257,7 @@ people:
       name: "Charles Adu"
       person_id: "pbp-charlesadu"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -482,6 +483,10 @@ No understudies, standbys or swings recorded.
 | Performer | Cecelia Norfleet | Replacement Performer |
 | Performer | Phylicia Rashad | Replacement Performer |
 | Performer | Charles Adu | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

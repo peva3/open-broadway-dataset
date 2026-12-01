@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320041"
 title: "Merry-Go-Round"
 slug: "merry-go-round-1927"
@@ -486,6 +486,10 @@ people:
       role: "Choreographer"
       name: "Raymond Midgley"
       person_id: "91765"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Dinehart"
+      person_id: "1800"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
@@ -512,6 +516,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -661,6 +666,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -674,6 +683,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Raymond Midgley, Walt Kuhn |
+| Director | Alan Dinehart |
 | Staging | Alan Dinehart |
 | choreographer | Raymond Midgley |
 | director (staging) | Allan Dinehart |

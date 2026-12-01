@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316532"
 title: "Katy Did"
 slug: "katy-did-1927"
@@ -105,6 +105,10 @@ people:
       role: "Staging"
       name: "Oscar Eagle"
       person_id: "86217"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Eagle"
+      person_id: "86217"
   producers:
     - role: "producer"
       name: "Edward Whiteside"
@@ -118,6 +122,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -216,6 +221,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,6 +233,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Eagle |
 | Staging | Oscar Eagle |
 | director (staging) | Oscar Eagle |
 

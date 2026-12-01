@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7486"
 title: "Teddy & Alice"
 slug: "teddy-alice-1987"
@@ -586,6 +586,7 @@ people:
       name: "Andrew Harrison Leeds"
       person_id: "4716"
       character: "Quentin Roosevelt"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -739,6 +740,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Quentin Roosevelt | Andrew Harrison Leeds | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

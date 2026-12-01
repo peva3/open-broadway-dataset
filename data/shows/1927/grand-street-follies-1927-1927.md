@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320040"
 title: "Grand Street Follies [1927]"
 slug: "grand-street-follies-1927-1927"
@@ -275,6 +275,14 @@ people:
       role: "Staging"
       name: "Playhouse Repertory Co"
       person_id: "90250"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
+    - department: "direction"
+      role: "Director"
+      name: "The Neighborhood Playhouse"
+      person_id: "103853"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
@@ -287,6 +295,10 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "Producer"
       name: "Playhouse Repertory Co"
@@ -294,6 +306,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -414,6 +427,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -426,6 +443,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan, The Neighborhood Playhouse |
 | Staging | Agnes Morgan, Playhouse Repertory Co |
 | director (staging) | The Neighborhood Playhouse |
 
@@ -434,6 +452,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 

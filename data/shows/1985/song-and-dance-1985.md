@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7243"
 title: "Song and Dance"
 slug: "song-and-dance-1985"
@@ -436,6 +436,7 @@ people:
       name: "Buddy Balou"
       person_id: "13404"
       character: "Joe"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-09-08"
@@ -883,6 +884,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Single; Woman; Woman in Blue | Lynne Savage | Replacement Performer |
 | A customer; A man from the streets; Man | Jackie Patterson | Replacement Performer |
 | Joe | Buddy Balou | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

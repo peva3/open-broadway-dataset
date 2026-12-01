@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314118"
 title: "Three and One"
 slug: "three-and-one-1933"
@@ -126,6 +126,7 @@ people:
       name: "Raymond Bramley"
       person_id: "91677"
       character: "Mathard"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -223,6 +224,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mathard | Raymond Bramley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

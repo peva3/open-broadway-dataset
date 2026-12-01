@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6476"
 title: "Pacific Overtures"
 slug: "pacific-overtures-1976"
@@ -568,6 +568,7 @@ people:
       name: "Simeon Den"
       person_id: "100259"
       character: "Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -874,6 +875,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Girl | Simeon Den | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

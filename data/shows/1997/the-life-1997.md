@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5584"
 title: "The Life"
 slug: "the-life-1997"
@@ -687,6 +687,7 @@ people:
       name: "Carla Renata"
       person_id: "pbp-carlarenata"
       character: "Swing; Sonja"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-04-13"
@@ -1324,6 +1325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Queen | Heather Brown | Replacement Performer |
 | Shatellia; Slick; Street Evangelist | Christopher F Davis | Replacement Performer |
 | Swing; Sonja | Carla Renata | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

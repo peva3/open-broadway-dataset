@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11544"
 title: "A Streetcar Named Desire"
 slug: "a-streetcar-named-desire-1973"
@@ -386,6 +386,7 @@ people:
       name: "Tom Rosqui"
       person_id: "105591"
       character: "Steve Hubbell"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -519,6 +520,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Stanley Kowalski | Robert Forster | Replacement Performer |
 | Stella Kowalski | Barbara Eda Young | Replacement Performer |
 | Steve Hubbell | Tom Rosqui | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332783"
 title: "King Lear"
 slug: "king-lear-2019"
@@ -409,6 +409,7 @@ people:
       name: "Ian Lassiter"
       person_id: "47931"
       character: "Old Man"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-03"
@@ -623,6 +624,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Old Man | Ian Lassiter | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

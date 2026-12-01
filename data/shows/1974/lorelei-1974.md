@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2774"
 title: "Lorelei"
 slug: "lorelei-1974"
@@ -698,6 +698,7 @@ people:
       name: "Gina Ramsel"
       person_id: "40599"
       character: "Simone Duval"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -892,6 +893,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Ella Spofford | Bobo Lewis | Replacement Performer |
 | Robert Lemanteur | Wayne Mattson | Replacement Performer |
 | Simone Duval | Gina Ramsel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

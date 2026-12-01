@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2707"
 title: "Judy Garland 'At Home at the Palace'"
 slug: "judy-garland-at-home-at-the-palace-1967"
@@ -123,6 +123,7 @@ people:
       person_id: "87907"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -217,6 +218,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

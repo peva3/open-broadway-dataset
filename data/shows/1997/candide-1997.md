@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3834"
 title: "Candide"
 slug: "candide-1997"
@@ -821,6 +821,7 @@ people:
       name: "Melissa Hart"
       person_id: "78102"
       character: "Baroness Von Thunder; Ensemble; Old Lady"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-04-20"
@@ -1111,6 +1112,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Baroness Von Thunder; Ensemble; Old Lady | Melissa Hart | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

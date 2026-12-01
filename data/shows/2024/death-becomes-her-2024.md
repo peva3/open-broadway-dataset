@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-deathbecomesher-2024-10-27"
 title: "Death Becomes Her"
 slug: "death-becomes-her-2024"
@@ -591,6 +591,7 @@ people:
       name: "Ayla Ciccone-Burton"
       person_id: "pbp-aylacicconeburton"
       character: "Swing; Viola Van Horn"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-10-27"
@@ -1319,6 +1320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Chagall | Preston Perez | Replacement Performer |
 | Swing; Chagall; Stefan | Justin O'Brien | Replacement Performer |
 | Swing; Viola Van Horn | Ayla Ciccone-Burton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4932"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-1955"
@@ -529,6 +529,7 @@ people:
       name: "Ralph Vucci"
       person_id: "91213"
       character: "Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -692,6 +693,10 @@ No understudies, standbys or swings recorded.
 | Sightseer | Suzanne Sholes | Replacement Performer |
 | Singer | Howard Lear | Replacement Performer |
 | Waiter | Ralph Vucci | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

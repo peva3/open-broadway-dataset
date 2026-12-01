@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5738"
 title: "Love Life"
 slug: "love-life-1948"
@@ -806,6 +806,7 @@ people:
       name: "Nina Frenkin"
       person_id: "84928"
       character: "Entertainer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1021,6 +1022,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Entertainer | Nina Frenkin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

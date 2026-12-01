@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320957"
 title: "Made in Heaven"
 slug: "made-in-heaven-1946"
@@ -148,6 +148,7 @@ people:
       name: "Elaine Stritch"
       person_id: "28929"
       character: "Miss Crowder"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -250,6 +251,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Miss Crowder | Elaine Stritch | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

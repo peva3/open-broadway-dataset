@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3870"
 title: "Carousel"
 slug: "carousel-1945"
@@ -745,6 +745,7 @@ people:
       name: "Calvin Thomas"
       person_id: "14026"
       character: "Starkeeper"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -933,6 +934,10 @@ No understudies, standbys or swings recorded.
 | Singer | Robert Austin | Replacement Performer |
 | Singer | Thomas LaMonaco | Replacement Performer |
 | Starkeeper | Calvin Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

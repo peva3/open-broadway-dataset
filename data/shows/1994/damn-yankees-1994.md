@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4168"
 title: "Damn Yankees"
 slug: "damn-yankees-1994"
@@ -783,6 +783,7 @@ people:
       name: "Gregory Jbara"
       person_id: "41982"
       character: "Voice of Narrator"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-02-20"
@@ -1348,6 +1349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | David A. Wood | Replacement Performer |
 | Swing; Gloria Thorpe | Linda Romoff | Replacement Performer |
 | Voice of Narrator | Gregory Jbara | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311839"
 title: "The Graduate"
 slug: "the-graduate-2002"
@@ -348,6 +348,7 @@ people:
       name: "Christopher Councill"
       person_id: "18044"
       character: "The Hotel Clerk, The Bar Patron, The Psychiatrist"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-03-17"
@@ -722,6 +723,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Assistant Desk Clerk; Elaine Robinson | Andrea Anders | Replacement Performer |
 | The Bellhop, the Man in Bar; Benjamin Braddock | Ben Feldman | Replacement Performer |
 | The Hotel Clerk, The Bar Patron, The Psychiatrist | Christopher Councill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

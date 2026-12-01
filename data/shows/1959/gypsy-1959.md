@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4941"
 title: "Gypsy"
 slug: "gypsy-1959"
@@ -736,6 +736,7 @@ people:
       name: "Dick Foster"
       person_id: "pbp-dickfoster"
       character: "Yonkers"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1045,6 +1046,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Thelma; June | Anita Gillette | Replacement Performer |
 | Uncle Jocko | Charles White | Replacement Performer |
 | Yonkers | Dick Foster | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

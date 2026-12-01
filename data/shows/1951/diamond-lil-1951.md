@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323471"
 title: "Diamond Lil"
 slug: "diamond-lil-1951"
@@ -427,6 +427,7 @@ people:
       name: "Byron Conner"
       person_id: "pbp-byronconner"
       character: "Sailor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -575,6 +576,10 @@ No understudies, standbys or swings recorded.
 | Jacobson | George Warren | Replacement Performer |
 | Mike | Fred Ardath | Replacement Performer |
 | Sailor | Byron Conner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

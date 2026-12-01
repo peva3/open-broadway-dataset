@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322116"
 title: "The Playboy of the Western World"
 slug: "the-playboy-of-the-western-world-1971"
@@ -243,6 +243,7 @@ people:
       name: "Herb Foster"
       person_id: "46490"
       character: "Philly Cullen"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -361,6 +362,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bellman | Daniel Sullivan | Replacement Performer |
 | Philly Cullen | Herb Foster | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

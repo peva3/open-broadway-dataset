@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4234"
 title: "Destry Rides Again"
 slug: "destry-rides-again-1959"
@@ -666,6 +666,7 @@ people:
       name: "Evelyn Joyce"
       person_id: "pbp-evelynjoyce"
       character: "Townsperson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -900,6 +901,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sheriff Keogh; Townsperson | John Conant | Replacement Performer |
 | Townsperson | Anthony Saverino | Replacement Performer |
 | Townsperson | Evelyn Joyce | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331367"
 title: "Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed"
 slug: "shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-2016"
@@ -683,6 +683,7 @@ people:
       name: "Janelle Neal"
       person_id: "52817"
       character: "Church Lady"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-20"
@@ -1072,6 +1073,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Church Lady | Zurin Villanueva | Replacement Performer |
 | Church Lady | Janelle Neal | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7575"
 title: "Titanic"
 slug: "titanic-1997"
@@ -1319,6 +1319,7 @@ people:
       name: "Stacie Morgain Lewis"
       person_id: "100759"
       character: "Swing; Bellboy; Edith Corse Evans; Kate McGowen; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-30"
@@ -2153,6 +2154,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Kate Murphey; Marion Thayer | Karen Murphy | Replacement Performer |
 | Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer | Bertilla Baker | Replacement Performer |
 | Swing; Bellboy; Edith Corse Evans; Kate McGowen; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert | Stacie Morgain Lewis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

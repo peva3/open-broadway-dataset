@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-theoutsiders-2024-03-17"
 title: "The Outsiders"
 slug: "the-outsiders-2024"
@@ -903,6 +903,7 @@ people:
       name: "Cameron Burke"
       person_id: "pbp-cameronburke"
       character: "Swing; Two-Bit; Paul"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-17"
@@ -1962,6 +1963,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Johnny Cade; Two-Bit | Joah Ditto | Replacement Performer |
 | Swing; Paul | Ryo Kamibayashi | Replacement Performer |
 | Swing; Two-Bit; Paul | Cameron Burke | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

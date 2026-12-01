@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5010"
 title: "Happy Hunting"
 slug: "happy-hunting-1956"
@@ -931,6 +931,7 @@ people:
       name: "Richard Korthaze"
       person_id: "92889"
       character: "Wes"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1214,6 +1215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Bonnie Lawrence | Replacement Performer |
 | Singer | Dell Warner | Replacement Performer |
 | Wes | Richard Korthaze | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

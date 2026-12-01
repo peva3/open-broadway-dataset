@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2712"
 title: "Golden Rainbow"
 slug: "golden-rainbow-1968"
@@ -601,6 +601,7 @@ people:
       name: "Bernadette Brookes"
       person_id: "9559"
       character: "First Herald; Honey"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -793,6 +794,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancer | Rick Gardner | Replacement Performer |
 | Dancer; Virgin | Penny Guerard | Replacement Performer |
 | First Herald; Honey | Bernadette Brookes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

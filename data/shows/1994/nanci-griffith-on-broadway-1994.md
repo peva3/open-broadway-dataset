@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324029"
 title: "Nanci Griffith on Broadway"
 slug: "nanci-griffith-on-broadway-1994"
@@ -124,6 +124,7 @@ people:
       person_id: "86833"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -213,6 +214,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

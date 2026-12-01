@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320655"
 title: "Crazy With the Heat"
 slug: "crazy-with-the-heat-1941"
@@ -810,6 +810,7 @@ people:
       name: "Tip, Tap and Toe"
       person_id: "pbp-tiptapandtoe"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1002,6 +1003,10 @@ No understudies, standbys or swings recorded.
 | Performer | Matthew Smith | Replacement Performer |
 | Performer | Naldi | Replacement Performer |
 | Performer | Tip, Tap and Toe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

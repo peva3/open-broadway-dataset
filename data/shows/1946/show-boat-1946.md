@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7132"
 title: "Show Boat"
 slug: "show-boat-1946"
@@ -1435,6 +1435,7 @@ people:
       name: "Tivis Wicker"
       person_id: "pbp-tiviswicker"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1723,6 +1724,10 @@ No understudies, standbys or swings recorded.
 | Singer | Fred Thomas | Replacement Performer |
 | Singer | Grace Varick | Replacement Performer |
 | Singer | Tivis Wicker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

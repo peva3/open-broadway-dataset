@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9581"
 title: "Barbara Cook's Broadway!"
 slug: "barbara-cook-s-broadway-2004"
@@ -107,6 +107,7 @@ people:
       person_id: "93119"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-03-21"
@@ -214,6 +215,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

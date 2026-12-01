@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7429"
 title: "Sweet Charity"
 slug: "sweet-charity-1986"
@@ -700,6 +700,7 @@ people:
       name: "Bill Hastings"
       person_id: "11146"
       character: "Ensemble; Lead Frug Dancer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-04-20"
@@ -1174,6 +1175,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble; Charity | Stephanie Pope | Replacement Performer |
 | Ensemble; Lead Frug Dancer | Bill Hastings | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

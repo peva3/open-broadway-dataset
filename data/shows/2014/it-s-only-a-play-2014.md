@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331029"
 title: "It's Only a Play"
 slug: "it-s-only-a-play-2014"
@@ -339,6 +339,7 @@ people:
       name: "David Beach"
       person_id: "21527"
       character: "Gus P. Head; Ira Drew; James Wicker; Peter Austin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-08-31"
@@ -675,6 +676,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gus P. Head; Ira Drew; James Wicker; Peter Austin | David Beach | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

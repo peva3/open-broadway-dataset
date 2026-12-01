@@ -44,6 +44,20 @@ class Credit:
     character: str
 
 
+@dataclass(frozen=True)
+class GuestAppearance:
+    """A documented limited appearance, never part of the principal company."""
+
+    name: str
+    role: str
+    person_id: str | None = None
+    character: str | None = None
+    start: date | None = None
+    end: date | None = None
+    note: str | None = None
+    source: str | None = None
+
+
 @dataclass
 class Show:
     id: str
@@ -63,6 +77,7 @@ class Show:
     pre_broadway: bool
     other_titles: str
     credits: tuple[Credit, ...] = ()
+    guests: tuple[GuestAppearance, ...] = ()
     discovered: bool = False
     # Run window reported by a box-office series, used only to match weeks when
     # the opening date is unknown (discovered runs).

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6226"
 title: "New Girl in Town"
 slug: "new-girl-in-town-1957"
@@ -566,6 +566,7 @@ people:
       name: "Janie Janvier"
       person_id: "53015"
       character: "Singer; Violet"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -807,6 +808,10 @@ No understudies, standbys or swings recorded.
 | Lily | Jean Handzlik | Replacement Performer |
 | Little Girl | Claiborne Cary | Replacement Performer |
 | Singer; Violet | Janie Janvier | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2797"
 title: "The Rocky Horror Show"
 slug: "the-rocky-horror-show-1975"
@@ -250,6 +250,7 @@ people:
       name: "William Newman"
       person_id: "111236"
       character: "Narrator"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -380,6 +381,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Narrator | William Newman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

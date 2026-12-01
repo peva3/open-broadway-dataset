@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-catsthejellicleball-2026-03-22"
 title: "Cats: The Jellicle Ball"
 slug: "cats-the-jellicle-ball-2026"
@@ -774,6 +774,7 @@ people:
       name: "Bryce Farris"
       person_id: "pbp-brycefarris"
       character: "Victoria; Tumblebrutus; Mungojerrie; Magical Mister Mistoffelees; Etcetera; Police Officer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-22"
@@ -1149,6 +1150,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tumblebrutus; Victoria; Macavity; Magical Mister Mistoffelees | Ernest Mingo | Replacement Performer |
 | Victoria; Tumblebrutus; Macavity | Kya Azeen | Replacement Performer |
 | Victoria; Tumblebrutus; Mungojerrie; Magical Mister Mistoffelees; Etcetera; Police Officer | Bryce Farris | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

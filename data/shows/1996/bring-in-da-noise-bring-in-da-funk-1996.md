@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3713"
 title: "Bring in 'Da Noise, Bring in 'Da Funk"
 slug: "bring-in-da-noise-bring-in-da-funk-1996"
@@ -570,6 +570,7 @@ people:
       name: "Sekou Torbert"
       person_id: "pbp-sekoutorbert"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-04-14"
@@ -1573,6 +1574,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | George Patterson | Replacement Performer |
 | Performer | Jason E. Bernard | Replacement Performer |
 | Performer | Sekou Torbert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

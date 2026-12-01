@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329976"
 title: "Nice Work If You Can Get It"
 slug: "nice-work-if-you-can-get-it-2012"
@@ -860,6 +860,7 @@ people:
       name: "Jason DePinto"
       person_id: "53115"
       character: "Vic"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-01"
@@ -1501,6 +1502,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Slim | Correy West | Replacement Performer |
 | Swing | Kaitlin Mesh | Replacement Performer |
 | Vic | Jason DePinto | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3240"
 title: "Anything Goes"
 slug: "anything-goes-1987"
@@ -772,6 +772,7 @@ people:
       name: "Joe Deer"
       person_id: "56291"
       character: "John; Luke"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-09-13"
@@ -1625,6 +1626,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | John; Luke | Joe Deer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

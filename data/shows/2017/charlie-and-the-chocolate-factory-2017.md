@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331541"
 title: "Charlie and the Chocolate Factory"
 slug: "charlie-and-the-chocolate-factory-2017"
@@ -751,6 +751,7 @@ people:
       name: "Robin Masella"
       person_id: "95157"
       character: "Veruca Salt"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-04-02"
@@ -1124,6 +1125,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Cody Williams | Replacement Performer |
 | Swing | Halli Toland | Replacement Performer |
 | Veruca Salt | Robin Masella | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7467"
 title: "Take Me Along"
 slug: "take-me-along-1959"
@@ -749,6 +749,7 @@ people:
       name: "Julie Marlow"
       person_id: "pbp-juliemarlow"
       character: "Townswoman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1091,6 +1092,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Townsman | Ron Schwinn | Replacement Performer |
 | Townsman; Tommy Miller | Michael O'Shaughnessy | Replacement Performer |
 | Townswoman | Julie Marlow | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

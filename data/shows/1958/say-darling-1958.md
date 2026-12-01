@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7036"
 title: "Say, Darling"
 slug: "say-darling-1958"
@@ -447,6 +447,7 @@ people:
       name: "Marcella Dodge"
       person_id: "72109"
       character: "Tatiana"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -612,6 +613,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Photographer | Hal England | Replacement Performer |
 | Sideman | Lou Stein | Replacement Performer |
 | Tatiana | Marcella Dodge | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

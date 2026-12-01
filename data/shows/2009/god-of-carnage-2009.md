@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324621"
 title: "God of Carnage"
 slug: "god-of-carnage-2009"
@@ -280,6 +280,7 @@ people:
       name: "Orlagh Cassidy"
       person_id: "86145"
       character: "Annette; Veronica"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-01"
@@ -788,6 +789,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Annette; Veronica | Orlagh Cassidy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

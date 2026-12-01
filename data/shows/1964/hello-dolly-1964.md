@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5050"
 title: "Hello, Dolly!"
 slug: "hello-dolly-1964"
@@ -1448,6 +1448,7 @@ people:
       name: "Nate Barnett"
       person_id: "83883"
       character: "Rudolph; Cornelius Hackl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1955,6 +1956,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rudolph | Don Forrest | Replacement Performer |
 | Rudolph | James Beard | Replacement Performer |
 | Rudolph; Cornelius Hackl | Nate Barnett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

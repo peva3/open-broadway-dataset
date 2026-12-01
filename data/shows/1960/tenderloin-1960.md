@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7495"
 title: "Tenderloin"
 slug: "tenderloin-1960"
@@ -761,6 +761,7 @@ people:
       name: "Nancy Emes"
       person_id: "83474"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -996,6 +997,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Margaret Gathright | Replacement Performer |
 | Singer | Mary Roche | Replacement Performer |
 | Singer | Nancy Emes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

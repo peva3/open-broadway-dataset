@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5507"
 title: "Lady in the Dark"
 slug: "lady-in-the-dark-1943"
@@ -648,6 +648,7 @@ people:
       name: "Geoffrey Warren"
       person_id: "pbp-geoffreywarren"
       character: "Mapleton High Glee Club; Soloist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -818,6 +819,10 @@ No understudies, standbys or swings recorded.
 | Mapleton High Glee Club | Lester Wolf | Replacement Performer |
 | Mapleton High Glee Club | Wayne Walker | Replacement Performer |
 | Mapleton High Glee Club; Soloist | Geoffrey Warren | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

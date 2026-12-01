@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-kimberlyakimbo-2022-10-16"
 title: "Kimberly Akimbo"
 slug: "kimberly-akimbo-2022"
@@ -310,6 +310,7 @@ people:
       name: "Emily Koch"
       person_id: "pbp-emilykoch"
       character: "Pattie; Debra"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-16"
@@ -946,6 +947,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kimberly | Valerie Wright | Replacement Performer |
 | Kimberly | Colleen Fitzpatrick | Replacement Performer |
 | Pattie; Debra | Emily Koch | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

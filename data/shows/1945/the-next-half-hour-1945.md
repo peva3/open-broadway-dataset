@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322690"
 title: "The Next Half Hour"
 slug: "the-next-half-hour-1945"
@@ -158,6 +158,7 @@ people:
       name: "Elizabeth Malone"
       person_id: "29668"
       character: "Rosie Higgins"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -258,6 +259,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Rosie Higgins | Thelma Schnee | Replacement Performer |
 | Rosie Higgins | Elizabeth Malone | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

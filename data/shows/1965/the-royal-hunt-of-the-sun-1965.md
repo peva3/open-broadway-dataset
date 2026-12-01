@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9319"
 title: "The Royal Hunt of the Sun"
 slug: "the-royal-hunt-of-the-sun-1965"
@@ -505,6 +505,7 @@ people:
       person_id: "93773"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -650,6 +651,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

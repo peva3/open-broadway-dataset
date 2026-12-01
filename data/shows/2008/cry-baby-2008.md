@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11418"
 title: "Cry-Baby"
 slug: "cry-baby-2008"
@@ -809,6 +809,7 @@ people:
       name: "Sara Sheperd"
       person_id: "98665"
       character: "Ensemble; Mona"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-03-16"
@@ -1099,6 +1100,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Dupree; Wade "Cry-Baby" Walker | Andrew Call | Replacement Performer |
 | Ensemble; Mona | Tory Ross | Replacement Performer |
 | Ensemble; Mona | Sara Sheperd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

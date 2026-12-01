@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5872"
 title: "Mandy Patinkin in Concert"
 slug: "mandy-patinkin-in-concert-1997"
@@ -59,6 +59,7 @@ people:
       person_id: "87607"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-02"
@@ -168,6 +169,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

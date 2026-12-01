@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9580"
 title: "The 25th Annual Putnam County Spelling Bee"
 slug: "the-25th-annual-putnam-county-spelling-bee-2005"
@@ -549,6 +549,7 @@ people:
       name: "Elsa Carmona"
       person_id: "pbp-elsacarmona"
       character: "Rona Lisa Peretti"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-04-17"
@@ -1511,6 +1512,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Marcy Park; Rona Lisa Peretti | Angelica-Lee Aspiras | Replacement Performer |
 | Olive Ostrovsky; Rona Lisa Peretti; Marcy Park | Cathryn Basile | Replacement Performer |
 | Rona Lisa Peretti | Elsa Carmona | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323464"
 title: "Caesar and Cleopatra"
 slug: "caesar-and-cleopatra-1949"
@@ -492,6 +492,7 @@ people:
       name: "Ann Flint"
       person_id: "pbp-annflint"
       character: "Lady-in-Waiting and Slave Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -638,6 +639,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Lady-in-Waiting and Slave Girl | Mary Cunningham | Replacement Performer |
 | Lady-in-Waiting and Slave Girl | Ann Flint | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

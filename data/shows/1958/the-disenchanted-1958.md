@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322974"
 title: "The Disenchanted"
 slug: "the-disenchanted-1958"
@@ -324,6 +324,7 @@ people:
       name: "Merle Albertson"
       person_id: "78257"
       character: "Mrs. Connelly"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -502,6 +503,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Jere Halliday | Joan Chandler | Replacement Performer |
 | Mrs. Connelly | Merle Albertson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

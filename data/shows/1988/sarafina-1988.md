@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2943"
 title: "Sarafina!"
 slug: "sarafina-1988"
@@ -481,6 +481,7 @@ people:
       name: "Ron Mokwena"
       person_id: "pbp-ronmokwena"
       character: "Colgate; Silence; Stimela Sase-Zola"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-01-24"
@@ -1076,6 +1077,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Colgate; Silence; Stimela Sase-Zola | Ron Mokwena | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

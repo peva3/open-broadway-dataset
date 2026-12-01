@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3321"
 title: "Avenue Q"
 slug: "avenue-q-2003"
@@ -745,6 +745,7 @@ people:
       name: "Matt Schreiber"
       person_id: "76626"
       character: "Swing; Other Characters; Bear; Nicky; Trekkie Monster; Brian"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-07-13"
@@ -2617,6 +2618,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Gary Coleman | Danielle K. Thomas | Replacement Performer |
 | Swing; Gary Coleman; Bear; Mrs. T.; Other Characters | Jasmin Walker | Replacement Performer |
 | Swing; Other Characters; Bear; Nicky; Trekkie Monster; Brian | Matt Schreiber | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

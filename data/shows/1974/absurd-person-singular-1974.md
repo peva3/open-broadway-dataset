@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323281"
 title: "Absurd Person Singular"
 slug: "absurd-person-singular-1974"
@@ -238,6 +238,7 @@ people:
       name: "Dalton Dearborn"
       person_id: "pbp-daltondearborn"
       character: "Ronald"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -400,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eva; Jane | Naomi Riordan | Replacement Performer |
 | Marion | Martha Randall | Replacement Performer |
 | Ronald | Dalton Dearborn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

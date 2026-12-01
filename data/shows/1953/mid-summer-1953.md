@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322839"
 title: "Mid-Summer"
 slug: "mid-summer-1953"
@@ -172,6 +172,7 @@ people:
       name: "Donald McClelland"
       person_id: "24323"
       character: "Mr. Strobel"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -274,6 +275,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mr. Strobel | Donald McClelland | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

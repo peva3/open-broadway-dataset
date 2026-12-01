@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323064"
 title: "A Gift of Time"
 slug: "a-gift-of-time-1962"
@@ -395,6 +395,7 @@ people:
       name: "Karen Thorsell"
       person_id: "61845"
       character: "Miss Wills; Mrs. Allen"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -543,6 +544,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Michel Etchegarry; A News Vendor; Christian Wertenbaker | José Greco | Replacement Performer |
 | Miss Wills; Mrs. Allen | Karen Thorsell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

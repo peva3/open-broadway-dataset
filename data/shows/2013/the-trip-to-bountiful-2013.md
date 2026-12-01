@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330606"
 title: "The Trip to Bountiful"
 slug: "the-trip-to-bountiful-2013"
@@ -476,6 +476,7 @@ people:
       name: "Pascale Armand"
       person_id: "86752"
       character: "Ensemble; Thelma"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-31"
@@ -818,6 +819,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble; Ludie Watts | Billy Eugene Jones | Replacement Performer |
 | Ensemble; Thelma | Pascale Armand | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

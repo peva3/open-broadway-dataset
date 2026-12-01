@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324341"
 title: "Strange Interlude"
 slug: "strange-interlude-1985"
@@ -278,6 +278,7 @@ people:
       name: "Peter McRobbie"
       person_id: "89334"
       character: "Sam Evans"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -490,6 +491,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Amos Evans | Mary Hara | Replacement Performer |
 | Nina Leeds | Joanne Dorian | Replacement Performer |
 | Sam Evans | Peter McRobbie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

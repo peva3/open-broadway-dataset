@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331748"
 title: "Sweat"
 slug: "sweat-2017"
@@ -360,6 +360,7 @@ people:
       name: "Rashad Edwards"
       person_id: "91434"
       character: "Chris; Evan"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-05"
@@ -609,6 +610,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Chris; Evan | Rashad Edwards | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

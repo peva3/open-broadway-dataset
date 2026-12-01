@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330276"
 title: "The Mystery of Edwin Drood"
 slug: "the-mystery-of-edwin-drood-2012"
@@ -657,6 +657,7 @@ people:
       name: "Banana Joe"
       person_id: "pbp-bananajoe"
       character: "Miss Alice Nutting's dog"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-10-21"
@@ -984,6 +985,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Miss Alice Nutting's dog | Banana Joe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

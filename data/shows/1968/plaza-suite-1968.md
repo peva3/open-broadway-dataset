@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323185"
 title: "Plaza Suite"
 slug: "plaza-suite-1968"
@@ -320,6 +320,7 @@ people:
       name: "Renee Orin"
       person_id: "92215"
       character: "Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills)"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -493,6 +494,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bellhop (Visitor From Mamaroneck); Borden Eisler (Visitor From Forest Hills); Waiter (Visitor From Hollywood); Waiter (Visitor From Mamaroneck) | Gary Barton | Replacement Performer |
 | Jesse Kiplinger (Visitor From Hollywood); Roy Hubley (Visitor From Forest Hills); Sam Nash (Visitor From Mamaroneck) | Lawrence Weber | Replacement Performer |
 | Karen Nash (Visitor From Mamaroneck); Muriel Tate (Visitor From Hollywood); Norma Hubley (Visitor From Forest Hills) | Renee Orin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

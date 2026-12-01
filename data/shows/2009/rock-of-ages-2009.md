@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324618"
 title: "Rock of Ages"
 slug: "rock-of-ages-2009"
@@ -1092,6 +1092,7 @@ people:
       name: "Valerie Stanois"
       person_id: "pbp-valeriestanois"
       character: "Swing; Justice; Regina"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-22"
@@ -2856,6 +2857,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Justice; Regina | Cristy Candler | Replacement Performer |
 | Swing; Justice; Regina | Jennifer Rias | Replacement Performer |
 | Swing; Justice; Regina | Valerie Stanois | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

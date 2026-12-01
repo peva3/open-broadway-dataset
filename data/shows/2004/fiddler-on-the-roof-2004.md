@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4494"
 title: "Fiddler on the Roof"
 slug: "fiddler-on-the-roof-2004"
@@ -1205,6 +1205,7 @@ people:
       name: "Mitchell Jarvis"
       person_id: "81197"
       character: "Yakov; Motel; Perchik"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-01-25"
@@ -2025,6 +2026,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Fiddler | Gustavo Wons | Replacement Performer |
 | Vladek | Craig D'Amico | Replacement Performer |
 | Yakov; Motel; Perchik | Mitchell Jarvis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

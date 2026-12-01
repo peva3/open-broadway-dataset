@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6504"
 title: "Pal Joey"
 slug: "pal-joey-1952"
@@ -733,6 +733,7 @@ people:
       name: "Holly Harris"
       person_id: "47148"
       character: "Vera Simpson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -969,6 +970,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sandra | Jean Goodall | Replacement Performer |
 | Stage Manager | Reed Allyn | Replacement Performer |
 | Vera Simpson | Holly Harris | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

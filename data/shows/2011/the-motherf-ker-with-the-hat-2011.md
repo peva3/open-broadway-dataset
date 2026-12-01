@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329874"
 title: "The Motherf**ker With the Hat"
 slug: "the-motherf-ker-with-the-hat-2011"
@@ -233,6 +233,7 @@ people:
       person_id: "pbp-antoniagianino"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-20"
@@ -510,6 +511,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

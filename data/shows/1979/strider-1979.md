@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2847"
 title: "Strider"
 slug: "strider-1979"
@@ -322,6 +322,7 @@ people:
       name: "Taina Elg"
       person_id: "102938"
       character: "Viazapurikha / Mathieu / Marie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -466,6 +467,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Gypsy | Willow Hale | Replacement Performer |
 | Viazapurikha / Mathieu / Marie | Taina Elg | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

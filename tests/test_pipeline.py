@@ -4,7 +4,7 @@ import pytest
 import yaml
 
 from broadway_charts.grosses import BoxOffice, Week
-from broadway_charts.obd import Credit, Person, Show, Theatre, display_name
+from broadway_charts.obd import Credit, GuestAppearance, Person, Show, Theatre, display_name
 from broadway_charts.render import file_slug, render_show, slugify
 from broadway_charts.roles import department
 from broadway_charts.wikipedia import WikiMatch
@@ -109,7 +109,7 @@ def test_display_name_prefers_source_capitalisation():
 def test_front_matter_always_has_the_full_schema():
     data = front_matter(render_show(make_show(), PEOPLE, THEATRES))
     assert set(data) == SCHEMA_KEYS
-    assert data["schema_version"] == 2
+    assert data["schema_version"] == 3
     assert data["id"] == "bway-1"
     assert data["dates"] == {
         "preview_start": None,
@@ -124,6 +124,46 @@ def test_front_matter_always_has_the_full_schema():
     assert data["source_material"] == {"work": None, "author": None}
     assert data["adaptations"] == []
     assert data["recordings"] == []
+
+
+def test_guest_appearances_are_a_separate_limited_bucket():
+    show = make_show(
+        guests=(
+            GuestAppearance(
+                name="Nathan Lane",
+                role="Guest Performer",
+                character="Max Bialystock",
+                start=date(2024, 6, 12),
+                note="One-night-only return to the role",
+                source="https://example.com/announcement",
+            ),
+        )
+    )
+    text = render_show(show, PEOPLE, THEATRES)
+    data = front_matter(text)
+
+    guests = data["people"]["guest_appearances"]
+    assert guests == [
+        {
+            "name": "Nathan Lane",
+            "person_id": None,
+            "role": "Guest Performer",
+            "character": "Max Bialystock",
+            "start": "2024-06-12",
+            "end": None,
+            "note": "One-night-only return to the role",
+            "source": "https://example.com/announcement",
+        }
+    ]
+    assert data["people"]["cast"] == []
+    assert "## Guest Appearances" in text
+    assert "not part of the principal company" in text
+
+
+def test_guest_appearances_are_explicitly_empty_when_none_are_recorded():
+    text = render_show(make_show(), PEOPLE, THEATRES)
+    assert "No guest appearances recorded." in text
+    assert front_matter(text)["people"]["guest_appearances"] == []
 
 
 def test_empty_lists_are_unquoted_yaml():

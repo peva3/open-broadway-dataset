@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6220"
 title: "Leonard Sillman's New Faces of 1952"
 slug: "leonard-sillman-s-new-faces-of-1952-1952"
@@ -425,6 +425,7 @@ people:
       person_id: "18726"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -555,6 +556,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7450"
 title: "Swing!"
 slug: "swing-1999"
@@ -723,6 +723,7 @@ people:
       name: "Rachel Lafer"
       person_id: "pbp-rachellafer"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-11-07"
@@ -1281,6 +1282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Holly Raye | Replacement Performer |
 | Swing | Jonathan Stahl | Replacement Performer |
 | Swing | Rachel Lafer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

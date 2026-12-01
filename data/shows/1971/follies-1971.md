@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4586"
 title: "Follies"
 slug: "follies-1971"
@@ -761,6 +761,7 @@ people:
       name: "Margot Travers"
       person_id: "72896"
       character: "Young Vanessa"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1117,6 +1118,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Phyllis | Suzanne Rogers | Replacement Performer |
 | Young Phyllis | Alexandra Borrie | Replacement Performer |
 | Young Vanessa | Margot Travers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

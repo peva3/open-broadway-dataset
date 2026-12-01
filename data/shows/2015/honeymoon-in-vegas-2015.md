@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330261"
 title: "Honeymoon in Vegas"
 slug: "honeymoon-in-vegas-2015"
@@ -659,6 +659,7 @@ people:
       name: "George Merrick"
       person_id: "39129"
       character: "Tiffany's Salesman"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-23"
@@ -903,6 +904,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tiffany's Salesman | George Merrick | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

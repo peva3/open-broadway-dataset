@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311836"
 title: "The Mystery of Charles Dickens"
 slug: "the-mystery-of-charles-dickens-2002"
@@ -86,6 +86,7 @@ people:
       person_id: "35543"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-04-21"
@@ -195,6 +196,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

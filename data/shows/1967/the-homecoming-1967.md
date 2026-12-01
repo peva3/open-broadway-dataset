@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11534"
 title: "The Homecoming"
 slug: "the-homecoming-1967"
@@ -252,6 +252,7 @@ people:
       name: "Jerry Mickey"
       person_id: "pbp-jerrymickey"
       character: "Teddy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -465,6 +466,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Joey; Lenny | Harvey Fisher | Replacement Performer |
 | Ruth | Joan Bassie | Replacement Performer |
 | Teddy | Jerry Mickey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

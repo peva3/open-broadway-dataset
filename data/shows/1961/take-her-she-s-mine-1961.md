@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323059"
 title: "Take Her, She's Mine"
 slug: "take-her-she-s-mine-1961"
@@ -310,6 +310,7 @@ people:
       name: "Nathaniel Smart"
       person_id: "pbp-nathanielsmart"
       character: "Alfred Greiffinger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -454,6 +455,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | 1st Freshman; Emmett Whitmyer | George Linjeris | Replacement Performer |
 | Adele McDougall; Mollie Michaelson | Joanna Pettet | Replacement Performer |
 | Alfred Greiffinger | Nathaniel Smart | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

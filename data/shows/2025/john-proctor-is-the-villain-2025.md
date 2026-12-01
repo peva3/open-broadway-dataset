@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-johnproctoristhevillain-2025-03-23"
 title: "John Proctor is the Villain"
 slug: "john-proctor-is-the-villain-2025"
@@ -356,6 +356,7 @@ people:
       person_id: "pbp-denisejgrillo"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-23"
@@ -691,6 +692,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

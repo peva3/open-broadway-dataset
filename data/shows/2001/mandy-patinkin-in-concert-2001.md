@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311848"
 title: "Mandy Patinkin in Concert"
 slug: "mandy-patinkin-in-concert-2001"
@@ -74,6 +74,7 @@ people:
       person_id: "31135"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -162,6 +163,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

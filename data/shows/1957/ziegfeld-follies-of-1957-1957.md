@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7998"
 title: "Ziegfeld Follies of 1957"
 slug: "ziegfeld-follies-of-1957-1957"
@@ -890,6 +890,7 @@ people:
       name: "Anne Lorraine"
       person_id: "pbp-annelorraine"
       character: "Ziegfeldian; Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1107,6 +1108,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lola La Moundsville | Bette Graham | Replacement Performer |
 | Ziegfeld Girl | Mickey Miller | Replacement Performer |
 | Ziegfeldian; Singer | Anne Lorraine | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

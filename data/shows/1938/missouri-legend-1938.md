@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315052"
 title: "Missouri Legend"
 slug: "missouri-legend-1938"
@@ -212,6 +212,7 @@ people:
       name: "John Winthrop"
       person_id: "58850"
       character: "The \"Reverend\""
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -320,6 +321,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The "Reverend" | John Winthrop | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312300"
 title: "Peter, Paul & Mary \"A Holiday Celebration\""
 slug: "peter-paul-mary-a-holiday-celebration-1989"
@@ -121,6 +121,7 @@ people:
       person_id: "63646"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -212,6 +213,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

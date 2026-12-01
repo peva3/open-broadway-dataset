@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321701"
 title: "Vivat!  Vivat Regina!"
 slug: "vivat-vivat-regina-1972"
@@ -421,6 +421,7 @@ people:
       name: "John Cullum"
       person_id: "57195"
       character: "Lord Bothwell"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -632,6 +633,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lord Bothwell | John Cullum | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

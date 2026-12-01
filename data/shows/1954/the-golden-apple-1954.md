@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4840"
 title: "The Golden Apple"
 slug: "the-golden-apple-1954"
@@ -577,6 +577,7 @@ people:
       name: "Dee Harless"
       person_id: "22767"
       character: "The Figurehead"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -731,6 +732,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Patroclus | Richard Hermany | Replacement Performer |
 | Penelope | Virginia Copeland | Replacement Performer |
 | The Figurehead | Dee Harless | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

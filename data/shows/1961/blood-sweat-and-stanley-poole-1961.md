@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321402"
 title: "Blood, Sweat and Stanley Poole"
 slug: "blood-sweat-and-stanley-poole-1961"
@@ -196,6 +196,7 @@ people:
       person_id: "35530"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -308,6 +309,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

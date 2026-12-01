@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2894"
 title: "Rock 'N' Roll! The First 5,000 Years"
 slug: "rock-n-roll-the-first-5-000-years-1982"
@@ -376,6 +376,7 @@ people:
       person_id: "98824"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -487,6 +488,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

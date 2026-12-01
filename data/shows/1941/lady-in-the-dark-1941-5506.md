@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5506"
 title: "Lady in the Dark"
 slug: "lady-in-the-dark-1941"
@@ -677,6 +677,7 @@ people:
       name: "Oscar Catoire"
       person_id: "pbp-oscarcatoire"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -854,6 +855,10 @@ No understudies, standbys or swings recorded.
 | Singer | Robert Lyon | Replacement Performer |
 | Singer | Frank Sherman | Replacement Performer |
 | Singer | Oscar Catoire | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

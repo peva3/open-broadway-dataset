@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320450"
 title: "Peace on Earth"
 slug: "peace-on-earth-1933"
@@ -469,6 +469,7 @@ people:
       name: "Abner Biberman"
       person_id: "597"
       character: "The Guard"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -618,6 +619,10 @@ No understudies, standbys or swings recorded.
 | John Andrews | Alven Dexter | Replacement Performer |
 | Laurie Owens | Hilda Reis | Replacement Performer |
 | The Guard | Abner Biberman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

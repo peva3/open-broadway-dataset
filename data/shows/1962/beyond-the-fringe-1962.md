@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3505"
 title: "Beyond the Fringe"
 slug: "beyond-the-fringe-1962"
@@ -154,6 +154,7 @@ people:
       name: "Robert Cessna"
       person_id: "93867"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -275,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Understudy | Robert Cessna | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

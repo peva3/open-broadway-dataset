@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332088"
 title: "Mean Girls"
 slug: "mean-girls-2018"
@@ -886,6 +886,7 @@ people:
       name: "Aaron Alcaraz"
       person_id: "pbp-aaronalcaraz"
       character: "Swing; Kevin Gnapoor"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-18"
@@ -1771,6 +1772,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Maria Briggs | Replacement Performer |
 | Swing | Patrick Garr | Replacement Performer |
 | Swing; Kevin Gnapoor | Aaron Alcaraz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

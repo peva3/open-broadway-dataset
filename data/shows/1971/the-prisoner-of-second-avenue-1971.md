@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323246"
 title: "The Prisoner of Second Avenue"
 slug: "the-prisoner-of-second-avenue-1971"
@@ -246,6 +246,7 @@ people:
       name: "Jean Barker"
       person_id: "53426"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -410,6 +411,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pauline | Ruth Manning | Replacement Performer |
 | Pearl | Jennie Ventriss | Replacement Performer |
 | Performer | Jean Barker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

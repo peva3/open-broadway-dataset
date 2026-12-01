@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5090"
 title: "High Spirits"
 slug: "high-spirits-1964"
@@ -619,6 +619,7 @@ people:
       name: "Ray Kirchner"
       person_id: "91555"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -903,6 +904,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Michael Davis | Replacement Performer |
 | Ensemble | Barbara Newman | Replacement Performer |
 | Ensemble | Ray Kirchner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

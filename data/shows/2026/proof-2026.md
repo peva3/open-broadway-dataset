@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-proof-2026-04-05"
 title: "Proof"
 slug: "proof-2026"
@@ -251,6 +251,7 @@ people:
       name: "Baylen Thomas"
       person_id: "8704"
       character: "Hal"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-04-05"
@@ -440,6 +441,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hal | Stephen Kunken | Replacement Performer |
 | Hal | Brian Hutchison | Replacement Performer |
 | Hal | Baylen Thomas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

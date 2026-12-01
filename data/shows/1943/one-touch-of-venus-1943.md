@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6420"
 title: "One Touch of Venus"
 slug: "one-touch-of-venus-1943"
@@ -704,6 +704,7 @@ people:
       name: "Lester Wolf"
       person_id: "pbp-lesterwolf"
       character: "Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -890,6 +891,10 @@ No understudies, standbys or swings recorded.
 | Singing Ensemble | Diana Gray | Replacement Performer |
 | Singing Ensemble | Marion Kohler | Replacement Performer |
 | Singing Ensemble | Lester Wolf | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

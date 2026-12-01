@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321641"
 title: "Play It Again, Sam"
 slug: "play-it-again-sam-1969"
@@ -250,6 +250,7 @@ people:
       name: "John Dark"
       person_id: "pbp-johndark"
       character: "Bogey"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -414,6 +415,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bogey | John Dark | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

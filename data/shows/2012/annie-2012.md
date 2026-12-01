@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329802"
 title: "Annie"
 slug: "annie-2012"
@@ -1022,6 +1022,7 @@ people:
       name: "Danette Holden"
       person_id: "20841"
       character: "Swing; Miss Hannigan"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-10-07"
@@ -1540,6 +1541,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Stray Dog; Sandy | Mikey | Replacement Performer |
 | Swing; Grace Farrell; Lily | Alexandra Matteo | Replacement Performer |
 | Swing; Miss Hannigan | Danette Holden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

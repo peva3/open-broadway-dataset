@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6503"
 title: "Pal Joey"
 slug: "pal-joey-1940"
@@ -610,6 +610,7 @@ people:
       name: "Norman Van Emburgh"
       person_id: "85514"
       character: "The Tenor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -781,6 +782,10 @@ No understudies, standbys or swings recorded.
 | Stagehand | David Jones | Replacement Performer |
 | The Kid | Janet Lavis | Replacement Performer |
 | The Tenor | Norman Van Emburgh | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

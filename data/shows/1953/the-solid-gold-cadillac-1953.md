@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322859"
 title: "The Solid Gold Cadillac"
 slug: "the-solid-gold-cadillac-1953"
@@ -245,6 +245,7 @@ people:
       name: "Ruth McDevitt"
       person_id: "97314"
       character: "Mrs. Laura Partridge"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -363,6 +364,10 @@ No understudies, standbys or swings recorded.
 | A Woman | Ruth Miller | Replacement Performer |
 | I. N. S. | Kelly McCormick | Replacement Performer |
 | Mrs. Laura Partridge | Ruth McDevitt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

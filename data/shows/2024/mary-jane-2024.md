@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-maryjane-2024-04-07"
 title: "Mary Jane"
 slug: "mary-jane-2024"
@@ -205,6 +205,7 @@ people:
       name: "Nimene Sierra Wureh"
       person_id: "pbp-nimenesierrawureh"
       character: "Amelia/Kat"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-04-07"
@@ -431,6 +432,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Amelia/Kat | Nimene Sierra Wureh | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

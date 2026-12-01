@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323092"
 title: "Chips With Everything"
 slug: "chips-with-everything-1963"
@@ -321,6 +321,7 @@ people:
       name: "John Lane"
       person_id: "57943"
       character: "First Airman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -450,6 +451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | 279 Washington (Smiler) | Patrick Ellis | Replacement Performer |
 | Fifth Airman | Gill Sutherland | Replacement Performer |
 | First Airman | John Lane | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323396"
 title: "Whose Life is it Anyway?"
 slug: "whose-life-is-it-anyway-1979"
@@ -263,6 +263,7 @@ people:
       name: "James Higgins"
       person_id: "pbp-jameshiggins"
       character: "Mr. Justice Millhouse"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -419,6 +420,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Barr | Edmond Genest | Replacement Performer |
 | Dr. Barr; Mr. Justice Millhouse | FJ O'Neil | Replacement Performer |
 | Mr. Justice Millhouse | James Higgins | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

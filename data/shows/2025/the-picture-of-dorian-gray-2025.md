@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thepictureofdoriangray-2025-03-16"
 title: "The Picture of Dorian Gray"
 slug: "the-picture-of-dorian-gray-2025"
@@ -210,6 +210,7 @@ people:
       person_id: "pbp-jrgoodman"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-16"
@@ -478,6 +479,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

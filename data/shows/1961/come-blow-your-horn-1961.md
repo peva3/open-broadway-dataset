@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323038"
 title: "Come Blow Your Horn"
 slug: "come-blow-your-horn-1961"
@@ -242,6 +242,7 @@ people:
       name: "Millette Alexander"
       person_id: "79969"
       character: "Connie Dayton; Peggy Evans"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -358,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Connie Dayton; Peggy Evans | Millette Alexander | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

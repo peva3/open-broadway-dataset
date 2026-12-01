@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11348"
 title: "August: Osage County"
 slug: "august-osage-county-2007"
@@ -586,6 +586,7 @@ people:
       name: "Barbara Kingsley"
       person_id: "pbp-barbarakingsley"
       character: "Mattie Fae Aiken; Violet Weston"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-11-04"
@@ -1306,6 +1307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jean Fordham | Anne Berkowitz | Replacement Performer |
 | Jean Fordham | Emily Walton | Replacement Performer |
 | Mattie Fae Aiken; Violet Weston | Barbara Kingsley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

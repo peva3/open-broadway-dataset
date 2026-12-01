@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6143"
 title: "My Fair Lady"
 slug: "my-fair-lady-1976"
@@ -760,6 +760,7 @@ people:
       name: "Kris Karlowski"
       person_id: "64115"
       character: "Servant; Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -981,6 +982,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancing Ensemble; Singing Ensemble | Kathi-Jo Hubner | Replacement Performer |
 | Mrs. Hopkins | Joyce Worsley | Replacement Performer |
 | Servant; Singing Ensemble | Kris Karlowski | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

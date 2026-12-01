@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thegreatgatsby-2024-03-31"
 title: "The Great Gatsby"
 slug: "the-great-gatsby-2024"
@@ -821,6 +821,7 @@ people:
       name: "Tanner Callicutt"
       person_id: "pbp-tannercallicutt"
       character: "Swing; Nick Carraway"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-31"
@@ -1705,6 +1706,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Runako Campbell | Replacement Performer |
 | Swing; Jay Gatsby; Tom Buchanan | Mike Schwitter | Replacement Performer |
 | Swing; Nick Carraway | Tanner Callicutt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

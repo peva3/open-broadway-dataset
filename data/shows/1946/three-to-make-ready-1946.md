@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2486"
 title: "Three to Make Ready"
 slug: "three-to-make-ready-1946"
@@ -445,6 +445,7 @@ people:
       name: "Julie Wilson"
       person_id: "61255"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -586,6 +587,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | "It's a Nice Night For It" Ensemble; Mrs. Pellobie; Principal | Jutta Wolf | Replacement Performer |
 | Ensemble | Julie Wilson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

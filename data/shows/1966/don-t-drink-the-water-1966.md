@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323159"
 title: "Don't Drink the Water"
 slug: "don-t-drink-the-water-1966"
@@ -377,6 +377,7 @@ people:
       name: "Sharon Talbot"
       person_id: "99552"
       character: "Susan Hollander"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -507,6 +508,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Axel Magee | Jim Stevenson | Replacement Performer |
 | Kaznar | Luke Andreas | Replacement Performer |
 | Susan Hollander | Sharon Talbot | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

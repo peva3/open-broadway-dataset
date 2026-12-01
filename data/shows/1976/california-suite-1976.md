@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323321"
 title: "California Suite"
 slug: "california-suite-1976"
@@ -267,6 +267,7 @@ people:
       name: "Joseph Leon"
       person_id: "59762"
       character: "Marvin Michaels; Mort Hollender"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -386,6 +387,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bunny; Hannah Warren | Susan Tabor | Replacement Performer |
 | Marvin Michaels; Mort Hollender | Joseph Leon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

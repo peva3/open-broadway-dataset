@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-stereophonic-2024-04-07"
 title: "Stereophonic"
 slug: "stereophonic-2024"
@@ -388,6 +388,7 @@ people:
       name: "Emilie Kouatchou"
       person_id: "pbp-emiliekouatchou"
       character: "Holly"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-04-07"
@@ -895,6 +896,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Charlie; Peter | Denver Milord | Replacement Performer |
 | Holly | Emilie Kouatchou | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

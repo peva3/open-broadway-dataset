@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323303"
 title: "Habeas Corpus"
 slug: "habeas-corpus-1975"
@@ -248,6 +248,7 @@ people:
       name: "Tom Everett"
       person_id: "105378"
       character: "Mr. Purdue"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -381,6 +382,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mr. Purdue | Tom Everett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

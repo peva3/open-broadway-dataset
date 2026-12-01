@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3223"
 title: "Annie Get Your Gun"
 slug: "annie-get-your-gun-1999"
@@ -1197,6 +1197,7 @@ people:
       name: "Kate Levering"
       person_id: "62070"
       character: "Winnie Tate"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-02-07"
@@ -2134,6 +2135,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Brian Shepard | Replacement Performer |
 | Winnie Tate | Alice Rietveld | Replacement Performer |
 | Winnie Tate | Kate Levering | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

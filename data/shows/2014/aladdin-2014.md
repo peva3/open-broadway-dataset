@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330623"
 title: "Aladdin"
 slug: "aladdin-2014"
@@ -1609,6 +1609,7 @@ people:
       name: "Michael Callahan"
       person_id: "pbp-michaelcallahan"
       character: "Swing; Omar; Iago"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-02"
@@ -4895,6 +4896,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Omar; Iago | Damian Chambers | Replacement Performer |
 | Swing; Omar; Iago | Michael Bullard | Replacement Performer |
 | Swing; Omar; Iago | Michael Callahan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

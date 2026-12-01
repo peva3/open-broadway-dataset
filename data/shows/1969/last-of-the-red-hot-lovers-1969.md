@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323215"
 title: "Last of the Red Hot Lovers"
 slug: "last-of-the-red-hot-lovers-1969"
@@ -248,6 +248,7 @@ people:
       name: "Rita Gardner"
       person_id: "93476"
       character: "Elaine Navazio"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -425,6 +426,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bobbi Michele | Carol Richards | Replacement Performer |
 | Elaine Navazio | Rita Gardner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

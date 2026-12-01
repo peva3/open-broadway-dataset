@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312379"
 title: "Jackie"
 slug: "jackie-1997"
@@ -373,6 +373,7 @@ people:
       name: "Sam Catlin"
       person_id: "98052"
       character: "Hugh Auchincloss"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-10-12"
@@ -592,6 +593,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hugh Auchincloss | Sam Catlin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

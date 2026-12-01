@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317839"
 title: "Here Come the Clowns"
 slug: "here-come-the-clowns-1938"
@@ -169,6 +169,7 @@ people:
       name: "John Farrell"
       person_id: "57434"
       character: "Freddie Ballantine"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -272,6 +273,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Freddie Ballantine | John Farrell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

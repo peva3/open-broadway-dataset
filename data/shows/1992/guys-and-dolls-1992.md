@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4938"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-1992"
@@ -1112,6 +1112,7 @@ people:
       name: "Randy Bettis"
       person_id: "pbp-randybettis"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-29"
@@ -2197,6 +2198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rusty Charlie | R F Daley | Replacement Performer |
 | Sarah Brown | Mari Nelson | Replacement Performer |
 | Swing | Randy Bettis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

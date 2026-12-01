@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324003"
 title: "Conversations With My Father"
 slug: "conversations-with-my-father-1992"
@@ -369,6 +369,7 @@ people:
       name: "Danny Peled"
       person_id: "pbp-dannypeled"
       character: "Young Joey"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-03-08"
@@ -819,6 +820,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eddie | Ronald Hunter | Replacement Performer |
 | Joey; Josh | Ken Garito | Replacement Performer |
 | Young Joey | Danny Peled | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318232"
 title: "Bachelor Born"
 slug: "bachelor-born-1938"
@@ -241,6 +241,7 @@ people:
       name: "Richard Temple"
       person_id: "93190"
       character: "Frank Hastings"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -354,6 +355,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Barbara Fane | Marcella Swanson | Replacement Performer |
 | Frank Hastings | Richard Temple | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

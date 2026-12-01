@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323614"
 title: "Three Men on a Horse"
 slug: "three-men-on-a-horse-1935"
@@ -251,6 +251,7 @@ people:
       name: "Leonard Doyle"
       person_id: "66363"
       character: "Patsy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -376,6 +377,10 @@ No understudies, standbys or swings recorded.
 | Hotel Maid | Louise Campbell | Replacement Performer |
 | Mabel | Ruth Lee | Replacement Performer |
 | Patsy | Leonard Doyle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

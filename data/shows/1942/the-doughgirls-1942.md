@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322646"
 title: "The Doughgirls"
 slug: "the-doughgirls-1942"
@@ -370,6 +370,7 @@ people:
       name: "Olive Reeves Smith"
       person_id: "85913"
       character: "Maid"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -510,6 +511,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Lance Clarke | Replacement Performer |
 | Ensemble | Louis Sorrentino | Replacement Performer |
 | Maid | Olive Reeves Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

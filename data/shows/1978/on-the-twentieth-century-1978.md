@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6387"
 title: "On the Twentieth Century"
 slug: "on-the-twentieth-century-1978"
@@ -614,6 +614,7 @@ people:
       name: "Ted Williams"
       person_id: "pbp-tedwilliams"
       character: "Redcap; Porter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -912,6 +913,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Max Jacobs | Jeff Keller | Replacement Performer |
 | Porter | Mel Johnson Jr. | Replacement Performer |
 | Redcap; Porter | Ted Williams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

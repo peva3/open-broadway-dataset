@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320534"
 title: "What a Life"
 slug: "what-a-life-1938"
@@ -242,6 +242,7 @@ people:
       name: "Inge Hardison"
       person_id: "48281"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -367,6 +368,10 @@ No understudies, standbys or swings recorded.
 | Miss Wheeler | Sarah Burton | Replacement Performer |
 | Mr. Nelson | Irving Morrow | Replacement Performer |
 | Performer | Inge Hardison | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

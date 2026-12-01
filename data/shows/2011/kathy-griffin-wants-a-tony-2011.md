@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329943"
 title: "Kathy Griffin Wants a Tony"
 slug: "kathy-griffin-wants-a-tony-2011"
@@ -59,6 +59,7 @@ people:
       person_id: "pbp-jasontvanderwoude"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-13"
@@ -158,6 +159,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

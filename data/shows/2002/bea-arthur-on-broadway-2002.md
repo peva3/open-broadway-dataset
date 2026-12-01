@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3401"
 title: "Bea Arthur on Broadway"
 slug: "bea-arthur-on-broadway-2002"
@@ -88,6 +88,7 @@ people:
       person_id: "11523"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-03"
@@ -230,6 +231,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311572"
 title: "Brighton Beach Memoirs"
 slug: "brighton-beach-memoirs-1983"
@@ -473,6 +473,7 @@ people:
       name: "Peter Birkenhead"
       person_id: "89029"
       character: "Stanley Jerome"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -745,6 +746,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nora Morton | Marissa Chibas | Replacement Performer |
 | Stanley Jerome | Stanley Tucci | Replacement Performer |
 | Stanley Jerome | Peter Birkenhead | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

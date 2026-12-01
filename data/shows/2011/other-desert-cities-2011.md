@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329982"
 title: "Other Desert Cities"
 slug: "other-desert-cities-2011"
@@ -326,6 +326,7 @@ people:
       name: "Robbie Collier Sublett"
       person_id: "pbp-robbiecolliersublett"
       character: "Trip Wyeth"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-16"
@@ -698,6 +699,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Polly Wyeth; Silda Grauman | Jennifer Harmon | Replacement Performer |
 | Trip Wyeth | Jed Orlemann | Replacement Performer |
 | Trip Wyeth | Robbie Collier Sublett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

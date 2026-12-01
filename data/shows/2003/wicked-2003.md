@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7848"
 title: "Wicked"
 slug: "wicked-2003"
@@ -3471,6 +3471,7 @@ people:
       name: "Lisa Finegold"
       person_id: "67982"
       character: "Witch's Mother; Swing; Witch's Mother; Midwife"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-10-12"
@@ -9845,6 +9846,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Witch's Mother; Midwife; Ensemble; Swing; Midwife; Nessarose; Witch's Mother | Lori+Ann Ferreri | Replacement Performer |
 | Witch's Mother; Swing; Witch's Mother | Lauren Boyd | Replacement Performer |
 | Witch's Mother; Swing; Witch's Mother; Midwife | Lisa Finegold | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

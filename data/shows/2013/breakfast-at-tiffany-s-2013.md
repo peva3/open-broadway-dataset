@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330564"
 title: "Breakfast at Tiffany's"
 slug: "breakfast-at-tiffany-s-2013"
@@ -471,6 +471,7 @@ people:
       name: "Chessie"
       person_id: "pbp-chessie"
       character: "Cat"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-10"
@@ -645,6 +646,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Cat | Chessie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

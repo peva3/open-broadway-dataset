@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11126"
 title: "The Apple Tree"
 slug: "the-apple-tree-2006"
@@ -593,6 +593,7 @@ people:
       name: "Jen Taylor"
       person_id: "54399"
       character: "King Arik's Court; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-12-03"
@@ -813,6 +814,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; King Arik's Court | Julie Connors | Replacement Performer |
 | Ensemble; King Arik's Court; Nadjira; Swing | Laura Schutter | Replacement Performer |
 | King Arik's Court; Swing | Jen Taylor | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

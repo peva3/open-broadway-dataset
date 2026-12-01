@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323748"
 title: "Gemini"
 slug: "gemini-1977"
@@ -286,6 +286,7 @@ people:
       name: "Jennie Ventriss"
       person_id: "54488"
       character: "Lucille Pompi"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Francis Geminiani; Herschel Weinberger; Randy Hastings | Michael K Klingher | Replacement Performer |
 | Lucille Pompi | Jennie Ventriss | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

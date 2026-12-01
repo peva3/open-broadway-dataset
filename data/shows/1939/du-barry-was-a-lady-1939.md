@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4334"
 title: "Du Barry Was A Lady"
 slug: "du-barry-was-a-lady-1939"
@@ -898,6 +898,7 @@ people:
       name: "Rose Tyrrell"
       person_id: "96239"
       character: "Dancing Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1106,6 +1107,10 @@ No understudies, standbys or swings recorded.
 | Dancing Boy | Bill Broder | Replacement Performer |
 | Dancing Boy | Billy Taft | Replacement Performer |
 | Dancing Girl | Rose Tyrrell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

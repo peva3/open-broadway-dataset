@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9921"
 title: "Jersey Boys"
 slug: "jersey-boys-2005"
@@ -1089,6 +1089,7 @@ people:
       name: "Steve Gibb"
       person_id: "pbp-stevegibb"
       character: "Thug"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-10-09"
@@ -4364,6 +4365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Thug | Ken Dow | Replacement Performer |
 | Thug | Leo Huppert | Replacement Performer |
 | Thug | Steve Gibb | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

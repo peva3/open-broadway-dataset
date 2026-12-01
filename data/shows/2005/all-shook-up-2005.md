@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3137"
 title: "All Shook Up"
 slug: "all-shook-up-2005"
@@ -860,6 +860,7 @@ people:
       name: "Cicily Daniels"
       person_id: "18257"
       character: "Ensemble; Sylvia"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-02-20"
@@ -1176,6 +1177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Joshuah Michael | Replacement Performer |
 | Ensemble; Ed; Natalie Heller | Julie Reiber | Replacement Performer |
 | Ensemble; Sylvia | Cicily Daniels | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

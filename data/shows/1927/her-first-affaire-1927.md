@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314223"
 title: "Her First Affaire"
 slug: "her-first-affaire-1927"
@@ -102,6 +102,7 @@ people:
       name: "Roland Bottomley"
       person_id: "95483"
       character: "Carey Maxon"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -204,6 +205,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carey Maxon | Roland Bottomley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

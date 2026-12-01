@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2934"
 title: "The Gospel at Colonus"
 slug: "the-gospel-at-colonus-1988"
@@ -321,6 +321,7 @@ people:
       person_id: "pbp-dwightrbcook"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-03-13"
@@ -470,6 +471,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

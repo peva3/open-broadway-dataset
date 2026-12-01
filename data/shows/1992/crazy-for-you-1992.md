@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4146"
 title: "Crazy for You"
 slug: "crazy-for-you-1992"
@@ -1055,6 +1055,7 @@ people:
       name: "Deanna Dys"
       person_id: "22616"
       character: "Vera"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-02-02"
@@ -2422,6 +2423,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Mother; Patricia; Tess | Angelique Ilo | Replacement Performer |
 | Tess | Maryellen Scilla | Replacement Performer |
 | Vera | Deanna Dys | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

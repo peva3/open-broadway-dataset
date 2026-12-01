@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6358"
 title: "Oklahoma!"
 slug: "oklahoma-2002"
@@ -903,6 +903,7 @@ people:
       name: "P J Verhoest"
       person_id: "86468"
       character: "Travis"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-24"
@@ -1451,6 +1452,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Andrew Carnes; Ike Skidmore | Tom Flagg | Replacement Performer |
 | Sylvie | Angela Gaylor | Replacement Performer |
 | Travis | P J Verhoest | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4035"
 title: "A Class Act"
 slug: "a-class-act-2001"
@@ -408,6 +408,7 @@ people:
       name: "Adam Heller"
       person_id: "786"
       character: "Ed"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-02-18"
@@ -683,6 +684,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ed | Adam Heller | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

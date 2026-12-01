@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332063"
 title: "Farinelli and the King"
 slug: "farinelli-and-the-king-2017"
@@ -360,6 +360,7 @@ people:
       name: "Eric Jurenas"
       person_id: "31178"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-12-10"
@@ -634,6 +635,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Singer | Eric Jurenas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

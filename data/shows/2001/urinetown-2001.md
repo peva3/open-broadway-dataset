@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7686"
 title: "Urinetown"
 slug: "urinetown-2001"
@@ -522,6 +522,7 @@ people:
       name: "Kristie Dale Sanders"
       person_id: "64149"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-09-02"
@@ -1434,6 +1435,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Hoon Lee | Replacement Performer |
 | Swing | James Moye | Replacement Performer |
 | Swing | Kristie Dale Sanders | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7660"
 title: "Two Gentlemen of Verona"
 slug: "two-gentlemen-of-verona-1971"
@@ -785,6 +785,7 @@ people:
       name: "Chelsey Uxbridge"
       person_id: "pbp-chelseyuxbridge"
       character: "Thurio"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1038,6 +1039,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lucetta | Sheila Gibbs | Replacement Performer |
 | Performer | David Thomas | Replacement Performer |
 | Thurio | Chelsey Uxbridge | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

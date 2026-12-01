@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3215"
 title: "Annie Get Your Gun"
 slug: "annie-get-your-gun-1946"
@@ -1251,6 +1251,7 @@ people:
       name: "Fred Rivett"
       person_id: "36613"
       character: "Yellow Foot"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1531,6 +1532,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tommy Keeler; Tommy Keeler | William Skipper | Replacement Performer |
 | Winnie Tate | Sandra Deel | Replacement Performer |
 | Yellow Foot | Fred Rivett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

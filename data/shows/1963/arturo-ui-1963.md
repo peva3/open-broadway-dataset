@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323098"
 title: "Arturo Ui"
 slug: "arturo-ui-1963"
@@ -625,6 +625,7 @@ people:
       name: "Robert Weil"
       person_id: "94978"
       character: "Ignatius Dullfeet"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -795,6 +796,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ignatius Dullfeet | Robert Weil | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

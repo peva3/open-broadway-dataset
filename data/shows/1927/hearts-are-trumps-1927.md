@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317059"
 title: "Hearts Are Trumps"
 slug: "hearts-are-trumps-1927"
@@ -175,6 +175,10 @@ people:
       role: "Staging"
       name: "J Clifford Brooke"
       person_id: "49331"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brooke"
+      person_id: "19059"
   producers:
     - role: "producer"
       name: "Henry Baron"
@@ -185,6 +189,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -293,6 +298,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -301,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brooke |
 | Staging | J Clifford Brooke |
 | director (staging) | J Clifford Brooke |
 

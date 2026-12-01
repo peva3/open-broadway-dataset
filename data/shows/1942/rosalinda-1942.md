@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2417"
 title: "Rosalinda"
 slug: "rosalinda-1942"
@@ -621,6 +621,7 @@ people:
       name: "John O'Neil"
       person_id: "58261"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -781,6 +782,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ballet Dancer | Mary Ellen Moylon | Replacement Performer |
 | Ensemble | John O'Neil | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

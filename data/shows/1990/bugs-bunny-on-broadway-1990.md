@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2961"
 title: "Bugs Bunny on Broadway"
 slug: "bugs-bunny-on-broadway-1990"
@@ -231,6 +231,7 @@ people:
       person_id: "57947"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -343,6 +344,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

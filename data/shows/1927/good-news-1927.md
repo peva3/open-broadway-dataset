@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4865"
 title: "Good News"
 slug: "good-news-1927"
@@ -520,6 +520,10 @@ people:
       role: "Musical Staging"
       name: "Bobby Connolly"
       person_id: "12262"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -549,6 +553,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -712,6 +717,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -723,6 +732,7 @@ No cast replacements recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bobby Connolly |
 | Director | Edgar MacGregor |
 | Musical Staging | Bobby Connolly |
 | choreographer (musical staging) | Bobby Connolly |

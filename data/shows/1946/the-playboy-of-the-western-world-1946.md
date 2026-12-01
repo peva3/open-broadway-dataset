@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321943"
 title: "The Playboy of the Western World"
 slug: "the-playboy-of-the-western-world-1946"
@@ -201,6 +201,7 @@ people:
       name: "Maureen Stapleton"
       person_id: "77092"
       character: "Pegeen Mike"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -318,6 +319,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Pegeen Mike | Maureen Stapleton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

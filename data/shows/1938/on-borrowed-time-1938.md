@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314522"
 title: "On Borrowed Time"
 slug: "on-borrowed-time-1938"
@@ -191,6 +191,7 @@ people:
       name: "Lawrence Robinson"
       person_id: "pbp-lawrencerobinson"
       character: "Pud"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -308,6 +309,10 @@ No understudies, standbys or swings recorded.
 | Nellie | Frances Bavier | Replacement Performer |
 | Pud | Tommy Lewis | Replacement Performer |
 | Pud | Lawrence Robinson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

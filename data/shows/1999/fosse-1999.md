@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4634"
 title: "Fosse"
 slug: "fosse-1999"
@@ -800,6 +800,7 @@ people:
       name: "Suzanne Harrer"
       person_id: "pbp-suzanneharrer"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-12-27"
@@ -1796,6 +1797,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Mark C. Reis | Replacement Performer |
 | Swing | Robin Lewis | Replacement Performer |
 | Swing | Suzanne Harrer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

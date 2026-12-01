@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3643"
 title: "Bombay Dreams"
 slug: "bombay-dreams-2004"
@@ -1011,6 +1011,7 @@ people:
       name: "Miriam Laube"
       person_id: "80414"
       character: "Mumtinaz"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-04-04"
@@ -1442,6 +1443,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Priya | Natasha Tabandera | Replacement Performer |
 | Lament Singer; Wedding Qawali Singer | Rommy Sandhu | Replacement Performer |
 | Mumtinaz | Miriam Laube | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

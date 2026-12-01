@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3298"
 title: "As the Girls Go"
 slug: "as-the-girls-go-1948"
@@ -1004,6 +1004,7 @@ people:
       name: "Larry Laurence"
       person_id: "64739"
       character: "Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1247,6 +1248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Show Girl | June Kirby | Replacement Performer |
 | Singing Ensemble | Beverly Purvin | Replacement Performer |
 | Singing Ensemble | Larry Laurence | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

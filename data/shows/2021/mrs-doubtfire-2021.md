@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332845"
 title: "Mrs. Doubtfire"
 slug: "mrs-doubtfire-2021"
@@ -734,6 +734,7 @@ people:
       name: "Renée Reid"
       person_id: "pbp-reneereid"
       character: "Swing; Janet Lundy; Wanda Sellner"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-10-24"
@@ -994,6 +995,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Natalie Hillard | Lily Tamburo | Replacement Performer |
 | Janet Lundy | Alexandra Matteo | Replacement Performer |
 | Swing; Janet Lundy; Wanda Sellner | Renée Reid | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

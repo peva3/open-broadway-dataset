@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311798"
 title: "A View From the Bridge"
 slug: "a-view-from-the-bridge-1997"
@@ -599,6 +599,7 @@ people:
       name: "Christian Lincoln"
       person_id: "17830"
       character: "Marco"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-11-30"
@@ -994,6 +995,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | First Immigration Officer; Eddie | Armand Schultz | Replacement Performer |
 | Louis; Mike | Glenn Zarr | Replacement Performer |
 | Marco | Christian Lincoln | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

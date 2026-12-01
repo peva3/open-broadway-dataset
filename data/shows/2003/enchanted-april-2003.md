@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311610"
 title: "Enchanted April"
 slug: "enchanted-april-2003"
@@ -335,6 +335,7 @@ people:
       name: "John Hines"
       person_id: "57729"
       character: "Antony Wilding; Frederick Arnott; Mellersh Wilton"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-04-13"
@@ -582,6 +583,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Antony Wilding; Frederick Arnott; Mellersh Wilton | John Hines | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

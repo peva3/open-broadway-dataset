@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317047"
 title: "Lally"
 slug: "lally-1927"
@@ -154,6 +154,10 @@ people:
       role: "Staging"
       name: "John D Williams"
       person_id: "57219"
+    - department: "direction"
+      role: "Director"
+      name: "John D Williams"
+      person_id: "57219"
   producers:
     - role: "producer"
       name: "Carl Reed"
@@ -170,6 +174,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -275,6 +280,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -283,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John D Williams |
 | Staging | John D Williams |
 | director (staging) | John D Williams |
 

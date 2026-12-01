@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322639"
 title: "Janie"
 slug: "janie-1942"
@@ -329,6 +329,7 @@ people:
       name: "Phyllis De Bus"
       person_id: "90030"
       character: "Elsbeth Colburn"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -454,6 +455,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Elsbeth Colburn | Ann Hermann | Replacement Performer |
 | Elsbeth Colburn | Phyllis De Bus | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

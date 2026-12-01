@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330670"
 title: "The Rascals: Once Upon a Dream"
 slug: "the-rascals-once-upon-a-dream-2013"
@@ -174,6 +174,7 @@ people:
       person_id: "pbp-markalexander"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-04-21"
@@ -283,6 +284,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-realwomenhavecurves-2025-04-06"
 title: "Real Women Have Curves"
 slug: "real-women-have-curves-2025"
@@ -538,6 +538,7 @@ people:
       name: "Monica Tulia Ramirez"
       person_id: "pbp-monicatuliaramirez"
       character: "Mrs. Wright"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-06"
@@ -749,6 +750,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mrs. Wright | Monica Tulia Ramirez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

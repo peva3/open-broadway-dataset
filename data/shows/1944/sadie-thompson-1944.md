@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2453"
 title: "Sadie Thompson"
 slug: "sadie-thompson-1944"
@@ -483,6 +483,7 @@ people:
       name: "Harold Bayne"
       person_id: "43213"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -640,6 +641,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Singer | Harold Bayne | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

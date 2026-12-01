@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331011"
 title: "On Your Feet"
 slug: "on-your-feet-2015"
@@ -904,6 +904,7 @@ people:
       name: "Christie Prades"
       person_id: "pbp-christieprades"
       character: "Swing; Gloria"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-11"
@@ -1599,6 +1600,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | José-Luis Lopez | Replacement Performer |
 | Swing | Michelle Alves | Replacement Performer |
 | Swing; Gloria | Christie Prades | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-ohiostatemurders-2022-11-13"
 title: "Ohio State Murders"
 slug: "ohio-state-murders-2022"
@@ -257,6 +257,7 @@ people:
       person_id: "pbp-laurenpagerussell"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-11-13"
@@ -420,6 +421,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

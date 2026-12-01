@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6345"
 title: "Oklahoma!"
 slug: "oklahoma-1943"
@@ -1436,6 +1436,7 @@ people:
       name: "Jane Fischer"
       person_id: "52568"
       character: "Sylvie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1751,6 +1752,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Ken Leroy | Replacement Performer |
 | Sylvie | Betty Lynn | Replacement Performer |
 | Sylvie | Jane Fischer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

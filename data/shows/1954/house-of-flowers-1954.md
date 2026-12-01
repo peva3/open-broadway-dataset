@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5143"
 title: "House of Flowers"
 slug: "house-of-flowers-1954"
@@ -564,6 +564,7 @@ people:
       name: "Audrey Mason"
       person_id: "7632"
       character: "Tango Belle"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -738,6 +739,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tango Belle | Audrey Mason | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6372"
 title: "On a Clear Day You Can See Forever"
 slug: "on-a-clear-day-you-can-see-forever-1965"
@@ -700,6 +700,7 @@ people:
       name: "Howard Kahl"
       person_id: "47450"
       character: "Singing Ensemble; T.A.A. Official; Dr. Conrad Bruckner"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -925,6 +926,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Evans Bolagard | Paul Eichel | Replacement Performer |
 | Singing Ensemble | Herbert Surface | Replacement Performer |
 | Singing Ensemble; T.A.A. Official; Dr. Conrad Bruckner | Howard Kahl | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

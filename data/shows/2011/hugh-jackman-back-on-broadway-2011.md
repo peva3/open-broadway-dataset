@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330064"
 title: "Hugh Jackman, Back on Broadway"
 slug: "hugh-jackman-back-on-broadway-2011"
@@ -304,6 +304,7 @@ people:
       name: "Hilary Michael Thompson"
       person_id: "46962"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-10-30"
@@ -455,6 +456,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Hilary Michael Thompson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

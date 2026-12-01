@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5033"
 title: "Hazel Flagg"
 slug: "hazel-flagg-1953"
@@ -691,6 +691,7 @@ people:
       name: "Ross Martin"
       person_id: "96405"
       character: "Man on the Street"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -899,6 +900,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Committeeman | Bill Heyer | Replacement Performer |
 | Judge Curley | Richard S Bishop | Replacement Performer |
 | Man on the Street | Ross Martin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

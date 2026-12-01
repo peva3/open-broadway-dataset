@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322697"
 title: "Born Yesterday"
 slug: "born-yesterday-1946"
@@ -242,6 +242,7 @@ people:
       name: "John S. Clubley"
       person_id: "pbp-johnsclubley"
       character: "The Assistant Manager"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -360,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | A Bellhop | James Daly | Replacement Performer |
 | The Assistant Manager | John S. Clubley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

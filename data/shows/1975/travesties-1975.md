@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321799"
 title: "Travesties"
 slug: "travesties-1975"
@@ -237,6 +237,7 @@ people:
       name: "David Dukes"
       person_id: "21685"
       character: "Henry Carr"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Henry Carr | David Dukes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

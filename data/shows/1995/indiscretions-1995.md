@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312511"
 title: "Indiscretions"
 slug: "indiscretions-1995"
@@ -257,6 +257,7 @@ people:
       name: "Patricia Jones"
       person_id: "87018"
       character: "Madeleine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-04-09"
@@ -654,6 +655,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Madeleine | Patricia Jones | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

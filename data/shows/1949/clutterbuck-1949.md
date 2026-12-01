@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322766"
 title: "Clutterbuck"
 slug: "clutterbuck-1949"
@@ -140,6 +140,7 @@ people:
       name: "Joe Verdi"
       person_id: "56531"
       character: "Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -237,6 +238,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Clutterbuck | Russ Brown | Replacement Performer |
 | Waiter | Joe Verdi | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

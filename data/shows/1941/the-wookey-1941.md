@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322622"
 title: "The Wookey"
 slug: "the-wookey-1941"
@@ -269,6 +269,7 @@ people:
       name: "George Wilson"
       person_id: "39616"
       character: "First Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -385,6 +386,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | First Boy | George Wilson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

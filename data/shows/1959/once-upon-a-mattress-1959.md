@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6402"
 title: "Once Upon a Mattress"
 slug: "once-upon-a-mattress-1959"
@@ -708,6 +708,7 @@ people:
       name: "Luce Ennis"
       person_id: "69748"
       character: "The Queen Aggravain"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -923,6 +924,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The King Sextimus; Wizard | Jack Sydow | Replacement Performer |
 | The Nightingale of Samarkand; The Queen Aggravain | Gina Viglione | Replacement Performer |
 | The Queen Aggravain | Luce Ennis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

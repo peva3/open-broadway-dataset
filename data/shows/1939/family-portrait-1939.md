@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315980"
 title: "Family Portrait"
 slug: "family-portrait-1939"
@@ -268,6 +268,7 @@ people:
       name: "Eula Guy"
       person_id: "32520"
       character: "Hepziba"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -385,6 +386,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hepziba | Eula Guy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321553"
 title: "The Caucasian Chalk Circle"
 slug: "the-caucasian-chalk-circle-1966"
@@ -439,6 +439,7 @@ people:
       person_id: "51750"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -585,6 +586,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

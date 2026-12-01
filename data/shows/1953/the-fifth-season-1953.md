@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322841"
 title: "The Fifth Season"
 slug: "the-fifth-season-1953"
@@ -266,6 +266,7 @@ people:
       name: "Teddy Tavenner"
       person_id: "103358"
       character: "The Redhead Model"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -384,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Brunette Model | Bill Sargent | Replacement Performer |
 | The Brunette Model | Cynthia Douglas | Replacement Performer |
 | The Redhead Model | Teddy Tavenner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

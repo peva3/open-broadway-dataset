@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324028"
 title: "Laughter on the 23rd Floor"
 slug: "laughter-on-the-23rd-floor-1993"
@@ -259,6 +259,7 @@ people:
       name: "Matthew Arkin"
       person_id: "76656"
       character: "Lucas"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-11-07"
@@ -591,6 +592,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Brian; Milt | Stephen Berger | Replacement Performer |
 | Lucas | Matthew Arkin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

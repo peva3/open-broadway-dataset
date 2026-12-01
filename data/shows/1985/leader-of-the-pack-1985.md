@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2907"
 title: "Leader of the Pack"
 slug: "leader-of-the-pack-1985"
@@ -463,6 +463,7 @@ people:
       name: "Rick Negron"
       person_id: "pbp-ricknegron"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -652,6 +653,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Rick Negron | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

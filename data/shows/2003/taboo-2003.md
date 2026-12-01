@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7460"
 title: "Taboo"
 slug: "taboo-2003"
@@ -615,6 +615,7 @@ people:
       name: "Asa Somers"
       person_id: "7449"
       character: "Philip Sallon"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-02"
@@ -891,6 +892,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Leigh Bowery | Bob Gaynor | Replacement Performer |
 | Marcus | Curtis Holbrook | Replacement Performer |
 | Philip Sallon | Asa Somers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

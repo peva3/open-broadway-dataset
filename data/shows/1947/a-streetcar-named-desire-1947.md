@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11546"
 title: "A Streetcar Named Desire"
 slug: "a-streetcar-named-desire-1947"
@@ -303,6 +303,7 @@ people:
       name: "Hilda Haynes"
       person_id: "46991"
       character: "Negro Woman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -444,6 +445,10 @@ No understudies, standbys or swings recorded.
 | A Young Collector | Henry Barnard | Replacement Performer |
 | A Young Collector | Sandy Campbell | Replacement Performer |
 | Negro Woman | Hilda Haynes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

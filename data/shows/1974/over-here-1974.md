@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2780"
 title: "Over Here!"
 slug: "over-here-1974"
@@ -578,6 +578,7 @@ people:
       name: "Paul Reid Roman"
       person_id: "87934"
       character: "Sam"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -792,6 +793,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Lucky; Make-out | Steven Boockvor | Replacement Performer |
 | Sam | Paul Reid Roman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

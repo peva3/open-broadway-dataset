@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323234"
 title: "Sleuth"
 slug: "sleuth-1970"
@@ -226,6 +226,7 @@ people:
       name: "Liam McNulty"
       person_id: "pbp-liammcnulty"
       character: "Police Constable Higgs"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Milo Tindle | Jordan Christopher | Replacement Performer |
 | Milo Tindle; Milo Tindle | Curt Dawson | Replacement Performer |
 | Police Constable Higgs | Liam McNulty | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

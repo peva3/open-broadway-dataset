@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320375"
 title: "Enchanted Isle"
 slug: "enchanted-isle-1927"
@@ -413,6 +413,10 @@ people:
       role: "Choreographer"
       name: "Porta Povitch"
       person_id: "90343"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Eagle"
+      person_id: "86217"
     - department: "design"
       role: "scenic designer"
       name: "St Germain"
@@ -432,6 +436,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -570,6 +575,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -584,6 +593,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jack Connors, Porta Povitch |
+| Director | Oscar Eagle |
 | Staging | Oscar Eagle |
 | choreographer | Porta Povitch |
 | director (staging) | Oscar Eagle |

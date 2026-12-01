@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2461"
 title: "Billion Dollar Baby"
 slug: "billion-dollar-baby-1945"
@@ -691,6 +691,7 @@ people:
       name: "Philip La Torre"
       person_id: "89764"
       character: "Violin Player"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -870,6 +871,10 @@ No understudies, standbys or swings recorded.
 | Newsboy | Stefan Gierasch | Replacement Performer |
 | Singer | Rosemary Schaefer | Replacement Performer |
 | Violin Player | Philip La Torre | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

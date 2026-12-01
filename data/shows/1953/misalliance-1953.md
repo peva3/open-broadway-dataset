@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323486"
 title: "Misalliance"
 slug: "misalliance-1953"
@@ -169,6 +169,7 @@ people:
       name: "Bramwell Fletcher"
       person_id: "12634"
       character: "Lord Summerhays"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -276,6 +277,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lord Summerhays | Bramwell Fletcher | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

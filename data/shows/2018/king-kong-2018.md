@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332102"
 title: "King Kong"
 slug: "king-kong-2018"
@@ -1016,6 +1016,7 @@ people:
       name: "Dustin Layton"
       person_id: "25954"
       character: "Swing; Barman; Fake Carl"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-07"
@@ -1466,6 +1467,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Leigh Anne Vizer | Replacement Performer |
 | Swing | Elyse Niederee | Replacement Performer |
 | Swing; Barman; Fake Carl | Dustin Layton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

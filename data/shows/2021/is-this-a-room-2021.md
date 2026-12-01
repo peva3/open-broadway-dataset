@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-isthisaroom-2021-09-26"
 title: "Is This A Room"
 slug: "is-this-a-room-2021"
@@ -239,6 +239,7 @@ people:
       person_id: "pbp-shelleymiles"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-09-26"
@@ -383,6 +384,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

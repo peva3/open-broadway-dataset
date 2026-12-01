@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-ohmary-2024-06-30"
 title: "Oh, Mary!"
 slug: "oh-mary-2024"
@@ -388,6 +388,7 @@ people:
       name: "Sam Gravitte"
       person_id: "pbp-samgravitte"
       character: "Mary's Teacher"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-06-30"
@@ -1218,6 +1219,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mary's Husband; Mary's Teacher | Julian Manjerico | Replacement Performer |
 | Mary's Husband; Mary's Teacher; Mary's Husband's Assistant/Kyle | Martin Landry | Replacement Performer |
 | Mary's Teacher | Sam Gravitte | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

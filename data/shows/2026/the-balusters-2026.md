@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thebalusters-2026-04-05"
 title: "The Balusters"
 slug: "the-balusters-2026"
@@ -273,6 +273,7 @@ people:
       name: "Glynis Bell"
       person_id: "41177"
       character: "Ruth Ackerman; Penny Buell"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-04-05"
@@ -519,6 +520,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ruth Ackerman; Penny Buell | Glynis Bell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

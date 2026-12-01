@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322567"
 title: "Twentieth Century"
 slug: "twentieth-century-1932"
@@ -250,6 +250,7 @@ people:
       name: "Robert Brill"
       person_id: "93798"
       character: "Gateman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -370,6 +371,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gateman | Robert Brill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

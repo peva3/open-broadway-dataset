@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5687"
 title: "Little Women"
 slug: "little-women-2005"
@@ -548,6 +548,7 @@ people:
       name: "Jim Stanek"
       person_id: "55562"
       character: "Braxton; Laurie; Mr. Brooke; Rodrigo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-12-12"
@@ -809,6 +810,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Braxton; Laurie; Mr. Brooke; Rodrigo | Jim Stanek | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315571"
 title: "Lovers and Enemies"
 slug: "lovers-and-enemies-1927"
@@ -133,6 +133,10 @@ people:
       role: "Staging"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -143,6 +147,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -246,6 +251,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,6 +263,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan |
 | Staging | Agnes Morgan |
 | director (staging) | Agnes Morgan |
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-backtothefuture-2023-07-02"
 title: "Back To The Future"
 slug: "back-to-the-future-2023"
@@ -727,6 +727,7 @@ people:
       name: "David Josefsberg"
       person_id: "21896"
       character: "Unhoused Man; Principal Strickland; Lou Carruthers; Mayor Red Thomas; Sam Baines; Doc Brown"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-07-02"
@@ -1304,6 +1305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Susie Carroll | Replacement Performer |
 | Unhoused Man/Principal Strickland/Mayor Red Thomas/Lou Carruthers/Sam Baines | Blakely Slaybaugh | Replacement Performer |
 | Unhoused Man; Principal Strickland; Lou Carruthers; Mayor Red Thomas; Sam Baines; Doc Brown | David Josefsberg | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

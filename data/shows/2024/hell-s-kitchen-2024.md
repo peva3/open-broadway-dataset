@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-hellskitchen-2024-03-31"
 title: "Hell's Kitchen"
 slug: "hell-s-kitchen-2024"
@@ -849,6 +849,7 @@ people:
       name: "Parris Lewis"
       person_id: "pbp-parrislewis"
       character: "Tiny; Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-31"
@@ -1709,6 +1710,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tiny [at certain performances]; Ensemble [at certain performances]; Swing; Ali; Jessica; Tiny | Lulu Oro Hamlett | Replacement Performer |
 | Tiny [at certain performances]; Ensemble [at certain performances]; Swing; Ali; Jessica; Tiny | Mykhel Duckett | Replacement Performer |
 | Tiny; Ensemble | Parris Lewis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

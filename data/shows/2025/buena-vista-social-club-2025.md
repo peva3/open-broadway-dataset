@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-buenavistasocialclub-2025-02-23"
 title: "Buena Vista Social Club"
 slug: "buena-vista-social-club-2025"
@@ -671,6 +671,7 @@ people:
       name: "Angelica Beliard"
       person_id: "5002"
       character: "Young Omara"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-02-23"
@@ -1415,6 +1416,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Young Compay | Jacob Guzman | Replacement Performer |
 | Young Ibrahim; Young Compay; Young Rubén; Juan de Marcos; Rubén | Clinton Roane | Replacement Performer |
 | Young Omara | Angelica Beliard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

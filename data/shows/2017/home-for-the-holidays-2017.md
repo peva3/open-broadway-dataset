@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332412"
 title: "Home for the Holidays"
 slug: "home-for-the-holidays-2017"
@@ -194,6 +194,7 @@ people:
       person_id: "pbp-jacobyates"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-11-19"
@@ -324,6 +325,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

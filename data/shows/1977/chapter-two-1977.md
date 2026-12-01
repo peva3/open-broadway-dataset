@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323362"
 title: "Chapter Two"
 slug: "chapter-two-1977"
@@ -237,6 +237,7 @@ people:
       name: "Robert Silver"
       person_id: "94816"
       character: "George Schneider; Leo Schneider"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -415,6 +416,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Faye Medwick; Jennie Malone | Debra Mooney | Replacement Performer |
 | George Schneider; Leo Schneider | George Guidall | Replacement Performer |
 | George Schneider; Leo Schneider | Robert Silver | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

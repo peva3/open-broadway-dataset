@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11517"
 title: "A Thousand Clowns"
 slug: "a-thousand-clowns-1996"
@@ -216,6 +216,7 @@ people:
       name: "Peter Van Wagner"
       person_id: "pbp-petervanwagner"
       character: "Arnold/Leo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-06-16"
@@ -370,6 +371,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Arnold/Leo | Peter Van Wagner | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

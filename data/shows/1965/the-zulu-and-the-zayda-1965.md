@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8008"
 title: "The Zulu and the Zayda"
 slug: "the-zulu-and-the-zayda-1965"
@@ -326,6 +326,7 @@ people:
       name: "Yaphet Kotto"
       person_id: "112234"
       character: "Paulus"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -455,6 +456,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Harry Grossman; Zayda | Salem Ludwig | Replacement Performer |
 | Johannes | Ed Hall | Replacement Performer |
 | Paulus | Yaphet Kotto | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4251"
 title: "Dirty Rotten Scoundrels"
 slug: "dirty-rotten-scoundrels-2005"
@@ -881,6 +881,7 @@ people:
       name: "Paula Leggett Chase"
       person_id: "88150"
       character: "Swing; Muriel Eubanks"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-02-06"
@@ -1629,6 +1630,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Christine Bokhour | Replacement Performer |
 | Swing; Christine Colgate | Julie Connors | Replacement Performer |
 | Swing; Muriel Eubanks | Paula Leggett Chase | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

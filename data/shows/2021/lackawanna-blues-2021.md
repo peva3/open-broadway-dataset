@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-lackawannablues-2021-09-19"
 title: "Lackawanna Blues"
 slug: "lackawanna-blues-2021"
@@ -160,6 +160,7 @@ people:
       person_id: "pbp-mandisareed"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-09-19"
@@ -312,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

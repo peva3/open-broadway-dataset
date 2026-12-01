@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333029"
 title: "MJ the Musical"
 slug: "mj-the-musical-2021"
@@ -937,6 +937,7 @@ people:
       name: "Sheldon Henry"
       person_id: "99681"
       character: "Tour Singer; Tour Singer [at certain performances]; Tito Jackson; Tito Jackson [at certain performances]; Jermaine Jackson [at certain performances]; Keith [at certain performances]; Jackie Jackson; Tito Jackson [at certain performances]; Jermaine Jackson; Keith; Jackie Jackson [at certain performances]; Quincy Jones; Quincy Jones [at certain performances]; Isley Brother (vocal) [at certain performances]; James Brown (vocal); Quincy Jones [at certain performances]; Isley Brother (vocal); James Brown (vocal) [at certain performances]; Isley Brother (vocal); Isley Brother (vocal) [at certain performances]; Jackie Wilson (vocal) [at certain performances]; Swing; Tito Jackson/Quincy Jones; Nick/Berry Gordy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-12-12"
@@ -2436,6 +2437,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tour Singer [at certain performances]; Tito Jackson [at certain performances]; Quincy Jones [at certain performances]; Jackie Wilson (vocal) [at certain performances]; Swing; Rob/Joseph Jackson; Tito Jackson/Quincy Jones; Nick/Berry Gordy; Dave | Kendrick Mitchell | Replacement Performer |
 | Tour Singer; Tito Jackson; Quincy Jones; Jackie Wilson (vocal); Rob/Joseph Jackson | Matthew Frederick Harris | Replacement Performer |
 | Tour Singer; Tour Singer [at certain performances]; Tito Jackson; Tito Jackson [at certain performances]; Jermaine Jackson [at certain performances]; Keith [at certain performances]; Jackie Jackson; Tito Jackson [at certain performances]; Jermaine Jackson; Keith; Jackie Jackson [at certain performances]; Quincy Jones; Quincy Jones [at certain performances]; Isley Brother (vocal) [at certain performances]; James Brown (vocal); Quincy Jones [at certain performances]; Isley Brother (vocal); James Brown (vocal) [at certain performances]; Isley Brother (vocal); Isley Brother (vocal) [at certain performances]; Jackie Wilson (vocal) [at certain performances]; Swing; Tito Jackson/Quincy Jones; Nick/Berry Gordy | Sheldon Henry | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

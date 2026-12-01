@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331754"
 title: "Escape to Margaritaville"
 slug: "escape-to-margaritaville-2018"
@@ -657,6 +657,7 @@ people:
       name: "Jennifer Rias"
       person_id: "54590"
       character: "Marley"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-02-18"
@@ -902,6 +903,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Marley | Jennifer Rias | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

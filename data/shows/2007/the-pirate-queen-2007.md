@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10730"
 title: "The Pirate Queen"
 slug: "the-pirate-queen-2007"
@@ -808,6 +808,7 @@ people:
       name: "Daniel Torres"
       person_id: "21079"
       character: "Tiernan"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-03-11"
@@ -1041,6 +1042,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eoin | Justin Fernandes | Replacement Performer |
 | Swing; Chieftain O'Flaherty | Jeff Williams | Replacement Performer |
 | Tiernan | Daniel Torres | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

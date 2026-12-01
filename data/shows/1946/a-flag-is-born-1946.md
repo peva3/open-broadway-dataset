@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2478"
 title: "A Flag is Born"
 slug: "a-flag-is-born-1946"
@@ -227,6 +227,7 @@ people:
       name: "Luther Adler"
       person_id: "70244"
       character: "Tevya"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -342,6 +343,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tevya | Luther Adler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

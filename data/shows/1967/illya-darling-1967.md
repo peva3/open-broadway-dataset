@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2706"
 title: "Illya Darling"
 slug: "illya-darling-1967"
@@ -688,6 +688,7 @@ people:
       name: "Louis Garcia"
       person_id: "69085"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -950,6 +951,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Charles Dunn | Replacement Performer |
 | Ensemble | Grant Spradling | Replacement Performer |
 | Ensemble | Louis Garcia | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

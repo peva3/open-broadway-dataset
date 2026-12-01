@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322945"
 title: "Romanoff and Juliet"
 slug: "romanoff-and-juliet-1957"
@@ -209,6 +209,7 @@ people:
       name: "Tom Poston"
       person_id: "105568"
       character: "The General"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -359,6 +360,10 @@ No understudies, standbys or swings recorded.
 | Igor Romanoff | Michael Tolan | Replacement Performer |
 | Jr. Captain Marfa Zlotochienko | Tamzen Allan | Replacement Performer |
 | The General | Tom Poston | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322575"
 title: "Dead End"
 slug: "dead-end-1935"
@@ -663,6 +663,7 @@ people:
       name: "Gene Lowe"
       person_id: "37982"
       character: "Second Avenue Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -857,6 +858,10 @@ No understudies, standbys or swings recorded.
 | Policeman; Sailor | Charles Blake | Replacement Performer |
 | Sailor | Gene Kern | Replacement Performer |
 | Second Avenue Boy | Gene Lowe | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

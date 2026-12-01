@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311606"
 title: "As Long As We Both Shall Laugh"
 slug: "as-long-as-we-both-shall-laugh-2003"
@@ -142,6 +142,7 @@ people:
       person_id: "53230"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-02-23"
@@ -300,6 +301,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

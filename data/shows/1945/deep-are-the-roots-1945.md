@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322688"
 title: "Deep Are the Roots"
 slug: "deep-are-the-roots-1945"
@@ -172,6 +172,7 @@ people:
       name: "Edwin Jerome"
       person_id: "28516"
       character: "Senator Ellsworth Langdon"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -281,6 +282,10 @@ No understudies, standbys or swings recorded.
 | Alice Langdon | Barbara O'Neil | Replacement Performer |
 | Roy Maxwell | Donald MacDonald | Replacement Performer |
 | Senator Ellsworth Langdon | Edwin Jerome | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

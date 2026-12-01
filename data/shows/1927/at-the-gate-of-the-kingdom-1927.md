@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314216"
 title: "At the Gate of the Kingdom"
 slug: "at-the-gate-of-the-kingdom-1927"
@@ -105,6 +105,10 @@ people:
       role: "Staging"
       name: "Richard Boleslavsky"
       person_id: "92538"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -115,6 +119,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -213,6 +218,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Boleslavsky |
 | Staging | Richard Boleslavsky |
 | director (staging) | Richard Boleslavsky |
 

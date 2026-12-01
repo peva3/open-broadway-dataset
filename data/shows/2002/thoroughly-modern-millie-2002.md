@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7521"
 title: "Thoroughly Modern Millie"
 slug: "thoroughly-modern-millie-2002"
@@ -1201,6 +1201,7 @@ people:
       name: "Noah Racey"
       person_id: "85061"
       character: "The Letch"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-03-24"
@@ -2172,6 +2173,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Speed Tappist; Dishwasher | Meredith Vieira | Replacement Performer |
 | Swing | Kevin Bernard | Replacement Performer |
 | The Letch | Noah Racey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

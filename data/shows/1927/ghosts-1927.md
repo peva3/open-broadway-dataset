@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-318472"
 title: "Ghosts"
 slug: "ghosts-1927"
@@ -84,6 +84,10 @@ people:
       role: "Staging"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Director"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "producer"
       name: "Patterson McNutt"
@@ -97,6 +101,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -204,6 +209,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -212,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harrison Grey Fiske |
 | Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 

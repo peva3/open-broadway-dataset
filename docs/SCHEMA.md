@@ -1,4 +1,4 @@
-# Production record schema (version 2)
+# Production record schema (version 3)
 
 One markdown file per production, under `data/shows/<year>/<slug>-<year>.md`. The
 file is YAML front matter (delimited by `---`) followed by a human-readable body.
@@ -9,13 +9,14 @@ migration.
 
 The machine-readable form is `schema/show.schema.json`. Version 2 introduced the
 complete field set, the Broadway / pre-Broadway split and embedded weekly box
-office.
+office. Version 3 adds a distinct bucket for documented guest appearances, so a
+one-night cameo or walk-on never has to masquerade as a company credit.
 
 ## Top-level keys
 
 | Key | Type | Meaning |
 | --- | --- | --- |
-| `schema_version` | integer | `2` for this layout. |
+| `schema_version` | integer | `3` for this layout. |
 | `id` | string | Stable record id. `bway-<seed id>` for seed productions, `pb-<slug>-<first week>` for runs discovered from box office. |
 | `title` | string | Production title as catalogued. |
 | `slug` | string | Filename stem, `slugify(title)-<opening year>`; the year is omitted when unknown. |
@@ -70,6 +71,8 @@ people:
   crew:          [{role, name, person_id}]
   orchestra:     [{instrument, performer, person_id, chair}]
   replacements:  [{role, name, person_id, character}]   # later cast replacements
+  guest_appearances:
+                 [{name, person_id, role, character, start, end, note, source}]
 ```
 
 `person_id` is the seed identifier. `billing`, `start`, `end`, `covers`,
@@ -80,6 +83,13 @@ main cast list. Playbill does not date most changes and its main list already
 spans a long run's role history, so the split follows the source rather than a
 verified opening-night roster. Exact replacement dates are not published, so
 `start`/`end` are not part of this array yet.
+
+`guest_appearances` is deliberately not part of `cast`. It records named,
+documented limited appearances — a one-night return, a benefit cameo, or a
+credited walk-on — with the date window and a source URL. Guests never count
+toward cast coverage and are never rendered as principal company. Undocumented
+walk-ons are omitted rather than inferred. A standalone one-night programme that
+is its own production stays its own record.
 
 ## `box_office`
 

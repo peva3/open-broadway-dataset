@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4698"
 title: "A Funny Thing Happened on the Way to the Forum"
 slug: "a-funny-thing-happened-on-the-way-to-the-forum-1962"
@@ -468,6 +468,7 @@ people:
       name: "Diana Eden"
       person_id: "pbp-dianaeden"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -734,6 +735,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Prologus; Pseudolus | Danny Dayton | Replacement Performer |
 | Protean | George Martin | Replacement Performer |
 | Understudy | Diana Eden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

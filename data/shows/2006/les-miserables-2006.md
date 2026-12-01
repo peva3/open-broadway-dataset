@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10662"
 title: "Les Miserables"
 slug: "les-miserables-2006"
@@ -1155,6 +1155,7 @@ people:
       name: "Tess Adams"
       person_id: "103595"
       character: "Young Eponine [Alternate]; Young Cosette [Alternate]"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-10-29"
@@ -1690,6 +1691,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Cosette [Alternate]; Young Eponine [Alternate] | Kaylie Rubinaccio | Replacement Performer |
 | Young Cosette [Alternate]; Young Eponine [Alternate]; Gavroche | Carly Rose Sonenclar | Replacement Performer |
 | Young Eponine [Alternate]; Young Cosette [Alternate] | Tess Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

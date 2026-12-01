@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4034"
 title: "The Civil War"
 slug: "the-civil-war-1999"
@@ -779,6 +779,7 @@ people:
       name: "Chad Kimball"
       person_id: "15769"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-03-28"
@@ -1021,6 +1022,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Chad Kimball | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

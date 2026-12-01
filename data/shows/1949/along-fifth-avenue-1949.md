@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3156"
 title: "Along Fifth Avenue"
 slug: "along-fifth-avenue-1949"
@@ -686,6 +686,7 @@ people:
       name: "Janet Sayers"
       person_id: "52941"
       character: "Young Girl"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -864,6 +865,10 @@ No understudies, standbys or swings recorded.
 | Philip Ashton | Lee Krieger | Replacement Performer |
 | Singer | Ted Allison | Replacement Performer |
 | Young Girl | Janet Sayers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

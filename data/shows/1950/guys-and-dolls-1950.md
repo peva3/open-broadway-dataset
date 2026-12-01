@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4929"
 title: "Guys and Dolls"
 slug: "guys-and-dolls-1950"
@@ -725,6 +725,7 @@ people:
       name: "Edward Chappel"
       person_id: "27759"
       character: "Sky Masterson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1018,6 +1019,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer; Sky Masterson | Thomas Reider | Replacement Performer |
 | Singer; Sky Masterson | Ralph Farnworth | Replacement Performer |
 | Sky Masterson | Edward Chappel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

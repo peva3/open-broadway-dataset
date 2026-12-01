@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330126"
 title: "Don't Dress for Dinner"
 slug: "don-t-dress-for-dinner-2012"
@@ -232,6 +232,7 @@ people:
       name: "Tim McGeever"
       person_id: "104970"
       character: "Robert"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-04-01"
@@ -429,6 +430,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Robert | Tim McGeever | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

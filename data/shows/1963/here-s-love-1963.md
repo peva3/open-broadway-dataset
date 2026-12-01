@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2640"
 title: "Here's Love"
 slug: "here-s-love-1963"
@@ -674,6 +674,7 @@ people:
       name: "Dom DeLuise"
       person_id: "23854"
       character: "Mr. Psawyer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -845,6 +846,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Doris Walker | Lisa Kirk | Replacement Performer |
 | Mr. Psawyer | Dom DeLuise | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

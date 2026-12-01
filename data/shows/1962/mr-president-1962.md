@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2633"
 title: "Mr. President"
 slug: "mr-president-1962"
@@ -817,6 +817,7 @@ people:
       name: "Terry Violino"
       person_id: "103590"
       character: "Workman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1057,6 +1058,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Snow Queen | Baayork Lee | Replacement Performer |
 | Walter O'Connor | Jack McMinn | Replacement Performer |
 | Workman | Terry Violino | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

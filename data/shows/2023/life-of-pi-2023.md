@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-lifeofpi-2023-03-12"
 title: "Life of Pi"
 slug: "life-of-pi-2023"
@@ -467,6 +467,7 @@ people:
       name: "Jon Hoche"
       person_id: "59033"
       character: "Father Martin/Admiral Jackson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-03-12"
@@ -773,6 +774,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Father Martin/Russian Sailor/Admiral Jackson; Cook/Voice of Richard Parker | Oge Agulué | Replacement Performer |
 | Ensemble; Rani; Mrs. Biology Kumar/Zaida Khan | Taha Mandviwala | Replacement Performer |
 | Father Martin/Admiral Jackson | Jon Hoche | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314533"
 title: "Our Town"
 slug: "our-town-1938"
@@ -540,6 +540,7 @@ people:
       name: "Vincent York"
       person_id: "107485"
       character: "Sam Craig"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -704,6 +705,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Emily Webb; Emily Webb | Dorothy McGuire | Replacement Performer |
 | Lady in the Box | Katharine Raht | Replacement Performer |
 | Sam Craig | Vincent York | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

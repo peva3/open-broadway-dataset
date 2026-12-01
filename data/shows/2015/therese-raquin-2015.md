@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331138"
 title: "Therese Raquin"
 slug: "therese-raquin-2015"
@@ -323,6 +323,7 @@ people:
       name: "Jessica Cummings"
       person_id: "55157"
       character: "Ensemble; Suzanne; Thérèse Raquin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-04"
@@ -518,6 +519,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble; Suzanne; Thérèse Raquin | Jessica Cummings | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

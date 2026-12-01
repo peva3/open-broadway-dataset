@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311784"
 title: "Angels in America: Perestroika"
 slug: "angels-in-america-perestroika-1993"
@@ -470,6 +470,7 @@ people:
       name: "Tracy Sallows"
       person_id: "106087"
       character: "Harper Pitt"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -690,6 +691,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Belize | Lance Reddick | Replacement Performer |
 | Harper Pitt | Tracy Sallows | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

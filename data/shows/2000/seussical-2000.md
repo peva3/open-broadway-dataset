@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7072"
 title: "Seussical"
 slug: "seussical-2000"
@@ -875,6 +875,7 @@ people:
       name: "Michael J Farina"
       person_id: "78789"
       character: "Grandpa Who; Horton the Elephant"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-11-05"
@@ -1205,6 +1206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Grandpa Who; Horton the Elephant | Michael J Farina | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

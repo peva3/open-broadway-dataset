@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321456"
 title: "Oh Dad, Poor Dad, Mama's Hung You in the Closet and I'm Feeling so Sad"
 slug: "oh-dad-poor-dad-mama-s-hung-you-in-the-closet-and-i-m-feeling-so-sad-1963"
@@ -172,6 +172,7 @@ people:
       person_id: "24403"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -273,6 +274,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

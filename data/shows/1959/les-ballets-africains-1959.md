@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322983"
 title: "Les Ballets Africains"
 slug: "les-ballets-africains-1959"
@@ -258,6 +258,7 @@ people:
       name: "Diely Bakar Sissoko"
       person_id: "pbp-dielybakarsissoko"
       character: "Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -371,6 +372,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dancer | Diely Bakar Sissoko | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323472"
 title: "Saint Joan"
 slug: "saint-joan-1951"
@@ -337,6 +337,7 @@ people:
       name: "Robert M Casper"
       person_id: "94465"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -471,6 +472,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Robert M Casper | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

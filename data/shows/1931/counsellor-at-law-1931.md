@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315886"
 title: "Counsellor-at-Law"
 slug: "counsellor-at-law-1931"
@@ -332,6 +332,7 @@ people:
       name: "James Mullin"
       person_id: "51950"
       character: "A Postman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -465,6 +466,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Postman | James Mullin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

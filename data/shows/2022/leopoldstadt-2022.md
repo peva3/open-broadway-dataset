@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-leopoldstadt-2022-09-18"
 title: "Leopoldstadt"
 slug: "leopoldstadt-2022"
@@ -637,6 +637,7 @@ people:
       name: "Cody Braverman"
       person_id: "pbp-codybraverman"
       character: "Young Leo; Young Jacob"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-09-18"
@@ -1096,6 +1097,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Heini | Remy Cohen | Replacement Performer |
 | Nellie | Jacqueline Jarrold | Replacement Performer |
 | Young Leo; Young Jacob | Cody Braverman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

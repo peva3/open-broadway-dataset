@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6491"
 title: "Paint Your Wagon"
 slug: "paint-your-wagon-1951"
@@ -723,6 +723,7 @@ people:
       name: "Chun-Tao Cheng"
       person_id: "pbp-chuntaocheng"
       character: "Lee Zen"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -906,6 +907,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dutchie | Bert Matthews | Replacement Performer |
 | Lee Zen | Chun-Tao Cheng | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

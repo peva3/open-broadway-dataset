@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7905"
 title: "Woman of the Year"
 slug: "woman-of-the-year-1981"
@@ -622,6 +622,7 @@ people:
       name: "Louise Troy"
       person_id: "69644"
       character: "Tess Harding"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -883,6 +884,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Gene Montoya | Replacement Performer |
 | Swing | Debra Roshe | Replacement Performer |
 | Tess Harding | Louise Troy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

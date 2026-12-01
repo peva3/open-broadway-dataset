@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7791"
 title: "West Side Story"
 slug: "west-side-story-1980"
@@ -638,6 +638,7 @@ people:
       name: "John Sloman"
       person_id: "58569"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -845,6 +846,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Maria | Mary Elizabeth Mastrantonio | Replacement Performer |
 | Performer | John Sloman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

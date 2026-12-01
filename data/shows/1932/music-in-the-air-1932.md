@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6124"
 title: "Music in the Air"
 slug: "music-in-the-air-1932"
@@ -1002,6 +1002,7 @@ people:
       name: "Edward Austen"
       person_id: "27669"
       character: "Tenor/Choral Society"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1217,6 +1218,10 @@ No understudies, standbys or swings recorded.
 | Soprano/Choral Society | Grace Panvini | Replacement Performer |
 | Soprano/Choral Society | Mary Lange | Replacement Performer |
 | Tenor/Choral Society | Edward Austen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

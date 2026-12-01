@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4983"
 title: "Half a Sixpence"
 slug: "half-a-sixpence-1965"
@@ -745,6 +745,7 @@ people:
       name: "John D Irving"
       person_id: "57210"
       character: "Young Walshingham; Chitterlow"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1083,6 +1084,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Victoria; Flo | Kathy Doherty | Replacement Performer |
 | Young Walshingham | Remak Ramsay | Replacement Performer |
 | Young Walshingham; Chitterlow | John D Irving | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

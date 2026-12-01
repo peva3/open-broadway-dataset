@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323454"
 title: "Medea"
 slug: "medea-1947"
@@ -275,6 +275,7 @@ people:
       name: "Inge Adams"
       person_id: "pbp-ingeadams"
       character: "Attendant to Medea"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -414,6 +415,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Attendant to Medea | Inge Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

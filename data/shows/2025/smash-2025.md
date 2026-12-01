@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-smash-2025-03-16"
 title: "Smash"
 slug: "smash-2025"
@@ -701,6 +701,7 @@ people:
       name: "Jessie Peltier"
       person_id: "pbp-jessiepeltier"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-16"
@@ -934,6 +935,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Jessie Peltier | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

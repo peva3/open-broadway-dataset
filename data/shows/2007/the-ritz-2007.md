@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11358"
 title: "The Ritz"
 slug: "the-ritz-2007"
@@ -543,6 +543,7 @@ people:
       name: "Billy Magnussen"
       person_id: "11569"
       character: "Patron; Duff; Michael Brick; Tiger"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-09-16"
@@ -743,6 +744,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Carmine Vespucci; Gaetano Proclo | Adam Sietz | Replacement Performer |
 | Patron; Duff; Michael Brick; Tiger | Billy Magnussen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

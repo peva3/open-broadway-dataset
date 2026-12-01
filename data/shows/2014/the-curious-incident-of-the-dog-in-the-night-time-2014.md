@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331009"
 title: "The Curious Incident of the Dog in the Night-Time"
 slug: "the-curious-incident-of-the-dog-in-the-night-time-2014"
@@ -473,6 +473,7 @@ people:
       name: "Keren Dukes"
       person_id: "63544"
       character: "No. 37/Lady in Street/Information/Punk Girl/Voice Five"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-14"
@@ -1217,6 +1218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; No. 37/Lady in Street/Information/Punk Girl/Voice Five; Siobhan/Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One | Tiffany Rachelle Stewart | Replacement Performer |
 | Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three | Tom Stephens | Replacement Performer |
 | No. 37/Lady in Street/Information/Punk Girl/Voice Five | Keren Dukes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

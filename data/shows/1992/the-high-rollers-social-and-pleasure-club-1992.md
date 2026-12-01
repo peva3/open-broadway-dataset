@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5087"
 title: "The High Rollers Social and Pleasure Club"
 slug: "the-high-rollers-social-and-pleasure-club-1992"
@@ -311,6 +311,7 @@ people:
       person_id: "21558"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-04-12"
@@ -439,6 +440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

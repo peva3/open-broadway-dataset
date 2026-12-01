@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-stephensondheimsoldfriends-2025-03-30"
 title: "Stephen Sondheim's Old Friends"
 slug: "stephen-sondheim-s-old-friends-2025"
@@ -418,6 +418,7 @@ people:
       person_id: "pbp-samueldecaprio"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-30"
@@ -596,6 +597,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

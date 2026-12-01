@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11362"
 title: "Cat on A Hot Tin Roof"
 slug: "cat-on-a-hot-tin-roof-1955"
@@ -246,6 +246,7 @@ people:
       name: "Michele Mordana"
       person_id: "pbp-michelemordana"
       character: "Trixie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -434,6 +435,10 @@ No understudies, standbys or swings recorded.
 | Buster | Jimmy Bayer | Replacement Performer |
 | Sonny | Nicholas Paul | Replacement Performer |
 | Trixie | Michele Mordana | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

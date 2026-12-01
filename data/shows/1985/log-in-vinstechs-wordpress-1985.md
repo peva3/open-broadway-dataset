@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323875"
 title: "Log In ‹ Vinstechs — WordPress"
 slug: "log-in-vinstechs-wordpress-1985"
@@ -112,6 +112,7 @@ people:
       person_id: "102263"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -205,6 +206,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

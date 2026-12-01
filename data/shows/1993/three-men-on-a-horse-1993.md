@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324403"
 title: "Three Men on a Horse"
 slug: "three-men-on-a-horse-1993"
@@ -344,6 +344,7 @@ people:
       name: "Roslyn Cohn"
       person_id: "96363"
       character: "Gloria; Hotel Maid"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-03-28"
@@ -510,6 +511,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gloria; Hotel Maid | Roslyn Cohn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

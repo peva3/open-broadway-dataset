@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4706"
 title: "A Funny Thing Happened on the Way to the Forum"
 slug: "a-funny-thing-happened-on-the-way-to-the-forum-1996"
@@ -754,6 +754,7 @@ people:
       name: "Pascale Faye"
       person_id: "86753"
       character: "Vibrata"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-24"
@@ -1439,6 +1440,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Shannon Hammons | Replacement Performer |
 | Vibrata | JoAnn M Hunter | Replacement Performer |
 | Vibrata | Pascale Faye | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

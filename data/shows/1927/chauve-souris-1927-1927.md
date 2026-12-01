@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3940"
 title: "Chauve-Souris [1927]"
 slug: "chauve-souris-1927-1927"
@@ -384,6 +384,34 @@ people:
       role: "Scenic Design"
       name: "Perez Suere"
       person_id: "pbp-perezsuere"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nikolai Benois"
+      person_id: "bww-nikolaibenois"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mstislaff Valerianovitch Dobuzhinsky"
+      person_id: "pbp-mstislaffvalerianovitchdobuzhinsky"
+    - department: "design"
+      role: "Costume Designer"
+      name: "R. Dobuzhinsky"
+      person_id: "pbp-rdobuzhinsky"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Geoge Pozhediaeff"
+      person_id: "pbp-geogepozhediaeff"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sergei Soudeikine"
+      person_id: "99304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dmitry Semyonovitch Stelletsky"
+      person_id: "pbp-dmitrysemyonovitchstelletsky"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perez Suere"
+      person_id: "pbp-perezsuere"
   producers:
     - role: "producer"
       name: "Morris Gest"
@@ -397,6 +425,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -524,6 +553,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -545,7 +578,9 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Nicholas Benois, R. Dobuzhinsky, Sergei Soudeikine |
+| Costume Designer | R. Dobuzhinsky, Sergei Soudeikine |
 | Scenic Design | A Zinovieff, Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nicholas Benois, Perez Suere, R. Dobuzhinsky, Sergei Soudeikine |
+| Scenic Designer | Dmitry Semyonovitch Stelletsky, Geoge Pozhediaeff, Mstislaff Valerianovitch Dobuzhinsky, Nikolai Benois, Perez Suere |
 | costume designer | A Zinovieff |
 
 ## Producing and Management

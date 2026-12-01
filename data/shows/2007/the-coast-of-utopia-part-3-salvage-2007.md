@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11404"
 title: "The Coast of Utopia: Part 3 - Salvage"
 slug: "the-coast-of-utopia-part-3-salvage-2007"
@@ -774,6 +774,7 @@ people:
       name: "Sophie Rudin"
       person_id: "100626"
       character: "Liza; Olga, as a child; Tata, as a child"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1086,6 +1087,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Liza; Olga, as a child; Tata, as a child | Sophie Rudin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

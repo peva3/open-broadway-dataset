@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3293"
 title: "Artists and Models [1927]"
 slug: "artists-and-models-1927-1927"
@@ -778,6 +778,14 @@ people:
       role: "Choreographer"
       name: "Jan Oyra"
       person_id: "52426"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Judels"
+      person_id: "16537"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -807,6 +815,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1003,6 +1012,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -1017,6 +1030,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Earl Lindsey, Jan Oyra, Ralph Reader |
+| Director | Charles Judels, JC Huffman |
 | Staging | Charles Judels, JC Huffman |
 | choreographer | Ralph Reader |
 | director (staging) | Charles Judels |

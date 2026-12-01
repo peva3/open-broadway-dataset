@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329975"
 title: "Follies"
 slug: "follies-2011"
@@ -830,6 +830,7 @@ people:
       name: "Brian Shepard"
       person_id: "12951"
       character: "Young Buddy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-08-07"
@@ -1243,6 +1244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Young Buddy | Brian Shepard | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

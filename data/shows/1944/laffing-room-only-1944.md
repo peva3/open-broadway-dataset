@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2445"
 title: "Laffing Room Only"
 slug: "laffing-room-only-1944"
@@ -1105,6 +1105,7 @@ people:
       name: "William Archibald"
       person_id: "110185"
       character: "\"Go Down To Boston Harbor\" Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1344,6 +1345,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | "Go Down To Boston Harbor" Dancer | William Archibald | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

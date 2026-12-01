@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5556"
 title: "Legally Blonde"
 slug: "legally-blonde-2007"
@@ -1043,6 +1043,7 @@ people:
       name: "Cara Cooper"
       person_id: "14171"
       character: "Swing; Serena"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-04-08"
@@ -1748,6 +1749,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Jody Reynard | Replacement Performer |
 | Swing; Margot; Pilar; Serena | Tiffany Engen | Replacement Performer |
 | Swing; Serena | Cara Cooper | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

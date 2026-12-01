@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5600"
 title: "The Lion King"
 slug: "the-lion-king-1997"
@@ -3792,6 +3792,7 @@ people:
       name: "Jim Ferris"
       person_id: "pbp-jimferris"
       character: "Zazu; Timon; Pumbaa; Pumbaa; Timon; Zazu"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-10-19"
@@ -11780,6 +11781,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Zazu; Timon | Robb Sapp | Replacement Performer |
 | Zazu; Timon | Sam Linda | Replacement Performer |
 | Zazu; Timon; Pumbaa; Pumbaa; Timon; Zazu | Jim Ferris | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

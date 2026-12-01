@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324615"
 title: "Next to Normal"
 slug: "next-to-normal-2009"
@@ -492,6 +492,7 @@ people:
       name: "Emma Hunton"
       person_id: "pbp-emmahunton"
       character: "Natalie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-29"
@@ -1261,6 +1262,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Henry | Adam Kantor | Replacement Performer |
 | Natalie | Mackenzie Mauzy | Replacement Performer |
 | Natalie | Emma Hunton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316522"
 title: "Love Is Like That"
 slug: "love-is-like-that-1927"
@@ -119,6 +119,10 @@ people:
       role: "Staging"
       name: "Dudley Digges"
       person_id: "82681"
+    - department: "direction"
+      role: "Director"
+      name: "Dudley Digges"
+      person_id: "82681"
   producers:
     - role: "producer"
       name: "A L Jones"
@@ -138,6 +142,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -238,6 +243,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,6 +255,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Dudley Digges |
 | Staging | Dudley Digges |
 | director (staging) | Dudley Digges |
 

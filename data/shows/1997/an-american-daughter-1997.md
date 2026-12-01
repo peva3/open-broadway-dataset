@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311797"
 title: "An American Daughter"
 slug: "an-american-daughter-1997"
@@ -425,6 +425,7 @@ people:
       name: "Geoffrey Wade"
       person_id: "38228"
       character: "Jimmy; Timber; Walter"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-23"
@@ -650,6 +651,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Jimmy; Timber; Walter | Geoffrey Wade | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

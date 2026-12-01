@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3012"
 title: "Dame Edna: The Royal Tour"
 slug: "dame-edna-the-royal-tour-1999"
@@ -200,6 +200,7 @@ people:
       name: "David Gursky"
       person_id: "21803"
       character: "The Fingers on The Keyboards"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-09-19"
@@ -507,6 +508,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Fingers on The Keyboards | David Gursky | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

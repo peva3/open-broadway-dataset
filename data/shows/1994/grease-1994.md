@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4905"
 title: "Grease"
 slug: "grease-1994"
@@ -1228,6 +1228,7 @@ people:
       name: "Steve Geyer"
       person_id: "pbp-stevegeyer"
       character: "Vince Fontaine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-04-24"
@@ -2438,6 +2439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Vince Fontaine | Jason Opsahl | Replacement Performer |
 | Vince Fontaine | Scott Mohon | Replacement Performer |
 | Vince Fontaine | Steve Geyer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

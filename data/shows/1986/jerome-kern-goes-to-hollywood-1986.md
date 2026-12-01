@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2920"
 title: "Jerome Kern Goes to Hollywood"
 slug: "jerome-kern-goes-to-hollywood-1986"
@@ -191,6 +191,7 @@ people:
       person_id: "63380"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-01-19"
@@ -317,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

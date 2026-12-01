@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-badcinderella-2023-02-19"
 title: "Bad Cinderella"
 slug: "bad-cinderella-2023"
@@ -639,6 +639,7 @@ people:
       name: "Jaquez"
       person_id: "pbp-jaquez"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-02-19"
@@ -857,6 +858,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ensemble | Cameron Loyal | Replacement Performer |
 | Ensemble | Jaquez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

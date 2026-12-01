@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-onceuponaonemoretime-2023-05-14"
 title: "Once Upon A One More Time"
 slug: "once-upon-a-one-more-time-2023"
@@ -632,6 +632,7 @@ people:
       name: "Diana Vaden"
       person_id: "23327"
       character: "Rapunzel; Little Mermaid; Princess Pea; Sleeping Beauty"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-05-14"
@@ -846,6 +847,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Goldilocks; O.F.G.; Belinda; Betany | Ryah Nixon | Replacement Performer |
 | Princess Pea | Justice Moore | Replacement Performer |
 | Rapunzel; Little Mermaid; Princess Pea; Sleeping Beauty | Diana Vaden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

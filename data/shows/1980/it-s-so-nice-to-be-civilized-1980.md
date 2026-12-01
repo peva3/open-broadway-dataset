@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2859"
 title: "It's So Nice to be Civilized"
 slug: "it-s-so-nice-to-be-civilized-1980"
@@ -423,6 +423,7 @@ people:
       person_id: "87672"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -545,6 +546,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

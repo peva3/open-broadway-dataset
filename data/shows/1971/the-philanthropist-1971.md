@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321684"
 title: "The Philanthropist"
 slug: "the-philanthropist-1971"
@@ -176,6 +176,7 @@ people:
       name: "Catherine Byers"
       person_id: "15323"
       character: "Araminta"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -344,6 +345,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Araminta | Catherine Byers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

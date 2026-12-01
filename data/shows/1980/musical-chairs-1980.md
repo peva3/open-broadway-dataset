@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2861"
 title: "Musical Chairs"
 slug: "musical-chairs-1980"
@@ -251,6 +251,7 @@ people:
       name: "Helon Blount"
       person_id: "45867"
       character: "Roberta"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -364,6 +365,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Joe Preston | Tom Urich | Replacement Performer |
 | Roberta | Helon Blount | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

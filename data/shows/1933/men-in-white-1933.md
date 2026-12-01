@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315871"
 title: "Men in White"
 slug: "men-in-white-1933"
@@ -323,6 +323,7 @@ people:
       name: "Paula Miller"
       person_id: "88162"
       character: "Second Nurse"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -461,6 +462,10 @@ No understudies, standbys or swings recorded.
 | Mr. Spencer | Gerrit Kraber | Replacement Performer |
 | Mrs. Smith | Hildur Lanmark | Replacement Performer |
 | Second Nurse | Paula Miller | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6779"
 title: "The Producers"
 slug: "the-producers-2001"
@@ -1220,6 +1220,7 @@ people:
       name: "Ashley Yeater"
       person_id: "7496"
       character: "Usherette"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-03-25"
@@ -3263,6 +3264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Carmen Ghia; Leo Bloom | Joel Newsome | Replacement Performer |
 | Ulla | Tracy Terstriep | Replacement Performer |
 | Usherette | Ashley Yeater | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

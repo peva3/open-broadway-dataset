@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323058"
 title: "A Man for All Seasons"
 slug: "a-man-for-all-seasons-1961"
@@ -331,6 +331,7 @@ people:
       name: "Laurence Luckinbill"
       person_id: "65130"
       character: "William Roper"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -529,6 +530,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sir Thomas More; Thomas Cranmer | Alexander Reed | Replacement Performer |
 | Thomas Cranmer; Signor Chapuys; Thomas Cromwell | William Callan | Replacement Performer |
 | William Roper | Laurence Luckinbill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

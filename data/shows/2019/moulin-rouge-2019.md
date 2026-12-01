@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332133"
 title: "Moulin Rouge!"
 slug: "moulin-rouge-2019"
@@ -1087,6 +1087,7 @@ people:
       name: "Yurel Echezarreta"
       person_id: "pbp-yurelechezarreta"
       character: "Swing; Santiago"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1521,6 +1522,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Nini; Arabia; La Chocolat; Baby Doll | Tamrin Goldberg | Replacement Performer |
 | Swing; Santiago | Travis Ward Osborne | Replacement Performer |
 | Swing; Santiago | Yurel Echezarreta | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

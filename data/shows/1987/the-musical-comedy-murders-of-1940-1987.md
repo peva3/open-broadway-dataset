@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323893"
 title: "The Musical Comedy Murders of 1940"
 slug: "the-musical-comedy-murders-of-1940-1987"
@@ -248,6 +248,7 @@ people:
       person_id: "66721"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-04-05"
@@ -449,6 +450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333020"
 title: "Frankie and Johnny in the Clair de Lune"
 slug: "frankie-and-johnny-in-the-clair-de-lune-2019"
@@ -236,6 +236,7 @@ people:
       person_id: "pbp-jonknust"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-05-05"
@@ -430,6 +431,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

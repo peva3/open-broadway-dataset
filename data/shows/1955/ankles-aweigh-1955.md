@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3197"
 title: "Ankles Aweigh"
 slug: "ankles-aweigh-1955"
@@ -593,6 +593,7 @@ people:
       name: "Betty Graber"
       person_id: "pbp-bettygraber"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -756,6 +757,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Native Girl | Rosemary Gaines | Replacement Performer |
 | Shore Patrol | Sheldon Ossosky | Replacement Performer |
 | Singer | Betty Graber | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

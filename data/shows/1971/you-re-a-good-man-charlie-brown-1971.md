@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7961"
 title: "You're a Good Man, Charlie Brown"
 slug: "you-re-a-good-man-charlie-brown-1971"
@@ -184,6 +184,7 @@ people:
       person_id: "8406"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -286,6 +287,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

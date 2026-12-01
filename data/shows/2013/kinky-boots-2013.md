@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330410"
 title: "Kinky Boots"
 slug: "kinky-boots-2013"
@@ -1418,6 +1418,7 @@ people:
       name: "Douglas Baldeo"
       person_id: "pbp-douglasbaldeo"
       character: "Young Lola; Young Lola"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-03"
@@ -3450,6 +3451,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Lola | Jesús Del Orden | Replacement Performer |
 | Young Lola; Young Lola | D'Andre Lee | Replacement Performer |
 | Young Lola; Young Lola | Douglas Baldeo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11535"
 title: "Barefoot in the Park"
 slug: "barefoot-in-the-park-1963"
@@ -276,6 +276,7 @@ people:
       name: "Joseph Keating"
       person_id: "59720"
       character: "Victor Velasco"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -462,6 +463,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Telephone Man | Stephen Pearlman | Replacement Performer |
 | Telephone Man | Judd Hirsch | Replacement Performer |
 | Victor Velasco | Joseph Keating | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

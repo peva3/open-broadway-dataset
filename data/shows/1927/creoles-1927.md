@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315484"
 title: "Creoles"
 slug: "creoles-1927"
@@ -266,6 +266,10 @@ people:
       role: "Staging"
       name: "J. Harry Benrimo"
       person_id: "pbp-jharrybenrimo"
+    - department: "direction"
+      role: "Director"
+      name: "Benrimo"
+      person_id: "9508"
   producers:
     - role: "producer"
       name: "Richard Herndon"
@@ -276,6 +280,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +402,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -405,6 +414,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benrimo |
 | Staging | J. Harry Benrimo |
 | director (staging) | Benrimo |
 

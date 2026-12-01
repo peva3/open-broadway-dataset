@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322643"
 title: "The Skin of Our Teeth"
 slug: "the-skin-of-our-teeth-1942"
@@ -389,6 +389,7 @@ people:
       name: "Edith Faversham"
       person_id: "27059"
       character: "Fortune Teller"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -530,6 +531,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Announcer | Kenneth Tobey | Replacement Performer |
 | Fortune Teller | Edith Faversham | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

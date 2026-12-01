@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-mikebirbigliatheoldmanthepool-2022-10-30"
 title: "Mike Birbiglia: The Old Man & the Pool"
 slug: "mike-birbiglia-the-old-man-the-pool-2022"
@@ -199,6 +199,7 @@ people:
       person_id: "61686"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-30"
@@ -348,6 +349,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332166"
 title: "Tootsie"
 slug: "tootsie-2019"
@@ -704,6 +704,7 @@ people:
       name: "Kevin Munhall"
       person_id: "63684"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
@@ -1215,6 +1216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Kevin Munhall | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

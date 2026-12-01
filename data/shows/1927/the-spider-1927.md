@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312409"
 title: "The Spider"
 slug: "the-spider-1927"
@@ -316,6 +316,7 @@ people:
       name: "John F Morrissey"
       person_id: "57420"
       character: "The Sergeant"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -439,6 +440,10 @@ No understudies, standbys or swings recorded.
 | News Reel | Pathe News | Replacement Performer |
 | The Electrician | John O Hewitt | Replacement Performer |
 | The Sergeant | John F Morrissey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

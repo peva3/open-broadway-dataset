@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330751"
 title: "After Midnight"
 slug: "after-midnight-2013"
@@ -781,6 +781,7 @@ people:
       name: "Jay Staten"
       person_id: "pbp-jaystaten"
       character: "Swing; For “The Mooche Soloist"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-10-20"
@@ -1225,6 +1226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Britton Smith | Replacement Performer |
 | Performer | Christopher Jackson | Replacement Performer |
 | Swing; For “The Mooche Soloist | Jay Staten | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

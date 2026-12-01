@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7358"
 title: "Subways Are for Sleeping"
 slug: "subways-are-for-sleeping-1961"
@@ -595,6 +595,7 @@ people:
       name: "Betty Munro"
       person_id: "pbp-bettymunro"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -805,6 +806,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Max Hillman | Robert Howard | Replacement Performer |
 | Max Hillman; Sleeper | Anthony Saverino | Replacement Performer |
 | Singer | Betty Munro | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

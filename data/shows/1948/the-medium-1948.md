@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2517"
 title: "The Medium"
 slug: "the-medium-1948"
@@ -155,6 +155,7 @@ people:
       name: "Paul King"
       person_id: "87754"
       character: "Ben"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -283,6 +284,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ben | Paul King | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

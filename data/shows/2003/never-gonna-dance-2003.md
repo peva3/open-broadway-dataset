@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6207"
 title: "Never Gonna Dance"
 slug: "never-gonna-dance-2003"
@@ -739,6 +739,7 @@ people:
       name: "Tony Yazbeck"
       person_id: "105993"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-11-02"
@@ -1005,6 +1006,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Tony Yazbeck | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

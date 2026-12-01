@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-dogdayafternoon-2026-03-15"
 title: "Dog Day Afternoon"
 slug: "dog-day-afternoon-2026"
@@ -452,6 +452,7 @@ people:
       name: "Elena Harvey Hurst"
       person_id: "pbp-elenaharveyhurst"
       character: "Ensemble; Alison; Guadalupe; Roxxanna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-15"
@@ -709,6 +710,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alison | Carmen Zilles | Replacement Performer |
 | Ensemble; Alison; Guadalupe; Roxxanna | Elena Harvey Hurst | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332135"
 title: "Pretty Woman"
 slug: "pretty-woman-2018"
@@ -598,6 +598,7 @@ people:
       name: "Christopher Rice"
       person_id: "pbp-christopherrice"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -740,6 +741,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kit De Luca | Jessica Crouch | Replacement Performer |
 | Swing | Max Clayton | Replacement Performer |
 | Swing | Christopher Rice | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10737"
 title: "Company"
 slug: "company-2006"
@@ -530,6 +530,7 @@ people:
       name: "Bradley Dean"
       person_id: "12611"
       character: "Robert"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-11-05"
@@ -886,6 +887,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Amy; Jenny; Susan | Jane Pfitsch | Replacement Performer |
 | Robert | Bradley Dean | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

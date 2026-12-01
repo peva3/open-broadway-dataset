@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-somelikeithot-2022-11-06"
 title: "Some Like It Hot"
 slug: "some-like-it-hot-2022"
@@ -613,6 +613,7 @@ people:
       name: "Elizabeth Earley"
       person_id: "29552"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-11-06"
@@ -1250,6 +1251,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Minnie | Ashley Elizabeth Hale | Replacement Performer |
 | Sonny; Ensemble | Jonathan Duvelson | Replacement Performer |
 | Swing | Elizabeth Earley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

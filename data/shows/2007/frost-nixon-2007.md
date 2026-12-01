@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11368"
 title: "Frost/Nixon"
 slug: "frost-nixon-2007"
@@ -341,6 +341,7 @@ people:
       name: "Antony Hagopian"
       person_id: "6391"
       character: "Manolo Sanchez"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-04-01"
@@ -613,6 +614,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jim Reston | Triney Sandoval | Replacement Performer |
 | Manolo Sanchez | Dennis Cockrum | Replacement Performer |
 | Manolo Sanchez | Antony Hagopian | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

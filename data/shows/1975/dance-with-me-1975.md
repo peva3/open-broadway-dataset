@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321787"
 title: "Dance With Me"
 slug: "dance-with-me-1975"
@@ -161,6 +161,7 @@ people:
       name: "Peter Riegert"
       person_id: "89401"
       character: "Honey Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -307,6 +308,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Honey Boy | Peter Riegert | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7359"
 title: "Sugar"
 slug: "sugar-1972"
@@ -617,6 +617,7 @@ people:
       name: "Gene Cooper"
       person_id: "37918"
       character: "Union Contractor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -845,6 +846,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sugar Kane | Pamela Blair | Replacement Performer |
 | Trumpet | Lauren Draper | Replacement Performer |
 | Union Contractor | Gene Cooper | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

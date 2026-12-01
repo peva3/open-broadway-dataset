@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311569"
 title: "Master Class"
 slug: "master-class-1995"
@@ -252,6 +252,7 @@ people:
       name: "Helen Goldsby"
       person_id: "pbp-helengoldsby"
       character: "Sharon"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-10-29"
@@ -845,6 +846,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Sharon | Helen Goldsby | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

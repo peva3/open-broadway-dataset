@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322060"
 title: "The Shadow of a Gunman"
 slug: "the-shadow-of-a-gunman-1958"
@@ -196,6 +196,7 @@ people:
       person_id: "pbp-genejones"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -306,6 +307,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

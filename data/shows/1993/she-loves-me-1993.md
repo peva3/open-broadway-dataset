@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7098"
 title: "She Loves Me"
 slug: "she-loves-me-1993"
@@ -609,6 +609,7 @@ people:
       name: "Kristi Lynes"
       person_id: "64148"
       character: "Tangoer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-05-16"
@@ -1133,6 +1134,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Maraczek | Peter Johl | Replacement Performer |
 | Tangoer | Bill Badolato | Replacement Performer |
 | Tangoer | Kristi Lynes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

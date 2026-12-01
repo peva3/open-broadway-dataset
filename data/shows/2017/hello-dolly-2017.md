@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331455"
 title: "Hello, Dolly!"
 slug: "hello-dolly-2017"
@@ -964,6 +964,7 @@ people:
       name: "Stephen Hernandez"
       person_id: "pbp-stephenhernandez"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-19"
@@ -1681,6 +1682,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Jacob Keith Watson | Replacement Performer |
 | Swing | Nathan Madden | Replacement Performer |
 | Swing | Stephen Hernandez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

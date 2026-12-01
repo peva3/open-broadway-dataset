@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7615"
 title: "A Tree Grows in Brooklyn"
 slug: "a-tree-grows-in-brooklyn-1951"
@@ -667,6 +667,7 @@ people:
       name: "Feodore Tedick"
       person_id: "33656"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -842,6 +843,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Beverly Jane Welch | Replacement Performer |
 | Singer | Delbert Anderson | Replacement Performer |
 | Singer | Feodore Tedick | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

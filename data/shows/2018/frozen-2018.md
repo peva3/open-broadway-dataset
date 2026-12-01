@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332027"
 title: "Frozen"
 slug: "frozen-2018"
@@ -1082,6 +1082,7 @@ people:
       name: "MiMi Ryder"
       person_id: "pbp-mimiryder"
       character: "Young Anna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-02-25"
@@ -1871,6 +1872,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Head Handmaiden | Maria Briggs | Replacement Performer |
 | Swing; Weselton; Bishop; Oaken | Brian Steven Shaw | Replacement Performer |
 | Young Anna | MiMi Ryder | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322843"
 title: "John Brown's Body"
 slug: "john-brown-s-body-1953"
@@ -299,6 +299,7 @@ people:
       name: "Roger Miller"
       person_id: "95426"
       character: "Soloist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -422,6 +423,10 @@ No understudies, standbys or swings recorded.
 | Choral Group | Jack Vander-Laan | Replacement Performer |
 | Dancer | Keith Carver | Replacement Performer |
 | Soloist | Roger Miller | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330538"
 title: "Cat on a Hot Tin Roof"
 slug: "cat-on-a-hot-tin-roof-2013"
@@ -406,6 +406,7 @@ people:
       person_id: "pbp-allenssadigursky"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-12-23"
@@ -608,6 +609,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

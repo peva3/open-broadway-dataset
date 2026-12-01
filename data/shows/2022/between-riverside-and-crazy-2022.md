@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-betweenriversideandcrazy-2022-12-04"
 title: "Between Riverside and Crazy"
 slug: "between-riverside-and-crazy-2022"
@@ -243,6 +243,7 @@ people:
       name: "Leo Finnie"
       person_id: "pbp-leofinnie"
       character: "Pops"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-12-04"
@@ -440,6 +441,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Junior | Shawn Randall | Replacement Performer |
 | Pops | Leo Finnie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

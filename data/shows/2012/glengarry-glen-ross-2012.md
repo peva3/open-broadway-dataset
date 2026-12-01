@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330390"
 title: "Glengarry Glen Ross"
 slug: "glengarry-glen-ross-2012"
@@ -259,6 +259,7 @@ people:
       person_id: "pbp-deannaweiner"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-10-21"
@@ -435,6 +436,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

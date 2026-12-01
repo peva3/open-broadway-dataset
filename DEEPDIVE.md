@@ -223,6 +223,18 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
   (1990–2016) fills any week Playbill misses. If a series still stops early, the
   file says so under Box Office; it does not imply the run ended.
 
+### 2026-12-01 — Web layer keeps Markdown authoritative
+
+The read API imports rendered Markdown into PostgreSQL-shaped tables
+(`src/broadway_charts/web/`) instead of making the database the seed. Markdown
+stays reviewable in git and downloadable as the published archive; a nightly
+export can rebuild the store from scratch. Typed relations cover queries
+(productions, credits, awards, weeks), while flags, gaps and source lists stay
+JSON. Guest appearances are their own table, never folded into cast. The
+frontend is a Next.js App Router shell that reads the API; charts and the
+proposal workflow build on top of this seam rather than changing the data model
+again.
+
 ## Failure modes to watch
 
 - Treating the compiled dataset as if it carried one blanket open licence.

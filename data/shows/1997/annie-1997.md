@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3207"
 title: "Annie"
 slug: "annie-1997"
@@ -641,6 +641,7 @@ people:
       name: "Zappa"
       person_id: "pbp-zappa"
       character: "Sandy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-16"
@@ -966,6 +967,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Star to Be; Cecille; Dog Catcher; Ronnie Boylan | Kristen Howe | Replacement Performer |
 | Molly | Kristen Alderson | Replacement Performer |
 | Sandy | Zappa | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

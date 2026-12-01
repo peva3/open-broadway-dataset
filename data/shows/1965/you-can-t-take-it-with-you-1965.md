@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323511"
 title: "You Can't Take It With You"
 slug: "you-can-t-take-it-with-you-1965"
@@ -351,6 +351,7 @@ people:
       name: "Anita Dangler"
       person_id: "5098"
       character: "Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -502,6 +503,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alice Sycamore | Patricia Conolly | Replacement Performer |
 | Donald; Wilbur C. Henderson | Herb Davis | Replacement Performer |
 | Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore | Anita Dangler | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

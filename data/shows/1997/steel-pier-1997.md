@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7309"
 title: "Steel Pier"
 slug: "steel-pier-1997"
@@ -914,6 +914,7 @@ people:
       name: "Brian O'Brien"
       person_id: "12922"
       character: "A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson; Ensemble; Happy McGuire"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-30"
@@ -1325,6 +1326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Flying Dunlap; Couple #3; Couple #41; Dr. Johnson; Ensemble; Happy McGuire | Brian O'Brien | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330365"
 title: "Cyrano de Bergerac"
 slug: "cyrano-de-bergerac-2012"
@@ -404,6 +404,7 @@ people:
       person_id: "pbp-davindesantis"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-09-16"
@@ -606,6 +607,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8317"
 title: "Paul Sills' Story Theatre"
 slug: "paul-sills-story-theatre-1970"
@@ -266,6 +266,7 @@ people:
       name: "Regina Baff"
       person_id: "91981"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -452,6 +453,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Paula Kelly | Replacement Performer |
 | Ensemble | Penny White | Replacement Performer |
 | Ensemble | Regina Baff | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

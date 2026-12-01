@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2292"
 title: "Revenge With Music"
 slug: "revenge-with-music-1934"
@@ -554,6 +554,7 @@ people:
       name: "Margaret Daum"
       person_id: "72366"
       character: "Rosalia"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -715,6 +716,10 @@ No understudies, standbys or swings recorded.
 | Margarita | Sally Starr | Replacement Performer |
 | Pablo | David Morris | Replacement Performer |
 | Rosalia | Margaret Daum | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

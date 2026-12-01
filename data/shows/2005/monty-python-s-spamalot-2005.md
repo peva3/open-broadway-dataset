@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7285"
 title: "Monty Python's Spamalot"
 slug: "monty-python-s-spamalot-2005"
@@ -1133,6 +1133,7 @@ people:
       name: "Jenny Hill"
       person_id: "54656"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-02-20"
@@ -2546,6 +2547,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Emily Hsu | Replacement Performer |
 | Understudy | Greg Reuter | Replacement Performer |
 | Understudy | Jenny Hill | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

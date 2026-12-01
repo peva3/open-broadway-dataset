@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323056"
 title: "Gideon"
 slug: "gideon-1961"
@@ -392,6 +392,7 @@ people:
       name: "Amnon Meskin"
       person_id: "4316"
       character: "Zebah"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -593,6 +594,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jahleel; Zebah | Bernard Chessler | Replacement Performer |
 | Malchiel | Aharon Meskin | Replacement Performer |
 | Zebah | Amnon Meskin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

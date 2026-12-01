@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5294"
 title: "James Joyce's The Dead"
 slug: "james-joyce-s-the-dead-2000"
@@ -451,6 +451,7 @@ people:
       name: "Jennifer Lee Andrews"
       person_id: "54561"
       character: "Mary Jane Morkan; Miss Molly Ivors"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-12-19"
@@ -750,6 +751,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins | Alice Cannon | Replacement Performer |
 | Lily; Rita; Young Julia Morkan | Russell Arden Koplin | Replacement Performer |
 | Mary Jane Morkan; Miss Molly Ivors | Jennifer Lee Andrews | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

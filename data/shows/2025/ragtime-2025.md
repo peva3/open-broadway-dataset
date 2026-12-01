@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-ragtime-2025-09-28"
 title: "Ragtime"
 slug: "ragtime-2025"
@@ -1133,6 +1133,7 @@ people:
       name: "Susan Burk"
       person_id: "pbp-susanburk"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-09-28"
@@ -1771,6 +1772,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Sherry Boone | Replacement Performer |
 | Swing | Jacquelyn Hodges | Replacement Performer |
 | Swing | Susan Burk | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332139"
 title: "Summer: The Donna Summer Musical"
 slug: "summer-the-donna-summer-musical-2018"
@@ -542,6 +542,7 @@ people:
       name: "Judith Franklin"
       person_id: "60695"
       character: "Swing; Diva Donna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-04-01"
@@ -907,6 +908,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Katherine Roarty | Replacement Performer |
 | Swing; Disco Donna | Kristin Yancy | Replacement Performer |
 | Swing; Diva Donna | Judith Franklin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

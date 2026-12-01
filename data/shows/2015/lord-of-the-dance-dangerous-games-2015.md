@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331391"
 title: "Lord of the Dance: Dangerous Games"
 slug: "lord-of-the-dance-dangerous-games-2015"
@@ -155,6 +155,7 @@ people:
       person_id: "pbp-davidagnew"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-08"
@@ -296,6 +297,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

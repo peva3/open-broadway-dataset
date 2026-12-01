@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314214"
 title: "Brass Buttons"
 slug: "brass-buttons-1927"
@@ -105,6 +105,10 @@ people:
       role: "Staging"
       name: "Victor Morley"
       person_id: "107212"
+    - department: "direction"
+      role: "Director"
+      name: "Victor Morley"
+      person_id: "107212"
   producers:
     - role: "producer"
       name: "Inc. Lew Cantor"
@@ -115,6 +119,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -213,6 +218,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Victor Morley |
 | Staging | Victor Morley |
 | director (staging) | Victor Morley |
 

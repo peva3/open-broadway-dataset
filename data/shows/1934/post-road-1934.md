@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-316004"
 title: "Post Road"
 slug: "post-road-1934"
@@ -208,6 +208,7 @@ people:
       name: "Ruth Gates"
       person_id: "97164"
       character: "May Madison Preble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -324,6 +325,10 @@ No understudies, standbys or swings recorded.
 | George Preble | Herbert Yost | Replacement Performer |
 | Jay | William Muir | Replacement Performer |
 | May Madison Preble | Ruth Gates | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

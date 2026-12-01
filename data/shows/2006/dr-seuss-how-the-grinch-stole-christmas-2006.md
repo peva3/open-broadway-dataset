@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10796"
 title: "Dr. Seuss' How the Grinch Stole Christmas!"
 slug: "dr-seuss-how-the-grinch-stole-christmas-2006"
@@ -920,6 +920,7 @@ people:
       name: "Martin Van Treuren"
       person_id: "75383"
       character: "Old Max"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-10-29"
@@ -1145,6 +1146,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Old Max | Martin Van Treuren | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

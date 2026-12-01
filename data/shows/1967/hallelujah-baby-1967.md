@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4987"
 title: "Hallelujah, Baby!"
 slug: "hallelujah-baby-1967"
@@ -460,6 +460,7 @@ people:
       name: "Lu Parks"
       person_id: "pbp-luparks"
       character: "Momma"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -747,6 +748,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Georgina | Freda Payne | Replacement Performer |
 | Mary | Suzanne Rogers | Replacement Performer |
 | Momma | Lu Parks | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

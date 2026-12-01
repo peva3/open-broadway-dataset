@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315038"
 title: "The First Mrs. Fraser"
 slug: "the-first-mrs-fraser-1929"
@@ -140,6 +140,7 @@ people:
       name: "Craig Ward"
       person_id: "20005"
       character: "Philip Logan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -250,6 +251,10 @@ No understudies, standbys or swings recorded.
 | Murdo Fraser | Lowell Gilmore | Replacement Performer |
 | Ninian Fraser | Charles Campbell | Replacement Performer |
 | Philip Logan | Craig Ward | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

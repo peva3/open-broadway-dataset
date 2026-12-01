@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317514"
 title: "Escape"
 slug: "escape-1927"
@@ -210,6 +210,10 @@ people:
       role: "Staging"
       name: "Winthrop Ames"
       person_id: "112050"
+    - department: "direction"
+      role: "Director"
+      name: "Winthrop Ames"
+      person_id: "112050"
   producers:
     - role: "Producer"
       name: "Winthrop Ames"
@@ -217,6 +221,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -339,6 +344,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Winthrop Ames |
 | Staging | Winthrop Ames |
 | director (staging) | Winthrop Ames |
 

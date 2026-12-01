@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330703"
 title: "Cabaret"
 slug: "cabaret-2014"
@@ -680,6 +680,7 @@ people:
       name: "Katrina Yaukey"
       person_id: "62791"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-03-23"
@@ -1124,6 +1125,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Max | Evan D. Siegel | Replacement Performer |
 | Rosie; Gorilla | Stacey Sipowicz | Replacement Performer |
 | Swing | Katrina Yaukey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

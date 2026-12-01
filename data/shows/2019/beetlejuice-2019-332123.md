@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332123"
 title: "Beetlejuice"
 slug: "beetlejuice-2019"
@@ -747,6 +747,7 @@ people:
       name: "Katie Lombardo"
       person_id: "pbp-katielombardo"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-03-31"
@@ -1338,6 +1339,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Census Taker | Abe Goldfarb | Replacement Performer |
 | Ensemble | Morgan Harrison | Replacement Performer |
 | Swing | Katie Lombardo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

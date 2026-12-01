@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323080"
 title: "Never Too Late"
 slug: "never-too-late-1962"
@@ -237,6 +237,7 @@ people:
       name: "Richard Mulligan"
       person_id: "92997"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -385,6 +386,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mayor Crane; Harry Lambert | House Jameson | Replacement Performer |
 | Mr. Foley | John Allen | Replacement Performer |
 | Performer | Richard Mulligan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

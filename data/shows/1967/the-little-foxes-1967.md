@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323514"
 title: "The Little Foxes"
 slug: "the-little-foxes-1967"
@@ -322,6 +322,7 @@ people:
       name: "Russell Gold"
       person_id: "pbp-russellgold"
       character: "Horace Giddens; William Marshall"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -449,6 +450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Horace Giddens; William Marshall | Russell Gold | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

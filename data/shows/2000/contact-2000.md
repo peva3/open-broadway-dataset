@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4110"
 title: "Contact"
 slug: "contact-2000"
@@ -641,6 +641,7 @@ people:
       name: "Robert M Armitage"
       person_id: "94464"
       character: "Swing; Headwaiter"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-03-05"
@@ -1570,6 +1571,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Frenchman; Headwaiter | David Gomez | Replacement Performer |
 | Swing; Headwaiter | Adam Zotovich | Replacement Performer |
 | Swing; Headwaiter | Robert M Armitage | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11338"
 title: "The Addams Family"
 slug: "the-addams-family-2010"
@@ -945,6 +945,7 @@ people:
       name: "Mike Cannon"
       person_id: "79575"
       character: "Swing; Lucas Beineke"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-14"
@@ -1620,6 +1621,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Liz Ramos | Replacement Performer |
 | Swing | Michael Buchanan | Replacement Performer |
 | Swing; Lucas Beineke | Mike Cannon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

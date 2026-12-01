@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322904"
 title: "Inherit the Wind"
 slug: "inherit-the-wind-1955"
@@ -699,6 +699,7 @@ people:
       name: "Bob Dennis"
       person_id: "pbp-bobdennis"
       character: "Timmy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -964,6 +965,10 @@ No understudies, standbys or swings recorded.
 | Timmy | Lewis Scholle | Replacement Performer |
 | Timmy | Barry Desfor | Replacement Performer |
 | Timmy | Bob Dennis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

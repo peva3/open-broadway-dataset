@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6679"
 title: "The Pirates of Penzance"
 slug: "the-pirates-of-penzance-1981"
@@ -773,6 +773,7 @@ people:
       name: "Treat Williams"
       person_id: "106114"
       character: "The Pirate King"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1060,6 +1061,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pirate and Policeman; The Pirate King; The Sergeant of Police | Wally Kurth | Replacement Performer |
 | Swing | Iris Revson | Replacement Performer |
 | The Pirate King | Treat Williams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

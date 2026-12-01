@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11407"
 title: "Kiki & Herb: Alive on Broadway"
 slug: "kiki-herb-alive-on-broadway-2006"
@@ -148,6 +148,7 @@ people:
       person_id: "89208"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-08-13"
@@ -263,6 +264,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

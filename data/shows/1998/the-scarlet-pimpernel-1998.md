@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7040"
 title: "The Scarlet Pimpernel"
 slug: "the-scarlet-pimpernel-1998"
@@ -1122,6 +1122,7 @@ people:
       name: "Peter Flynn"
       person_id: "89150"
       character: "Swing; Dewhurst; Lord Farleigh; Percy Blakeney"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-09-06"
@@ -1586,6 +1587,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Dewhurst; Lord Farleigh; Ozzy | Stephen Hope | Replacement Performer |
 | Swing; Dewhurst; Lord Farleigh; Ozzy; Prince of Wales; Robespierre | James Van Treuren | Replacement Performer |
 | Swing; Dewhurst; Lord Farleigh; Percy Blakeney | Peter Flynn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

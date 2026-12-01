@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4702"
 title: "A Funny Thing Happened on the Way to the Forum"
 slug: "a-funny-thing-happened-on-the-way-to-the-forum-1972"
@@ -361,6 +361,7 @@ people:
       name: "Mort Marshall"
       person_id: "81903"
       character: "Senex"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -535,6 +536,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pseudolus; Prologus | John Bentley | Replacement Performer |
 | Senex | Jack Collins | Replacement Performer |
 | Senex | Mort Marshall | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

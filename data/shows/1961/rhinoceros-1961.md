@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323035"
 title: "Rhinoceros"
 slug: "rhinoceros-1961"
@@ -364,6 +364,7 @@ people:
       name: "Elisa Loti"
       person_id: "pbp-elisaloti"
       character: "Waitress"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -530,6 +531,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Housewife | Aza Bard | Replacement Performer |
 | Mr. Nicklebush | Will Hussung | Replacement Performer |
 | Waitress | Elisa Loti | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

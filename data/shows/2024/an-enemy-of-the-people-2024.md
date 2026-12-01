@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-anenemyofthepeople-2024-03-03"
 title: "An Enemy of the People"
 slug: "an-enemy-of-the-people-2024"
@@ -288,6 +288,7 @@ people:
       name: "Joseph Cassidy"
       person_id: "59480"
       character: "Randine; Townsperson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-03"
@@ -558,6 +559,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Randine; Townsperson | Joseph Cassidy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

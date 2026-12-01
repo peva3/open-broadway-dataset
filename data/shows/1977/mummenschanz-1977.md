@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323617"
 title: "Mummenschanz"
 slug: "mummenschanz-1977"
@@ -103,6 +103,7 @@ people:
       name: "Pilar Garciá"
       person_id: "pbp-pilargarcia"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -210,6 +211,10 @@ No understudies, standbys or swings recorded.
 | Performer | Jakob Bentsen | Replacement Performer |
 | Performer | James Greiner | Replacement Performer |
 | Performer | Pilar Garciá | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

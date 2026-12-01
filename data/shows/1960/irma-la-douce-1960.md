@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5247"
 title: "Irma La Douce"
 slug: "irma-la-douce-1960"
@@ -440,6 +440,7 @@ people:
       name: "Ben Gillespie"
       person_id: "9190"
       character: "Gendarme, Prisoner and Irma's Admirer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -681,6 +682,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gendarme, Prisoner and Irma's Admirer | Ben Gillespie | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

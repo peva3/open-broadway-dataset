@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4449"
 title: "Falsettos"
 slug: "falsettos-1992"
@@ -403,6 +403,7 @@ people:
       name: "Susan Goodman"
       person_id: "102096"
       character: "Trina"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-04-12"
@@ -951,6 +952,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Marvin; Whizzer | Sal Viviano | Replacement Performer |
 | Trina | Susan Goodman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

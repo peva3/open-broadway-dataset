@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331101"
 title: "Fish In the Dark"
 slug: "fish-in-the-dark-2015"
@@ -497,6 +497,7 @@ people:
       name: "Jeff Still"
       person_id: "54229"
       character: "Stewie Drexel"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-02-08"
@@ -761,6 +762,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gloria Drexel; Rose Kanter | Janet Sarno | Replacement Performer |
 | Nurse Ramirez | Ali Rose Dachis | Replacement Performer |
 | Stewie Drexel | Jeff Still | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

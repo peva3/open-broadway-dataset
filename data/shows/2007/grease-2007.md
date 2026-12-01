@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11035"
 title: "Grease"
 slug: "grease-2007"
@@ -781,6 +781,7 @@ people:
       name: "Jamison Scott"
       person_id: "52375"
       character: "Vel-Doo-Ray; Vince Fontaine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-07-29"
@@ -1348,6 +1349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Vel-Doo-Ray; Kenickie | Jose Restrepo | Replacement Performer |
 | Vel-Doo-Ray; Teen Angel | Josh Franklin | Replacement Performer |
 | Vel-Doo-Ray; Vince Fontaine | Jamison Scott | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

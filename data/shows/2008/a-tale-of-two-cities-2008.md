@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311605"
 title: "A Tale of Two Cities"
 slug: "a-tale-of-two-cities-2008"
@@ -925,6 +925,7 @@ people:
       name: "Alison Walla"
       person_id: "3614"
       character: "Seamstress"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-08-24"
@@ -1152,6 +1153,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | French President | Rob Richardson | Replacement Performer |
 | Gabelle; The Young Man | Dan Petrotta | Replacement Performer |
 | Seamstress | Alison Walla | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

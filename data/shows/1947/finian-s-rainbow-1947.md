@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4520"
 title: "Finian's Rainbow"
 slug: "finian-s-rainbow-1947"
@@ -963,6 +963,7 @@ people:
       name: "Eleanor Winter"
       person_id: "29201"
       character: "Tourist"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1238,6 +1239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Susan Mahoney | Beryl Kaye | Replacement Performer |
 | Susan Mahoney | Pearl Lang | Replacement Performer |
 | Tourist | Eleanor Winter | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

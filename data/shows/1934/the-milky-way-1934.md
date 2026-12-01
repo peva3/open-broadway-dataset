@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315875"
 title: "The Milky Way"
 slug: "the-milky-way-1934"
@@ -122,6 +122,7 @@ people:
       name: "Sam Levene"
       person_id: "98139"
       character: "Gabby Sloane"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -221,6 +222,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gabby Sloane | Sam Levene | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

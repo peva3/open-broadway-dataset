@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11529"
 title: "Metamorphoses"
 slug: "metamorphoses-2002"
@@ -380,6 +380,7 @@ people:
       name: "Peter Russo"
       person_id: "pbp-peterrusso"
       character: "Hermes and others; Phaeton and others"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-02-24"
@@ -813,6 +814,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hermes and others; Phaeton and others | Peter Russo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

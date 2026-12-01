@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7054"
 title: "The Secret Garden"
 slug: "the-secret-garden-1991"
@@ -856,6 +856,7 @@ people:
       name: "Romain Frugé"
       person_id: "95568"
       character: "Swing; Dickon; Fakir; Lieutenant Ian Shaw"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-04-07"
@@ -1595,6 +1596,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Betsy Friday | Replacement Performer |
 | Swing; Alice; Mrs. Medlock; Rose | Priscilla Quinby | Replacement Performer |
 | Swing; Dickon; Fakir; Lieutenant Ian Shaw | Romain Frugé | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

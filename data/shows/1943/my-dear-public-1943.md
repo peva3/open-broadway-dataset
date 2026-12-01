@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2431"
 title: "My Dear Public"
 slug: "my-dear-public-1943"
@@ -521,6 +521,7 @@ people:
       name: "Anne Middleton"
       person_id: "5880"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -666,6 +667,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Anne Middleton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

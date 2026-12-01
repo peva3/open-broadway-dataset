@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331204"
 title: "Allegiance"
 slug: "allegiance-2015"
@@ -632,6 +632,7 @@ people:
       name: "Janelle Toyomi Dote"
       person_id: "pbp-janelletoyomidote"
       character: "No-No Girl"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-10-11"
@@ -868,6 +869,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Betsy Tanaka; Ensemble; No-No Girl | Shea Renne | Replacement Performer |
 | No-No Girl | Janelle Toyomi Dote | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

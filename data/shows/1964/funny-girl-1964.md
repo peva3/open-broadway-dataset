@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4693"
 title: "Funny Girl"
 slug: "funny-girl-1964"
@@ -1036,6 +1036,7 @@ people:
       name: "Hal Norman"
       person_id: "42921"
       character: "Workman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1393,6 +1394,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer; Emma | Phyllis Bash | Replacement Performer |
 | Singer; Workman; Florenz Ziegfeld Jr. | Albert Zimmerman | Replacement Performer |
 | Workman | Hal Norman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331692"
 title: "Sunset Boulevard"
 slug: "sunset-boulevard-2017"
@@ -733,6 +733,7 @@ people:
       name: "David Hess"
       person_id: "21842"
       character: "Max von Mayerling"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-02-05"
@@ -971,6 +972,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Betty Schaeffer | Stephanie Martignetti | Replacement Performer |
 | Joe Gillis | Matt Wall | Replacement Performer |
 | Max von Mayerling | David Hess | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

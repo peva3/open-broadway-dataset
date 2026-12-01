@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330230"
 title: "Rodgers + Hammerstein's Cinderella"
 slug: "rodgers-hammerstein-s-cinderella-2013"
@@ -1118,6 +1118,7 @@ people:
       name: "Dan Horn"
       person_id: "20664"
       character: "Swing; Driver; Footman; Raccoon; Woodland Creature"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1432,6 +1433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Driver; Footman; Raccoon; Woodland Creature | Brandon Leffler | Replacement Performer |
 | Swing; Driver; Footman; Raccoon; Woodland Creature | Callan Bergmann | Replacement Performer |
 | Swing; Driver; Footman; Raccoon; Woodland Creature | Dan Horn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

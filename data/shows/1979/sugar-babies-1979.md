@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7360"
 title: "Sugar Babies"
 slug: "sugar-babies-1979"
@@ -622,6 +622,7 @@ people:
       name: "Maxie Furman"
       person_id: "pbp-maxiefurman"
       character: "Mickey; Sid"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -897,6 +898,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble: A Sugar Baby | Regina Newsome | Replacement Performer |
 | Maxie | Tom Boyd | Replacement Performer |
 | Mickey; Sid | Maxie Furman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

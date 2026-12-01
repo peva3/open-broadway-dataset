@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4205"
 title: "Dear World"
 slug: "dear-world-1969"
@@ -583,6 +583,7 @@ people:
       name: "Peter Walker"
       person_id: "89464"
       character: "The Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -774,6 +775,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Board Member | Jack Davison | Replacement Performer |
 | The Waiter | Peter Walker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

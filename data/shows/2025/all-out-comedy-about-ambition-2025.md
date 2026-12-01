@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-alloutcomedyaboutambition-2025-12-14"
 title: "All Out: Comedy About Ambition"
 slug: "all-out-comedy-about-ambition-2025"
@@ -454,6 +454,7 @@ people:
       person_id: "pbp-samaskin"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-12-14"
@@ -628,6 +629,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

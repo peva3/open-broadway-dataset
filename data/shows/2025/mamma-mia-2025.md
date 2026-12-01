@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-mammamia-2025-08-03"
 title: "Mamma Mia!"
 slug: "mamma-mia-2025"
@@ -1758,6 +1758,7 @@ people:
       name: "Jerad Bortz"
       person_id: "54684"
       character: "Swing; Sky"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-08-03"
@@ -2240,6 +2241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Lisa | Lanene Charters | Replacement Performer |
 | Swing; Pepper | Tyler McKenzie | Replacement Performer |
 | Swing; Sky | Jerad Bortz | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

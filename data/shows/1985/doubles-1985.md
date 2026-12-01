@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323862"
 title: "Doubles"
 slug: "doubles-1985"
@@ -236,6 +236,7 @@ people:
       name: "John LaGioia"
       person_id: "57938"
       character: "Lennie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -360,6 +361,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arnie; George | Robert Ott Boyle | Replacement Performer |
 | Chuck | Ben Lemon | Replacement Performer |
 | Lennie | John LaGioia | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

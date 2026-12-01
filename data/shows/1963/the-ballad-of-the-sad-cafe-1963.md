@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323097"
 title: "The Ballad of the Sad Cafe"
 slug: "the-ballad-of-the-sad-cafe-1963"
@@ -373,6 +373,7 @@ people:
       name: "David Clarke"
       person_id: "21619"
       character: "Henry Macy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -592,6 +593,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Henry Macy | David Clarke | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

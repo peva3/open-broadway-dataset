@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2234"
 title: "The Dubarry"
 slug: "the-dubarry-1932"
@@ -648,6 +648,7 @@ people:
       name: "Patricia Parsons"
       person_id: "pbp-patriciaparsons"
       character: "Lady of the Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -814,6 +815,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lady of the Ensemble | Patricia Parsons | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

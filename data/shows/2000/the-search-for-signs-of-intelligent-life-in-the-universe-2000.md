@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311856"
 title: "The Search for Signs of Intelligent Life in the Universe"
 slug: "the-search-for-signs-of-intelligent-life-in-the-universe-2000"
@@ -121,6 +121,7 @@ people:
       person_id: "48170"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-11-12"
@@ -377,6 +378,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

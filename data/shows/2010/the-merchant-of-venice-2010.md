@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329812"
 title: "The Merchant of Venice"
 slug: "the-merchant-of-venice-2010"
@@ -641,6 +641,7 @@ people:
       name: "Brian Sgambati"
       person_id: "12950"
       character: "Ensemble; Bassanio; Lorenzo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-24"
@@ -972,6 +973,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Balthasar; Ensemble; Duke of Venice; Prince of Arragon | George Bartenieff | Replacement Performer |
 | Ensemble; Bassanio; Lorenzo | Brian Sgambati | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

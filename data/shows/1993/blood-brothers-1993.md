@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3575"
 title: "Blood Brothers"
 slug: "blood-brothers-1993"
@@ -542,6 +542,7 @@ people:
       name: "Matthew Bennett"
       person_id: "76661"
       character: "Swing; Eddie; Mickey"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-12-12"
@@ -1051,6 +1052,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Narrator; Sammy | Gregory Watt | Replacement Performer |
 | Sammy | John Schiappa | Replacement Performer |
 | Swing; Eddie; Mickey | Matthew Bennett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

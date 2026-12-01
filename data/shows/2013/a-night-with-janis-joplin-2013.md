@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330737"
 title: "A Night With Janis Joplin"
 slug: "a-night-with-janis-joplin-2013"
@@ -472,6 +472,7 @@ people:
       name: "Allison Blackwell"
       person_id: "3859"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-09-22"
@@ -717,6 +718,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Swing | Allison Blackwell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

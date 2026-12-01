@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4530"
 title: "Fiorello!"
 slug: "fiorello-1959"
@@ -844,6 +844,7 @@ people:
       name: "Barbara Hammerstein"
       person_id: "pbp-barbarahammerstein"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1165,6 +1166,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Senator; Floyd | Rufus Smith | Replacement Performer |
 | Singer | Mary Roche | Replacement Performer |
 | Singer | Barbara Hammerstein | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

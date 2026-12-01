@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315791"
 title: "Crime"
 slug: "crime-1927"
@@ -301,6 +301,10 @@ people:
       role: "Staging"
       name: "AH Van Buren"
       person_id: "407"
+    - department: "direction"
+      role: "Director"
+      name: "AH Van Buren"
+      person_id: "407"
   producers:
     - role: "producer"
       name: "A H Woods"
@@ -311,6 +315,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -437,6 +442,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -445,6 +454,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AH Van Buren |
 | Staging | AH Van Buren |
 | director (staging) | AH Van Buren |
 

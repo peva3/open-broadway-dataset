@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11384"
 title: "The 39 Steps"
 slug: "the-39-steps-2008"
@@ -400,6 +400,7 @@ people:
       name: "Rob Breckenridge"
       person_id: "pbp-robbreckenridge"
       character: "Richard Hannay"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-01-06"
@@ -1109,6 +1110,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Annabella Schmidt/Pamela/Margaret | Nisi Sturgis | Replacement Performer |
 | Richard Hannay | Rob Breckenridge | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

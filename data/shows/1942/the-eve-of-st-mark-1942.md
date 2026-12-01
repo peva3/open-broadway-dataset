@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320742"
 title: "The Eve of St. Mark"
 slug: "the-eve-of-st-mark-1942"
@@ -291,6 +291,7 @@ people:
       name: "Hanford R. Bettman"
       person_id: "pbp-hanfordrbettman"
       character: "Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -415,6 +416,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | A Guard | Richard McCracken | Replacement Performer |
 | Waiter | Hanford R. Bettman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

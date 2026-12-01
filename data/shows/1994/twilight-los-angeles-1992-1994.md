@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324022"
 title: "Twilight: Los Angeles, 1992"
 slug: "twilight-los-angeles-1992-1994"
@@ -182,6 +182,7 @@ people:
       person_id: "52585"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-04-10"
@@ -368,6 +369,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

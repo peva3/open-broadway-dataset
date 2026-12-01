@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5083"
 title: "High Button Shoes"
 slug: "high-button-shoes-1947"
@@ -768,6 +768,7 @@ people:
       name: "Fred Hearn"
       person_id: "36440"
       character: "Uncle Willie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -976,6 +977,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sara Longstreet | Carole Coleman | Replacement Performer |
 | Uncle Willie | Donald Saddler | Replacement Performer |
 | Uncle Willie | Fred Hearn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

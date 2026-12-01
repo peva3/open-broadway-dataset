@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333148"
 title: "Birthday Candles"
 slug: "birthday-candles-2022"
@@ -258,6 +258,7 @@ people:
       name: "Allison Altman"
       person_id: "pbp-allisonaltman"
       character: "Joan; Alex; Beth; Alice; Madeline; Ernie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-03-20"
@@ -426,6 +427,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Joan; Alex; Beth; Alice; Madeline; Ernie | Allison Altman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

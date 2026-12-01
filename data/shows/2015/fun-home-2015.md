@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331104"
 title: "Fun Home"
 slug: "fun-home-2015"
@@ -445,6 +445,7 @@ people:
       name: "Kally Duling"
       person_id: "pbp-kallyduling"
       character: "Joan; Medium Alison"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -1142,6 +1143,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Christian; John; Small Alison | Presley Ryan | Replacement Performer |
 | Christian; John; Small Alison | Maya Grace Fischbein | Replacement Performer |
 | Joan; Medium Alison | Kally Duling | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

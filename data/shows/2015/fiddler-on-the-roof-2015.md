@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331136"
 title: "Fiddler on the Roof"
 slug: "fiddler-on-the-roof-2015"
@@ -818,6 +818,7 @@ people:
       name: "Robbie Nicholson"
       person_id: "93646"
       character: "Villager; The Fiddler"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-11-22"
@@ -1335,6 +1336,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Villager | Andrew Wojtal | Replacement Performer |
 | Villager; Swing; Lazar Wolf; Avram; Mendel; Mordcha; Motel; Nachum; Yussel | Ben Cherry | Replacement Performer |
 | Villager; The Fiddler | Robbie Nicholson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

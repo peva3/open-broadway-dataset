@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7463"
 title: "Take a Chance"
 slug: "take-a-chance-1932"
@@ -703,6 +703,7 @@ people:
       name: "Louise Seidel"
       person_id: "69617"
       character: "Maid"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -884,6 +885,10 @@ No understudies, standbys or swings recorded.
 | Dancer | Harry Peterson | Replacement Performer |
 | Dancer | Edward Shane | Replacement Performer |
 | Maid | Louise Seidel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

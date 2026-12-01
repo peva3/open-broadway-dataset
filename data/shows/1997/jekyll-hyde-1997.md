@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5302"
 title: "Jekyll & Hyde"
 slug: "jekyll-hyde-1997"
@@ -978,6 +978,7 @@ people:
       name: "John Treacy Egan"
       person_id: "58692"
       character: "Utterson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-23"
@@ -2157,6 +2158,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Simon Stride | Merwin Foard | Replacement Performer |
 | Swing | Carmen Yurich | Replacement Performer |
 | Utterson | John Treacy Egan | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

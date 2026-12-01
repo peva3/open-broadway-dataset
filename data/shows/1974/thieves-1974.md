@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323276"
 title: "Thieves"
 slug: "thieves-1974"
@@ -295,6 +295,7 @@ people:
       name: "William Hickey"
       person_id: "110852"
       character: "Street Man"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -420,6 +421,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Policeman; Stanley | Bill Lazarus | Replacement Performer |
 | Street Lady; Nancy | Delphi Harrington | Replacement Performer |
 | Street Man | William Hickey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

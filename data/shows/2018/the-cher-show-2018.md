@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332373"
 title: "The Cher Show"
 slug: "the-cher-show-2018"
@@ -777,6 +777,7 @@ people:
       name: "Michał Kołaczkowski"
       person_id: "pbp-michałkołaczkowski"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-11-04"
@@ -1195,6 +1196,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Colby Q. Lindeman | Replacement Performer |
 | Swing | Kristin Yancy | Replacement Performer |
 | Swing | Michał Kołaczkowski | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

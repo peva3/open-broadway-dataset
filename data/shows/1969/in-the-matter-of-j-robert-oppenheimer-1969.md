@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321645"
 title: "In the Matter of J. Robert Oppenheimer"
 slug: "in-the-matter-of-j-robert-oppenheimer-1969"
@@ -397,6 +397,7 @@ people:
       name: "Robert Levine"
       person_id: "94416"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -528,6 +529,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Ben Hammer | Replacement Performer |
 | Understudy | Richard Woods | Replacement Performer |
 | Understudy | Robert Levine | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

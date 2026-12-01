@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4612"
 title: "Footloose"
 slug: "footloose-1998"
@@ -970,6 +970,7 @@ people:
       name: "Bryant Carroll"
       person_id: "13323"
       character: "Willard Hewitt"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1998-10-11"
@@ -1685,6 +1686,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Wendy Jo | Ipsita Paul | Replacement Performer |
 | Swing; Wendy Jo | Meredith Akins | Replacement Performer |
 | Willard Hewitt | Bryant Carroll | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

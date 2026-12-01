@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11185"
 title: "Curtains"
 slug: "curtains-2007"
@@ -827,6 +827,7 @@ people:
       name: "Stephanie Youell"
       person_id: "pbp-stephanieyouell"
       character: "Swing; Bambi Bernét; Niki Harris"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-03-04"
@@ -1461,6 +1462,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ronnie Driscoll | Sean Samuels | Replacement Performer |
 | Swing; Bambi Bernét | Lorin Latarro | Replacement Performer |
 | Swing; Bambi Bernét; Niki Harris | Stephanie Youell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

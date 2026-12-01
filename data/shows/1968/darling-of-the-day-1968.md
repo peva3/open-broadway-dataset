@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4188"
 title: "Darling of the Day"
 slug: "darling-of-the-day-1968"
@@ -555,6 +555,7 @@ people:
       name: "Mariliyn Sofia"
       person_id: "pbp-mariliynsofia"
       character: "Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -727,6 +728,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bert | John Aman | Replacement Performer |
 | Constable | Zale Kessler | Replacement Performer |
 | Singer | Mariliyn Sofia | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

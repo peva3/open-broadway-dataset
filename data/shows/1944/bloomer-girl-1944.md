@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3577"
 title: "Bloomer Girl"
 slug: "bloomer-girl-1944"
@@ -736,6 +736,7 @@ people:
       name: "Frances Gayer"
       person_id: "pbp-francesgayer"
       character: "Vocal Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -920,6 +921,10 @@ No understudies, standbys or swings recorded.
 | Vocal Ensemble | Evelyn Keller | Replacement Performer |
 | Vocal Ensemble | Matilda Strazza | Replacement Performer |
 | Vocal Ensemble | Frances Gayer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

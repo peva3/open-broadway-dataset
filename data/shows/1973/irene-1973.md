@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5243"
 title: "Irene"
 slug: "irene-1973"
@@ -730,6 +730,7 @@ people:
       name: "Arlene Columbo"
       person_id: "6565"
       character: "Swing Dancer; Helen McFudd"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -973,6 +974,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ninth Avenue Fella | Ralph Braun | Replacement Performer |
 | Ninth Avenue Fella; Swing Dancer | Gary Gendell | Replacement Performer |
 | Swing Dancer; Helen McFudd | Arlene Columbo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7422"
 title: "Sweet Adeline"
 slug: "sweet-adeline-1929"
@@ -963,6 +963,7 @@ people:
       name: "Tom Rider"
       person_id: "105579"
       character: "Eddie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1184,6 +1185,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Colonel | Ben Wells | Replacement Performer |
 | Eddie | Tom Rider | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

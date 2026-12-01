@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3420"
 title: "Beggar's Holiday"
 slug: "beggar-s-holiday-1946"
@@ -507,6 +507,7 @@ people:
       person_id: "pbp-charlesocarey"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -657,6 +658,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

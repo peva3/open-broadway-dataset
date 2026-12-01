@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6383"
 title: "On the Town"
 slug: "on-the-town-1971"
@@ -612,6 +612,7 @@ people:
       name: "Bruce Lea"
       person_id: "13204"
       character: "Dance Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -790,6 +791,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Coney Island Zoot Suit Dancer; Dance Ensemble | Charles Goeddertz | Replacement Performer |
 | Dance Ensemble | Bruce Lea | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

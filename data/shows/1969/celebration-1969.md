@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3909"
 title: "Celebration"
 slug: "celebration-1969"
@@ -400,6 +400,7 @@ people:
       name: "Clyde Laurents"
       person_id: "19218"
       character: "Revelers"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -531,6 +532,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Orphan | Stephen deGhelder | Replacement Performer |
 | Revelers | Clyde Laurents | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

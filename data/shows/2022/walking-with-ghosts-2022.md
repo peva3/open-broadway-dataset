@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-walkingwithghosts-2022-10-23"
 title: "Walking with Ghosts"
 slug: "walking-with-ghosts-2022"
@@ -181,6 +181,7 @@ people:
       person_id: "pbp-mariadebarros"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-10-23"
@@ -295,6 +296,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323438"
 title: "The Tempest"
 slug: "the-tempest-1945"
@@ -358,6 +358,7 @@ people:
       name: "Beaumont Bruestle"
       person_id: "8945"
       character: "Mariners, Shapes and Spirits; Shipmaster"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -493,6 +494,10 @@ No understudies, standbys or swings recorded.
 | Mariners, Shapes and Spirits | Thomas Vize | Replacement Performer |
 | Mariners, Shapes and Spirits; Master of Ceremonies; Spirit | Bernard Miller | Replacement Performer |
 | Mariners, Shapes and Spirits; Shipmaster | Beaumont Bruestle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

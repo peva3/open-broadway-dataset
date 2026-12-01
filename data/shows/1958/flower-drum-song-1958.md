@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4575"
 title: "Flower Drum Song"
 slug: "flower-drum-song-1958"
@@ -591,6 +591,7 @@ people:
       name: "Cely Carrillo"
       person_id: "15746"
       character: "Mei-Li"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -849,6 +850,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dancing ensemble | Yoshiko Kuzutani | Replacement Performer |
 | Linda Low in the ballet | Denise Quan | Replacement Performer |
 | Mei-Li | Cely Carrillo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331542"
 title: "Dear Evan Hansen"
 slug: "dear-evan-hansen-2016"
@@ -918,6 +918,7 @@ people:
       name: "Julian Diaz Granados"
       person_id: "61065"
       character: "Jared Kleinman; Connor Murphy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-11-20"
@@ -2296,6 +2297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Evan Hansen; Jared Kleinman; Connor Murphy | Josh Strobl | Replacement Performer |
 | Heidi Hansen; Cynthia Murphy | Nicole Van Giesen | Replacement Performer |
 | Jared Kleinman; Connor Murphy | Julian Diaz Granados | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

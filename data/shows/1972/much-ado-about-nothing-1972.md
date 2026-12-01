@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323529"
 title: "Much Ado About Nothing"
 slug: "much-ado-about-nothing-1972"
@@ -534,6 +534,7 @@ people:
       name: "Leland Schwantes"
       person_id: "65894"
       character: "Second Watch"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -786,6 +787,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Leonato | Paul Sparer | Replacement Performer |
 | Second Watch | Leland Schwantes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

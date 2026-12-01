@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6651"
 title: "Pippin"
 slug: "pippin-1972"
@@ -680,6 +680,7 @@ people:
       name: "David Dewlow"
       person_id: "pbp-daviddewlow"
       character: "Theo"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1011,6 +1012,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Player | Sandahl Bergman | Replacement Performer |
 | Sword Bearer | Kenneth Urmston | Replacement Performer |
 | Theo | David Dewlow | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

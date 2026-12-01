@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3869"
 title: "Caroline, or Change"
 slug: "caroline-or-change-2004"
@@ -661,6 +661,7 @@ people:
       name: "Tanesha Gary"
       person_id: "pbp-taneshagary"
       character: "The Radio"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-04-18"
@@ -998,6 +999,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jackie Thibodeaux; Joe Thibodeaux | Corwin Tuggles | Replacement Performer |
 | The Radio | Brandi Chavonne Massey | Replacement Performer |
 | The Radio | Tanesha Gary | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

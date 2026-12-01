@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323094"
 title: "A Case of Libel"
 slug: "a-case-of-libel-1963"
@@ -273,6 +273,7 @@ people:
       name: "Audra Lindley"
       person_id: "7580"
       character: "Anita Corcoran"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -412,6 +413,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anita Corcoran | Audra Lindley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317556"
 title: "The Cradle Song"
 slug: "the-cradle-song-1927"
@@ -259,6 +259,7 @@ people:
       name: "Mary Jo Walker"
       person_id: "pbp-maryjowalker"
       character: "Monitors/Nuns"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -374,6 +375,10 @@ No understudies, standbys or swings recorded.
 | Monitors/Nuns | Charlotte Burdenski | Replacement Performer |
 | Monitors/Nuns | Hortense Bleker | Replacement Performer |
 | Monitors/Nuns | Mary Jo Walker | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

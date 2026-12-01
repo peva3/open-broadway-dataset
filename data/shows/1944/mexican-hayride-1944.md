@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6008"
 title: "Mexican Hayride"
 slug: "mexican-hayride-1944"
@@ -1002,6 +1002,7 @@ people:
       name: "Manuel San Miguel"
       person_id: "pbp-manuelsanmiguel"
       character: "Mariachi Player"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1224,6 +1225,10 @@ No understudies, standbys or swings recorded.
 | Dancer | Joey Gilbert | Replacement Performer |
 | Mariachi Player | Ben Hernandez | Replacement Performer |
 | Mariachi Player | Manuel San Miguel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

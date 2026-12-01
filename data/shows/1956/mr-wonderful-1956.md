@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2580"
 title: "Mr. Wonderful"
 slug: "mr-wonderful-1956"
@@ -651,6 +651,7 @@ people:
       name: "Rina Falcone"
       person_id: "93418"
       character: "Unemployed Actress"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -833,6 +834,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Stagehand | Larry Kert | Replacement Performer |
 | Talent Scout | Larry Leslie | Replacement Performer |
 | Unemployed Actress | Rina Falcone | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

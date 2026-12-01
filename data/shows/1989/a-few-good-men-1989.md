@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311585"
 title: "A Few Good Men"
 slug: "a-few-good-men-1989"
@@ -391,6 +391,7 @@ people:
       name: "Betsy Joslyn"
       person_id: "10395"
       character: "Lt. Cmdr. Joanne Galloway"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-05"
@@ -868,6 +869,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Capt. Julius Alexander Randolph | Mike Hodge | Replacement Performer |
 | Lt. Cmdr. Joanne Galloway | Betsy Joslyn | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

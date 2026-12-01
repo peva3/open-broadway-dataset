@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-theheartofrockandroll-2024-03-31"
 title: "The Heart of Rock and Roll"
 slug: "the-heart-of-rock-and-roll-2024"
@@ -535,6 +535,7 @@ people:
       person_id: "pbp-randycohenkeyboards"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-31"
@@ -722,6 +723,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

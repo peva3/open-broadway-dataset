@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-313900"
 title: "Hamlet"
 slug: "hamlet-1936"
@@ -424,6 +424,7 @@ people:
       name: "John Reymond"
       person_id: "pbp-johnreymond"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -572,6 +573,10 @@ No understudies, standbys or swings recorded.
 | Ensemble | Edward Mason | Replacement Performer |
 | Ensemble | Gustave Tweer | Replacement Performer |
 | Ensemble | John Reymond | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

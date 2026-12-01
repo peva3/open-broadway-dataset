@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-justintime-2025-04-06"
 title: "Just in Time"
 slug: "just-in-time-2025"
@@ -625,6 +625,7 @@ people:
       name: "Tristen Buettel"
       person_id: "pbp-tristenbuettel"
       character: "Swing; Connie Francis; Sandra Dee"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-04-06"
@@ -1278,6 +1279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Courtney Echols | Replacement Performer |
 | Swing | Jaime Foord | Replacement Performer |
 | Swing; Connie Francis; Sandra Dee | Tristen Buettel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

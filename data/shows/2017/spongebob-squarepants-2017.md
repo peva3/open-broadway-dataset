@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332149"
 title: "SpongeBob SquarePants"
 slug: "spongebob-squarepants-2017"
@@ -572,6 +572,7 @@ people:
       name: "Allysa Shorte"
       person_id: "3906"
       character: "Swing; Sandy Cheeks"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -891,6 +892,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Jordan Grubb | Replacement Performer |
 | Swing; Eugene Krabs; Patrick Star | Phil Sloves | Replacement Performer |
 | Swing; Sandy Cheeks | Allysa Shorte | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

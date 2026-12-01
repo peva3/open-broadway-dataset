@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9655"
 title: "Sweeney Todd"
 slug: "sweeney-todd-2005"
@@ -454,6 +454,7 @@ people:
       name: "David Hess"
       person_id: "21842"
       character: "Jonas Fogg; Judge Turpin; Sweeney Todd; The Beadle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-10-09"
@@ -895,6 +896,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Beggar Woman; Pirelli | Jessica Tyler Wright | Replacement Performer |
 | Jonas Fogg | Stephen McIntyre | Replacement Performer |
 | Jonas Fogg; Judge Turpin; Sweeney Todd; The Beadle | David Hess | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

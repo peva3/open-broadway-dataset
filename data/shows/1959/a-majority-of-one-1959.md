@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322982"
 title: "A Majority of One"
 slug: "a-majority-of-one-1959"
@@ -256,6 +256,7 @@ people:
       name: "Yvette Cardinoza"
       person_id: "pbp-yvettecardinoza"
       character: "Tateshi"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -437,6 +438,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alice Black | Irene Moore | Replacement Performer |
 | House Boy | Marvin Ulane | Replacement Performer |
 | Tateshi | Yvette Cardinoza | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

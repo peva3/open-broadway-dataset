@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-thewiz-2024-03-31"
 title: "The Wiz"
 slug: "the-wiz-2024"
@@ -734,6 +734,7 @@ people:
       name: "Allysa Shorte"
       person_id: "3906"
       character: "Townsperson; Poppy; Ozian; Gatekeeper 2; Duke Low Underling; Ensemble; Aunt Em/Evillene; Glinda; Addaperle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-03-31"
@@ -973,6 +974,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tornado; Townsperson; Yellow Brick Road; Kalidah; Ozian; Winkie; Ensemble | Timothy Wilson | Replacement Performer |
 | Tornado; Townsperson; Yellow Brick Road; Poppy; Ozian; Winkie; Ensemble | Destini Hendricks | Replacement Performer |
 | Townsperson; Poppy; Ozian; Gatekeeper 2; Duke Low Underling; Ensemble; Aunt Em/Evillene; Glinda; Addaperle | Allysa Shorte | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

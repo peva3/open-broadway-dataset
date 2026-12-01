@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-bluemangroupanewholidaysurprise-2026-11-15"
 title: "Blue Man Group \"A New Holiday Surprise\""
 slug: "blue-man-group-a-new-holiday-surprise-2026"
@@ -134,6 +134,7 @@ people:
       person_id: "pbp-jacobnormandeau"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-11-15"
@@ -240,6 +241,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

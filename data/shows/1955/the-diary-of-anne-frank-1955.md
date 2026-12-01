@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11345"
 title: "The Diary of Anne Frank"
 slug: "the-diary-of-anne-frank-1955"
@@ -226,6 +226,7 @@ people:
       name: "Arnold Margolin"
       person_id: "pbp-arnoldmargolin"
       character: "Peter Van Daan"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -442,6 +443,10 @@ No understudies, standbys or swings recorded.
 | Mrs. Frank | Lilia Skala | Replacement Performer |
 | Mrs. Van Daan | Margalo Gillmore | Replacement Performer |
 | Peter Van Daan | Arnold Margolin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

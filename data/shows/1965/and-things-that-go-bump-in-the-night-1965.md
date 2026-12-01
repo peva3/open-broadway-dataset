@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321521"
 title: "And Things That Go Bump in the Night"
 slug: "and-things-that-go-bump-in-the-night-1965"
@@ -179,6 +179,7 @@ people:
       person_id: "9220"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -285,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

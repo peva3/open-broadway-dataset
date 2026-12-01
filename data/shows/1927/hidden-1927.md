@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314204"
 title: "Hidden"
 slug: "hidden-1927"
@@ -77,6 +77,10 @@ people:
       role: "Staging"
       name: "David Belasco"
       person_id: "21533"
+    - department: "direction"
+      role: "Director"
+      name: "David Belasco"
+      person_id: "21533"
   producers:
     - role: "Producer"
       name: "David Belasco"
@@ -84,6 +88,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -178,6 +183,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,6 +195,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Belasco |
 | Staging | David Belasco |
 | director (staging) | David Belasco |
 

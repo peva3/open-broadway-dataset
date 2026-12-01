@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7969"
 title: "Young Frankenstein"
 slug: "young-frankenstein-2007"
@@ -903,6 +903,7 @@ people:
       name: "Sarrah Strimel"
       person_id: "98845"
       character: "Inga"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-10-14"
@@ -1437,6 +1438,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Inga | Lara Seibert Young | Replacement Performer |
 | Ensemble; Masha; Elizabeth; Frau Blucher | Linda Romoff | Replacement Performer |
 | Inga | Sarrah Strimel | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

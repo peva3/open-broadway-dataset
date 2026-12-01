@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-315195"
 title: "The Would-Be Gentleman"
 slug: "the-would-be-gentleman-1928"
@@ -353,6 +353,7 @@ people:
       name: "Robert Gordon"
       person_id: "pbp-robertgordon"
       character: "Guest"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -481,6 +482,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Guest | Robert Gordon | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

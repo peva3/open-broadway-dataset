@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324047"
 title: "Danny Gans on Broadway: The Man of Many Voices"
 slug: "danny-gans-on-broadway-the-man-of-many-voices-1995"
@@ -103,6 +103,7 @@ people:
       person_id: "104967"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-11-05"
@@ -201,6 +202,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324691"
 title: "La Cage aux Folles"
 slug: "la-cage-aux-folles-2010"
@@ -683,6 +683,7 @@ people:
       name: "Bruce Winant"
       person_id: "13268"
       character: "Tabarro; Georges; M. Dindon; M. Renaud"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-04-11"
@@ -1274,6 +1275,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Phaedra | Yurel Echezarreta | Replacement Performer |
 | Swing | Sean A Carmon | Replacement Performer |
 | Tabarro; Georges; M. Dindon; M. Renaud | Bruce Winant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

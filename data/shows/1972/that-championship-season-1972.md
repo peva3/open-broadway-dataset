@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323254"
 title: "That Championship Season"
 slug: "that-championship-season-1972"
@@ -219,6 +219,7 @@ people:
       name: "Joseph Mascolo"
       person_id: "59824"
       character: "Phil Romano"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -405,6 +406,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Coach | Pat Hingle | Replacement Performer |
 | George Sikowski | Richard McKenzie | Replacement Performer |
 | Phil Romano | Joseph Mascolo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

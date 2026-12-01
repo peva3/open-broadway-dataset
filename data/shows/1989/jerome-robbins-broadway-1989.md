@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5313"
 title: "Jerome Robbins' Broadway"
 slug: "jerome-robbins-broadway-1989"
@@ -1881,6 +1881,7 @@ people:
       name: "Scott Jovovich"
       person_id: "99005"
       character: "Twin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-01-15"
@@ -2606,6 +2607,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rosalia | Andi Tyler | Replacement Performer |
 | Singer | Nancy Hess | Replacement Performer |
 | Twin | Scott Jovovich | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

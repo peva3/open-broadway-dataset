@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331688"
 title: "War Paint"
 slug: "war-paint-2017"
@@ -566,6 +566,7 @@ people:
       name: "Bart Shatto"
       person_id: "8622"
       character: "Ensemble; Hal March; Mr. Baruch; Mr. Simms; Charles Revson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-12"
@@ -937,6 +938,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arden Girl; Dorian Leigh; Ensemble | Stephanie Rothenberg | Replacement Performer |
 | Ensemble; Hal March; Mr. Baruch; Mr. Simms; Charles Revson | Bart Shatto | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

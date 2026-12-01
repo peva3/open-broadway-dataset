@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322795"
 title: "Billy Budd"
 slug: "billy-budd-1951"
@@ -299,6 +299,7 @@ people:
       name: "Robert Dudley"
       person_id: "94010"
       character: "Stoll"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -424,6 +425,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Sailor | Bill Froelich | Replacement Performer |
 | Stoll | Robert Dudley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

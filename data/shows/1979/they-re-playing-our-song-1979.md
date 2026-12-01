@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7508"
 title: "They're Playing Our Song"
 slug: "they-re-playing-our-song-1979"
@@ -474,6 +474,7 @@ people:
       name: "Michael William Schaefer"
       person_id: "pbp-michaelwilliamschaefer"
       character: "Voice of Phil the Engineer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -674,6 +675,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Voice of Phil the Engineer | Wayne Mattson | Replacement Performer |
 | Voice of Phil the Engineer | Greg Zadikov | Replacement Performer |
 | Voice of Phil the Engineer | Michael William Schaefer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

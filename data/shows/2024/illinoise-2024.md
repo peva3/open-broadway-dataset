@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-illinoise-2024-04-28"
 title: "Illinoise"
 slug: "illinoise-2024"
@@ -452,6 +452,7 @@ people:
       name: "Becca Stevens"
       person_id: "pbp-beccastevens"
       character: "Barsine; Nacna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-04-28"
@@ -711,6 +712,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Barsine; Nacna | Becca Stevens | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

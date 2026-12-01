@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5481"
 title: "Knickerbocker Holiday"
 slug: "knickerbocker-holiday-1938"
@@ -448,6 +448,7 @@ people:
       name: "Carl Nicholas"
       person_id: "14348"
       character: "Citizen of New Amsterdam"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -594,6 +595,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Citizen of New Amsterdam | Carl Nicholas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

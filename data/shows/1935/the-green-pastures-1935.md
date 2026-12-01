@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2301"
 title: "The Green Pastures"
 slug: "the-green-pastures-1935"
@@ -1050,6 +1050,7 @@ people:
       name: "Billie Richards"
       person_id: "pbp-billierichards"
       character: "Third Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1279,6 +1280,10 @@ No understudies, standbys or swings recorded.
 | Second Boy | Franklin Brown | Replacement Performer |
 | Second Wizard | Arthur Porter | Replacement Performer |
 | Third Boy | Billie Richards | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

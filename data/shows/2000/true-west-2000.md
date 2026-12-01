@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311864"
 title: "True West"
 slug: "true-west-2000"
@@ -215,6 +215,7 @@ people:
       name: "Stephen Berger"
       person_id: "101200"
       character: "Saul Kimmer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-02-20"
@@ -506,6 +507,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Saul Kimmer | Stephen Berger | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

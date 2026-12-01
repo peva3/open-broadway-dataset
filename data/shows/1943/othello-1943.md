@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323437"
 title: "Othello"
 slug: "othello-1943"
@@ -288,6 +288,7 @@ people:
       name: "Jay Brassfield"
       person_id: "53248"
       character: "Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -412,6 +413,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ensemble | Jay Brassfield | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

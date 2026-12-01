@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6495"
 title: "The Pajama Game"
 slug: "the-pajama-game-1954"
@@ -608,6 +608,7 @@ people:
       name: "Frank Derbas"
       person_id: "35383"
       character: "Worker"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -850,6 +851,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer; Prez | Delbert Anderson | Replacement Performer |
 | Singer; Sid Sorokin | Art Carroll | Replacement Performer |
 | Worker | Frank Derbas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

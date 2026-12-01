@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-10647"
 title: "The Drowsy Chaperone"
 slug: "the-drowsy-chaperone-2006"
@@ -742,6 +742,7 @@ people:
       name: "Linda Griffin"
       person_id: "67753"
       character: "Swing; Mrs. Tottendale; Trix; The Drowsy Chaperone"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-09"
@@ -1548,6 +1549,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Janet Van De Graaff; Kitty | Kate Loprest | Replacement Performer |
 | Swing; Kitty; Janet Van De Graaff; The Drowsy Chaperone | Mamie Parris | Replacement Performer |
 | Swing; Mrs. Tottendale; Trix; The Drowsy Chaperone | Linda Griffin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

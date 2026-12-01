@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-theimaginaryinvalid-2026-09-27"
 title: "The Imaginary Invalid"
 slug: "the-imaginary-invalid-2026"
@@ -237,6 +237,7 @@ people:
       name: "Patrick Kerr"
       person_id: "87209"
       character: "Argan; Beralde; Dr. Diafoirus/Purgon"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-09-27"
@@ -384,6 +385,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Argan; Beralde; Dr. Diafoirus/Purgon | Patrick Kerr | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

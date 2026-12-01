@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330618"
 title: "Pippin"
 slug: "pippin-2013"
@@ -988,6 +988,7 @@ people:
       name: "Luke Kolbe Mannikus"
       person_id: "pbp-lukekolbemannikus"
       character: "Theo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-03-24"
@@ -1793,6 +1794,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Lewis; Pippin | Billy Harrigan Tighe | Replacement Performer |
 | Theo | Eli Tokash | Replacement Performer |
 | Theo | Luke Kolbe Mannikus | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

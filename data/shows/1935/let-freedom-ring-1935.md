@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317875"
 title: "Let Freedom Ring"
 slug: "let-freedom-ring-1935"
@@ -560,6 +560,7 @@ people:
       name: "George James"
       person_id: "pbp-georgejames"
       character: "Another Representative"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -725,6 +726,10 @@ No understudies, standbys or swings recorded.
 | An Old Man; A Representative | Garland F Smith | Replacement Performer |
 | An Old Man; Millhand | Roger Blankenship | Replacement Performer |
 | Another Representative | George James | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

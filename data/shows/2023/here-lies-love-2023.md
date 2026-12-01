@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-herelieslove-2023-06-18"
 title: "Here Lies Love"
 slug: "here-lies-love-2023"
@@ -592,6 +592,7 @@ people:
       name: "Aaron J Albano"
       person_id: "481"
       character: "Swing; Ninoy Aquino"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-06-18"
@@ -896,6 +897,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Estrella Cumpas | Reanne Acasio | Replacement Performer |
 | Swing; Ninoy Aquino | Aaron J Albano | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

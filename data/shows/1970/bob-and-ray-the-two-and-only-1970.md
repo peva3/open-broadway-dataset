@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2736"
 title: "Bob and Ray - the Two and Only"
 slug: "bob-and-ray-the-two-and-only-1970"
@@ -106,6 +106,7 @@ people:
       person_id: "93193"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -194,6 +195,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

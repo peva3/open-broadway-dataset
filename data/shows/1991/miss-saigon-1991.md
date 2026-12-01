@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6043"
 title: "Miss Saigon"
 slug: "miss-saigon-1991"
@@ -1930,6 +1930,7 @@ people:
       name: "Moon Hi Hanson"
       person_id: "pbp-moonhihanson"
       character: "Yvonne"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1991-03-24"
@@ -5002,6 +5003,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Yvonne | J Elaine Marcos | Replacement Performer |
 | Yvonne | Johanna Tacadena | Replacement Performer |
 | Yvonne | Moon Hi Hanson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

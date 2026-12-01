@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4032"
 title: "City of Angels"
 slug: "city-of-angels-1989"
@@ -821,6 +821,7 @@ people:
       name: "Millie Whiteside"
       person_id: "pbp-milliewhiteside"
       character: "Swing; Bootsie; Margaret; Member of The Angel City 4"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-11-26"
@@ -1729,6 +1730,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Del Dacosta; Gene; Mahoney; Officer Pasco; Orderly; Sonny | Ray DeMattis | Replacement Performer |
 | Swing; Alaura Kingsley; Carla Haywood | Jan Maxwell | Replacement Performer |
 | Swing; Bootsie; Margaret; Member of The Angel City 4 | Millie Whiteside | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

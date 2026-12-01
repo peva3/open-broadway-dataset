@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322998"
 title: "The Tenth Man"
 slug: "the-tenth-man-1959"
@@ -255,6 +255,7 @@ people:
       name: "Ben Hammer"
       person_id: "9201"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -427,6 +428,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Understudy | Alan Manson | Replacement Performer |
 | Understudy | Ben Hammer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

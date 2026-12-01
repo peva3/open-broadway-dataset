@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331157"
 title: "Something Rotten!"
 slug: "something-rotten-2015"
@@ -879,6 +879,7 @@ people:
       name: "Brendon Stimson"
       person_id: "12746"
       character: "Will Power Backup Boy; Ensemble; Peter Quince"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -1672,6 +1673,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Callie Carter | Replacement Performer |
 | Swing | Matt Allen | Replacement Performer |
 | Will Power Backup Boy; Ensemble; Peter Quince | Brendon Stimson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

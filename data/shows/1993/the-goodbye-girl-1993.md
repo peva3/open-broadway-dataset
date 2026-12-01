@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4872"
 title: "The Goodbye Girl"
 slug: "the-goodbye-girl-1993"
@@ -749,6 +749,7 @@ people:
       name: "Malinda Farrington"
       person_id: "71803"
       character: "Donna"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-02-21"
@@ -1097,6 +1098,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Donna | Malinda Farrington | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

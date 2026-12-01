@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4457"
 title: "Fanny"
 slug: "fanny-1954"
@@ -873,6 +873,7 @@ people:
       name: "Eloise Milton"
       person_id: "30201"
       character: "Trained Seal"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1097,6 +1098,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Panisse | Alan Carney | Replacement Performer |
 | Solo Acrobat | Michael Gugleotti | Replacement Performer |
 | Trained Seal | Eloise Milton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

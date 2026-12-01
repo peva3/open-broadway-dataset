@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314075"
 title: "Idiot's Delight"
 slug: "idiot-s-delight-1936"
@@ -311,6 +311,7 @@ people:
       name: "John Allen"
       person_id: "56762"
       character: "3rd Officer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -440,6 +441,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | 1st Officer | Georgio Monteverdi | Replacement Performer |
 | 3rd Officer | John Allen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

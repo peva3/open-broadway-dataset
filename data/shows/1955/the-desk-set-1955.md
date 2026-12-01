@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322914"
 title: "The Desk Set"
 slug: "the-desk-set-1955"
@@ -240,6 +240,7 @@ people:
       name: "Frank Roberts"
       person_id: "35903"
       character: "The Man in Shirt-sleeves"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -351,6 +352,10 @@ No understudies, standbys or swings recorded.
 | Ruthie Saylor | Martha Randall | Replacement Performer |
 | Sadel Meyer | Grace Raynor | Replacement Performer |
 | The Man in Shirt-sleeves | Frank Roberts | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

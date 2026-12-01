@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329904"
 title: "Born Yesterday"
 slug: "born-yesterday-2011"
@@ -367,6 +367,7 @@ people:
       name: "Chris Barnes"
       person_id: "pbp-chrisbarnes"
       character: "Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-04-03"
@@ -585,6 +586,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Assistant Manager; Barber; Bellhops; Bootblack; Ed Devery | Chris Barnes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

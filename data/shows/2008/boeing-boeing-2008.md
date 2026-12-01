@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311559"
 title: "Boeing-Boeing"
 slug: "boeing-boeing-2008"
@@ -322,6 +322,7 @@ people:
       name: "Tom Galantich"
       person_id: "105397"
       character: "Bernard"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2008-04-20"
@@ -715,6 +716,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bernard | Tom Galantich | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

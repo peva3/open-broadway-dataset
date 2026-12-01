@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312365"
 title: "Sherlock Holmes"
 slug: "sherlock-holmes-1974"
@@ -538,6 +538,7 @@ people:
       name: "Elizabeth Swain"
       person_id: "29771"
       character: "Thérèse; Alice Faulkner"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -758,6 +759,10 @@ No understudies, standbys or swings recorded.
 | Sir Edward Leighton; Sherlock Holmes | Rex Robbins | Replacement Performer |
 | Thomas Leary | Arthur Burghardt | Replacement Performer |
 | Thérèse; Alice Faulkner | Elizabeth Swain | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

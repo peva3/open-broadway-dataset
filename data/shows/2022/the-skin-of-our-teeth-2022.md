@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-theskinofourteeth-2022-04-03"
 title: "The Skin of Our Teeth"
 slug: "the-skin-of-our-teeth-2022"
@@ -451,6 +451,7 @@ people:
       name: "Avery Glymph"
       person_id: "7829"
       character: "Tremayne"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-03"
@@ -725,6 +726,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ivy | Maya Jackson | Replacement Performer |
 | Moses | William DeMeritt | Replacement Performer |
 | Tremayne | Avery Glymph | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

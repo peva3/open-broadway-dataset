@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324327"
 title: "You Can't Take It With You"
 slug: "you-can-t-take-it-with-you-1983"
@@ -381,6 +381,7 @@ people:
       name: "Betty Miller"
       person_id: "10739"
       character: "Mrs. Kirby"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -515,6 +516,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mrs. Kirby | Betty Miller | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

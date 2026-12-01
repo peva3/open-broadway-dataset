@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6905"
 title: "Roberta"
 slug: "roberta-1933"
@@ -688,6 +688,7 @@ people:
       name: "Peggy Fish"
       person_id: "88552"
       character: "Mannequin"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -868,6 +869,10 @@ No understudies, standbys or swings recorded.
 | Debutante | Nonie Dale | Replacement Performer |
 | Mannequin | Arden Kendrick | Replacement Performer |
 | Mannequin | Peggy Fish | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

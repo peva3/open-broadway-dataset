@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7995"
 title: "Ziegfeld Follies of 1936"
 slug: "ziegfeld-follies-of-1936-1936"
@@ -1381,6 +1381,7 @@ people:
       name: "Eddie Wells"
       person_id: "26831"
       character: "Ziegfeld Follies of 1936"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1676,6 +1677,10 @@ No understudies, standbys or swings recorded.
 | Ziegfeld Follies Show Girl | Marjorie Ezequelle | Replacement Performer |
 | Ziegfeld Follies Show Girl | Shirley Stevens | Replacement Performer |
 | Ziegfeld Follies of 1936 | Eddie Wells | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

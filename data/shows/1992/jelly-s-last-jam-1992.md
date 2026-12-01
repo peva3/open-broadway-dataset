@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5305"
 title: "Jelly's Last Jam"
 slug: "jelly-s-last-jam-1992"
@@ -675,6 +675,7 @@ people:
       name: "Rosa Curry"
       person_id: "95904"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1992-04-05"
@@ -1376,6 +1377,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ancestor; Buddy Bolden | Steven Cates | Replacement Performer |
 | Swing | Rosa Curry | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

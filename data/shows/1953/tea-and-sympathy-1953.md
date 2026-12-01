@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322852"
 title: "Tea and Sympathy"
 slug: "tea-and-sympathy-1953"
@@ -184,6 +184,7 @@ people:
       name: "Anthony Perkins"
       person_id: "6239"
       character: "Tom Lee"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -312,6 +313,10 @@ No understudies, standbys or swings recorded.
 | Laura Reynolds | Joan Fontaine | Replacement Performer |
 | Performer | Mary Fickett | Replacement Performer |
 | Tom Lee | Anthony Perkins | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

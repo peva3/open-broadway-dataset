@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5110"
 title: "Hit the Deck"
 slug: "hit-the-deck-1927"
@@ -520,6 +520,10 @@ people:
       role: "Orchestration"
       name: "Paul Lannin"
       person_id: "87772"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -534,6 +538,10 @@ people:
       person_id: "2653"
     - department: "direction"
       role: "Choreographer"
+      name: "Seymour Felix"
+      person_id: "99370"
+    - department: "direction"
+      role: "Director"
       name: "Seymour Felix"
       person_id: "99370"
     - department: "design"
@@ -552,6 +560,10 @@ people:
       role: "Costume Design"
       name: "Mark Mooring"
       person_id: "74735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
   producers:
     - role: "producer"
       name: "Vincent Youmans"
@@ -565,6 +577,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -730,12 +743,17 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
 | Musical Director | Paul Lannin |
 | Orchestration | Paul Lannin, Stephen Jones |
+| Orchestrator | Stephen Jones |
 | composer | Vincent Youmans |
 | lyricist | Leo Robin |
 | musical director | Paul Lannin |
@@ -745,7 +763,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Seymour Felix |
-| Director | Alexander Leftwich, Lew M Fields |
+| Director | Alexander Leftwich, Lew M Fields, Seymour Felix |
 | director | Alexander Leftwich |
 
 ## Design
@@ -754,6 +772,7 @@ No cast replacements recorded.
 | --- | --- |
 | Costume Design | Mark Mooring |
 | Scenic Design | Ward and Harvey Studios |
+| Scenic Designer | Ward and Harvey Studios |
 | costume designer | Mark Mooring |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

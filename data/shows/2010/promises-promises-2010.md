@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324718"
 title: "Promises, Promises"
 slug: "promises-promises-2010"
@@ -815,6 +815,7 @@ people:
       name: "Matthew Steffens"
       person_id: "76779"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-03-28"
@@ -1237,6 +1238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Orchestra Voice; Sharon | Chelsea Packard | Replacement Performer |
 | Orchestra Voice; Sharon; Swing; Orchestra Voice | Margot de+la+Barre | Replacement Performer |
 | Swing | Matthew Steffens | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

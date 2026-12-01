@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323193"
 title: "We Bombed in New Haven"
 slug: "we-bombed-in-new-haven-1968"
@@ -308,6 +308,7 @@ people:
       name: "Guy Grasso"
       person_id: "pbp-guygrasso"
       character: "Corporal Sinclair; Pfc. Joe Carson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -438,6 +439,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Corporal Sinclair; Pfc. Joe Carson | Guy Grasso | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

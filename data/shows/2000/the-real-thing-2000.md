@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311861"
 title: "The Real Thing"
 slug: "the-real-thing-2000"
@@ -261,6 +261,7 @@ people:
       name: "Graeme Malcolm"
       person_id: "41758"
       character: "Henry; Max"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-04-02"
@@ -549,6 +550,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Henry; Max | Graeme Malcolm | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

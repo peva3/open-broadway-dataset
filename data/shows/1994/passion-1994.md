@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6538"
 title: "Passion"
 slug: "passion-1994"
@@ -539,6 +539,7 @@ people:
       name: "Gibby Brand"
       person_id: "40419"
       character: "Sergeant Lombardi"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-03-27"
@@ -1035,6 +1036,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Major Rizzolli | Peter Reardon | Replacement Performer |
 | Private Augenti | Luis Perez | Replacement Performer |
 | Sergeant Lombardi | Gibby Brand | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

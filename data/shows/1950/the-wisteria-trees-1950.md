@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322776"
 title: "The Wisteria Trees"
 slug: "the-wisteria-trees-1950"
@@ -302,6 +302,7 @@ people:
       name: "Peter Fenwick"
       person_id: "89140"
       character: "Party Guest"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -422,6 +423,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Child | Betty Jane Siegel | Replacement Performer |
 | Party Guest | Peter Fenwick | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

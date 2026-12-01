@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321472"
 title: "Nobody Loves an Albatross"
 slug: "nobody-loves-an-albatross-1963"
@@ -233,6 +233,7 @@ people:
       name: "Barry Nelson"
       person_id: "90489"
       character: "Nat Bentley"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -351,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jean Hart | Jane Manning | Replacement Performer |
 | Nat Bentley | Alan Manson | Replacement Performer |
 | Nat Bentley | Barry Nelson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

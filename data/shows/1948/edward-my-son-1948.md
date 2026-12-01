@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322739"
 title: "Edward, My Son"
 slug: "edward-my-son-1948"
@@ -184,6 +184,7 @@ people:
       name: "Mary Kenton"
       person_id: "pbp-marykenton"
       character: "Betty Fowler"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -297,6 +298,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Betty Fowler | Mary Kenton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329806"
 title: "Sister Act"
 slug: "sister-act-2011"
@@ -926,6 +926,7 @@ people:
       name: "Natalie Bradshaw"
       person_id: "83788"
       character: "Waitress"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-27"
@@ -1570,6 +1571,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Waitress | Jacqui Graziano | Replacement Performer |
 | Waitress | Louise Madison | Replacement Performer |
 | Waitress | Natalie Bradshaw | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

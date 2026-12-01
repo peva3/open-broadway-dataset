@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311727"
 title: "Les Liaisons Dangereuses"
 slug: "les-liaisons-dangereuses-1987"
@@ -281,6 +281,7 @@ people:
       name: "Stephanie Roth Haberle"
       person_id: "101167"
       character: "Mme. de Tourval"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-04-26"
@@ -606,6 +607,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Cécile Volanges; Ã‰milie | Melody Combs | Replacement Performer |
 | Mme. de Tourval | Stephanie Roth Haberle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

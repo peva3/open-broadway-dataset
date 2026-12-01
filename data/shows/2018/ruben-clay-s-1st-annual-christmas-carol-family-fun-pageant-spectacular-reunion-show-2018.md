@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332897"
 title: "Ruben & Clay's 1st Annual Christmas Carol Family Fun Pageant Spectacular Reunion Show"
 slug: "ruben-clay-s-1st-annual-christmas-carol-family-fun-pageant-spectacular-reunion-show-2018"
@@ -90,6 +90,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -185,6 +186,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

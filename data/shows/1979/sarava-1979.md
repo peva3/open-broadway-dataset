@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7018"
 title: "Sarava"
 slug: "sarava-1979"
@@ -480,6 +480,7 @@ people:
       name: "Daniel Lorenzo"
       person_id: "pbp-daniellorenzo"
       character: "Ensemble; Policeman"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -632,6 +633,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arigof | Reginald Cannon-Jackson | Replacement Performer |
 | Ensemble; Policeman | Daniel Lorenzo | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

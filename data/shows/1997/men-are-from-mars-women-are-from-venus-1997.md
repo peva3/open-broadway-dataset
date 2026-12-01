@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324065"
 title: "Men are from Mars, Women are From Venus"
 slug: "men-are-from-mars-women-are-from-venus-1997"
@@ -81,6 +81,7 @@ people:
       person_id: "37730"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-02-02"
@@ -175,6 +176,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

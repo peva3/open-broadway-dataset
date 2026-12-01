@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323337"
 title: "Sly Fox"
 slug: "sly-fox-1976"
@@ -330,6 +330,7 @@ people:
       name: "Darryl Croxton"
       person_id: "21341"
       character: "Sly's Servant; Simon Able"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -477,6 +478,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | 1st Policeman; Captain Crouch; Lawyer Craven | Brooks Morton | Replacement Performer |
 | Sly's Servant | Joel Simon | Replacement Performer |
 | Sly's Servant; Simon Able | Darryl Croxton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

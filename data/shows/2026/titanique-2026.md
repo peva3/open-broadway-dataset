@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-titanque-2026-03-29"
 title: "Titaníque"
 slug: "titanique-2026"
@@ -468,6 +468,7 @@ people:
       name: "Terrence Williams, Jr."
       person_id: "pbp-terrencewilliamsjr"
       character: "Vacation Swing; Jack Dawson; Victor Garber/Luigi; The Seaman/Iceberg"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-03-29"
@@ -767,6 +768,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Vacation Swing; Jack Dawson; Victor Garber/Luigi; The Seaman/Iceberg | Terrence Williams, Jr. | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

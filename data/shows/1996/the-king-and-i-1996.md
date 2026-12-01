@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5438"
 title: "The King and I"
 slug: "the-king-and-i-1996"
@@ -1339,6 +1339,7 @@ people:
       name: "Randall Duk Kim"
       person_id: "91289"
       character: "The King of Siam"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-24"
@@ -2203,6 +2204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Louis Leonowens; Prince Chulalongkorn | Wesley Fine | Replacement Performer |
 | Swing; The King of Siam | Marc Gwinn | Replacement Performer |
 | The King of Siam | Randall Duk Kim | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

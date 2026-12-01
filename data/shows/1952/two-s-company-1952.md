@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7664"
 title: "Two's Company"
 slug: "two-s-company-1952"
@@ -857,6 +857,7 @@ people:
       name: "Clifford Fearl"
       person_id: "19076"
       character: "Porter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1075,6 +1076,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Doris Wolin | Replacement Performer |
 | Performer | Peter Kelley | Replacement Performer |
 | Porter | Clifford Fearl | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

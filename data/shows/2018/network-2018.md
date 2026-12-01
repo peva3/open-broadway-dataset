@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332818"
 title: "Network"
 slug: "network-2018"
@@ -498,6 +498,7 @@ people:
       name: "Jeena Yi"
       person_id: "54133"
       character: "Technicians"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-11-11"
@@ -858,6 +859,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Harry Hunter | Jason Babinsky | Replacement Performer |
 | Technicians | Jeena Yi | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4629"
 title: "42nd Street"
 slug: "42nd-street-1980"
@@ -811,6 +811,7 @@ people:
       name: "Debra Pigliavento"
       person_id: "22744"
       character: "Swing; Understudy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -2051,6 +2052,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Peggy Sawyer | Gail Benedict | Replacement Performer |
 | Pat Denning; Julian Marsh | Michael Dantuono | Replacement Performer |
 | Swing; Understudy | Debra Pigliavento | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

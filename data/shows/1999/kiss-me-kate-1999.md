@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5472"
 title: "Kiss Me, Kate"
 slug: "kiss-me-kate-1999"
@@ -944,6 +944,7 @@ people:
       name: "Tripp Hanson"
       person_id: "106181"
       character: "Swing; Gremio (First Suitor)"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1999-10-31"
@@ -1888,6 +1889,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Lisa A. Mayer | Replacement Performer |
 | Swing | Marisa Rozek | Replacement Performer |
 | Swing; Gremio (First Suitor) | Tripp Hanson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

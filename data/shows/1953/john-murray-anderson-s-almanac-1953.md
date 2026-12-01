@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5338"
 title: "John Murray Anderson's Almanac"
 slug: "john-murray-anderson-s-almanac-1953"
@@ -791,6 +791,7 @@ people:
       name: "James Jewell"
       person_id: "51716"
       character: "Soloist in \"I Dare to Dream\""
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1010,6 +1011,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer in "Tin Pan Alley" | Elaine Dunn | Replacement Performer |
 | Singer in "Tin Pan Alley"; The Countess | Gwen Neilson | Replacement Performer |
 | Soloist in "I Dare to Dream" | James Jewell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

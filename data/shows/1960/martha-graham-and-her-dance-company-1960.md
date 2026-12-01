@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312521"
 title: "Martha Graham and her Dance Company"
 slug: "martha-graham-and-her-dance-company-1960"
@@ -372,6 +372,7 @@ people:
       person_id: "46426"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -496,6 +497,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

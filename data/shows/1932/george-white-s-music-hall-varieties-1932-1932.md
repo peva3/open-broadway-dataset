@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2235"
 title: "George White's Music Hall Varieties [1932]"
 slug: "george-white-s-music-hall-varieties-1932-1932"
@@ -614,6 +614,7 @@ people:
       name: "Roger Gray"
       person_id: "95387"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -784,6 +785,10 @@ No understudies, standbys or swings recorded.
 | Performer | Pearl Bradley | Replacement Performer |
 | Performer | Pearl Harris | Replacement Performer |
 | Performer | Roger Gray | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

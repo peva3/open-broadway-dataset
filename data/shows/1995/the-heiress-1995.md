@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324429"
 title: "The Heiress"
 slug: "the-heiress-1995"
@@ -329,6 +329,7 @@ people:
       name: "Don Reilly"
       person_id: "24081"
       character: "Arthur Townsend; Morris Townsend"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-02-26"
@@ -664,6 +665,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Arthur Townsend; Morris Townsend | Don Reilly | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

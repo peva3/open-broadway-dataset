@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4291"
 title: "Don't Bother Me, I Can't Cope"
 slug: "don-t-bother-me-i-can-t-cope-1972"
@@ -244,6 +244,7 @@ people:
       name: "Ronald Dennis"
       person_id: "95744"
       character: "Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -417,6 +418,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dancer | Ronald Dennis | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329799"
 title: "Evita"
 slug: "evita-2012"
@@ -812,6 +812,7 @@ people:
       name: "Jason Lee Garrett"
       person_id: "53149"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-03-18"
@@ -1255,6 +1256,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mistress | Margot de+la+Barre | Replacement Performer |
 | Swing | Callie Carter | Replacement Performer |
 | Swing | Jason Lee Garrett | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

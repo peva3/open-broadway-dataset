@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5722"
 title: "Louisiana Purchase"
 slug: "louisiana-purchase-1940"
@@ -679,6 +679,7 @@ people:
       name: "Marion Rosamond"
       person_id: "74187"
       character: "Secretary"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -858,6 +859,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Secretary | Marion Rosamond | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

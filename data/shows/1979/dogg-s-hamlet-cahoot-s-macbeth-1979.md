@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323408"
 title: "Dogg's Hamlet, Cahoot's Macbeth"
 slug: "dogg-s-hamlet-cahoot-s-macbeth-1979"
@@ -246,6 +246,7 @@ people:
       person_id: "pbp-richarddelahanty"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -363,6 +364,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

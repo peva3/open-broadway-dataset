@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7408"
 title: "Sweeney Todd"
 slug: "sweeney-todd-1989"
@@ -444,6 +444,7 @@ people:
       name: "Rebecca Judd"
       person_id: "91875"
       character: "Mrs. Lovett; Mrs. Mooney"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1989-08-06"
@@ -786,6 +787,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anthony Hope; Pirelli; Policeman; Tobias Ragg | Michael Brian | Replacement Performer |
 | Judge Turpin | David Chaney | Replacement Performer |
 | Mrs. Lovett; Mrs. Mooney | Rebecca Judd | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

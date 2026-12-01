@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6380"
 title: "On the Town"
 slug: "on-the-town-1944"
@@ -851,6 +851,7 @@ people:
       name: "Regina Owens"
       person_id: "92002"
       character: "Spanish Singer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1063,6 +1064,10 @@ No understudies, standbys or swings recorded.
 | Singing Ensemble | Kathleen Stanley | Replacement Performer |
 | Singing Ensemble | Patricia Hosley | Replacement Performer |
 | Spanish Singer | Regina Owens | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

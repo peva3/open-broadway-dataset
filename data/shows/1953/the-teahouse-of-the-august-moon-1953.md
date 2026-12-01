@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322854"
 title: "The Teahouse of the August Moon"
 slug: "the-teahouse-of-the-august-moon-1953"
@@ -373,6 +373,7 @@ people:
       name: "Gerald Ito"
       person_id: "pbp-geraldito"
       character: "Villager"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -577,6 +578,10 @@ No understudies, standbys or swings recorded.
 | The Daughter's Child | Rita Gonzales | Replacement Performer |
 | Villager | Richard Loo | Replacement Performer |
 | Villager | Gerald Ito | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

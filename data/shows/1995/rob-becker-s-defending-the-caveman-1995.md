@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324072"
 title: "Rob Becker's Defending the Caveman"
 slug: "rob-becker-s-defending-the-caveman-1995"
@@ -78,6 +78,7 @@ people:
       person_id: "53151"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-03-05"
@@ -744,6 +745,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

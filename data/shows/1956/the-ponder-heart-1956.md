@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322922"
 title: "The Ponder Heart"
 slug: "the-ponder-heart-1956"
@@ -371,6 +371,7 @@ people:
       name: "Henry Boyce"
       person_id: "pbp-henryboyce"
       character: "Willie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -561,6 +562,10 @@ No understudies, standbys or swings recorded.
 | Purdel Peacock | Billy Quinn | Replacement Performer |
 | Treva Peacock | Irene Kane | Replacement Performer |
 | Willie | Henry Boyce | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

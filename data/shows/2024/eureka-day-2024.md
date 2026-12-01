@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-eurekaday-2024-12-01"
 title: "Eureka Day"
 slug: "eureka-day-2024"
@@ -218,6 +218,7 @@ people:
       name: "Naomi Lorrain"
       person_id: "pbp-naomilorrain"
       character: "Carina; Winter"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-12-01"
@@ -413,6 +414,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carina; Winter | Naomi Lorrain | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

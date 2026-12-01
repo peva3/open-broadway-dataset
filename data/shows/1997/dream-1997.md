@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4319"
 title: "Dream"
 slug: "dream-1997"
@@ -593,6 +593,7 @@ people:
       name: "Sean Palmer"
       person_id: "99164"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-03-16"
@@ -821,6 +822,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Standby for Darcie Roberts; Standby for Jessica Molaskey | Jane Bodle | Replacement Performer |
 | Standby for Lesley Ann Warren | Mary Ellen Stuart | Replacement Performer |
 | Swing | Sean Palmer | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

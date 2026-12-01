@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11475"
 title: "Sight Unseen"
 slug: "sight-unseen-2004"
@@ -261,6 +261,7 @@ people:
       name: "Laurie Williams"
       person_id: "pbp-lauriewilliams"
       character: "Grete"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2004-05-09"
@@ -444,6 +445,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Grete | Laurie Williams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

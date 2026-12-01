@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6097"
 title: "Movin' Out"
 slug: "movin-out-2002"
@@ -917,6 +917,7 @@ people:
       name: "Ian Carney"
       person_id: "pbp-iancarney"
       character: "Swing; Tony"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2002-10-06"
@@ -2091,6 +2092,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; James; Sergeant O'Leary/Drill Sergeant; Tony | Stuart Capps | Replacement Performer |
 | Swing; Judy | Mabel Modrono | Replacement Performer |
 | Swing; Tony | Ian Carney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

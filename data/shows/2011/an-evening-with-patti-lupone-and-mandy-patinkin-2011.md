@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330013"
 title: "An Evening with Patti LuPone and Mandy Patinkin"
 slug: "an-evening-with-patti-lupone-and-mandy-patinkin-2011"
@@ -143,6 +143,7 @@ people:
       person_id: "56869"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-11-20"
@@ -276,6 +277,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323086"
 title: "Enter Laughing"
 slug: "enter-laughing-1963"
@@ -258,6 +258,7 @@ people:
       name: "Diane Sandre"
       person_id: "pbp-dianesandre"
       character: "Wanda"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -402,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Wanda | Bonnie Bedelia | Replacement Performer |
 | Wanda | Freda Holloway | Replacement Performer |
 | Wanda | Diane Sandre | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

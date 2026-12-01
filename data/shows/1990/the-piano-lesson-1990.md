@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323963"
 title: "The Piano Lesson"
 slug: "the-piano-lesson-1990"
@@ -247,6 +247,7 @@ people:
       name: "John Henry Redwood"
       person_id: "pbp-johnhenryredwood"
       character: "Avery; Doaker"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1990-04-15"
@@ -647,6 +648,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Avery; Doaker | John Henry Redwood | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

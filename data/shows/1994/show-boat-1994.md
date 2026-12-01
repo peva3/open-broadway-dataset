@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7143"
 title: "Show Boat"
 slug: "show-boat-1994"
@@ -1520,6 +1520,7 @@ people:
       name: "Michelle Dawson"
       person_id: "79417"
       character: "The Show Boat Ensemble; Magnolia"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1994-09-25"
@@ -2531,6 +2532,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Show Boat Ensemble; Kim | Renee Bergeron | Replacement Performer |
 | The Show Boat Ensemble; Landlady; Mother Superior; Old Lady on the Levee; Parthy Ann Hawks | Darcy Pulliam | Replacement Performer |
 | The Show Boat Ensemble; Magnolia | Michelle Dawson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312458"
 title: "Middle of the Night"
 slug: "middle-of-the-night-1956"
@@ -180,6 +180,7 @@ people:
       name: "Vergel Cook"
       person_id: "106957"
       character: "The Friend"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -388,6 +389,10 @@ No understudies, standbys or swings recorded.
 | The Canasta Player | Ruth Masters | Replacement Performer |
 | The Daughter | Patricia Benoit | Replacement Performer |
 | The Friend | Vergel Cook | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

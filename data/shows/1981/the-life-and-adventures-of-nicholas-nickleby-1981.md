@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323699"
 title: "The Life and Adventures of Nicholas Nickleby"
 slug: "the-life-and-adventures-of-nicholas-nickleby-1981"
@@ -729,6 +729,7 @@ people:
       person_id: "pbp-hilarygroves"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1028,6 +1029,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

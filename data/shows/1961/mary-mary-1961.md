@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323039"
 title: "Mary, Mary"
 slug: "mary-mary-1961"
@@ -342,6 +342,7 @@ people:
       name: "Elizabeth Ashley"
       person_id: "29488"
       character: "Mary McKellaway"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -486,6 +487,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mary McKellaway | Elizabeth Ashley | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6031"
 title: "Les Miserables"
 slug: "les-miserables-1987"
@@ -3101,6 +3101,7 @@ people:
       name: "Ashley Rose Orr"
       person_id: "7488"
       character: "Young Eponine"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1987-03-01"
@@ -8096,6 +8097,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Young Cosette; Gavroche | Lacey Chabert | Replacement Performer |
 | Young Cosette; Gavroche; Young Eponine | Alexis Kalehoff | Replacement Performer |
 | Young Eponine | Ashley Rose Orr | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

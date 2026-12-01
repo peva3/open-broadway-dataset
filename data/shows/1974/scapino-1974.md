@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-321763"
 title: "Scapino"
 slug: "scapino-1974"
@@ -270,6 +270,7 @@ people:
       name: "Yuye Fernandes"
       person_id: "112359"
       character: "Zerbinetta"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -398,6 +399,10 @@ No understudies, standbys or swings recorded.
 | Waiter; Waiter | Norman Abrams | Replacement Performer |
 | Waitress; Giacinta; Zerbinetta | Holly Villaire | Replacement Performer |
 | Zerbinetta | Yuye Fernandes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

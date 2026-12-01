@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11539"
 title: "The Glass Menagerie"
 slug: "the-glass-menagerie-1965"
@@ -214,6 +214,7 @@ people:
       name: "Nancy Pinkerton"
       person_id: "83566"
       character: "The Daughter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -325,6 +326,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Daughter | Nancy Pinkerton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

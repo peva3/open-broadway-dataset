@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-330369"
 title: "A Christmas Story, The Musical"
 slug: "a-christmas-story-the-musical-2012"
@@ -473,6 +473,7 @@ people:
       name: "Alexa Shae Niziak"
       person_id: "pbp-alexashaeniziak"
       character: "Ensemble; Mary Beth; Can Can Girlfriend"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2012-11-11"
@@ -679,6 +680,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Can Can Girlfriend | Analise Scarpaci | Replacement Performer |
 | Ensemble; Mary Beth; Can Can Girlfriend | Alexa Shae Niziak | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

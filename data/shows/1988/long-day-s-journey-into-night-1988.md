@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323666"
 title: "Long Day's Journey Into Night"
 slug: "long-day-s-journey-into-night-1988"
@@ -203,6 +203,7 @@ people:
       name: "Patricia O’Connell"
       person_id: "87078"
       character: "Mary Cavan Tyrone"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-06-12"
@@ -348,6 +349,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Edmund Tyrone | Jeff Hayenga | Replacement Performer |
 | Mary Cavan Tyrone | Patricia O’Connell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

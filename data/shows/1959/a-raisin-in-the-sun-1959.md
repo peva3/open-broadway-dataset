@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322986"
 title: "A Raisin in the Sun"
 slug: "a-raisin-in-the-sun-1959"
@@ -273,6 +273,7 @@ people:
       name: "Elwood Smith"
       person_id: "30506"
       character: "Walter Lee Younger"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -458,6 +459,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | George Murchison; Joseph Asagai | Lincoln Kilpatrick | Replacement Performer |
 | Travis Younger | Tyrone Cooper | Replacement Performer |
 | Walter Lee Younger | Elwood Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

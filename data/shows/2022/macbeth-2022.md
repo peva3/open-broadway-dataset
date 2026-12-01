@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-macbeth-2022-04-03"
 title: "Macbeth"
 slug: "macbeth-2022"
@@ -373,6 +373,7 @@ people:
       name: "Peter Smith"
       person_id: "pbp-petersmith"
       character: "Lords"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-03"
@@ -602,6 +603,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lords | Peter Smith | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

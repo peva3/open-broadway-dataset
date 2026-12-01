@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332470"
 title: "Kiss Me, Kate"
 slug: "kiss-me-kate-2019"
@@ -665,6 +665,7 @@ people:
       name: "Derrick Cobey"
       person_id: "23155"
       character: "Second Man"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-02-17"
@@ -978,6 +979,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Amanda LaMotte | Replacement Performer |
 | Harrison Howell | Preston Truman Boyd | Replacement Performer |
 | Second Man | Derrick Cobey | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

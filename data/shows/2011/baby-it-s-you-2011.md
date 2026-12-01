@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329921"
 title: "Baby It's You!"
 slug: "baby-it-s-you-2011"
@@ -616,6 +616,7 @@ people:
       name: "Jessica Fontana"
       person_id: "pbp-jessicafontana"
       character: "Lesley Gore; Mary Jane Greenberg"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-03-27"
@@ -886,6 +887,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Kingsman; Murray Schwartz; Stanley Greenberg | David Perlman | Replacement Performer |
 | Lesley Gore; Mary Jane Greenberg | Jessica Fontana | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4745"
 title: "Gentlemen Prefer Blondes"
 slug: "gentlemen-prefer-blondes-1949"
@@ -965,6 +965,7 @@ people:
       name: "Beth Douglas"
       person_id: "pbp-bethdouglas"
       character: "Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1184,6 +1185,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Ella Spofford | Alicia Krug | Replacement Performer |
 | Robert Lemanteur | William Diehl | Replacement Performer |
 | Singing Ensemble | Beth Douglas | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-314575"
 title: "Geraniums in My Window"
 slug: "geraniums-in-my-window-1934"
@@ -172,6 +172,7 @@ people:
       name: "Sam Levene"
       person_id: "98139"
       character: "Louie"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -277,6 +278,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Louie | Sam Levene | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

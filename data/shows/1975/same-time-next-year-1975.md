@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323289"
 title: "Same Time, Next Year"
 slug: "same-time-next-year-1975"
@@ -184,6 +184,7 @@ people:
       name: "Ted Bessell"
       person_id: "pbp-tedbessell"
       character: "George"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -339,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | George | Don Murray | Replacement Performer |
 | George | Monte Markham | Replacement Performer |
 | George | Ted Bessell | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323248"
 title: "Sticks and Bones"
 slug: "sticks-and-bones-1972"
@@ -236,6 +236,7 @@ people:
       name: "Phillip R. Allen"
       person_id: "pbp-philliprallen"
       character: "The Priest; The Sgt. Major"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -414,6 +415,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Harriet | K. Callan | Replacement Performer |
 | The Priest; The Sgt. Major | Phillip R. Allen | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323625"
 title: "Betrayal"
 slug: "betrayal-1980"
@@ -159,6 +159,7 @@ people:
       name: "Caroline Lagerfelt"
       person_id: "14927"
       character: "Emma"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -295,6 +296,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Emma | Caroline Lagerfelt | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

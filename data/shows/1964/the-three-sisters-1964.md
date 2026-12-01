@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322076"
 title: "The Three Sisters"
 slug: "the-three-sisters-1964"
@@ -455,6 +455,7 @@ people:
       name: "Nadyne Turney"
       person_id: "83322"
       character: "Maid; Anfisa (the nanny)"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -591,6 +592,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Maid; Anfisa (the nanny) | Nadyne Turney | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

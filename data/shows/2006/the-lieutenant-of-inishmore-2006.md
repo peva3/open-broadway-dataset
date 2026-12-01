@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11427"
 title: "The Lieutenant of Inishmore"
 slug: "the-lieutenant-of-inishmore-2006"
@@ -294,6 +294,7 @@ people:
       name: "David Wilson Barnes"
       person_id: "22425"
       character: "James"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-23"
@@ -583,6 +584,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Brendan | Jordan Bridges | Replacement Performer |
 | James | David Wilson Barnes | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

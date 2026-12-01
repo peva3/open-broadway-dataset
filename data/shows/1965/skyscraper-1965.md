@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7201"
 title: "Skyscraper"
 slug: "skyscraper-1965"
@@ -552,6 +552,7 @@ people:
       name: "Scott Hunter"
       person_id: "98993"
       character: "Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -784,6 +785,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dancer | Michael Vita | Replacement Performer |
 | Dancer | Scott Hunter | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

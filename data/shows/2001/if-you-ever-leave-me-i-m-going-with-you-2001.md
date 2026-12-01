@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311849"
 title: "If you ever leave me...I'm going with you!"
 slug: "if-you-ever-leave-me-i-m-going-with-you-2001"
@@ -167,6 +167,7 @@ people:
       person_id: "98968"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-07-22"
@@ -306,6 +307,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

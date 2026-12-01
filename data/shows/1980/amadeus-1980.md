@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311570"
 title: "Amadeus"
 slug: "amadeus-1980"
@@ -666,6 +666,7 @@ people:
       name: "David Bryant"
       person_id: "pbp-davidbryant"
       character: "Valet; Wolfgang Amadeus Mozart"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -950,6 +951,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Valet | Daniel Watkins | Replacement Performer |
 | Valet | Laurence Overmire | Replacement Performer |
 | Valet; Wolfgang Amadeus Mozart | David Bryant | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

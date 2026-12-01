@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322710"
 title: "Joan of Lorraine"
 slug: "joan-of-lorraine-1946"
@@ -256,6 +256,7 @@ people:
       name: "Terese Hayden"
       person_id: "103463"
       character: "Tessie, èe Assistant Stage Manager"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -394,6 +395,10 @@ No understudies, standbys or swings recorded.
 | --- | --- | --- |
 | Miss Sadler | Joanna Roos | Replacement Performer |
 | Tessie, èe Assistant Stage Manager | Terese Hayden | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

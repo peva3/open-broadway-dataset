@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-everybrilliantthing-2026-02-22"
 title: "Every Brilliant Thing"
 slug: "every-brilliant-thing-2026"
@@ -208,6 +208,7 @@ people:
       person_id: "pbp-jrgoodman"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2026-02-22"
@@ -457,6 +458,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

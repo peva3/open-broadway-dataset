@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7795"
 title: "West Side Story"
 slug: "west-side-story-2009"
@@ -1280,6 +1280,7 @@ people:
       name: "Beth Crandall"
       person_id: "pbp-bethcrandall"
       character: "Zaza"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-03-01"
@@ -2058,6 +2059,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tio | Jace Coronado | Replacement Performer |
 | Velma; Swing | Jessica Bishop | Replacement Performer |
 | Zaza | Beth Crandall | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

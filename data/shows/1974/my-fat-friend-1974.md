@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323275"
 title: "My Fat Friend"
 slug: "my-fat-friend-1974"
@@ -175,6 +175,7 @@ people:
       name: "Stephen Bradbury"
       person_id: "101210"
       character: "Tom"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -297,6 +298,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tom | Stephen Bradbury | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

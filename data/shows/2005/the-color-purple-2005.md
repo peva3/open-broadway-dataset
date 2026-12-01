@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-3029"
 title: "The Color Purple"
 slug: "the-color-purple-2005"
@@ -1189,6 +1189,7 @@ people:
       name: "Corinne McFarlane"
       person_id: "19776"
       character: "Young Adam; Young Harpo"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-11-06"
@@ -2183,6 +2184,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Sofia | LaVon Fisher Wilson | Replacement Performer |
 | Swing; Young Adam; Young Harpo | Ashley Renée Jordan | Replacement Performer |
 | Young Adam; Young Harpo | Corinne McFarlane | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

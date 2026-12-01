@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323489"
 title: "The Skin of Our Teeth"
 slug: "the-skin-of-our-teeth-1955"
@@ -350,6 +350,7 @@ people:
       name: "Frank Hamilton"
       person_id: "35530"
       character: "Doctor"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -483,6 +484,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Doctor | Frank Hamilton | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

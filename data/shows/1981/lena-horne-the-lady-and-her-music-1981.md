@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2877"
 title: "Lena Horne: \"The Lady and Her Music\""
 slug: "lena-horne-the-lady-and-her-music-1981"
@@ -247,6 +247,7 @@ people:
       name: "Julia Lema"
       person_id: "60984"
       character: "Understudy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -345,6 +346,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Understudy | Julia Lema | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

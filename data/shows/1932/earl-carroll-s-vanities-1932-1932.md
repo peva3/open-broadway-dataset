@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4358"
 title: "Earl Carroll's Vanities [1932]"
 slug: "earl-carroll-s-vanities-1932-1932"
@@ -792,6 +792,7 @@ people:
       person_id: "109759"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -976,6 +977,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-purlievictorious-2023-09-10"
 title: "Purlie Victorious"
 slug: "purlie-victorious-2023"
@@ -305,6 +305,7 @@ people:
       person_id: "pbp-giselleraphaela"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2023-09-10"
@@ -610,6 +611,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

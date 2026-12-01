@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331080"
 title: "American Psycho"
 slug: "american-psycho-2016"
@@ -569,6 +569,7 @@ people:
       name: "Neka Zang"
       person_id: "84185"
       character: "Svetlana; Mrs. Bateman; Mrs. Wolfe"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-27"
@@ -789,6 +790,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Club Singer | Sydney Morton | Replacement Performer |
 | Club Singer | Krystina Alabado | Replacement Performer |
 | Svetlana; Mrs. Bateman; Mrs. Wolfe | Neka Zang | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

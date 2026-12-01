@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6681"
 title: "Plain and Fancy"
 slug: "plain-and-fancy-1955"
@@ -729,6 +729,7 @@ people:
       name: "Richard Sharretts"
       person_id: "93140"
       character: "Papa Yoder"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -916,6 +917,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Isaac Miller | Alan North | Replacement Performer |
 | Papa Yoder | Richard Sharretts | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

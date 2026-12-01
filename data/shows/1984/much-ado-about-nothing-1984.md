@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311824"
 title: "Much Ado About Nothing"
 slug: "much-ado-about-nothing-1984"
@@ -527,6 +527,7 @@ people:
       name: "Robert Craig"
       person_id: "93926"
       character: "Sexton"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -771,6 +772,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Sexton | Robert Craig | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

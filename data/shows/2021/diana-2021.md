@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-332211"
 title: "Diana"
 slug: "diana-2021"
@@ -700,6 +700,7 @@ people:
       name: "Stephen Carrasco"
       person_id: "101219"
       character: "Swing; Prince Charles"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2021-11-07"
@@ -884,6 +885,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Shaye B. Hopkins | Replacement Performer |
 | Swing; Diana | Emma Hearn | Replacement Performer |
 | Swing; Prince Charles | Stephen Carrasco | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

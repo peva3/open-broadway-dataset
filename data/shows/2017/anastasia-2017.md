@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331572"
 title: "Anastasia"
 slug: "anastasia-2017"
@@ -937,6 +937,7 @@ people:
       name: "Alex Aquilino"
       person_id: "pbp-alexaquilino"
       character: "Von Rothbart in Swan Lake; Ensemble; Swing"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2017-03-26"
@@ -1682,6 +1683,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tatiana Romanov; Dunya; Ensemble | Kelli Youngman | Replacement Performer |
 | Von Rothbart in Swan Lake; Ensemble; Prince Siegfried in Swan Lake; Swing | Matt Wiercinski | Replacement Performer |
 | Von Rothbart in Swan Lake; Ensemble; Swing | Alex Aquilino | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

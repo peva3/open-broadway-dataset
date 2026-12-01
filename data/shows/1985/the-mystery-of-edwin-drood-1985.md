@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-6168"
 title: "The Mystery of Edwin Drood"
 slug: "the-mystery-of-edwin-drood-1985"
@@ -854,6 +854,7 @@ people:
       name: "Rick Negron"
       person_id: "pbp-ricknegron"
       character: "Swing; Shade of Drood / Mr. Montague Pruitt; Shade of Jasper / Mr. Harry Sayle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-11-17"
@@ -1598,6 +1599,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Alice / Miss Isabel Yearsley; Beatrice / Miss Florence Gill; Rosa Bud / Miss Deirdre Peregrine | Suzan Postel | Replacement Performer |
 | Swing; Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine | Lorraine Goodman | Replacement Performer |
 | Swing; Shade of Drood / Mr. Montague Pruitt; Shade of Jasper / Mr. Harry Sayle | Rick Negron | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

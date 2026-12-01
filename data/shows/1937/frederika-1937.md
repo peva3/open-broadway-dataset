@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2338"
 title: "Frederika"
 slug: "frederika-1937"
@@ -555,6 +555,7 @@ people:
       name: "Todd Bolender"
       person_id: "105216"
       character: "Dancer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -709,6 +710,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dancer | Todd Bolender | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

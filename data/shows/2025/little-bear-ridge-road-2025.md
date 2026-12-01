@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-littlebearridgeroad-2025-10-12"
 title: "Little Bear Ridge Road"
 slug: "little-bear-ridge-road-2025"
@@ -150,6 +150,7 @@ people:
       name: "Stephanie Roth Haberle"
       person_id: "101167"
       character: "Sarah; Paulette/Vickie"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-10-12"
@@ -319,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Sarah; Paulette/Vickie | Stephanie Roth Haberle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

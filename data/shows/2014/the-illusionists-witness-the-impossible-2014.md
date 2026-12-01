@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331039"
 title: "The Illusionists- Witness the Impossible"
 slug: "the-illusionists-witness-the-impossible-2014"
@@ -304,6 +304,7 @@ people:
       person_id: "pbp-evanjolly"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-11-30"
@@ -438,6 +439,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

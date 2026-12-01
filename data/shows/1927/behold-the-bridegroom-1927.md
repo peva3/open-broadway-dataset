@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-317517"
 title: "Behold the Bridegroom"
 slug: "behold-the-bridegroom-1927"
@@ -133,6 +133,10 @@ people:
       role: "Staging"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Director"
+      name: "George Kelly"
+      person_id: "38959"
   producers:
     - role: "producer"
       name: "Rosalie Stewart"
@@ -143,6 +147,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -245,6 +250,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Kelly |
 | Staging | George Kelly |
 | director (staging) | George Kelly |
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11506"
 title: "A Day in the Death of Joe Egg"
 slug: "a-day-in-the-death-of-joe-egg-2003"
@@ -317,6 +317,7 @@ people:
       person_id: "92620"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-03-16"
@@ -550,6 +551,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

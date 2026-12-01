@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-boopthemusical-2025-03-16"
 title: "BOOP! The Musical"
 slug: "boop-the-musical-2025"
@@ -439,6 +439,7 @@ people:
       name: "Eric Wright"
       person_id: "pbp-ericwright"
       character: "Pudgy"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-03-16"
@@ -680,6 +681,10 @@ No cast credits recorded.
 | --- | --- | --- |
 | Pudgy | Arlee Chadwick | Replacement Performer |
 | Pudgy | Eric Wright | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

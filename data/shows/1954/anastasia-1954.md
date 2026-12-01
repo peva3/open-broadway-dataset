@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322894"
 title: "Anastasia"
 slug: "anastasia-1954"
@@ -224,6 +224,7 @@ people:
       name: "Allen Joseph"
       person_id: "pbp-allenjoseph"
       character: "Sleigh Driver"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -344,6 +345,10 @@ No understudies, standbys or swings recorded.
 | Petrovin | Kurt Richards | Replacement Performer |
 | Sergei | Stanley Pitts | Replacement Performer |
 | Sleigh Driver | Allen Joseph | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4426"
 title: "Evita"
 slug: "evita-1979"
@@ -785,6 +785,7 @@ people:
       name: "Amy Niles"
       person_id: "pbp-amyniles"
       character: "Person of Argentina; Peron's Mistress; Peron's Mistress"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1145,6 +1146,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Person of Argentina; Che | Al De Cristo | Replacement Performer |
 | Person of Argentina; Eva Peron | Susan Cella | Replacement Performer |
 | Person of Argentina; Peron's Mistress; Peron's Mistress | Amy Niles | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-4166"
 title: "Damn Yankees"
 slug: "damn-yankees-1955"
@@ -675,6 +675,7 @@ people:
       name: "William Adams"
       person_id: "110166"
       character: "Welch"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1002,6 +1003,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Meg Boyd | Charlotte Fairchild | Replacement Performer |
 | Rocky | Bob Dishy | Replacement Performer |
 | Welch | William Adams | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

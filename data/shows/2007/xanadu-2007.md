@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11272"
 title: "Xanadu"
 slug: "xanadu-2007"
@@ -572,6 +572,7 @@ people:
       name: "Ken Nelson"
       person_id: "pbp-kennelson"
       character: "Swing; Danny Maguire, Zeuss"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2007-05-27"
@@ -1128,6 +1129,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Jacob ben Widmar | Replacement Performer |
 | Swing; Clio/Kira | Kate Loprest | Replacement Performer |
 | Swing; Danny Maguire, Zeuss | Ken Nelson | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

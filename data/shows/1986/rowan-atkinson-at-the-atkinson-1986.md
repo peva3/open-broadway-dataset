@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-312375"
 title: "Rowan Atkinson at the Atkinson"
 slug: "rowan-atkinson-at-the-atkinson-1986"
@@ -131,6 +131,7 @@ people:
       person_id: "95458"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1986-10-12"
@@ -229,6 +230,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

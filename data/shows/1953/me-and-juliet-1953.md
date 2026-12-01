@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-5948"
 title: "Me And Juliet"
 slug: "me-and-juliet-1953"
@@ -732,6 +732,7 @@ people:
       name: "Shirley Jones"
       person_id: "99921"
       character: "Singing Ensemble"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -918,6 +919,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Singing Ensemble | Shirley Jones | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

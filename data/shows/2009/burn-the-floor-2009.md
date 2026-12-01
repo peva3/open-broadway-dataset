@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-324657"
 title: "Burn the Floor"
 slug: "burn-the-floor-2009"
@@ -629,6 +629,7 @@ people:
       name: "MiG Ayesa"
       person_id: "pbp-migayesa"
       character: "Vocalist"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2009-07-26"
@@ -910,6 +911,10 @@ No understudies, standbys or swings recorded.
 | Dancer | Mirko Sciolan | Replacement Performer |
 | Dancer | Vaidotas Skimelis | Replacement Performer |
 | Vocalist | MiG Ayesa | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

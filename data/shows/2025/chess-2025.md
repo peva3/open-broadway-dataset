@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-chess-2025-10-19"
 title: "Chess"
 slug: "chess-2025"
@@ -702,6 +702,7 @@ people:
       name: "Michael Milkanin"
       person_id: "pbp-michaelmilkanin"
       character: "Walter de Courcey"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2025-10-19"
@@ -1092,6 +1093,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Universal Swing | Travis Ward Osborne | Replacement Performer |
 | Vacation Swing | Jack Bianchi | Replacement Performer |
 | Walter de Courcey | Michael Milkanin | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

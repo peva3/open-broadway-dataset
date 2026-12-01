@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-intothewoods-2022-07-03"
 title: "Into the Woods"
 slug: "into-the-woods-2022"
@@ -599,6 +599,7 @@ people:
       name: "Lauren Velez"
       person_id: "pbp-laurenvelez"
       character: "Witch"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-07-03"
@@ -982,6 +983,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cinderella; Little Red Riding Hood; Rapunzel | Cindy Robinson | Replacement Performer |
 | Jack; Rapunzel's Prince; Wolf | Jonathan Dokuchitz | Replacement Performer |
 | Witch | Lauren Velez | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

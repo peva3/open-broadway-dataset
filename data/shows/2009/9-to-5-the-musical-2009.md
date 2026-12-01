@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-311664"
 title: "9 to 5: The Musical"
 slug: "9-to-5-the-musical-2009"
@@ -894,6 +894,7 @@ people:
       name: "Nathan Balser"
       person_id: "83910"
       character: "Swing; Detective; Dick; Tinsworthy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1128,6 +1129,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Kathy; Violet Newstead | Jill Abramovitz | Replacement Performer |
 | Maria; Maria | Jessica Lea Patty | Replacement Performer |
 | Swing; Detective; Dick; Tinsworthy | Nathan Balser | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

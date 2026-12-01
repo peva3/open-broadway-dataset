@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-333392"
 title: "Kristin Chenoweth: For the Girls"
 slug: "kristin-chenoweth-for-the-girls-2019"
@@ -161,6 +161,7 @@ people:
       person_id: "pbp-denatauriello"
       chair: null
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2019-11-17"
@@ -264,6 +265,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

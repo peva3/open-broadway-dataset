@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7525"
 title: "Thou Shalt Not"
 slug: "thou-shalt-not-2001"
@@ -664,6 +664,7 @@ people:
       name: "Rachelle Rak"
       person_id: "90894"
       character: "Therese Raquin"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-09-30"
@@ -912,6 +913,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Therese Raquin | Rachelle Rak | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

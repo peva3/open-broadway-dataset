@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331923"
 title: "The Minutes"
 slug: "the-minutes-2022"
@@ -406,6 +406,7 @@ people:
       name: "Caroline Neff"
       person_id: "14938"
       character: "Ms. Johnson"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2022-04-03"
@@ -640,6 +641,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Assalone | Greg Stuhr | Replacement Performer |
 | Ms. Innes; Ms. Matz | Denise Cormier | Replacement Performer |
 | Ms. Johnson | Caroline Neff | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

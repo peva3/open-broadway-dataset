@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2811"
 title: "Oh! Calcutta!"
 slug: "oh-calcutta-1976"
@@ -338,6 +338,7 @@ people:
       name: "Tom Lantzy"
       person_id: "pbp-tomlantzy"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1985-06-09"
@@ -1558,6 +1559,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Performer | Peter J. Lanigan | Replacement Performer |
 | Performer | Philip Gibson | Replacement Performer |
 | Performer | Tom Lantzy | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

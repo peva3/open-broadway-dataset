@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "pb-maybehappyending-2024-10-20"
 title: "Maybe Happy Ending"
 slug: "maybe-happy-ending-2024"
@@ -517,6 +517,7 @@ people:
       name: "Sam Simahk"
       person_id: "pbp-samsimahk"
       character: "Oliver; James, Junseo & Others; Gil Brentley"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-10-20"
@@ -1334,6 +1335,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Claire | Savy Jackson | Replacement Performer |
 | Claire; Claire | Claire Kwon | Replacement Performer |
 | Oliver; James, Junseo & Others; Gil Brentley | Sam Simahk | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

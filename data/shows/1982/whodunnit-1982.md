@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323804"
 title: "Whodunnit"
 slug: "whodunnit-1982"
@@ -286,6 +286,7 @@ people:
       name: "Leslie O'Hara"
       person_id: "66739"
       character: "Lavinia Hargreaves"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -402,6 +403,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Andreas Capodistriou; Archibald Perkins | Jeffrey Alan Chandler | Replacement Performer |
 | Andreas Capodistriou; Inspector Bowden | Mitchell Greenberg | Replacement Performer |
 | Lavinia Hargreaves | Leslie O'Hara | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

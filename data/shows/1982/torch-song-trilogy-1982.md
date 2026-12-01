@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323849"
 title: "Torch Song Trilogy"
 slug: "torch-song-trilogy-1982"
@@ -334,6 +334,7 @@ people:
       name: "Grant Shaud"
       person_id: "41823"
       character: "Performer"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -493,6 +494,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Beckoff | Chevi Colton | Replacement Performer |
 | Mrs. Beckoff | Barbara Barrie | Replacement Performer |
 | Performer | Grant Shaud | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

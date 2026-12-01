@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322951"
 title: "The Rope Dancers"
 slug: "the-rope-dancers-1957"
@@ -163,6 +163,7 @@ people:
       name: "Bert Freed"
       person_id: "9854"
       character: "Dr. Jacobson"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -366,6 +367,10 @@ No understudies, standbys or swings recorded.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dr. Jacobson | Bert Freed | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

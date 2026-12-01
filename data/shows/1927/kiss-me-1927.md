@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-320035"
 title: "Kiss Me!"
 slug: "kiss-me-1927"
@@ -255,6 +255,10 @@ people:
       role: "Choreographer"
       name: "Gluck Sandor"
       person_id: "41175"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Elsner"
+      person_id: "27846"
     - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
@@ -281,6 +285,7 @@ people:
   crew: []
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -397,6 +402,10 @@ No understudies, standbys or swings recorded.
 
 No cast replacements recorded.
 
+## Guest Appearances
+
+No guest appearances recorded.
+
 ## Music
 
 | Role | Person |
@@ -411,6 +420,7 @@ No cast replacements recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Gluck Sandor |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | choreographer | M Senia Gluck |
 | director (staging) | Edward Elsner |

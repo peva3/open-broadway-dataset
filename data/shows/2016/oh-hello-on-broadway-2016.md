@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331567"
 title: "Oh, Hello on Broadway"
 slug: "oh-hello-on-broadway-2016"
@@ -182,6 +182,7 @@ people:
       person_id: "pbp-ashleyrodbro"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-09-25"
@@ -361,6 +362,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-9570"
 title: "A Chorus Line"
 slug: "a-chorus-line-2006"
@@ -993,6 +993,7 @@ people:
       name: "Tommy Berklund"
       person_id: "pbp-tommyberklund"
       character: "Zach"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-09-24"
@@ -1715,6 +1716,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Vicki; Swing; Judy; Sheila; Val | Kim Shriver | Replacement Performer |
 | Zach | Michael Gruber | Replacement Performer |
 | Zach | Tommy Berklund | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

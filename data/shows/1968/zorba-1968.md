@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-8004"
 title: "Zorba"
 slug: "zorba-1968"
@@ -588,6 +588,7 @@ people:
       name: "Robert Carle"
       person_id: "93851"
       character: "Swing"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -870,6 +871,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nikos | Alfred Toigo | Replacement Performer |
 | Pavli | Loukas Skipitaris | Replacement Performer |
 | Swing | Robert Carle | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

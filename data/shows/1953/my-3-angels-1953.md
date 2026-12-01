@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-322846"
 title: "My 3 Angels"
 slug: "my-3-angels-1953"
@@ -222,6 +222,7 @@ people:
       name: "Richard Towers"
       person_id: "93207"
       character: "Lieutenant"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -328,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lieutenant | Richard Towers | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

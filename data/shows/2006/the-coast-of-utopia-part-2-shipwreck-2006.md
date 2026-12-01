@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11403"
 title: "The Coast of Utopia: Part 2 - Shipwreck"
 slug: "the-coast-of-utopia-part-2-shipwreck-2006"
@@ -830,6 +830,7 @@ people:
       name: "Beckett Melville"
       person_id: "8969"
       character: "Shop Boy"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -996,6 +997,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Serfs, French Servants, Revolutionaries, Italian Servants | Larry Bull | Replacement Performer |
 | Serfs, French Servants, Revolutionaries, Italian Servants; Koylya Herzen; Sasha Herzen | Maximillian Sherer | Replacement Performer |
 | Shop Boy | Beckett Melville | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

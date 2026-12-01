@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-329800"
 title: "Brief Encounter"
 slug: "brief-encounter-2010"
@@ -271,6 +271,7 @@ people:
       name: "Carly Street"
       person_id: "14583"
       character: "Beryl; Laura; Myrtle"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-09-12"
@@ -499,6 +500,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Beryl; Laura; Myrtle | Carly Street | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

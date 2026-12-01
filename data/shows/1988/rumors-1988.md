@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-323944"
 title: "Rumors"
 slug: "rumors-1988"
@@ -305,6 +305,7 @@ people:
       name: "Chuck Cooper"
       person_id: "18209"
       character: "Welch"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1988-11-13"
@@ -786,6 +787,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Welch | Chuck Cooper | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

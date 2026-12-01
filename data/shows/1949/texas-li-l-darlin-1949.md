@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-2527"
 title: "Texas, Li'l Darlin'"
 slug: "texas-li-l-darlin-1949"
@@ -670,6 +670,7 @@ people:
       name: "Carl Conway"
       person_id: "14246"
       character: "Football Player"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -838,6 +839,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Branch Pedley; Guard | Dante Di Paolo | Replacement Performer |
 | Cowboy; Neighbor | James Elsegood | Replacement Performer |
 | Football Player | Carl Conway | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

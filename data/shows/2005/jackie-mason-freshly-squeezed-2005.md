@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-11449"
 title: "Jackie Mason: Freshly Squeezed"
 slug: "jackie-mason-freshly-squeezed-2005"
@@ -63,6 +63,7 @@ people:
       person_id: "24053"
   orchestra: []
   replacements: []
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-03-13"
@@ -282,6 +283,10 @@ No understudies, standbys or swings recorded.
 ## Cast Replacements
 
 No cast replacements recorded.
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-7675"
 title: "The Unsinkable Molly Brown"
 slug: "the-unsinkable-molly-brown-1960"
@@ -911,6 +911,7 @@ people:
       name: "Robert Durand"
       person_id: "pbp-robertdurand"
       character: "Singer; Young Waiter"
+  guest_appearances: []
 box_office:
   source: null
   first_week: null
@@ -1149,6 +1150,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Singer | Sig Jasinski | Replacement Performer |
 | Singer; Young Waiter | Van Stevens | Replacement Performer |
 | Singer; Young Waiter | Robert Durand | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 

@@ -1,5 +1,5 @@
 ---
-schema_version: 2
+schema_version: 3
 id: "bway-331176"
 title: "The Visit"
 slug: "the-visit-2015"
@@ -500,6 +500,7 @@ people:
       name: "Ken Krugman"
       person_id: "63179"
       character: "Rudi"
+  guest_appearances: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-29"
@@ -761,6 +762,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Rudi | Ken Krugman | Replacement Performer |
+
+## Guest Appearances
+
+No guest appearances recorded.
 
 ## Music
 
