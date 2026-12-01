@@ -191,8 +191,35 @@ carries one open licence.
 | Wikipedia cast and infobox mining | Only 3 of 51 missing-cast articles had a usable bullet cast list (20 entries), and only 12 of 81 missing-creative articles had book/music/lyrics/director fields, several of them film rather than stage records. Too noisy to ingest broadly. |
 | Playbill pages via the Wayback Machine | Archived pages use the same data-poor layout; the person-list endpoint and later award tables are absent, so archives add nothing the live pages do not already provide. |
 | AboutTheArtists | Site notice explicitly prohibits scraping, derivative databases and AI use. Not accessed. |
+| Internet Archive full-text search | The FTS endpoint works and can be scoped by collection, but a title query matches novels, biographies and lyrics before theatre records. The only theatre trade serial with structured "Cast of Characters" blocks is the *Dramatic Mirror* collection (`pub_new-york-dramatic-mirror`, 1898–1922) — the one decade with almost no gaps left (7 missing casts). A sampled 1936 *Billboard* issue contains no cast blocks. |
+| Google Books API | Returns HTTP 429 `Quota exceeded for quota metric 'Queries' ... per day` without an API key. No key is configured and none will be created; search snippets would not reconstruct cast lists anyway. |
+| HathiTrust full-text search | `babel.hathitrust.org/cgi/ls` returns 403 to full-text queries. Only pre-1929 volumes are full-view, again the decade with almost no gaps. |
+| Playbill synopsis as a plot source | Every Playbill production page has a `SYNOPSIS:` slot, but it is empty on most shows: 3 of 30 sampled pre-1960 gap shows and 10 of 24 sampled post-1990 gap shows carry text (~250 pages corpus-wide), and most of those are concert or solo shows. Too small for a new schema field. |
+| Wikipedia search API for unmatched titles | `list=search` with `intitle:` on 12 randomly sampled unmatched productions produced no plausible article at all; top hits were albums, novels and a Manhattan neighbourhood. The 3,798 misses are shows Wikipedia does not cover, not titles the matcher failed to try. |
+| OBD seed role re-audit | All 3,004 seed role names were re-classified against the 7,178 seed ids. The seed contributes 3,306 crew shows, 447 orchestra shows and 3 understudy shows — all below the corpus totals (3,888 / 813 / 2,421), so no hidden credits remain unimported. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
+
+## Coverage ceiling
+
+Measured on all 7,360 rendered productions after the Playbill award build.
+
+| Field | Have | Missing | Why the remainder is not obtainable |
+| --- | ---: | ---: | --- |
+| cast | 7,064 | 296 | 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
+| creative | 7,001 | 359 | 233 of the gaps are 1920s–40s productions whose programs printed no writing or design credits; modern gaps are concert and dance bills with no book or designers. |
+| producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
+| crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
+| understudies | 2,421 | 4,939 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. |
+| orchestra | 813 | 6,547 | 3,377 of 6,472 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, and IBDB (blocked) is the only other compiled source. |
+| people | 7,296 | 64 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
+| Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
+| plot | 2,314 | 5,046 | Bounded by the Wikipedia misses above; Playbill's synopsis slot is empty on most pages (about 250 usable corpus-wide). |
+| weekly box office | 1,425 | 5,935 | Playbill weekly grosses begin in 1985. 1,636 productions opened in 1985 or later; pre-1985 grosses exist only in paywalled trade press and print. |
+
+`scripts`-free reproduction: the audit that produced this table walks every
+markdown file, treats an empty list or null as missing, and buckets by opening
+decade. The same numbers appear in the project README.
 
 ## Rules for adding a source
 
