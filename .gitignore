@@ -1,0 +1,48 @@
+# Secrets and local config
+.env
+.env.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node (front end, later)
+node_modules/
+dist/
+
+# Local scratch and generated artifacts
+tests/scripts/
+logs/
+tmp/
+data/cache/
+
+# Raw source extracts are fetched by scripts/fetch_sources.py (checksum-pinned),
+# not committed -- the fetch script is the reproducible record.
+data/raw/
+
+# Docker overrides
+docker-compose.override.yml
+
+# Vendored Anchor bundle (installed from the anchor-starter release, not project-owned).
+# Section 5.1: rule updates stay out of project history.
+AGENTS.md
+STARTUP.md
+routing.json
+skills/
+CLAUDE.md
+CLAUDE.desktop.md
+docs/AGENT_INSTRUCTIONS.md
+.claude/config.json
+.cursor/rules/project-rules.mdc
+.windsurf/config.md
+.continue/config.md
+.github/copilot-instructions.md
